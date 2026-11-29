@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "158.101.8.92",
+    "port": 1080,
+    "url": "socks5://158.101.8.92:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 9548,
+    "latency_median_ms": 3163.5,
+    "uptime_24h": 42.6,
+    "uptime_7d": 37.3,
+    "checks_7d": 800,
+    "exit_ip": "203.55.81.1",
+    "exit_shared": 2,
+    "country": "fr",
+    "region": "Île-de-France",
+    "city": "Nanterre",
+    "timezone": "Europe/Paris",
+    "asn": 213873,
+    "asn_org": "OUIDO Hosting",
+    "sources_count": 16,
+    "first_seen": "2026-03-29T05:50:34.027Z",
+    "last_checked": "2026-11-29T04:28:30.344Z"
+  }
+]

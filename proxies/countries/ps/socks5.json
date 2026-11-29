@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "93.184.8.22",
+    "port": 1080,
+    "url": "socks5://93.184.8.22:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4164,
+    "latency_median_ms": 4176,
+    "uptime_24h": 13,
+    "uptime_7d": 8.6,
+    "checks_7d": 151,
+    "exit_ip": "93.184.8.22",
+    "exit_shared": 1,
+    "country": "ps",
+    "region": "West Bank",
+    "city": "Banī Na‘īm",
+    "timezone": "Asia/Hebron",
+    "asn": 47253,
+    "asn_org": "BCI Telecommunication & Advanced Technology Company",
+    "sources_count": 19,
+    "first_seen": "2025-09-04T23:49:05.888Z",
+    "last_checked": "2026-11-29T04:26:04.388Z"
+  }
+]

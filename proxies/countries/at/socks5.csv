@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,176.9.107.170,1083,socks5://176.9.107.170:1083,elite,true,936,957,40.5,71.3,289,89.187.168.37,2,at,Vienna,Vienna,Europe/Vienna,60068,Datacamp Limited,14,2026-11-24T09:07:59.441Z,2026-11-28T04:28:29.358Z
-socks5,95.31.115.101,9150,socks5://95.31.115.101:9150,elite,true,1237,1493.5,27.3,35.2,162,109.70.100.14,2,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,14,2026-07-31T19:23:29.859Z,2026-11-28T04:28:35.718Z

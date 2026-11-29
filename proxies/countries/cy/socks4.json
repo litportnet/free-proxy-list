@@ -6,11 +6,11 @@
     "url": "socks4://212.31.100.138:4153",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 764,
-    "latency_median_ms": 770.5,
-    "uptime_24h": 65.9,
-    "uptime_7d": 65.1,
-    "checks_7d": 923,
+    "latency_ms": 783,
+    "latency_median_ms": 757,
+    "uptime_24h": 74.5,
+    "uptime_7d": 68.9,
+    "checks_7d": 968,
     "exit_ip": "212.31.100.138",
     "exit_shared": 1,
     "country": "cy",
@@ -19,9 +19,9 @@
     "timezone": "Asia/Famagusta",
     "asn": 6866,
     "asn_org": "Cyprus Telecommunications Authority",
-    "sources_count": 1,
-    "first_seen": "2026-03-17T17:23:30.574Z",
-    "last_checked": "2026-11-28T04:29:19.683Z"
+    "sources_count": 13,
+    "first_seen": "2025-09-04T23:48:59.836Z",
+    "last_checked": "2026-11-29T04:30:00.415Z"
   },
   {
     "protocol": "socks4",
@@ -30,11 +30,11 @@
     "url": "socks4://213.7.196.26:4153",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1799,
-    "latency_median_ms": 5797,
-    "uptime_24h": 60,
-    "uptime_7d": 52.9,
-    "checks_7d": 934,
+    "latency_ms": 3815,
+    "latency_median_ms": 1770.5,
+    "uptime_24h": 48.1,
+    "uptime_7d": 53,
+    "checks_7d": 933,
     "exit_ip": "213.7.196.26",
     "exit_shared": 1,
     "country": "cy",
@@ -45,6 +45,6 @@
     "asn_org": "Cyprus Telecommunications Authority",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:49:03.510Z",
-    "last_checked": "2026-11-28T04:28:11.466Z"
+    "last_checked": "2026-11-29T04:23:41.251Z"
   }
 ]

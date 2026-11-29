@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "94.60.14.97",
+    "port": 3128,
+    "url": "http://94.60.14.97:3128",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 4706,
+    "latency_median_ms": 3621,
+    "uptime_24h": 44.4,
+    "uptime_7d": 44.4,
+    "checks_7d": 108,
+    "exit_ip": "94.60.14.97",
+    "exit_shared": 1,
+    "country": "pt",
+    "region": "Porto",
+    "city": "Porto",
+    "timezone": "Europe/Lisbon",
+    "asn": 12353,
+    "asn_org": "Vodafone Portugal",
+    "sources_count": 13,
+    "first_seen": "2026-11-28T05:56:51.200Z",
+    "last_checked": "2026-11-29T04:26:18.886Z"
+  }
+]

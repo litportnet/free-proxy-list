@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks4://200.192.236.242:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 438,
-    "latency_median_ms": 1165.5,
-    "uptime_24h": 49.6,
-    "uptime_7d": 56.2,
-    "checks_7d": 950,
+    "https": true,
+    "latency_ms": 572,
+    "latency_median_ms": 1004.5,
+    "uptime_24h": 61.9,
+    "uptime_7d": 56.6,
+    "checks_7d": 942,
     "exit_ip": "200.192.236.242",
     "exit_shared": 1,
     "country": "cr",
@@ -19,8 +19,8 @@
     "timezone": "America/Costa_Rica",
     "asn": 263248,
     "asn_org": "GCI SERVICE PROVIDER S.A.",
-    "sources_count": 14,
-    "first_seen": "2025-09-17T00:22:38.251Z",
-    "last_checked": "2026-11-28T04:23:53.561Z"
+    "sources_count": 1,
+    "first_seen": "2026-03-17T17:23:29.573Z",
+    "last_checked": "2026-11-29T04:25:42.364Z"
   }
 ]

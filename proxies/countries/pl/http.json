@@ -6,11 +6,11 @@
     "url": "http://79.110.192.44:8081",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 502,
-    "latency_median_ms": 533,
+    "latency_ms": 510,
+    "latency_median_ms": 514,
     "uptime_24h": 100,
     "uptime_7d": 99.9,
-    "checks_7d": 1008,
+    "checks_7d": 1007,
     "exit_ip": "79.110.192.44",
     "exit_shared": 1,
     "country": "pl",
@@ -21,7 +21,7 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 7,
     "first_seen": "2026-06-06T07:33:23.738Z",
-    "last_checked": "2026-11-28T04:23:22.266Z"
+    "last_checked": "2026-11-29T04:29:11.619Z"
   },
   {
     "protocol": "http",
@@ -30,8 +30,8 @@
     "url": "http://141.101.90.106:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 538,
-    "latency_median_ms": 539,
+    "latency_ms": 553,
+    "latency_median_ms": 491.5,
     "uptime_24h": 100,
     "uptime_7d": 99.9,
     "checks_7d": 1006,
@@ -45,7 +45,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-27T18:23:26.219Z",
-    "last_checked": "2026-11-28T04:26:04.115Z"
+    "last_checked": "2026-11-29T04:22:43.408Z"
   },
   {
     "protocol": "http",
@@ -54,8 +54,8 @@
     "url": "http://185.49.31.205:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 556,
-    "latency_median_ms": 533.5,
+    "latency_ms": 515,
+    "latency_median_ms": 513,
     "uptime_24h": 100,
     "uptime_7d": 99.8,
     "checks_7d": 1007,
@@ -69,7 +69,7 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 7,
     "first_seen": "2025-10-28T00:37:31.039Z",
-    "last_checked": "2026-11-28T04:21:53.627Z"
+    "last_checked": "2026-11-29T04:24:38.406Z"
   },
   {
     "protocol": "http",
@@ -78,11 +78,11 @@
     "url": "http://83.168.74.163:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 591,
-    "latency_median_ms": 552.5,
+    "latency_ms": 524,
+    "latency_median_ms": 515,
     "uptime_24h": 100,
     "uptime_7d": 99.3,
-    "checks_7d": 1004,
+    "checks_7d": 1005,
     "exit_ip": "83.168.74.163",
     "exit_shared": 1,
     "country": "pl",
@@ -93,6 +93,30 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-10T19:34:21.897Z",
-    "last_checked": "2026-11-28T04:22:14.104Z"
+    "last_checked": "2026-11-29T04:30:07.915Z"
+  },
+  {
+    "protocol": "http",
+    "ip": "195.205.134.1",
+    "port": 8080,
+    "url": "http://195.205.134.1:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 1765,
+    "latency_median_ms": 4513,
+    "uptime_24h": 18.2,
+    "uptime_7d": 15.9,
+    "checks_7d": 396,
+    "exit_ip": "195.117.211.22",
+    "exit_shared": 1,
+    "country": "pl",
+    "region": "Mazovia",
+    "city": "Warsaw",
+    "timezone": "Europe/Warsaw",
+    "asn": 5617,
+    "asn_org": "Orange Polska Spolka Akcyjna",
+    "sources_count": 23,
+    "first_seen": "2026-06-02T21:54:40.979Z",
+    "last_checked": "2026-11-29T04:32:37.105Z"
   }
 ]

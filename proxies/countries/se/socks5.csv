@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,171.25.158.95,1080,socks5://171.25.158.95:1080,elite,true,9229,2338,93,93.8,992,171.25.158.95,1,se,Kronoberg,Växjö,Europe/Stockholm,35100,Patrik Lagerman,20,2026-05-02T10:06:59.800Z,2026-11-28T04:24:05.096Z
-socks5,65.21.252.66,10805,socks5://65.21.252.66:10805,elite,true,6232,2772,73.2,71.5,780,170.62.100.86,1,se,Stockholm,Stockholm,Europe/Stockholm,212238,Datacamp Limited,18,2026-09-21T21:11:29.587Z,2026-11-28T04:22:07.360Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "45.158.169.36",
+    "port": 8443,
+    "url": "socks5://45.158.169.36:8443",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 6293,
+    "latency_median_ms": 2654,
+    "uptime_24h": 87.9,
+    "uptime_7d": null,
+    "checks_7d": 33,
+    "exit_ip": "45.158.169.36",
+    "exit_shared": 2,
+    "country": "lv",
+    "region": "Riga",
+    "city": "Riga",
+    "timezone": "Europe/Riga",
+    "asn": 56594,
+    "asn_org": "CGI GLOBAL LIMITED",
+    "sources_count": 11,
+    "first_seen": "2026-11-28T23:05:51.893Z",
+    "last_checked": "2026-11-29T04:28:16.976Z"
+  }
+]

@@ -6,8 +6,8 @@
     "url": "http://176.111.37.5:39811",
     "anonymity": "anonymous",
     "https": true,
-    "latency_ms": 553,
-    "latency_median_ms": 549.5,
+    "latency_ms": 535,
+    "latency_median_ms": 519.5,
     "uptime_24h": 100,
     "uptime_7d": 99.9,
     "checks_7d": 1000,
@@ -21,30 +21,6 @@
     "asn_org": "Cogento Backbone Limited",
     "sources_count": 16,
     "first_seen": "2026-05-18T15:42:53.068Z",
-    "last_checked": "2026-11-28T04:24:52.162Z"
-  },
-  {
-    "protocol": "http",
-    "ip": "193.181.35.85",
-    "port": 8118,
-    "url": "http://193.181.35.85:8118",
-    "anonymity": "elite",
-    "https": false,
-    "latency_ms": 2162,
-    "latency_median_ms": 1977,
-    "uptime_24h": 29.4,
-    "uptime_7d": 29.4,
-    "checks_7d": 51,
-    "exit_ip": "193.181.35.85",
-    "exit_shared": 1,
-    "country": "se",
-    "region": "Stockholm",
-    "city": "Stockholm",
-    "timezone": "Europe/Stockholm",
-    "asn": 42201,
-    "asn_org": "PVDataNet AB",
-    "sources_count": 8,
-    "first_seen": "2026-10-04T04:21:40.274Z",
-    "last_checked": "2026-11-28T04:30:16.806Z"
+    "last_checked": "2026-11-29T04:25:59.563Z"
   }
 ]

@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,5.75.133.113,10806,socks5://5.75.133.113:10806,elite,true,7860,3016.5,39.2,45.3,569,185.137.39.179,1,gb,England,London,Europe/London,25369,Hydra Communications Ltd,19,2026-09-18T09:46:47.006Z,2026-11-28T04:22:17.792Z
-socks5,65.21.252.66,10811,socks5://65.21.252.66:10811,elite,true,9544,4869.5,41.7,43.9,766,185.134.22.81,1,gb,England,London,Europe/London,25369,Hydra Communications Ltd,21,2026-08-16T16:46:45.162Z,2026-11-28T04:23:44.186Z
+socks5,5.78.181.0,9052,socks5://5.78.181.0:9052,elite,true,1402,1089.5,55.3,49.2,872,81.168.83.136,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,13,2026-11-11T06:22:10.001Z,2026-11-29T04:27:10.592Z

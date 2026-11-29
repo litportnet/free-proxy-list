@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,45.158.169.36,8443,socks5://45.158.169.36:8443,elite,false,6293,2654,87.9,,33,45.158.169.36,2,lv,Riga,Riga,Europe/Riga,56594,CGI GLOBAL LIMITED,11,2026-11-28T23:05:51.893Z,2026-11-29T04:28:16.976Z

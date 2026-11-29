@@ -6,11 +6,11 @@
     "url": "http://141.101.90.109:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 533,
-    "latency_median_ms": 543.5,
+    "latency_ms": 584,
+    "latency_median_ms": 550.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1007,
+    "checks_7d": 1006,
     "exit_ip": "141.101.105.187",
     "exit_shared": 1,
     "country": "at",
@@ -21,6 +21,6 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-27T16:47:38.828Z",
-    "last_checked": "2026-11-28T04:24:48.513Z"
+    "last_checked": "2026-11-29T04:27:55.067Z"
   }
 ]

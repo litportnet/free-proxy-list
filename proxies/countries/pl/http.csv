@@ -1,5 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,79.110.192.44,8081,http://79.110.192.44:8081,elite,false,502,533,100,99.9,1008,79.110.192.44,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2026-06-06T07:33:23.738Z,2026-11-28T04:23:22.266Z
-http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,538,539,100,99.9,1006,162.158.102.184,1,pl,Mazovia,Warsaw,Europe/Warsaw,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-11-28T04:26:04.115Z
-http,185.49.31.205,8080,http://185.49.31.205:8080,elite,false,556,533.5,100,99.8,1007,185.49.31.205,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2025-10-28T00:37:31.039Z,2026-11-28T04:21:53.627Z
-http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,591,552.5,100,99.3,1004,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-11-28T04:22:14.104Z
+http,79.110.192.44,8081,http://79.110.192.44:8081,elite,false,510,514,100,99.9,1007,79.110.192.44,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2026-06-06T07:33:23.738Z,2026-11-29T04:29:11.619Z
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,553,491.5,100,99.9,1006,162.158.102.184,1,pl,Mazovia,Warsaw,Europe/Warsaw,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-11-29T04:22:43.408Z
+http,185.49.31.205,8080,http://185.49.31.205:8080,elite,false,515,513,100,99.8,1007,185.49.31.205,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2025-10-28T00:37:31.039Z,2026-11-29T04:24:38.406Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,524,515,100,99.3,1005,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-11-29T04:30:07.915Z
+http,195.205.134.1,8080,http://195.205.134.1:8080,anonymous,false,1765,4513,18.2,15.9,396,195.117.211.22,1,pl,Mazovia,Warsaw,Europe/Warsaw,5617,Orange Polska Spolka Akcyjna,23,2026-06-02T21:54:40.979Z,2026-11-29T04:32:37.105Z

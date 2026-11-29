@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "110.44.115.83",
+    "port": 8080,
+    "url": "http://110.44.115.83:8080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 5257,
+    "latency_median_ms": 5608,
+    "uptime_24h": 20.8,
+    "uptime_7d": 14.9,
+    "checks_7d": 175,
+    "exit_ip": "110.44.115.83",
+    "exit_shared": 1,
+    "country": "np",
+    "region": "Bagmati Province",
+    "city": "Kathmandu",
+    "timezone": "Asia/Kathmandu",
+    "asn": 45650,
+    "asn_org": "VIA NET COMMUNICATION LTD.",
+    "sources_count": 27,
+    "first_seen": "2025-09-10T21:03:19.441Z",
+    "last_checked": "2026-11-29T04:24:40.043Z"
+  }
+]

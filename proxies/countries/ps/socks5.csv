@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,93.184.8.22,1080,socks5://93.184.8.22:1080,elite,false,4164,4176,13,8.6,151,93.184.8.22,1,ps,West Bank,Banī Na‘īm,Asia/Hebron,47253,BCI Telecommunication & Advanced Technology Company,19,2025-09-04T23:49:05.888Z,2026-11-29T04:26:04.388Z

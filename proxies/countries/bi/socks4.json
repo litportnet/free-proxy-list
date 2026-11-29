@@ -6,11 +6,11 @@
     "url": "socks4://197.157.195.154:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1629,
-    "latency_median_ms": 1638.5,
-    "uptime_24h": 75.4,
-    "uptime_7d": 76.8,
-    "checks_7d": 931,
+    "latency_ms": 2726,
+    "latency_median_ms": 2684,
+    "uptime_24h": 83.7,
+    "uptime_7d": 77,
+    "checks_7d": 935,
     "exit_ip": "197.157.195.154",
     "exit_shared": 1,
     "country": "bi",
@@ -21,7 +21,7 @@
     "asn_org": "SPIDERNET SPRL BURUNDI",
     "sources_count": 14,
     "first_seen": "2026-08-08T13:03:28.732Z",
-    "last_checked": "2026-11-28T04:23:28.511Z"
+    "last_checked": "2026-11-29T04:23:03.855Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 1080,
     "url": "socks4://197.157.192.168:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 2524,
-    "latency_median_ms": 4671,
-    "uptime_24h": 69.2,
-    "uptime_7d": 67.9,
-    "checks_7d": 909,
+    "https": true,
+    "latency_ms": 1722,
+    "latency_median_ms": 1700,
+    "uptime_24h": 75.7,
+    "uptime_7d": 70.2,
+    "checks_7d": 927,
     "exit_ip": "197.157.192.168",
     "exit_shared": 1,
     "country": "bi",
@@ -45,6 +45,6 @@
     "asn_org": "SPIDERNET SPRL BURUNDI",
     "sources_count": 13,
     "first_seen": "2026-08-15T04:28:13.653Z",
-    "last_checked": "2026-11-28T04:27:01.199Z"
+    "last_checked": "2026-11-29T04:24:56.184Z"
   }
 ]

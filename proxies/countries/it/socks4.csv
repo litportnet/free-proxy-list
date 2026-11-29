@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,584,610,67.8,57.7,924,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-11-28T04:27:21.716Z
-socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,3464,3886.5,51.2,47.8,890,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-11-28T04:26:15.700Z
+socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,false,579,603.5,68.6,62.2,960,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-11-29T04:25:18.834Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,1652,670.5,56.8,54.3,950,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-11-29T04:30:44.899Z
+socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,5803,4218.5,39,46.3,879,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-11-29T04:30:24.041Z
