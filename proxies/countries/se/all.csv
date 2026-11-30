@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,535,519.5,100,99.9,1000,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-11-29T04:25:59.563Z
-socks4,188.150.229.60,5678,socks4://188.150.229.60:5678,elite,true,599,587.5,90.3,89.6,994,188.150.229.60,1,se,Stockholm,Kista,Europe/Stockholm,1257,Tele2 Sverige AB,10,2026-03-19T00:40:14.786Z,2026-11-29T04:33:12.413Z
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,1190,1273.5,100,99.9,1001,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-11-30T04:30:04.215Z
+socks5,171.25.158.95,1080,socks5://171.25.158.95:1080,elite,true,3285,4300,85.8,92,989,171.25.158.95,1,se,Kronoberg,Växjö,Europe/Stockholm,35100,Patrik Lagerman,20,2026-05-02T10:06:59.800Z,2026-11-30T04:25:17.323Z
+socks4,81.228.44.187,65530,socks4://81.228.44.187:65530,elite,true,2829,3050,50,43.3,829,81.228.44.187,1,se,Skåne,Malmö,Europe/Stockholm,3301,Telia Company AB,10,2025-09-04T23:49:15.216Z,2026-11-30T04:27:37.365Z
+http,194.14.207.87,8001,http://194.14.207.87:8001,elite,false,3836,7194.5,24.6,42.6,887,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-07-08T17:29:52.111Z,2026-11-30T04:23:26.362Z

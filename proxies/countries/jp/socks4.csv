@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,103.13.19.219,10808,socks4://103.13.19.219:10808,elite,true,755,754,95.8,96.1,999,103.13.19.219,2,jp,Tokyo,Tokyo,Asia/Tokyo,39600,BUNNY TECHNOLOGY LLC,13,2026-11-11T01:19:30.644Z,2026-11-29T04:26:48.472Z
-socks4,158.101.152.7,7890,socks4://158.101.152.7:7890,elite,true,600,1582.5,89.4,89.4,132,158.101.152.7,3,jp,Tokyo,Tokyo,Asia/Tokyo,31898,Oracle Corporation,11,2026-11-28T05:56:45.360Z,2026-11-29T04:23:49.232Z
-socks4,103.201.131.120,1080,socks4://103.201.131.120:1080,elite,true,714,1718.5,77.8,,9,103.201.131.120,1,jp,Tokyo,Tokyo,Asia/Tokyo,3258,xTom Japan Corporation,9,2026-11-06T04:17:54.177Z,2026-11-29T04:27:59.360Z
+socks4,103.13.19.219,10808,socks4://103.13.19.219:10808,elite,true,1553,1353.5,92.4,95.5,1000,103.13.19.219,2,jp,Tokyo,Tokyo,Asia/Tokyo,39600,BUNNY TECHNOLOGY LLC,13,2026-11-11T01:19:30.644Z,2026-11-30T04:26:46.932Z

@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,446,447,100,98.3,1004,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-11-29T04:31:43.093Z
-http,45.155.226.177,3128,http://45.155.226.177:3128,anonymous,true,606,503,93,95.8,935,45.155.226.177,1,es,Madrid,Madrid,Europe/Madrid,141718,haoxiangyun,12,2026-07-22T23:32:12.809Z,2026-11-29T04:27:45.446Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,455,450.5,99.3,98.7,1008,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2026-11-30T04:27:31.559Z
+http,45.155.226.177,3128,http://45.155.226.177:3128,anonymous,true,850,891,100,97.3,1005,45.155.226.177,1,es,Madrid,Madrid,Europe/Madrid,141718,haoxiangyun,12,2026-07-22T23:32:12.809Z,2026-11-30T04:21:38.432Z
+http,194.62.98.109,8080,http://194.62.98.109:8080,elite,true,3827,3827,100,,1,194.62.98.109,1,es,Madrid,Madrid,Europe/Madrid,202053,UpCloud Ltd,2,2026-11-30T04:21:17.355Z,2026-11-30T04:21:18.493Z
+http,194.62.99.197,8080,http://194.62.99.197:8080,elite,true,5646,5646,100,,1,194.62.99.197,1,es,Madrid,Madrid,Europe/Madrid,202053,UpCloud Ltd,1,2026-11-30T04:21:18.267Z,2026-11-30T04:21:21.640Z

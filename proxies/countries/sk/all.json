@@ -5,12 +5,12 @@
     "port": 56746,
     "url": "socks4://217.145.199.45:56746",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 678,
-    "latency_median_ms": 686,
-    "uptime_24h": 62.9,
-    "uptime_7d": 61.8,
-    "checks_7d": 895,
+    "https": false,
+    "latency_ms": 2447,
+    "latency_median_ms": 696,
+    "uptime_24h": 57.9,
+    "uptime_7d": 60.1,
+    "checks_7d": 892,
     "exit_ip": "217.145.199.45",
     "exit_shared": 1,
     "country": "sk",
@@ -21,6 +21,6 @@
     "asn_org": "Slovanet a.s.",
     "sources_count": 9,
     "first_seen": "2026-10-22T15:14:09.218Z",
-    "last_checked": "2026-11-29T04:32:00.213Z"
+    "last_checked": "2026-11-30T04:28:19.399Z"
   }
 ]

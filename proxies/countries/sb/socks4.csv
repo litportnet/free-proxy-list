@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,150.228.196.238,1080,socks4://150.228.196.238:1080,elite,true,2246,3286.5,26.7,38.3,703,150.228.196.238,1,sb,Honiara,Honiara,Pacific/Guadalcanal,14593,Space Exploration Technologies Corporation,15,2026-11-16T06:25:27.525Z,2026-11-29T04:27:04.101Z
+socks4,150.228.196.238,1080,socks4://150.228.196.238:1080,elite,true,1195,1302.5,51.6,37.5,694,150.228.196.238,1,sb,Honiara,Honiara,Pacific/Guadalcanal,14593,Space Exploration Technologies Corporation,15,2026-11-16T06:25:27.525Z,2026-11-30T04:20:16.079Z

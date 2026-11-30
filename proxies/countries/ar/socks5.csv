@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,190.225.152.38,1080,socks5://190.225.152.38:1080,elite,true,4096,4206,21.3,22.2,596,190.225.152.38,1,ar,Buenos Aires F.D.,Buenos Aires,America/Argentina/Buenos_Aires,7303,Telecom Argentina S.A.,13,2026-11-18T04:49:50.016Z,2026-11-29T04:24:03.231Z

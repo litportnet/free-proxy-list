@@ -1,16 +1,40 @@
 [
   {
     "protocol": "socks4",
+    "ip": "200.8.235.10",
+    "port": 4145,
+    "url": "socks4://200.8.235.10:4145",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 394,
+    "latency_median_ms": 391.5,
+    "uptime_24h": 69.7,
+    "uptime_7d": 67.5,
+    "checks_7d": 974,
+    "exit_ip": "200.8.235.10",
+    "exit_shared": 1,
+    "country": "ve",
+    "region": "Aragua",
+    "city": "Maracay",
+    "timezone": "America/Caracas",
+    "asn": 21826,
+    "asn_org": "Corporación Telemic C.A.",
+    "sources_count": 20,
+    "first_seen": "2026-07-08T04:22:20.090Z",
+    "last_checked": "2026-11-30T04:28:58.273Z"
+  },
+  {
+    "protocol": "socks4",
     "ip": "170.254.173.6",
     "port": 1080,
     "url": "socks4://170.254.173.6:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3571,
-    "latency_median_ms": 1048.5,
-    "uptime_24h": 63.4,
-    "uptime_7d": 59.1,
-    "checks_7d": 925,
+    "latency_ms": 1567,
+    "latency_median_ms": 1062,
+    "uptime_24h": 64.5,
+    "uptime_7d": 60.3,
+    "checks_7d": 932,
     "exit_ip": "170.254.173.6",
     "exit_shared": 1,
     "country": "ve",
@@ -21,6 +45,6 @@
     "asn_org": "TELECOMUNICACIONES ROCARLI C.A (CIX BROADBAND)",
     "sources_count": 20,
     "first_seen": "2026-07-05T16:48:25.056Z",
-    "last_checked": "2026-11-29T04:29:39.512Z"
+    "last_checked": "2026-11-30T04:29:21.828Z"
   }
 ]

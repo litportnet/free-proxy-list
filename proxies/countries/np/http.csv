@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,110.44.115.83,8080,http://110.44.115.83:8080,elite,false,5257,5608,20.8,14.9,175,110.44.115.83,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,45650,VIA NET COMMUNICATION LTD.,27,2025-09-10T21:03:19.441Z,2026-11-29T04:24:40.043Z
+http,103.124.97.12,8080,http://103.124.97.12:8080,anonymous,false,4755,3592.5,29.5,26.4,554,103.124.97.12,1,np,Gandaki Pradesh,Pokhara,Asia/Kathmandu,138388,Pokhara Internet Pvt. Ltd.,15,2025-09-06T05:35:00.724Z,2026-11-30T04:25:48.239Z

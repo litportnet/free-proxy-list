@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,193.165.115.78,1080,socks5://193.165.115.78:1080,elite,false,8051,3804.5,29.9,29.2,619,193.165.115.78,1,cz,Prague,Prague,Europe/Prague,30764,PODA a.s.,15,2026-10-31T14:07:16.201Z,2026-11-29T04:31:45.172Z

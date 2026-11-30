@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,192.203.0.142,999,http://192.203.0.142:999,anonymous,false,3039,2722.5,33.3,29.8,667,192.203.0.142,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,24,2026-05-04T08:39:48.827Z,2026-11-29T04:30:06.323Z
-http,192.92.193.18,999,http://192.92.193.18:999,anonymous,false,5943,3843,20.8,28.6,739,192.92.193.18,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,17,2026-08-27T12:22:09.816Z,2026-11-29T04:24:42.175Z

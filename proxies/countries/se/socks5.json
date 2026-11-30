@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "171.25.158.95",
+    "port": 1080,
+    "url": "socks5://171.25.158.95:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 3285,
+    "latency_median_ms": 4300,
+    "uptime_24h": 85.8,
+    "uptime_7d": 92,
+    "checks_7d": 989,
+    "exit_ip": "171.25.158.95",
+    "exit_shared": 1,
+    "country": "se",
+    "region": "Kronoberg",
+    "city": "Växjö",
+    "timezone": "Europe/Stockholm",
+    "asn": 35100,
+    "asn_org": "Patrik Lagerman",
+    "sources_count": 20,
+    "first_seen": "2026-05-02T10:06:59.800Z",
+    "last_checked": "2026-11-30T04:25:17.323Z"
+  }
+]

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,221.202.27.194,10806,socks5://221.202.27.194:10806,elite,true,1645,2260.5,95,91.4,361,221.202.27.194,2,cn,Liaoning,Shenyang,Asia/Shanghai,4837,CHINA UNICOM China169 Backbone,14,2025-09-04T23:50:06.485Z,2026-11-29T04:25:54.713Z
+socks5,117.50.223.75,1080,socks5://117.50.223.75:1080,elite,false,2972,3313,54.4,43.8,886,117.50.223.75,1,cn,Beijing,Beijing,Asia/Shanghai,23724,"IDC, China Telecommunications Corporation",13,2026-11-18T05:50:21.886Z,2026-11-30T04:26:13.584Z

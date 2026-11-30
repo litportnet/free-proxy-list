@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,31.148.99.133,4000,http://31.148.99.133:4000,transparent,false,4095,4873.5,26.1,24.2,360,31.148.99.133,1,gb,England,London,Europe/London,212913,TIME-HOST LTD,19,2026-09-24T12:25:44.818Z,2026-11-29T04:27:57.256Z
-http,81.168.119.85,443,http://81.168.119.85:443,elite,true,1212,2460.5,31,21.6,361,81.168.119.85,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,15,2026-05-21T10:22:05.335Z,2026-11-29T04:29:41.115Z

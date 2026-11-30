@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,80.107.120.182,18080,http://80.107.120.182:18080,anonymous,true,2951,3268,31.6,31.6,98,80.107.120.182,1,gr,Attica,Pallíni,Europe/Athens,6799,Ote SA (Hellenic Telecommunications Organisation),15,2026-11-28T05:56:51.200Z,2026-11-29T04:32:39.195Z
-http,94.68.245.147,8080,http://94.68.245.147:8080,anonymous,false,4010,3809,20.8,17.7,300,94.68.245.147,1,gr,Attica,Elefsína,Europe/Athens,6799,Ote SA (Hellenic Telecommunications Organisation),24,2025-09-05T20:06:32.756Z,2026-11-29T04:22:19.260Z
