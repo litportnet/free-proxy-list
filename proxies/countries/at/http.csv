@@ -1,5 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,557,544,100,100,1005,108.162.221.175,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-11-30T04:20:47.508Z
-http,128.140.113.110,8081,http://128.140.113.110:8081,unknown,false,2551,2585,21.7,23.1,147,109.70.100.10,2,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,14,2025-09-13T05:09:12.671Z,2026-11-30T04:02:51.660Z
-http,128.140.113.110,5153,http://128.140.113.110:5153,unknown,false,2603,2785,20,23,152,109.70.100.10,2,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,13,2025-09-05T20:06:33.485Z,2026-11-30T04:02:51.662Z
-http,90.146.196.18,8080,http://90.146.196.18:8080,elite,false,3398,4836.5,22.8,21.5,483,90.146.196.18,1,at,Upper Austria,Bergern,Europe/Vienna,12605,LIWEST Kabelmedien GmbH,25,2026-08-30T01:54:55.486Z,2026-11-30T04:26:26.270Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,562,538.5,100,100,1005,172.68.50.248,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-01T04:23:27.763Z

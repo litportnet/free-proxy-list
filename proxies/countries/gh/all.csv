@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,156.38.112.11,80,http://156.38.112.11:80,elite,false,1507,3268.5,77.7,83.4,964,156.38.112.11,1,gh,Central,Cape Coast,Africa/Accra,328212,THE UNIVERSITY OF CAPE COAST,19,2025-09-10T19:34:54.808Z,2026-11-30T04:28:36.474Z
-socks4,196.29.231.1,4145,socks4://196.29.231.1:4145,elite,true,2040,1493.5,80.3,70.9,958,196.29.231.1,1,gh,Greater Accra,Accra,Africa/Accra,33786,K-Net,14,2025-09-04T23:49:04.507Z,2026-11-30T04:30:06.332Z
+http,156.38.112.11,80,http://156.38.112.11:80,elite,false,1455,4068,86.4,83.2,966,156.38.112.11,1,gh,Central,Cape Coast,Africa/Accra,328212,THE UNIVERSITY OF CAPE COAST,19,2025-09-10T19:34:54.808Z,2026-12-01T04:31:03.446Z
+socks4,196.29.231.1,4145,socks4://196.29.231.1:4145,elite,false,997,2002,76.3,71.3,956,196.29.231.1,1,gh,Greater Accra,Accra,Africa/Accra,33786,K-Net,14,2025-09-04T23:49:04.507Z,2026-12-01T04:26:16.010Z

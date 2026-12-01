@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,163.61.129.190,8080,http://163.61.129.190:8080,elite,false,2112,3163.5,19.8,24.8,612,163.61.129.190,1,pk,Punjab,Faisalabad,Asia/Karachi,153596,SWIS,19,2026-10-07T23:08:52.729Z,2026-11-30T04:23:14.121Z
+http,72.255.29.169,1975,http://72.255.29.169:1975,anonymous,false,3607,3051,20,8.6,139,72.255.29.169,1,pk,Khyber Pakhtunkhwa,Peshawar,Asia/Karachi,9541,Cyber Internet Services (Pvt) Ltd.,15,2026-07-15T22:02:28.855Z,2026-12-01T04:25:13.775Z

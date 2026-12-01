@@ -1,5 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,79.110.192.44,8081,http://79.110.192.44:8081,elite,false,492,515,99.3,99.8,1005,79.110.192.44,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2026-06-06T07:33:23.738Z,2026-11-30T04:27:08.781Z
-http,185.49.31.205,8080,http://185.49.31.205:8080,elite,false,532,510,99.3,99.7,1006,185.49.31.205,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2025-10-28T00:37:31.039Z,2026-11-30T04:28:48.208Z
-http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,567,522.5,100,99.3,1006,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-11-30T04:22:56.945Z
-http,185.32.4.210,8070,http://185.32.4.210:8070,anonymous,false,3774,3511.5,30.5,25,595,212.127.88.213,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,26,2026-09-09T21:28:51.484Z,2026-11-30T04:29:14.353Z
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,530,491.5,100,100,1006,162.158.102.184,1,pl,Mazovia,Warsaw,Europe/Warsaw,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-01T04:31:36.894Z
+http,79.110.192.44,8081,http://79.110.192.44:8081,elite,false,510,515,97.2,99.5,1004,79.110.192.44,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2026-06-06T07:33:23.738Z,2026-12-01T04:29:18.480Z
+http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,503,509.5,99.3,99.3,139,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-01T04:27:01.131Z
+http,185.49.31.205,8080,http://185.49.31.205:8080,elite,false,496,507,95.1,99.2,1004,185.49.31.205,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2025-10-28T00:37:31.039Z,2026-12-01T04:22:45.141Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,680,558.5,82.2,98,953,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-01T04:25:35.210Z

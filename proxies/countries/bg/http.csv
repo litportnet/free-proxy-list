@@ -1,3 +1,10 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.123.16.23,80,http://93.123.16.23:80,elite,false,274,252.5,75.4,87.2,548,93.123.16.14,1,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-11-30T04:21:40.103Z
-http,213.169.33.3,8001,http://213.169.33.3:8001,anonymous,false,1904,4713.5,30.9,24.5,458,213.169.33.7,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,20,2025-09-05T20:06:37.898Z,2026-11-30T04:29:43.407Z
+http,93.123.16.23,80,http://93.123.16.23:80,elite,false,259,258,80,87.4,680,93.123.16.14,7,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-01T04:28:30.121Z
+http,93.123.16.101,80,http://93.123.16.101:80,elite,false,263,251,77.3,86.6,677,93.123.16.14,7,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-01T04:30:40.708Z
+http,93.123.16.66,80,http://93.123.16.66:80,elite,false,244,255,76.8,86.2,673,93.123.16.14,7,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T21:18:52.286Z,2026-12-01T04:28:01.570Z
+http,93.123.16.69,80,http://93.123.16.69:80,elite,false,1263,256,78.3,86.2,676,93.123.16.14,7,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:31.145Z,2026-12-01T04:27:10.595Z
+http,93.123.16.102,80,http://93.123.16.102:80,elite,false,261,253,78.3,86.1,677,93.123.16.14,7,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T22:19:33.119Z,2026-12-01T04:24:30.672Z
+http,93.123.16.38,80,http://93.123.16.38:80,elite,false,245,257.5,76.6,85.9,675,93.123.16.14,7,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-01T04:30:24.246Z
+http,93.123.16.14,80,http://93.123.16.14:80,elite,false,1269,1259,70.2,81.7,671,93.123.16.14,7,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,6,2026-07-31T01:14:40.188Z,2026-12-01T04:23:15.073Z
+http,151.237.86.78,8080,http://151.237.86.78:8080,anonymous,false,9712,5856,56.3,27.7,170,151.237.86.78,1,bg,Kardzhali,Kardzhali,Europe/Sofia,48233,Netroniks EOOD,15,2025-09-08T03:28:30.073Z,2026-12-01T04:24:29.622Z
+http,213.169.33.7,8001,http://213.169.33.7:8001,anonymous,false,3473,4498,24.7,25.4,654,213.169.33.7,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,25,2025-09-05T20:06:28.237Z,2026-12-01T04:26:10.827Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,165.16.99.209,1080,socks4://165.16.99.209:1080,elite,false,718,3755.5,53.3,50,906,165.16.99.209,1,ly,Tripoli,Tripoli,Africa/Tripoli,37284,Aljeel Aljadeed For Technology,16,2026-10-04T08:23:20.934Z,2026-11-30T04:23:24.736Z
+socks4,165.16.99.209,1080,socks4://165.16.99.209:1080,elite,true,1737,1241.5,51.5,49.8,929,165.16.99.209,1,ly,Tripoli,Tripoli,Africa/Tripoli,37284,Aljeel Aljadeed For Technology,16,2026-10-04T08:23:20.934Z,2026-12-01T04:29:23.245Z

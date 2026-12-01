@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,83.56.15.57,5678,socks4://83.56.15.57:5678,elite,true,8051,1218,82.9,72.7,982,83.56.15.57,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,1,2026-03-17T17:23:30.560Z,2026-11-30T04:25:48.760Z
-socks4,185.130.219.12,4153,socks4://185.130.219.12:4153,elite,false,1639,1121.5,51.5,45.6,869,185.130.219.10,2,es,Valencia,Javea,Europe/Madrid,56697,SUIS BOGA TELECOM SL,13,2025-09-06T19:42:47.705Z,2026-11-30T04:29:00.455Z
-socks4,185.130.219.11,4153,socks4://185.130.219.11:4153,elite,false,1620,1628,43.3,44.1,894,185.130.219.10,2,es,Valencia,Javea,Europe/Madrid,56697,SUIS BOGA TELECOM SL,12,2025-09-05T20:06:26.508Z,2026-11-30T04:26:20.966Z
+socks4,83.56.15.57,5678,socks4://83.56.15.57:5678,elite,false,3785,3726,83.1,72.3,982,83.56.15.57,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,23,2025-09-04T23:48:54.216Z,2026-12-01T04:31:29.989Z
+socks4,185.130.219.12,4153,socks4://185.130.219.12:4153,elite,false,7845,3650,39.5,43.4,867,185.130.219.10,1,es,Valencia,Javea,Europe/Madrid,56697,SUIS BOGA TELECOM SL,13,2025-09-06T19:42:47.705Z,2026-12-01T04:30:56.051Z

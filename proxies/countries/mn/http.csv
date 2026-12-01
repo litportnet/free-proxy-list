@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.11.193.67,8080,http://103.11.193.67:8080,anonymous,true,9498,4902.5,34.9,30.1,649,103.11.193.67,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,17882,Univision LLC,13,2026-03-31T19:24:11.217Z,2026-11-30T04:28:46.053Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,65.21.252.66,10805,socks5://65.21.252.66:10805,elite,true,2042,5967.5,83.8,74.8,845,135.136.51.215,1,at,Vienna,Vienna,Europe/Vienna,9009,M247 Europe SRL,18,2026-09-21T21:11:29.587Z,2026-11-30T04:23:08.111Z

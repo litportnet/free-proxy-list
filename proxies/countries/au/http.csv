@@ -1,6 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,878,867.5,100,100,1007,162.158.2.122,1,au,Victoria,Melbourne,Australia/Melbourne,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-11-30T04:29:51.407Z
-http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,879,854,100,100,1004,104.22.127.45,2,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-11-30T04:27:07.160Z
-http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,1836,863,100,99.9,1005,104.22.127.45,2,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-11-30T04:22:31.262Z
-http,210.8.69.103,808,http://210.8.69.103:808,elite,true,3250,5854,92.9,92.8,552,210.8.69.103,1,au,South Australia,Adelaide,Australia/Adelaide,7600,Escape.net,17,2026-11-26T06:31:53.186Z,2026-11-30T04:24:40.115Z
-http,3.26.99.240,8080,http://3.26.99.240:8080,elite,true,755,819.5,100,,13,3.26.99.240,1,au,New South Wales,Sydney,Australia/Sydney,16509,"Amazon.com, Inc.",1,2026-11-30T02:20:14.588Z,2026-11-30T04:21:06.434Z
+http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,878,864,100,100,1004,172.68.210.152,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-01T04:26:48.071Z
+http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,878,870,100,100,1005,104.22.127.45,2,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-01T04:29:11.542Z
+http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,815,841.5,100,99.9,1005,104.22.127.45,2,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-01T04:27:43.194Z

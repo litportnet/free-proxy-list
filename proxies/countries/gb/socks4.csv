@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,57.128.249.250,9052,socks4://57.128.249.250:9052,elite,true,790,1226,44.6,46.2,937,81.168.83.136,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,21,2026-07-31T20:24:15.555Z,2026-11-30T04:21:05.384Z
+socks4,157.90.113.23,9052,socks4://157.90.113.23:9052,elite,true,2947,877,40.9,59,853,31.58.214.214,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,19,2026-08-01T19:38:38.199Z,2026-12-01T04:28:04.733Z
+socks4,35.177.193.42,443,socks4://35.177.193.42:443,elite,true,481,480,100,,12,35.177.193.42,1,gb,England,London,Europe/London,16509,"Amazon.com, Inc.",2,2026-12-01T02:33:00.088Z,2026-12-01T04:25:36.765Z

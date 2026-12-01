@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,171.25.158.95,1080,socks5://171.25.158.95:1080,elite,true,3285,4300,85.8,92,989,171.25.158.95,1,se,Kronoberg,Växjö,Europe/Stockholm,35100,Patrik Lagerman,20,2026-05-02T10:06:59.800Z,2026-11-30T04:25:17.323Z
+socks5,171.25.158.95,1080,socks5://171.25.158.95:1080,elite,true,2858,1743.5,84.5,90.2,989,171.25.158.95,1,se,Kronoberg,Växjö,Europe/Stockholm,35100,Patrik Lagerman,20,2026-05-02T10:06:59.800Z,2026-12-01T04:26:56.956Z
+socks5,31.77.18.217,10000,socks5://31.77.18.217:10000,elite,false,755,2775.5,75.5,68.1,282,31.77.18.217,3,se,Stockholm,Stockholm,Europe/Stockholm,219337,PLAY2GO - FZCO,14,2026-11-29T00:06:24.290Z,2026-12-01T04:29:45.574Z
+socks5,116.202.32.250,1098,socks5://116.202.32.250:1098,elite,true,992,996.5,83.3,,12,169.40.130.207,1,se,Stockholm,Stockholm,Europe/Stockholm,9009,M247 Europe SRL,5,2026-12-01T02:33:00.388Z,2026-12-01T04:23:56.593Z

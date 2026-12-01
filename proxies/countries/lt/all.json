@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks4://93.93.61.153:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 3760,
-    "latency_median_ms": 2719,
-    "uptime_24h": 79.3,
-    "uptime_7d": 78.8,
-    "checks_7d": 985,
+    "https": true,
+    "latency_ms": 692,
+    "latency_median_ms": 1187,
+    "uptime_24h": 81.7,
+    "uptime_7d": 78.7,
+    "checks_7d": 987,
     "exit_ip": "93.93.61.153",
     "exit_shared": 1,
     "country": "lt",
@@ -21,7 +21,7 @@
     "asn_org": "Ogmios centras AS number",
     "sources_count": 21,
     "first_seen": "2026-07-05T07:46:21.191Z",
-    "last_checked": "2026-11-30T04:21:15.251Z"
+    "last_checked": "2026-12-01T04:25:57.688Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://84.55.46.85:8000",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 5832,
-    "latency_median_ms": 6519.5,
-    "uptime_24h": 63.9,
-    "uptime_7d": 77.1,
-    "checks_7d": 938,
+    "latency_ms": 3967,
+    "latency_median_ms": 7086.5,
+    "uptime_24h": 78,
+    "uptime_7d": 76.1,
+    "checks_7d": 937,
     "exit_ip": "84.55.46.85",
     "exit_shared": 2,
     "country": "lt",
@@ -45,7 +45,7 @@
     "asn_org": "UAB INIT",
     "sources_count": 2,
     "first_seen": "2025-09-09T16:24:27.179Z",
-    "last_checked": "2026-11-30T04:24:30.633Z"
+    "last_checked": "2026-12-01T04:22:10.935Z"
   },
   {
     "protocol": "socks4",
@@ -53,11 +53,11 @@
     "port": 4145,
     "url": "socks4://81.7.112.174:4145",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 631,
-    "latency_median_ms": 629.5,
-    "uptime_24h": 77.1,
-    "uptime_7d": 72.7,
+    "https": false,
+    "latency_ms": 622,
+    "latency_median_ms": 651,
+    "uptime_24h": 81.7,
+    "uptime_7d": 72.9,
     "checks_7d": 981,
     "exit_ip": "81.7.112.174",
     "exit_shared": 1,
@@ -69,7 +69,7 @@
     "asn_org": "Private Limited Liability Company \"KRENA\"",
     "sources_count": 16,
     "first_seen": "2026-10-19T14:35:57.010Z",
-    "last_checked": "2026-11-30T04:25:34.108Z"
+    "last_checked": "2026-12-01T04:28:22.714Z"
   },
   {
     "protocol": "http",
@@ -78,11 +78,11 @@
     "url": "http://84.55.46.85:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 5367,
-    "latency_median_ms": 6144,
-    "uptime_24h": 52.9,
-    "uptime_7d": 67.4,
-    "checks_7d": 875,
+    "latency_ms": 4604,
+    "latency_median_ms": 6317,
+    "uptime_24h": 70,
+    "uptime_7d": 67.6,
+    "checks_7d": 900,
     "exit_ip": "84.55.46.85",
     "exit_shared": 2,
     "country": "lt",
@@ -93,6 +93,6 @@
     "asn_org": "UAB INIT",
     "sources_count": 6,
     "first_seen": "2025-09-07T11:16:53.444Z",
-    "last_checked": "2026-11-30T04:25:38.166Z"
+    "last_checked": "2026-12-01T04:21:48.268Z"
   }
 ]

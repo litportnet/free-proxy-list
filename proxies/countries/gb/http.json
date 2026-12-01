@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "34.105.252.3",
+    "port": 3128,
+    "url": "http://34.105.252.3:3128",
+    "anonymity": "anonymous",
+    "https": true,
+    "latency_ms": 424,
+    "latency_median_ms": 403.5,
+    "uptime_24h": 58.1,
+    "uptime_7d": 57.4,
+    "checks_7d": 945,
+    "exit_ip": "34.105.164.240",
+    "exit_shared": 1,
+    "country": "gb",
+    "region": "England",
+    "city": "London",
+    "timezone": "Europe/London",
+    "asn": 396982,
+    "asn_org": "Google LLC",
+    "sources_count": 17,
+    "first_seen": "2026-10-09T17:31:07.709Z",
+    "last_checked": "2026-12-01T04:29:34.940Z"
+  }
+]

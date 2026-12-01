@@ -6,11 +6,11 @@
     "url": "socks4://196.0.111.186:46048",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1450,
-    "latency_median_ms": 1949,
+    "latency_ms": 4424,
+    "latency_median_ms": 2271,
     "uptime_24h": 70.5,
-    "uptime_7d": 72.5,
-    "checks_7d": 942,
+    "uptime_7d": 71.3,
+    "checks_7d": 941,
     "exit_ip": "196.0.111.186",
     "exit_shared": 1,
     "country": "ug",
@@ -21,7 +21,7 @@
     "asn_org": "Uganda Telecom",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:49:04.470Z",
-    "last_checked": "2026-11-30T04:26:47.473Z"
+    "last_checked": "2026-12-01T04:27:32.617Z"
   },
   {
     "protocol": "socks4",
@@ -30,11 +30,11 @@
     "url": "socks4://196.0.113.10:31651",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 3776,
-    "latency_median_ms": 3891,
-    "uptime_24h": 64.9,
-    "uptime_7d": 63,
-    "checks_7d": 955,
+    "latency_ms": 4429,
+    "latency_median_ms": 2756.5,
+    "uptime_24h": 62.3,
+    "uptime_7d": 61.3,
+    "checks_7d": 951,
     "exit_ip": "196.0.113.10",
     "exit_shared": 1,
     "country": "ug",
@@ -45,6 +45,6 @@
     "asn_org": "Uganda Telecom",
     "sources_count": 1,
     "first_seen": "2026-03-17T17:23:30.342Z",
-    "last_checked": "2026-11-30T04:22:06.758Z"
+    "last_checked": "2026-12-01T04:28:20.598Z"
   }
 ]

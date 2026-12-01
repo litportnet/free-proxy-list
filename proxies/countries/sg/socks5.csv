@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,151.158.134.29,1080,socks5://151.158.134.29:1080,elite,true,1679,1596,37.7,38.3,925,131.143.160.133,1,sg,Singapore,Singapore,Asia/Singapore,213607,WORLD FIRST COMMUNICATION LTD,13,2026-11-19T17:08:59.515Z,2026-11-30T04:27:53.826Z
-socks5,45.74.31.46,7528,socks5://45.74.31.46:7528,elite,false,3174,3921,46.5,34.3,70,68.178.165.65,1,sg,Singapore,Singapore,Asia/Singapore,26496,"GoDaddy.com, LLC",15,2026-10-02T04:56:15.859Z,2026-11-30T04:28:12.486Z
-socks5,152.42.236.151,1081,socks5://152.42.236.151:1081,elite,true,1717,1665,100,,7,152.42.236.151,3,sg,Singapore,Singapore,Asia/Singapore,14061,"DigitalOcean, LLC",7,2026-10-01T15:56:08.562Z,2026-11-30T04:24:22.365Z
+socks5,116.202.32.250,1091,socks5://116.202.32.250:1091,elite,true,2644,2698.5,77.8,,18,103.31.210.191,1,sg,Singapore,Singapore,Asia/Singapore,399138,Microlink Network,6,2026-12-01T01:32:27.156Z,2026-12-01T04:22:09.369Z

@@ -6,11 +6,11 @@
     "url": "socks4://200.192.236.242:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1451,
-    "latency_median_ms": 1436,
-    "uptime_24h": 57.6,
-    "uptime_7d": 56.1,
-    "checks_7d": 949,
+    "latency_ms": 419,
+    "latency_median_ms": 1438,
+    "uptime_24h": 56.2,
+    "uptime_7d": 53.9,
+    "checks_7d": 945,
     "exit_ip": "200.192.236.242",
     "exit_shared": 1,
     "country": "cr",
@@ -21,6 +21,6 @@
     "asn_org": "GCI SERVICE PROVIDER S.A.",
     "sources_count": 14,
     "first_seen": "2025-09-17T00:22:38.251Z",
-    "last_checked": "2026-11-30T04:27:41.078Z"
+    "last_checked": "2026-12-01T04:27:35.807Z"
   }
 ]

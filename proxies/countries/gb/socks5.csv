@@ -1,5 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,209.250.236.82,10802,socks5://209.250.236.82:10802,elite,true,728,745.5,100,100,56,31.133.86.34,1,gb,England,London,Europe/London,399138,Microlink Network,13,2026-11-29T19:16:30.738Z,2026-11-30T04:22:09.934Z
-socks5,49.13.22.249,10802,socks5://49.13.22.249:10802,elite,true,4705,3721,65.8,52.9,753,91.230.225.181,1,gb,England,London,Europe/London,206092,F.N.S. HOLDINGS LIMITED,19,2026-09-16T03:18:05.440Z,2026-11-30T04:23:26.378Z
-socks5,65.21.252.66,10806,socks5://65.21.252.66:10806,elite,true,3934,2492.5,38.4,45.6,544,194.35.235.172,1,gb,England,London,Europe/London,62240,Clouvider Limited,18,2026-09-18T22:34:19.200Z,2026-11-30T04:19:34.027Z
-socks5,45.77.27.98,10805,socks5://45.77.27.98:10805,elite,true,1990,1962.5,100,,19,91.124.254.77,1,gb,England,London,Europe/London,42689,Glide Student & Residential Limited,10,2026-11-30T01:19:42.649Z,2026-11-30T04:20:07.671Z
+socks5,209.250.236.82,10802,socks5://209.250.236.82:10802,elite,true,4538,5006.5,85.6,89.9,188,31.133.86.34,1,gb,England,London,Europe/London,399138,Microlink Network,13,2026-11-29T19:16:30.738Z,2026-12-01T04:25:01.134Z
+socks5,45.77.27.98,10805,socks5://45.77.27.98:10805,elite,true,8363,6291.5,87.1,88.6,158,91.124.254.77,1,gb,England,London,Europe/London,42689,Glide Student & Residential Limited,13,2026-11-30T01:19:42.649Z,2026-12-01T04:24:38.556Z
+socks5,57.128.249.250,9052,socks5://57.128.249.250:9052,elite,true,1489,1604.5,47.4,48.9,923,31.58.214.208,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,19,2026-07-31T18:22:54.655Z,2026-12-01T04:27:45.320Z
+socks5,95.216.8.124,1083,socks5://95.216.8.124:1083,elite,true,1138,1138.5,51.4,35,446,37.252.26.92,1,gb,England,London,Europe/London,212238,Datacamp Limited,15,2026-11-13T04:46:42.602Z,2026-12-01T04:27:08.998Z

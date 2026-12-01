@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,176.62.229.17,1080,socks5://176.62.229.17:1080,elite,false,3803,1943,49.6,44.4,887,176.62.229.17,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-10-31T14:07:16.201Z,2026-12-01T04:22:58.779Z
+socks5,95.216.8.124,1084,socks5://95.216.8.124:1084,elite,false,1259,1262,55.1,36.7,373,2.27.251.212,1,cz,Prague,Prague,Europe/Prague,212238,Datacamp Limited,15,2026-11-12T08:35:59.363Z,2026-12-01T04:28:45.012Z
+socks5,65.21.252.66,10808,socks5://65.21.252.66:10808,elite,true,2259,3027,36.8,35.6,598,185.156.174.178,1,cz,Prague,Prague,Europe/Prague,9009,M247 Europe SRL,19,2026-08-17T06:52:34.557Z,2026-12-01T04:25:02.722Z
+socks5,176.62.237.51,1080,socks5://176.62.237.51:1080,elite,false,896,3904,37.3,34.3,760,176.62.237.51,1,cz,South Bohemian Region,Vlachovo Březí,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-11-06T06:18:58.776Z,2026-12-01T04:22:36.776Z
+socks5,116.202.32.250,1085,socks5://116.202.32.250:1085,elite,false,921,957.5,28.8,25.1,231,91.124.31.215,1,cz,Prague,Prague,Europe/Prague,9009,M247 Europe SRL,14,2026-11-13T21:55:58.721Z,2026-12-01T04:24:29.636Z

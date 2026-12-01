@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,94.60.14.97,3128,http://94.60.14.97:3128,anonymous,false,2719,3973,31,36.5,299,94.60.14.97,1,pt,Porto,Porto,Europe/Lisbon,12353,Vodafone Portugal,15,2026-11-28T05:56:51.200Z,2026-12-01T04:31:00.290Z

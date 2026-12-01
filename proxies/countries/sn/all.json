@@ -6,11 +6,11 @@
     "url": "http://196.1.97.198:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 662,
-    "latency_median_ms": 2234,
-    "uptime_24h": 85.8,
-    "uptime_7d": 90.2,
-    "checks_7d": 828,
+    "latency_ms": 638,
+    "latency_median_ms": 715,
+    "uptime_24h": 91.6,
+    "uptime_7d": 91.9,
+    "checks_7d": 897,
     "exit_ip": "196.1.97.198",
     "exit_shared": 1,
     "country": "sn",
@@ -21,7 +21,7 @@
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
     "sources_count": 19,
     "first_seen": "2025-12-06T18:03:11.613Z",
-    "last_checked": "2026-11-30T04:24:18.254Z"
+    "last_checked": "2026-12-01T04:23:44.541Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://154.65.39.8:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 4131,
-    "latency_median_ms": 4400,
-    "uptime_24h": 65,
-    "uptime_7d": 83,
-    "checks_7d": 963,
+    "latency_ms": 2150,
+    "latency_median_ms": 2073,
+    "uptime_24h": 71.6,
+    "uptime_7d": 81.9,
+    "checks_7d": 965,
     "exit_ip": "154.65.39.8",
     "exit_shared": 1,
     "country": "sn",
@@ -45,7 +45,7 @@
     "asn_org": "SAGA AFRICA HOLDINGS LIMITED",
     "sources_count": 20,
     "first_seen": "2025-09-10T19:34:33.119Z",
-    "last_checked": "2026-11-30T04:23:23.653Z"
+    "last_checked": "2026-12-01T04:22:59.303Z"
   },
   {
     "protocol": "http",
@@ -54,11 +54,11 @@
     "url": "http://196.1.93.10:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1868,
-    "latency_median_ms": 3127.5,
-    "uptime_24h": 71.4,
-    "uptime_7d": 81,
-    "checks_7d": 973,
+    "latency_ms": 908,
+    "latency_median_ms": 1361.5,
+    "uptime_24h": 79.6,
+    "uptime_7d": 81.6,
+    "checks_7d": 974,
     "exit_ip": "196.1.93.10",
     "exit_shared": 1,
     "country": "sn",
@@ -69,7 +69,7 @@
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
     "sources_count": 11,
     "first_seen": "2025-09-04T23:49:29.089Z",
-    "last_checked": "2026-11-30T04:29:49.786Z"
+    "last_checked": "2026-12-01T04:23:31.975Z"
   },
   {
     "protocol": "http",
@@ -78,11 +78,11 @@
     "url": "http://196.1.93.16:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1581,
-    "latency_median_ms": 5742,
-    "uptime_24h": 66.2,
+    "latency_ms": 5129,
+    "latency_median_ms": 4987.5,
+    "uptime_24h": 75.9,
     "uptime_7d": 76.3,
-    "checks_7d": 927,
+    "checks_7d": 945,
     "exit_ip": "196.1.93.16",
     "exit_shared": 1,
     "country": "sn",
@@ -93,6 +93,6 @@
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
     "sources_count": 12,
     "first_seen": "2025-09-10T21:05:10.863Z",
-    "last_checked": "2026-11-30T04:26:45.880Z"
+    "last_checked": "2026-12-01T04:28:28.012Z"
   }
 ]

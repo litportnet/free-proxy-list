@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,31.24.252.97,8080,http://31.24.252.97:8080,anonymous,true,3629,3125,47.1,41.5,891,93.180.217.21,1,iq,Baghdad,Baghdad,Asia/Baghdad,203217,Horizon Scope Mobile Telecom WLL,21,2026-09-04T20:53:07.282Z,2026-11-30T04:23:49.075Z
-http,65.20.230.118,9090,http://65.20.230.118:9090,anonymous,false,8106,4300,32.5,32.5,809,37.236.72.7,1,iq,Karbala,Karbala,Asia/Baghdad,203214,Hulum Almustakbal Company for Communication Engineering and Services Ltd,24,2026-07-28T06:39:25.183Z,2026-11-30T04:23:13.002Z
+http,62.201.217.194,8080,http://62.201.217.194:8080,anonymous,false,2583,4393.5,21.6,18.6,408,62.201.217.194,1,iq,Sulaymaniyah,Sulaymaniyah,Asia/Baghdad,44217,IQ Networks for Data and Internet Services Ltd,24,2025-09-07T15:56:06.403Z,2026-12-01T04:27:34.210Z

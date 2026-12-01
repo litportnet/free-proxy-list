@@ -1,40 +1,16 @@
 [
   {
     "protocol": "socks4",
-    "ip": "67.206.213.202",
-    "port": 55555,
-    "url": "socks4://67.206.213.202:55555",
-    "anonymity": "elite",
-    "https": true,
-    "latency_ms": 1667,
-    "latency_median_ms": 400.5,
-    "uptime_24h": 64.8,
-    "uptime_7d": 69.8,
-    "checks_7d": 980,
-    "exit_ip": "67.206.213.202",
-    "exit_shared": 1,
-    "country": "pr",
-    "region": "Mayagüez",
-    "city": "Mayagüez",
-    "timezone": "America/Puerto_Rico",
-    "asn": 11992,
-    "asn_org": "Liberty Mobile Puerto Rico Inc.",
-    "sources_count": 13,
-    "first_seen": "2025-09-04T23:49:14.427Z",
-    "last_checked": "2026-11-30T04:22:39.163Z"
-  },
-  {
-    "protocol": "socks4",
     "ip": "172.99.187.33",
     "port": 4145,
     "url": "socks4://172.99.187.33:4145",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 3388,
-    "latency_median_ms": 1389,
-    "uptime_24h": 46.9,
-    "uptime_7d": 36.9,
-    "checks_7d": 791,
+    "latency_ms": 1407,
+    "latency_median_ms": 2406,
+    "uptime_24h": 46,
+    "uptime_7d": 39.1,
+    "checks_7d": 805,
     "exit_ip": "172.99.184.65",
     "exit_shared": 1,
     "country": "pr",
@@ -45,6 +21,6 @@
     "asn_org": "Natural G.C. Inc.",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:49:03.873Z",
-    "last_checked": "2026-11-30T04:20:16.612Z"
+    "last_checked": "2026-12-01T04:28:40.723Z"
   }
 ]
