@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,158.101.152.7,7890,socks4://158.101.152.7:7890,elite,true,916,1649,62.6,80,404,158.101.152.7,3,jp,Tokyo,Tokyo,Asia/Tokyo,31898,Oracle Corporation,13,2026-11-28T05:56:45.360Z,2026-12-01T04:23:11.925Z
-socks4,205.177.85.130,39593,socks4://205.177.85.130:39593,elite,true,775,774.5,56.6,63.4,949,205.177.85.130,1,jp,Tokyo,Tokyo,Asia/Tokyo,63199,"CDS Global Cloud Co., Ltd",14,2025-09-04T23:48:53.699Z,2026-12-01T04:24:38.553Z
-socks4,43.163.219.10,20000,socks4://43.163.219.10:20000,elite,false,5410,935,29.7,26.2,553,43.163.219.10,1,jp,Tokyo,Tokyo,Asia/Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",13,2026-03-19T19:50:21.621Z,2026-12-01T04:25:23.167Z
+socks4,158.101.152.7,7890,socks4://158.101.152.7:7890,elite,true,5693,2688,81.7,80.4,546,158.101.152.7,3,jp,Tokyo,Tokyo,Asia/Tokyo,31898,Oracle Corporation,14,2026-11-28T05:56:45.360Z,2026-12-02T04:30:46.921Z
+socks4,205.177.85.130,39593,socks4://205.177.85.130:39593,elite,true,791,774.5,67.9,63,949,205.177.85.130,1,jp,Tokyo,Tokyo,Asia/Tokyo,63199,"CDS Global Cloud Co., Ltd",14,2025-09-04T23:48:53.699Z,2026-12-02T04:30:24.116Z
+socks4,111.119.162.248,10948,socks4://111.119.162.248:10948,elite,true,1411,1627,33.3,40.3,561,8.216.20.251,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",16,2026-09-26T23:57:12.061Z,2026-12-02T04:24:28.860Z
+socks4,111.119.162.248,10943,socks4://111.119.162.248:10943,elite,true,6476,3854,32.5,39.5,689,8.216.119.64,5,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",11,2026-08-15T21:35:47.767Z,2026-12-02T04:23:52.575Z

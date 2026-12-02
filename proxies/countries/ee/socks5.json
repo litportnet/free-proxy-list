@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "95.216.8.124",
+    "port": 1086,
+    "url": "socks5://95.216.8.124:1086",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 761,
+    "latency_median_ms": 767.5,
+    "uptime_24h": 54.1,
+    "uptime_7d": 35,
+    "checks_7d": 277,
+    "exit_ip": "5.34.241.179",
+    "exit_shared": 1,
+    "country": "ee",
+    "region": "Harjumaa",
+    "city": "Tallinn",
+    "timezone": "Europe/Tallinn",
+    "asn": 58065,
+    "asn_org": "Orion Network Limited",
+    "sources_count": 13,
+    "first_seen": "2026-11-16T16:30:46.756Z",
+    "last_checked": "2026-12-02T04:26:50.177Z"
+  }
+]

@@ -5,12 +5,12 @@
     "port": 10808,
     "url": "socks5://168.253.92.93:10808",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 2537,
-    "latency_median_ms": 2888,
-    "uptime_24h": 43.4,
-    "uptime_7d": 33.9,
-    "checks_7d": 847,
+    "https": true,
+    "latency_ms": 2526,
+    "latency_median_ms": 2646.5,
+    "uptime_24h": 51.5,
+    "uptime_7d": 36.6,
+    "checks_7d": 855,
     "exit_ip": "168.253.92.93",
     "exit_shared": 1,
     "country": "za",
@@ -21,6 +21,6 @@
     "asn_org": "CM Value Added Services (Pty) Ltd",
     "sources_count": 20,
     "first_seen": "2025-11-06T12:07:21.653Z",
-    "last_checked": "2026-12-01T04:28:54.551Z"
+    "last_checked": "2026-12-02T04:31:59.154Z"
   }
 ]

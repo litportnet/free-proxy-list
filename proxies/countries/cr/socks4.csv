@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,false,419,1438,56.2,53.9,945,200.192.236.242,1,cr,San José,San José,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,14,2025-09-17T00:22:38.251Z,2026-12-01T04:27:35.807Z
+socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,true,496,566.5,53.2,52.8,944,200.192.236.242,1,cr,San José,San José,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,14,2025-09-17T00:22:38.251Z,2026-12-02T04:32:31.861Z

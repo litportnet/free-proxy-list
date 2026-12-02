@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,111.119.162.248,10930,socks4://111.119.162.248:10930,elite,true,4234,1879.5,33.6,43.1,680,47.236.210.224,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T13:34:54.142Z,2026-12-02T04:33:42.761Z
+socks4,157.228.131.152,1080,socks4://157.228.131.152:1080,elite,false,3383,2505.5,31.6,31.6,76,157.228.131.152,2,sg,Singapore,Singapore,Asia/Singapore,200740,"FIRST SERVER, SOCIEDAD LIMITADA",6,2026-12-01T10:37:14.584Z,2026-12-02T04:32:06.586Z

@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,160.251.176.185,1080,socks5://160.251.176.185:1080,elite,false,7697,6619.5,100,100,103,160.251.176.185,2,jp,Tokyo,Tokyo,Asia/Tokyo,58791,"GMO Internet, Inc.",12,2026-11-30T11:25:00.899Z,2026-12-01T04:30:40.183Z
-socks5,101.36.104.239,10808,socks5://101.36.104.239:10808,elite,true,1359,1468,83.8,83.5,993,101.36.104.239,1,jp,Tokyo,Tokyo,Asia/Tokyo,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2026-03-21T08:09:48.039Z,2026-12-01T04:21:33.434Z
-socks5,158.101.152.7,7890,socks5://158.101.152.7:7890,elite,true,1793,2385.5,65.9,78.9,413,158.101.152.7,3,jp,Tokyo,Tokyo,Asia/Tokyo,31898,Oracle Corporation,14,2026-11-28T04:56:19.785Z,2026-12-01T04:23:26.180Z
+socks5,101.36.104.239,10808,socks5://101.36.104.239:10808,elite,true,1348,1053.5,77.3,81.5,991,101.36.104.239,1,jp,Tokyo,Tokyo,Asia/Tokyo,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2026-03-21T08:09:48.039Z,2026-12-02T04:30:31.486Z
+socks5,158.101.152.7,7890,socks5://158.101.152.7:7890,elite,false,1964,2268,81.7,79.6,555,158.101.152.7,3,jp,Tokyo,Tokyo,Asia/Tokyo,31898,Oracle Corporation,15,2026-11-28T04:56:19.785Z,2026-12-02T04:27:08.065Z
+socks5,111.119.162.248,10935,socks5://111.119.162.248:10935,elite,true,2988,2674.5,34.8,40.2,691,8.216.119.64,5,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",21,2026-08-18T11:26:30.626Z,2026-12-02T04:29:44.326Z
+socks5,43.133.21.24,3001,socks5://43.133.21.24:3001,elite,false,903,905,38.3,36,787,43.133.21.24,1,jp,Tokyo,Tokyo,Asia/Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",16,2026-11-08T11:47:10.665Z,2026-12-02T04:30:56.879Z

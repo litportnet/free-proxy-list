@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,91.225.109.154,1080,socks5://91.225.109.154:1080,elite,true,900,1936,62.6,62.6,99,91.225.109.154,1,ua,Dnipropetrovsk,Kryvyy Rih,Europe/Kyiv,56354,IT-INVEST LTD,10,2026-11-30T08:23:24.928Z,2026-12-01T04:30:00.938Z
-socks5,46.174.120.163,8090,socks5://46.174.120.163:8090,elite,false,787,2138,48.1,48.7,870,46.174.120.163,1,ua,Zhytomyr Oblast,Ovruch,Europe/Kyiv,3255,UARNet-Eksintech,15,2026-11-16T15:30:13.921Z,2026-12-01T04:23:07.258Z
+socks5,91.225.109.154,1080,socks5://91.225.109.154:1080,elite,true,986,1186,49.1,55.6,207,91.225.109.154,1,ua,Dnipropetrovsk,Kryvyy Rih,Europe/Kyiv,56354,IT-INVEST LTD,14,2026-11-30T08:23:24.928Z,2026-12-02T04:33:08.851Z

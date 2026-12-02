@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,103.88.234.239,40002,socks5://103.88.234.239:40002,elite,true,307,291,72.6,45.4,152,104.28.193.189,2,mx,Guanajuato,León de los Aldama,America/Mexico_City,13335,"Cloudflare, Inc.",22,2026-09-17T04:31:19.103Z,2026-12-02T04:25:46.638Z
+socks5,88.198.69.51,1095,socks5://88.198.69.51:1095,elite,false,2365,2375,42.1,40.8,103,109.111.36.93,1,mx,Querétaro,Santiago de Querétaro,America/Mexico_City,396356,Latitude.sh,14,2026-11-28T15:01:37.840Z,2026-12-02T04:33:17.220Z

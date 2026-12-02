@@ -1,8 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,188.112.131.195,80,http://188.112.131.195:80,elite,false,568,569,99.2,87.2,148,188.112.131.195,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",4,2026-04-13T22:19:02.708Z,2026-12-01T04:25:46.180Z
-http,77.38.244.214,80,http://77.38.244.214:80,elite,false,552,561,81.1,82.1,798,77.38.244.214,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",6,2025-12-09T07:10:03.154Z,2026-12-01T04:27:12.690Z
-http,87.226.22.225,80,http://87.226.22.225:80,elite,false,971,770,47.8,75.6,668,87.226.22.225,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",3,2026-04-14T06:15:14.643Z,2026-12-01T04:28:36.984Z
-socks5,195.13.182.211,8080,socks5://195.13.182.211:8080,elite,true,4445,2559.5,64.3,61.5,895,195.13.182.211,1,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,17,2026-10-07T11:02:35.488Z,2026-12-01T04:27:36.327Z
-socks5,116.202.32.250,1100,socks5://116.202.32.250:1100,elite,false,1271,1277.5,43.1,43.1,58,196.240.246.137,1,lv,Riga,Riga,Europe/Riga,41564,Orion Network Limited,9,2026-11-14T17:05:47.658Z,2026-12-01T04:28:47.685Z
-socks4,31.170.17.141,4153,socks4://31.170.17.141:4153,elite,false,7923,1668,35.1,23.3,365,31.170.19.149,1,lv,Riga,Riga,Europe/Riga,43513,Sia Nano IT,21,2025-09-04T23:48:53.356Z,2026-12-01T04:26:03.439Z
-socks4,195.13.182.212,443,socks4://195.13.182.212:443,elite,true,7980,4546,20,14.1,256,195.13.182.212,1,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,16,2026-11-05T08:07:21.326Z,2026-12-01T04:27:13.227Z
+http,188.112.131.195,80,http://188.112.131.195:80,elite,false,593,886.5,85.8,86.5,282,188.112.131.195,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",4,2026-04-13T22:19:02.708Z,2026-12-02T04:25:54.578Z
+http,77.38.244.214,80,http://77.38.244.214:80,elite,false,567,566,84.5,82.7,937,77.38.244.214,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",6,2025-12-09T07:10:03.154Z,2026-12-02T04:30:33.640Z
+http,87.226.22.225,80,http://87.226.22.225:80,elite,false,640,578.5,57.4,70.6,633,87.226.22.225,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",3,2026-04-14T06:15:14.643Z,2026-12-02T04:29:09.341Z
+socks4,195.13.182.211,8080,socks4://195.13.182.211:8080,elite,false,2136,1902,21.4,29.5,736,195.13.182.211,1,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,10,2026-10-07T10:02:02.238Z,2026-12-02T04:26:32.265Z
+socks4,31.170.19.1,4153,socks4://31.170.19.1:4153,elite,false,1689,2684,15.4,21.4,485,31.170.19.149,1,lv,Riga,Riga,Europe/Riga,43513,Sia Nano IT,12,2025-09-04T23:48:59.470Z,2026-12-02T04:23:09.746Z

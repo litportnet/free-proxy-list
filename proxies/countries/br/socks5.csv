@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,186.233.119.183,1080,socks5://186.233.119.183:1080,elite,true,2131,3880,38.4,42.7,890,186.233.119.183,2,br,Rio de Janeiro,Rio de Janeiro,America/Sao_Paulo,266181,GOLDEN LINK,15,2026-11-19T22:11:41.036Z,2026-12-01T04:28:35.390Z
-socks5,45.179.145.12,6080,socks5://45.179.145.12:6080,elite,false,8801,3662.5,44.3,42.3,835,45.179.145.12,1,br,Goiás,Valparaíso de Goiás,America/Sao_Paulo,269089,Hilan Telecom Ltda,14,2026-07-29T05:52:08.923Z,2026-12-01T04:21:03.864Z
-socks5,186.26.95.249,61445,socks5://186.26.95.249:61445,elite,false,1086,1885.5,43.8,38.4,861,186.26.95.249,1,br,Rio de Janeiro,Rio de Janeiro,America/Sao_Paulo,274386,NOSSO WI-FI LTDA,20,2025-09-05T20:05:53.644Z,2026-12-01T04:20:43.295Z

@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,186.73.227.202,999,http://186.73.227.202:999,anonymous,false,2922,3538.5,23,21,538,201.224.117.14,1,pa,Panamá,Juan Díaz,America/Panama,11556,Cable & Wireless Panama,26,2026-07-25T04:59:53.045Z,2026-12-01T04:27:34.738Z
-socks4,190.140.31.195,9900,socks4://190.140.31.195:9900,elite,false,7719,1597.5,16.4,10.5,190,190.140.31.195,1,pa,Panamá,Panama City,America/Panama,18809,Cable Onda,8,2025-09-04T23:49:00.221Z,2026-12-01T04:30:20.522Z

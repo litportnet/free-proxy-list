@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,85.207.11.133,3128,http://85.207.11.133:3128,elite,true,1413,2231.5,35.4,31.8,201,85.207.11.134,1,cz,Moravian-Silesian Region,Opava,Europe/Prague,25248,RADIOKOMUNIKACE a.s.,24,2026-08-26T20:13:39.037Z,2026-12-01T04:28:56.158Z
-http,185.100.197.58,8080,http://185.100.197.58:8080,anonymous,false,2652,3507,45.2,26.5,117,185.100.197.58,1,cz,Central Bohemia,Říčany,Europe/Prague,200635,pragmatel s.r.o.,17,2026-11-03T20:48:46.747Z,2026-12-01T04:23:35.124Z
+http,185.82.238.42,8888,http://185.82.238.42:8888,anonymous,false,4731,4865,20.6,12.7,165,185.82.238.42,1,cz,Prague,Prague,Europe/Prague,42908,ORIGINAL AS CZ-NORDICTELECOMREGIONAL,22,2025-09-06T06:34:25.047Z,2026-12-02T04:30:52.289Z

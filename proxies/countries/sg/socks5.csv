@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,116.202.32.250,1091,socks5://116.202.32.250:1091,elite,true,2644,2698.5,77.8,,18,103.31.210.191,1,sg,Singapore,Singapore,Asia/Singapore,399138,Microlink Network,6,2026-12-01T01:32:27.156Z,2026-12-01T04:22:09.369Z
+socks5,111.119.162.248,10939,socks5://111.119.162.248:10939,elite,true,5128,5118.5,21.2,26.5,415,47.237.48.67,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",18,2026-08-16T19:47:06.223Z,2026-12-02T04:22:39.812Z

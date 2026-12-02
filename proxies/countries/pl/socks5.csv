@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,116.202.32.250,1086,socks5://116.202.32.250:1086,elite,true,1027,1041,56.8,52,152,151.245.227.61,1,pl,Mazovia,Warsaw,Europe/Warsaw,212238,Datacamp Limited,15,2026-11-14T03:59:28.686Z,2026-12-01T04:23:47.184Z
-socks5,109.95.175.64,1080,socks5://109.95.175.64:1080,elite,false,8037,1781.5,43,35,769,109.95.175.64,1,pl,Warmia-Masuria,Lubawa,Europe/Warsaw,43420,Eltronik Sp. z o.o.,16,2026-10-05T12:38:11.693Z,2026-12-01T04:31:03.981Z
+socks5,109.95.175.64,1080,socks5://109.95.175.64:1080,elite,true,1754,1809,41,35.4,762,109.95.175.64,1,pl,Warmia-Masuria,Lubawa,Europe/Warsaw,43420,Eltronik Sp. z o.o.,16,2026-10-05T12:38:11.693Z,2026-12-02T04:31:36.278Z

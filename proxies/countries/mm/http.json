@@ -1,40 +1,16 @@
 [
   {
     "protocol": "http",
-    "ip": "37.111.51.146",
-    "port": 8080,
-    "url": "http://37.111.51.146:8080",
-    "anonymity": "anonymous",
-    "https": true,
-    "latency_ms": 1243,
-    "latency_median_ms": 2805,
-    "uptime_24h": 42.1,
-    "uptime_7d": 35.6,
-    "checks_7d": 736,
-    "exit_ip": "37.111.51.146",
-    "exit_shared": 1,
-    "country": "mm",
-    "region": "Shan State",
-    "city": "Wein Nawng",
-    "timezone": "Asia/Yangon",
-    "asn": 133385,
-    "asn_org": "Atom Myanmar Limited",
-    "sources_count": 11,
-    "first_seen": "2025-11-23T20:53:12.983Z",
-    "last_checked": "2026-12-01T04:25:16.388Z"
-  },
-  {
-    "protocol": "http",
     "ip": "103.27.118.138",
     "port": 8080,
     "url": "http://103.27.118.138:8080",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 2711,
-    "latency_median_ms": 2219,
-    "uptime_24h": 14.8,
-    "uptime_7d": 35.1,
-    "checks_7d": 185,
+    "latency_ms": 8487,
+    "latency_median_ms": 2662.5,
+    "uptime_24h": 42.5,
+    "uptime_7d": 33.7,
+    "checks_7d": 211,
     "exit_ip": "103.27.118.138",
     "exit_shared": 1,
     "country": "mm",
@@ -45,6 +21,6 @@
     "asn_org": "Frontiir Co. Ltd",
     "sources_count": 17,
     "first_seen": "2025-09-08T05:28:14.758Z",
-    "last_checked": "2026-12-01T04:30:23.186Z"
+    "last_checked": "2026-12-02T04:26:58.123Z"
   }
 ]

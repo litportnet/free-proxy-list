@@ -6,10 +6,10 @@
     "url": "socks4://213.165.185.211:4153",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 756,
-    "latency_median_ms": 802.5,
-    "uptime_24h": 75.2,
-    "uptime_7d": 70.3,
+    "latency_ms": 1784,
+    "latency_median_ms": 796.5,
+    "uptime_24h": 78.3,
+    "uptime_7d": 71.3,
     "checks_7d": 981,
     "exit_ip": "213.165.185.211",
     "exit_shared": 1,
@@ -21,6 +21,6 @@
     "asn_org": "Melita Limited",
     "sources_count": 22,
     "first_seen": "2025-09-04T23:02:08.138Z",
-    "last_checked": "2026-12-01T04:23:05.093Z"
+    "last_checked": "2026-12-02T04:26:46.458Z"
   }
 ]

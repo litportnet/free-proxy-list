@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,188.132.249.148,2026,socks5://188.132.249.148:2026,elite,true,4264,3165.5,45.1,55,229,188.132.249.148,1,sy,Aleppo,Aleppo,Asia/Damascus,216472,High Speed For Internet Services L.L.C,12,2026-11-29T08:10:41.859Z,2026-12-01T04:21:13.909Z

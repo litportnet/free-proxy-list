@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,213.6.249.37,18000,http://213.6.249.37:18000,anonymous,false,6347,6573,20.5,11.2,134,213.6.196.109,1,ps,West Bank,Nablus,Asia/Hebron,12975,PALTEL Autonomous System,15,2026-04-18T12:25:18.173Z,2026-12-01T04:24:16.960Z

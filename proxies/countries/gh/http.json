@@ -6,11 +6,11 @@
     "url": "http://156.38.112.11:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1455,
-    "latency_median_ms": 4068,
-    "uptime_24h": 86.4,
-    "uptime_7d": 83.2,
-    "checks_7d": 966,
+    "latency_ms": 2994,
+    "latency_median_ms": 3361.5,
+    "uptime_24h": 75.4,
+    "uptime_7d": 83,
+    "checks_7d": 970,
     "exit_ip": "156.38.112.11",
     "exit_shared": 1,
     "country": "gh",
@@ -21,6 +21,6 @@
     "asn_org": "THE UNIVERSITY OF CAPE COAST",
     "sources_count": 19,
     "first_seen": "2025-09-10T19:34:54.808Z",
-    "last_checked": "2026-12-01T04:31:03.446Z"
+    "last_checked": "2026-12-02T04:30:53.345Z"
   }
 ]

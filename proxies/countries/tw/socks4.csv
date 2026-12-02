@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,211.22.151.163,60909,socks4://211.22.151.163:60909,elite,true,932,961,66.7,70.7,890,106.104.177.158,1,tw,Taiwan,Taichung,Asia/Taipei,4780,Digital United Inc.,15,2026-11-24T19:13:17.372Z,2026-12-01T04:29:48.202Z
-socks4,103.136.250.154,1080,socks4://103.136.250.154:1080,elite,false,2073,2080,31.4,43.6,564,103.136.250.154,1,tw,Taiwan,Taipei,Asia/Taipei,138915,Kaopu Cloud HK Limited,12,2026-11-26T13:35:30.295Z,2026-12-01T04:24:32.238Z
+socks4,211.22.151.163,60909,socks4://211.22.151.163:60909,elite,true,8027,1455,43.7,66.3,960,106.104.177.158,1,tw,Taiwan,Taichung,Asia/Taipei,4780,Digital United Inc.,16,2026-11-24T19:13:17.372Z,2026-12-02T04:27:30.633Z

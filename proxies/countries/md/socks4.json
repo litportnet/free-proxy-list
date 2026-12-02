@@ -6,11 +6,11 @@
     "url": "socks4://46.55.3.113:4145",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1788,
-    "latency_median_ms": 1236,
-    "uptime_24h": 75.7,
-    "uptime_7d": 71.2,
-    "checks_7d": 981,
+    "latency_ms": 753,
+    "latency_median_ms": 755,
+    "uptime_24h": 55.8,
+    "uptime_7d": 69.1,
+    "checks_7d": 962,
     "exit_ip": "46.55.3.113",
     "exit_shared": 1,
     "country": "md",
@@ -21,6 +21,6 @@
     "asn_org": "Moldtelecom SA",
     "sources_count": 19,
     "first_seen": "2026-07-05T09:46:45.288Z",
-    "last_checked": "2026-12-01T04:28:46.622Z"
+    "last_checked": "2026-12-02T04:29:45.908Z"
   }
 ]

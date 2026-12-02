@@ -6,11 +6,11 @@
     "url": "http://188.112.131.195:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 568,
-    "latency_median_ms": 569,
-    "uptime_24h": 99.2,
-    "uptime_7d": 87.2,
-    "checks_7d": 148,
+    "latency_ms": 593,
+    "latency_median_ms": 886.5,
+    "uptime_24h": 85.8,
+    "uptime_7d": 86.5,
+    "checks_7d": 282,
     "exit_ip": "188.112.131.195",
     "exit_shared": 1,
     "country": "lv",
@@ -21,7 +21,7 @@
     "asn_org": "SIA \"BITE Latvija\"",
     "sources_count": 4,
     "first_seen": "2026-04-13T22:19:02.708Z",
-    "last_checked": "2026-12-01T04:25:46.180Z"
+    "last_checked": "2026-12-02T04:25:54.578Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://77.38.244.214:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 552,
-    "latency_median_ms": 561,
-    "uptime_24h": 81.1,
-    "uptime_7d": 82.1,
-    "checks_7d": 798,
+    "latency_ms": 567,
+    "latency_median_ms": 566,
+    "uptime_24h": 84.5,
+    "uptime_7d": 82.7,
+    "checks_7d": 937,
     "exit_ip": "77.38.244.214",
     "exit_shared": 1,
     "country": "lv",
@@ -45,7 +45,7 @@
     "asn_org": "SIA \"BITE Latvija\"",
     "sources_count": 6,
     "first_seen": "2025-12-09T07:10:03.154Z",
-    "last_checked": "2026-12-01T04:27:12.690Z"
+    "last_checked": "2026-12-02T04:30:33.640Z"
   },
   {
     "protocol": "http",
@@ -54,11 +54,11 @@
     "url": "http://87.226.22.225:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 971,
-    "latency_median_ms": 770,
-    "uptime_24h": 47.8,
-    "uptime_7d": 75.6,
-    "checks_7d": 668,
+    "latency_ms": 640,
+    "latency_median_ms": 578.5,
+    "uptime_24h": 57.4,
+    "uptime_7d": 70.6,
+    "checks_7d": 633,
     "exit_ip": "87.226.22.225",
     "exit_shared": 1,
     "country": "lv",
@@ -69,6 +69,6 @@
     "asn_org": "SIA \"BITE Latvija\"",
     "sources_count": 3,
     "first_seen": "2026-04-14T06:15:14.643Z",
-    "last_checked": "2026-12-01T04:28:36.984Z"
+    "last_checked": "2026-12-02T04:29:09.341Z"
   }
 ]

@@ -1,7 +1,8 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,505,552.5,95.8,96.4,985,104.28.239.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-01T04:28:41.806Z
-http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,502,1737.5,84.4,82.2,975,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-01T04:31:03.974Z
-http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,599,777.5,65.3,75.1,993,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-01T04:24:53.234Z
-socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,595,600,58.5,63.8,969,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-01T04:25:07.445Z
-socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,true,637,658,64.1,52.6,954,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-01T04:22:58.251Z
-http,80.211.24.177,3128,http://80.211.24.177:3128,elite,false,5817,5751.5,24.2,23.5,183,80.211.24.177,1,it,Tuscany,Arezzo,Europe/Rome,31034,Aruba S.p.A.,11,2025-09-25T21:23:51.318Z,2026-12-01T04:29:55.608Z
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,592,569.5,100,96.4,986,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-02T04:30:08.715Z
+http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,541,646,57.9,73,970,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-02T04:29:57.044Z
+socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,609,608,63.1,63.6,966,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-02T04:23:37.848Z
+http,2.237.63.228,80,http://2.237.63.228:80,elite,false,729,714.5,57.4,62.1,779,2.237.63.228,1,it,Sicily,Palermo,Europe/Rome,12874,Fastweb SpA,6,2026-11-26T10:33:59.571Z,2026-12-02T04:26:37.516Z
+socks5,111.119.162.248,10983,socks5://111.119.162.248:10983,elite,false,4156,1987,20.4,21.7,60,80.174.118.151,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,7,2026-09-29T03:24:14.754Z,2026-12-02T04:26:29.652Z
+socks4,111.119.162.248,10993,socks4://111.119.162.248:10993,elite,false,8064,3687,20,14.3,63,80.174.118.153,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,8,2026-11-26T18:38:10.024Z,2026-12-02T04:25:16.683Z
+socks5,111.119.162.248,10978,socks5://111.119.162.248:10978,elite,false,3426,3160,18.5,,40,185.162.118.8,1,it,Lombardy,Milan,Europe/Rome,212238,Datacamp Limited,14,2026-10-01T02:49:15.408Z,2026-12-02T04:29:43.796Z

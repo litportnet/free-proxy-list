@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,212.200.223.89,8080,http://212.200.223.89:8080,anonymous,false,3144,2525.5,42.1,35.5,811,212.200.223.89,1,rs,Central Serbia,Šabac,Europe/Belgrade,8400,TELEKOM SRBIJA a.d.,24,2026-08-05T23:29:41.654Z,2026-12-01T04:31:27.875Z
+http,212.200.223.89,8080,http://212.200.223.89:8080,anonymous,false,8127,4241,40.4,36.6,818,212.200.223.89,1,rs,Central Serbia,Savski Venac,Europe/Belgrade,8400,TELEKOM SRBIJA a.d.,24,2026-08-05T23:29:41.654Z,2026-12-02T04:29:59.160Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "171.96.87.98",
+    "port": 1080,
+    "url": "socks5://171.96.87.98:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2334,
+    "latency_median_ms": 3600.5,
+    "uptime_24h": 72.1,
+    "uptime_7d": 72.1,
+    "checks_7d": 111,
+    "exit_ip": "171.96.87.98",
+    "exit_shared": 1,
+    "country": "th",
+    "region": "Bangkok",
+    "city": "Bangkok",
+    "timezone": "Asia/Bangkok",
+    "asn": 17552,
+    "asn_org": "True Online",
+    "sources_count": 10,
+    "first_seen": "2026-12-01T09:36:36.802Z",
+    "last_checked": "2026-12-02T04:26:05.607Z"
+  }
+]

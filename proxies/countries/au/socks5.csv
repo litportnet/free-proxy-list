@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,3.26.99.240,1080,socks5://3.26.99.240:1080,elite,true,1250,1388.5,66.7,,6,3.26.99.240,1,au,New South Wales,Sydney,Australia/Sydney,16509,"Amazon.com, Inc.",1,2026-12-01T03:33:31.240Z,2026-12-01T04:25:09.029Z
+socks5,3.26.99.240,1080,socks5://3.26.99.240:1080,elite,false,1261,1245.5,63.4,63.5,148,3.26.99.240,1,au,New South Wales,Sydney,Australia/Sydney,16509,"Amazon.com, Inc.",3,2026-12-01T03:33:31.240Z,2026-12-02T04:30:15.656Z
+socks5,103.248.47.230,1080,socks5://103.248.47.230:1080,elite,false,1202,2254.5,25.9,26.4,618,103.248.47.230,1,au,New South Wales,Sydney,Australia/Sydney,133417,Dicker Data Ltd,20,2026-05-09T06:34:30.972Z,2026-12-02T04:28:39.148Z
