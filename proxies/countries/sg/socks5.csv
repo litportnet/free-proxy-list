@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,111.119.162.248,10939,socks5://111.119.162.248:10939,elite,true,5128,5118.5,21.2,26.5,415,47.237.48.67,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",18,2026-08-16T19:47:06.223Z,2026-12-02T04:22:39.812Z
+socks5,177.3.207.6,80,socks5://177.3.207.6:80,elite,true,1728,2438,81.2,81.2,69,177.3.207.6,1,sg,Singapore,Singapore,Asia/Singapore,26383,Baxet Group Inc.,11,2026-12-02T16:53:07.572Z,2026-12-03T04:26:11.945Z
+socks5,49.13.22.249,10805,socks5://49.13.22.249:10805,elite,true,5385,999,49.5,62.7,764,138.199.60.33,1,sg,Singapore,Singapore,Asia/Singapore,212238,Datacamp Limited,19,2026-09-20T18:57:39.355Z,2026-12-03T04:23:23.823Z
+socks5,111.119.162.248,10930,socks5://111.119.162.248:10930,elite,false,1543,3215,41.9,44.7,754,47.236.210.224,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",18,2026-08-15T21:35:45.509Z,2026-12-03T04:20:48.438Z

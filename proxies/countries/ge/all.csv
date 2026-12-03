@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,80.241.251.54,8080,http://80.241.251.54:8080,anonymous,false,3804,3306,31.5,34.3,791,80.241.251.54,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,16010,Magticom Ltd.,20,2025-09-10T20:03:30.659Z,2026-12-02T04:26:59.170Z
-http,85.117.63.207,8080,http://85.117.63.207:8080,anonymous,false,7163,5594,7.7,16.2,142,85.117.63.207,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,24,2025-09-06T05:36:01.084Z,2026-12-02T04:29:05.646Z
+socks4,85.117.32.166,4153,socks4://85.117.32.166:4153,elite,false,798,1661.5,46.5,56.1,909,85.117.32.166,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-07-04T18:38:41.976Z,2026-12-03T04:21:26.211Z
+http,94.43.164.242,8080,http://94.43.164.242:8080,anonymous,false,6304,3742.5,22.2,19.4,444,94.43.164.242,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",25,2025-09-10T22:03:43.249Z,2026-12-03T04:23:03.658Z
+http,45.143.108.115,8080,http://45.143.108.115:8080,anonymous,false,1282,2270.5,25.8,13.9,245,45.143.108.114,1,ge,Imereti,Zestaponi,Asia/Tbilisi,208320,AIRMAX LLC,19,2025-09-09T01:41:59.527Z,2026-12-03T04:20:59.626Z

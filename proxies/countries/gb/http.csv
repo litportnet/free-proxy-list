@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,430,395,53.7,58.6,956,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,17,2026-10-09T17:31:07.709Z,2026-12-02T04:25:04.635Z
-http,111.119.162.248,10938,http://111.119.162.248:10938,elite,false,1620,4979.5,29.9,33.8,642,8.208.75.96,2,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",22,2026-08-15T15:31:48.369Z,2026-12-02T04:31:28.277Z
+http,198.244.254.77,3128,http://198.244.254.77:3128,transparent,false,9949,4225,69.1,78.2,965,198.244.254.77,1,gb,England,London,Europe/London,16276,OVH SAS,22,2026-03-12T10:16:41.859Z,2026-12-03T04:30:45.261Z
+http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,398,406,59,58.8,953,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,17,2026-10-09T17:31:07.709Z,2026-12-03T04:24:16.046Z

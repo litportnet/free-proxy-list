@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,5.75.133.113,10808,socks5://5.75.133.113:10808,elite,true,9932,7534.5,35.2,39,408,45.252.191.33,1,nz,Auckland,Auckland,Pacific/Auckland,136557,Host Universal Pty Ltd,20,2026-08-23T21:34:26.552Z,2026-12-03T04:26:54.093Z

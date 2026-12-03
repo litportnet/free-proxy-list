@@ -1,4 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,158.58.187.50,8080,http://158.58.187.50:8080,elite,false,8332,902,95.6,95.6,114,158.58.187.50,2,ir,Fars,Pāsārgād,Asia/Tehran,57497,Faraso Samaneh Pasargad Ltd.,13,2026-12-01T09:36:40.597Z,2026-12-02T04:28:54.009Z
-http,158.58.187.50,3128,http://158.58.187.50:3128,elite,true,8519,2694,93.4,93.4,137,158.58.187.50,2,ir,Fars,Pāsārgād,Asia/Tehran,57497,Faraso Samaneh Pasargad Ltd.,12,2026-12-01T05:34:26.223Z,2026-12-02T04:26:24.395Z
-http,80.191.46.61,1090,http://80.191.46.61:1090,anonymous,false,9978,4192.5,21.1,25.7,202,80.191.46.61,2,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,15,2026-11-29T15:14:24.111Z,2026-12-02T04:26:12.318Z
+http,158.58.187.50,3128,http://158.58.187.50:3128,elite,true,918,929,68.4,80.8,276,158.58.187.50,2,ir,Fars,Pāsārgād,Asia/Tehran,57497,Faraso Samaneh Pasargad Ltd.,16,2026-12-01T05:34:26.223Z,2026-12-03T04:26:26.513Z
+http,158.58.187.50,8080,http://158.58.187.50:8080,elite,true,834,922.5,65.2,78.9,251,158.58.187.50,2,ir,Fars,Pāsārgād,Asia/Tehran,57497,Faraso Samaneh Pasargad Ltd.,17,2026-12-01T09:36:40.597Z,2026-12-03T04:27:38.993Z
+http,185.88.177.40,80,http://185.88.177.40:80,elite,false,858,827.5,76.7,58.7,329,185.88.177.40,1,ir,Tehran,Tehran,Asia/Tehran,201691,Fannavari Etelaate Samane Kavoshgar Ide Ltd.,18,2025-12-07T12:12:43.760Z,2026-12-03T04:31:09.995Z
+http,46.209.30.11,8080,http://46.209.30.11:8080,anonymous,true,2013,3636.5,59,54.3,916,46.209.30.11,1,ir,Razavi Khorasan,Mashhad,Asia/Tehran,42337,Respina Networks & Beyond PJSC,16,2026-01-31T12:49:06.278Z,2026-12-03T04:21:28.313Z
+http,94.183.6.226,9090,http://94.183.6.226:9090,anonymous,false,4869,3089,25.6,23,588,94.183.6.226,1,ir,Tehran,Tehran,Asia/Tehran,31549,Aria Shatel PJSC,23,2026-07-28T05:38:35.383Z,2026-12-03T04:20:50.572Z

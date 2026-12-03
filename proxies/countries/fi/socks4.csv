@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,185.247.141.86,1080,socks4://185.247.141.86:1080,elite,true,5800,691.5,63.1,60.3,920,185.247.141.86,3,fi,Uusimaa,Helsinki,Europe/Helsinki,51765,Oy Creanova Hosting Solutions Ltd.,13,2026-11-24T04:05:15.194Z,2026-12-02T04:24:24.660Z
-socks4,91.186.211.105,1080,socks4://91.186.211.105:1080,elite,false,1216,4254.5,16.7,10.6,141,91.186.211.105,1,fi,Uusimaa,Helsinki,Europe/Helsinki,214602,AI DATACENTER LIMITED,16,2026-10-04T21:30:09.919Z,2026-12-02T04:24:45.121Z
+socks4,91.186.211.105,1080,socks4://91.186.211.105:1080,elite,false,3619,4412.5,10.5,10.9,174,91.186.211.105,1,fi,Uusimaa,Helsinki,Europe/Helsinki,214602,AI DATACENTER LIMITED,16,2026-10-04T21:30:09.919Z,2026-12-03T04:29:32.606Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,38.199.88.1,999,http://38.199.88.1:999,anonymous,true,607,925,73.9,65,970,38.199.88.5,1,gt,Guatemala,Guatemala City,America/Guatemala,274038,"INVERSIONES Y NEGOCIOS IOT DE GUATEMALA, SOCIEDAD ANÓNIMA",14,2026-05-05T23:00:53.229Z,2026-12-02T04:24:01.525Z
+http,181.189.27.158,999,http://181.189.27.158:999,anonymous,false,2166,3814,22.9,16.7,198,181.189.27.158,1,gt,Totonicapán,Totonicapán,America/Guatemala,272876,EDWIN RAYMUNDO HERNÁNDEZ PEC (IMPORTADORA Y EXPORTADORA INTERCEL),18,2026-10-28T14:29:35.229Z,2026-12-03T04:30:52.115Z

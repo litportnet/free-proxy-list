@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,23.173.160.140,8080,http://23.173.160.140:8080,anonymous,false,9790,3641.5,49.6,47.3,205,23.173.160.140,1,pr,Vega Alta,Vega Alta,America/Puerto_Rico,397072,InNet Connections,11,2026-07-10T09:52:33.419Z,2026-12-03T04:24:44.208Z
+http,192.203.0.142,999,http://192.203.0.142:999,anonymous,true,1275,2465,41,34.5,788,192.203.0.142,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,24,2026-05-04T08:39:48.827Z,2026-12-03T04:22:20.234Z

@@ -1,4 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,592,569.5,100,96.4,986,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-02T04:30:08.715Z
-http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,541,646,57.9,73,970,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-02T04:29:57.044Z
-http,2.237.63.228,80,http://2.237.63.228:80,elite,false,729,714.5,57.4,62.1,779,2.237.63.228,1,it,Sicily,Palermo,Europe/Rome,12874,Fastweb SpA,6,2026-11-26T10:33:59.571Z,2026-12-02T04:26:37.516Z
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,1011,701,95.8,95.8,982,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-03T04:27:46.311Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,2658,3262.5,82.1,80,973,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-03T04:30:10.126Z
+http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,1237,590,75.4,74,969,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-03T04:30:33.673Z
+http,2.237.63.228,80,http://2.237.63.228:80,elite,false,693,680,61.5,62,901,2.237.63.228,1,it,Sicily,Palermo,Europe/Rome,12874,Fastweb SpA,6,2026-11-26T10:33:59.571Z,2026-12-03T04:26:47.835Z
+http,45.142.134.5,8080,http://45.142.134.5:8080,anonymous,false,3785,3387.5,16.7,13.3,249,91.204.250.40,1,it,Abruzzo,Trasacco,Europe/Rome,203540,Witel Srl,18,2026-10-21T18:02:59.697Z,2026-12-03T04:24:05.063Z

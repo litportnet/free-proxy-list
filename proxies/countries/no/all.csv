@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,98.94.14.234,8008,http://98.94.14.234:8008,elite,false,3985,2580,62,63.9,987,185.243.218.226,1,no,Vestfold,Sandefjord,Europe/Oslo,56655,Gigahost AS,2,2026-09-19T00:35:27.866Z,2026-12-02T04:29:31.094Z

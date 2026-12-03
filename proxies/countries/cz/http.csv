@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.82.238.42,8888,http://185.82.238.42:8888,anonymous,false,4731,4865,20.6,12.7,165,185.82.238.42,1,cz,Prague,Prague,Europe/Prague,42908,ORIGINAL AS CZ-NORDICTELECOMREGIONAL,22,2025-09-06T06:34:25.047Z,2026-12-02T04:30:52.289Z

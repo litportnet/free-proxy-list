@@ -6,10 +6,10 @@
     "url": "socks4://160.119.159.98:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1247,
-    "latency_median_ms": 1243,
-    "uptime_24h": 70.5,
-    "uptime_7d": 71.3,
+    "latency_ms": 1237,
+    "latency_median_ms": 1260,
+    "uptime_24h": 76.4,
+    "uptime_7d": 72.9,
     "checks_7d": 961,
     "exit_ip": "160.119.159.98",
     "exit_shared": 1,
@@ -21,6 +21,6 @@
     "asn_org": "VOIPTECH LIMITADA",
     "sources_count": 21,
     "first_seen": "2026-09-17T12:35:37.101Z",
-    "last_checked": "2026-12-02T04:26:51.777Z"
+    "last_checked": "2026-12-03T04:29:32.601Z"
   }
 ]

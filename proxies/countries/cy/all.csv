@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,212.31.100.138,4153,socks4://212.31.100.138:4153,elite,false,755,763,72.7,67.6,978,212.31.100.138,1,cy,Ammochostos,Ayia Napa,Asia/Famagusta,6866,Cyprus Telecommunications Authority,13,2025-09-04T23:48:59.836Z,2026-12-02T04:28:11.201Z
-socks4,213.7.196.26,4153,socks4://213.7.196.26:4153,elite,true,758,766.5,52.5,52.6,920,213.7.196.26,1,cy,Limassol,Limassol,Asia/Nicosia,6866,Cyprus Telecommunications Authority,14,2025-09-04T23:49:03.510Z,2026-12-02T04:25:31.918Z
+socks4,213.7.196.26,4153,socks4://213.7.196.26:4153,elite,false,757,2787.5,51.2,54.1,924,213.7.196.26,1,cy,Limassol,Limassol,Asia/Nicosia,6866,Cyprus Telecommunications Authority,14,2025-09-04T23:49:03.510Z,2026-12-03T04:24:15.518Z

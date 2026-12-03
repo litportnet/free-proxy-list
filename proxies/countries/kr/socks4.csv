@@ -1,6 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,1779,912.5,89.4,96.4,1001,59.24.42.101,3,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-02T04:24:22.010Z
-socks4,59.11.209.162,1080,socks4://59.11.209.162:1080,elite,true,891,889.5,97.2,95.3,1004,59.11.209.162,2,kr,Gyeonggi-do,Suwon,Asia/Seoul,4766,Korea Telecom,7,2026-05-31T01:20:36.341Z,2026-12-02T04:30:09.241Z
-socks4,114.108.177.104,60984,socks4://114.108.177.104:60984,elite,false,1950,1944.5,64,66,959,114.108.177.104,1,kr,Seoul,Seoul,Asia/Seoul,3786,LG DACOM Corporation,21,2025-09-04T23:48:54.923Z,2026-12-02T04:32:57.264Z
-socks4,121.139.218.165,43295,socks4://121.139.218.165:43295,elite,true,936,1419,72.3,63.7,967,121.139.218.165,1,kr,Gyeonggi-do,Ansan-si,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:49:05.991Z,2026-12-02T04:30:10.311Z
-socks4,111.119.162.248,10937,socks4://111.119.162.248:10937,elite,true,1804,3183,29.8,39.3,641,8.213.141.130,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",19,2026-08-15T10:30:42.267Z,2026-12-02T04:24:33.602Z
+socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,2746,1825,98.6,96.4,1000,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-03T04:23:58.698Z
+socks4,114.108.177.104,60984,socks4://114.108.177.104:60984,elite,false,1956,1946,66.4,67.7,960,114.108.177.104,1,kr,Seoul,Seoul,Asia/Seoul,3786,LG DACOM Corporation,21,2025-09-04T23:48:54.923Z,2026-12-03T04:25:41.685Z
+socks4,121.139.218.165,43295,socks4://121.139.218.165:43295,elite,true,888,1920.5,59.7,64,963,121.139.218.165,1,kr,Gyeonggi-do,Ansan-si,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:49:05.991Z,2026-12-03T04:23:39.655Z

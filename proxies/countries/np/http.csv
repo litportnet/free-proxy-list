@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.167.229.147,8080,http://103.167.229.147:8080,anonymous,true,3399,2976,21.4,19.8,323,103.167.229.147,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,140072,Fiberworld Communication Pvt.ltd,15,2025-09-05T20:06:35.157Z,2026-12-02T04:27:20.127Z
+http,116.90.224.50,8080,http://116.90.224.50:8080,anonymous,false,2928,3197.5,34.7,36.1,857,116.90.224.50,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,24550,Websurfer Nepal Internet Service Provider,16,2025-11-22T22:41:34.602Z,2026-12-03T04:21:44.123Z

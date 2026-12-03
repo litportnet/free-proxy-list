@@ -1,8 +1,9 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,592,569.5,100,96.4,986,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-02T04:30:08.715Z
-http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,541,646,57.9,73,970,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-02T04:29:57.044Z
-socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,609,608,63.1,63.6,966,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-02T04:23:37.848Z
-http,2.237.63.228,80,http://2.237.63.228:80,elite,false,729,714.5,57.4,62.1,779,2.237.63.228,1,it,Sicily,Palermo,Europe/Rome,12874,Fastweb SpA,6,2026-11-26T10:33:59.571Z,2026-12-02T04:26:37.516Z
-socks5,111.119.162.248,10983,socks5://111.119.162.248:10983,elite,false,4156,1987,20.4,21.7,60,80.174.118.151,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,7,2026-09-29T03:24:14.754Z,2026-12-02T04:26:29.652Z
-socks4,111.119.162.248,10993,socks4://111.119.162.248:10993,elite,false,8064,3687,20,14.3,63,80.174.118.153,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,8,2026-11-26T18:38:10.024Z,2026-12-02T04:25:16.683Z
-socks5,111.119.162.248,10978,socks5://111.119.162.248:10978,elite,false,3426,3160,18.5,,40,185.162.118.8,1,it,Lombardy,Milan,Europe/Rome,212238,Datacamp Limited,14,2026-10-01T02:49:15.408Z,2026-12-02T04:29:43.796Z
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,1011,701,95.8,95.8,982,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-03T04:27:46.311Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,2658,3262.5,82.1,80,973,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-03T04:30:10.126Z
+http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,1237,590,75.4,74,969,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-03T04:30:33.673Z
+socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,false,562,607,42.2,62.2,967,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-03T04:26:11.420Z
+http,2.237.63.228,80,http://2.237.63.228:80,elite,false,693,680,61.5,62,901,2.237.63.228,1,it,Sicily,Palermo,Europe/Rome,12874,Fastweb SpA,6,2026-11-26T10:33:59.571Z,2026-12-03T04:26:47.835Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,3709,1681.5,42.8,53.4,960,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-03T04:28:45.873Z
+http,45.142.134.5,8080,http://45.142.134.5:8080,anonymous,false,3785,3387.5,16.7,13.3,249,91.204.250.40,1,it,Abruzzo,Trasacco,Europe/Rome,203540,Witel Srl,18,2026-10-21T18:02:59.697Z,2026-12-03T04:24:05.063Z
+socks5,79.19.165.134,1080,socks5://79.19.165.134:1080,elite,true,933,947,87.5,,16,79.19.165.134,1,it,Sicily,Palermo,Europe/Rome,3269,Telecom Italia S.p.A.,6,2026-12-03T01:57:56.638Z,2026-12-03T04:30:23.215Z

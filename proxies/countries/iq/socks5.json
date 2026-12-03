@@ -6,11 +6,11 @@
     "url": "socks5://130.255.94.32:5080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 8390,
-    "latency_median_ms": 3177,
-    "uptime_24h": 53.2,
-    "uptime_7d": 44.9,
-    "checks_7d": 891,
+    "latency_ms": 1162,
+    "latency_median_ms": 1828,
+    "uptime_24h": 45.3,
+    "uptime_7d": 46.4,
+    "checks_7d": 907,
     "exit_ip": "130.255.94.32",
     "exit_shared": 1,
     "country": "iq",
@@ -21,6 +21,6 @@
     "asn_org": "Tarin General Trading and Setting Up Internet Device LTD",
     "sources_count": 21,
     "first_seen": "2026-08-25T00:49:11.335Z",
-    "last_checked": "2026-12-02T04:27:01.806Z"
+    "last_checked": "2026-12-03T04:22:36.094Z"
   }
 ]

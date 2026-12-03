@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,130.255.94.32,5080,socks5://130.255.94.32:5080,elite,true,8390,3177,53.2,44.9,891,130.255.94.32,1,iq,Erbil,Erbil,Asia/Baghdad,197882,Tarin General Trading and Setting Up Internet Device LTD,21,2026-08-25T00:49:11.335Z,2026-12-02T04:27:01.806Z
+socks5,130.255.94.32,5080,socks5://130.255.94.32:5080,elite,true,1162,1828,45.3,46.4,907,130.255.94.32,1,iq,Erbil,Erbil,Asia/Baghdad,197882,Tarin General Trading and Setting Up Internet Device LTD,21,2026-08-25T00:49:11.335Z,2026-12-03T04:22:36.094Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,31.24.252.97,8080,http://31.24.252.97:8080,anonymous,true,3337,2841,54.8,42.6,916,93.180.217.16,1,iq,Karbala,Karbala,Asia/Baghdad,203217,Horizon Scope Mobile Telecom WLL,21,2026-09-04T20:53:07.282Z,2026-12-02T04:23:47.812Z

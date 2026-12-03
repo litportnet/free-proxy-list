@@ -6,11 +6,11 @@
     "url": "socks4://211.22.151.163:60909",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 8027,
-    "latency_median_ms": 1455,
-    "uptime_24h": 43.7,
-    "uptime_7d": 66.3,
-    "checks_7d": 960,
+    "latency_ms": 938,
+    "latency_median_ms": 1456,
+    "uptime_24h": 46,
+    "uptime_7d": 61.4,
+    "checks_7d": 958,
     "exit_ip": "106.104.177.158",
     "exit_shared": 1,
     "country": "tw",
@@ -21,6 +21,6 @@
     "asn_org": "Digital United Inc.",
     "sources_count": 16,
     "first_seen": "2026-11-24T19:13:17.372Z",
-    "last_checked": "2026-12-02T04:27:30.633Z"
+    "last_checked": "2026-12-03T04:21:17.733Z"
   }
 ]

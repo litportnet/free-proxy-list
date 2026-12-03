@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,602,594,100,100,1004,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-02T04:26:48.580Z
-http,84.22.132.84,2080,http://84.22.132.84:2080,elite,false,3890,3850.5,44.4,48,853,185.189.45.178,1,se,Stockholm,Stockholm,Europe/Stockholm,214159,"UAB ""Cherry Servers""",13,2026-07-14T06:43:05.761Z,2026-12-02T04:33:06.751Z
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,544,537,100,100,1003,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-03T04:26:03.073Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,1059,990,97.2,96.9,1003,104.22.43.16,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-03T04:24:05.053Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,1006,991.5,96.5,96.4,1001,104.23.221.138,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-03T04:22:07.936Z

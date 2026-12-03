@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,184.107.141.142,1080,socks5://184.107.141.142:1080,elite,true,351,325.5,86.3,81.5,372,184.107.141.142,3,ca,Quebec,Montréal,America/Toronto,32613,Leaseweb Canada Inc.,15,2026-11-10T15:14:16.461Z,2026-12-02T04:27:21.725Z
-socks5,162.254.178.133,1080,socks5://162.254.178.133:1080,elite,false,438,929.5,43.8,38.6,725,162.254.178.133,1,ca,Ontario,Ignace,America/Winnipeg,397128,Celerity Telecom,15,2026-10-27T10:14:41.865Z,2026-12-02T04:30:32.558Z
-socks5,149.248.18.106,1080,socks5://149.248.18.106:1080,elite,false,8464,7599.5,24.4,37.3,579,178.249.214.16,1,ca,Ontario,Toronto,America/Toronto,212238,Datacamp Limited,20,2026-09-11T21:05:56.215Z,2026-12-02T04:26:00.378Z
+socks5,184.107.141.142,1080,socks5://184.107.141.142:1080,elite,true,627,716.5,92.3,87.5,495,184.107.141.142,2,ca,Quebec,Montréal,America/Toronto,32613,Leaseweb Canada Inc.,15,2026-11-10T15:14:16.461Z,2026-12-03T04:21:58.960Z
+socks5,148.113.175.17,1090,socks5://148.113.175.17:1090,elite,true,200,210.5,96.7,59.9,147,148.113.175.17,2,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,15,2026-10-12T18:09:21.955Z,2026-12-03T04:30:45.795Z
+socks5,149.248.18.106,1080,socks5://149.248.18.106:1080,elite,true,9460,8186,38.7,37.3,671,178.249.214.16,1,ca,Ontario,Toronto,America/Toronto,212238,Datacamp Limited,20,2026-09-11T21:05:56.215Z,2026-12-03T04:25:47.417Z

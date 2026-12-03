@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,212.200.223.89,8080,http://212.200.223.89:8080,anonymous,false,8127,4241,40.4,36.6,818,212.200.223.89,1,rs,Central Serbia,Savski Venac,Europe/Belgrade,8400,TELEKOM SRBIJA a.d.,24,2026-08-05T23:29:41.654Z,2026-12-02T04:29:59.160Z
+http,89.216.117.200,3128,http://89.216.117.200:3128,anonymous,true,2246,1698.5,93.8,,16,89.216.117.200,1,rs,Central Serbia,Ovča,Europe/Belgrade,31042,Yettel d.o.o.,7,2026-12-03T01:57:56.397Z,2026-12-03T04:29:02.121Z

@@ -5,12 +5,12 @@
     "port": 57833,
     "url": "socks4://202.87.210.20:57833",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 2191,
-    "latency_median_ms": 2181,
-    "uptime_24h": 40.7,
-    "uptime_7d": 39.1,
-    "checks_7d": 833,
+    "https": true,
+    "latency_ms": 4223,
+    "latency_median_ms": 3188,
+    "uptime_24h": 40.5,
+    "uptime_7d": 40.1,
+    "checks_7d": 872,
     "exit_ip": "202.87.210.20",
     "exit_shared": 1,
     "country": "ws",
@@ -21,6 +21,6 @@
     "asn_org": "Digicel Samoa Ltd",
     "sources_count": 13,
     "first_seen": "2026-02-23T07:37:28.712Z",
-    "last_checked": "2026-12-02T04:25:45.523Z"
+    "last_checked": "2026-12-03T04:22:45.038Z"
   }
 ]

@@ -1,6 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,3231,446.5,97.2,99.1,1006,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-02T04:33:04.640Z
-http,45.155.226.177,3128,http://45.155.226.177:3128,anonymous,true,619,538.5,98.6,98.1,1005,45.155.226.177,1,es,Madrid,Madrid,Europe/Madrid,141718,haoxiangyun,12,2026-07-22T23:32:12.809Z,2026-12-02T04:27:14.347Z
-http,185.174.80.7,3128,http://185.174.80.7:3128,anonymous,true,5585,2672,41,42,857,185.174.80.7,1,es,Andalusia,Tarifa,Europe/Madrid,206853,NOLU NETWORK S.L.,18,2026-08-20T00:46:23.768Z,2026-12-02T04:24:55.133Z
-http,2.139.41.14,3128,http://2.139.41.14:3128,anonymous,false,7088,4129,21,26.8,570,2.139.41.14,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,24,2026-09-19T02:36:24.799Z,2026-12-02T04:32:19.249Z
-http,193.38.224.169,8081,http://193.38.224.169:8081,anonymous,false,4579,2731,24.6,22.6,477,193.38.224.169,1,es,Cantabria,Santander,Europe/Madrid,206276,Citelia s.a.,22,2025-09-05T20:06:20.927Z,2026-12-02T04:28:49.723Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,443,452,100,99.1,1006,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-03T04:26:07.773Z
+http,45.155.226.177,3128,http://45.155.226.177:3128,anonymous,true,572,553.5,99.3,98,1003,45.155.226.177,1,es,Madrid,Madrid,Europe/Madrid,141718,haoxiangyun,12,2026-07-22T23:32:12.809Z,2026-12-03T04:22:50.894Z
+http,2.139.41.14,3128,http://2.139.41.14:3128,anonymous,false,3127,4339,24.3,27,642,2.139.41.14,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,24,2026-09-19T02:36:24.799Z,2026-12-03T04:21:55.774Z

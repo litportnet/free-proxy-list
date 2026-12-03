@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.251.254.66,9090,http://103.251.254.66:9090,anonymous,false,6640,5234,40.5,39.7,587,103.251.254.66,1,pk,Punjab,Faisalabad,Asia/Karachi,140594,New Pakistan Cable Network (Firm),12,2026-11-27T05:43:58.305Z,2026-12-02T04:26:51.779Z
-http,175.107.30.126,8080,http://175.107.30.126:8080,elite,true,4772,4676.5,21.3,14,186,175.107.30.126,2,pk,Punjab,Lahore,Asia/Karachi,23888,"National Telecommunication Corporation HQ,",20,2026-10-17T04:05:02.059Z,2026-12-02T04:30:29.367Z
+http,110.39.156.195,8080,http://110.39.156.195:8080,elite,false,4466,4204.5,23.1,24.5,335,110.39.156.195,1,pk,Punjab,Renala Khurd,Asia/Karachi,38264,National WiMAX/IMS environment,20,2026-10-05T02:32:50.002Z,2026-12-03T04:24:37.431Z

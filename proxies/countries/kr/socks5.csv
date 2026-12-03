@@ -1,5 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,2962,1100,93,97.3,1000,59.24.42.101,3,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2026-12-02T04:33:03.065Z
-socks5,59.11.209.162,1080,socks5://59.11.209.162:1080,elite,true,1122,1147.5,97.2,95.4,1004,59.11.209.162,2,kr,Gyeonggi-do,Suwon,Asia/Seoul,4766,Korea Telecom,15,2026-05-30T23:12:26.616Z,2026-12-02T04:26:50.167Z
-socks5,43.108.84.178,1080,socks5://43.108.84.178:1080,elite,false,1167,1624.5,75.5,78.1,857,43.108.84.178,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",15,2026-11-25T21:27:07.293Z,2026-12-02T04:29:08.820Z
-socks5,152.70.237.238,3128,socks5://152.70.237.238:3128,elite,false,1276,1363,39.8,37.5,858,104.28.243.31,1,kr,Seoul,Seoul,Asia/Seoul,13335,"Cloudflare, Inc.",20,2026-03-18T13:34:09.638Z,2026-12-02T04:29:59.690Z
+socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,2894,2208,97.9,97.4,1001,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2026-12-03T04:28:41.174Z
+socks5,59.11.209.162,1080,socks5://59.11.209.162:1080,elite,true,3727,1834,84.7,93.7,997,59.11.209.162,1,kr,Gyeonggi-do,Suwon,Asia/Seoul,4766,Korea Telecom,15,2026-05-30T23:12:26.616Z,2026-12-03T04:28:18.281Z
+socks5,158.179.164.123,1080,socks5://158.179.164.123:1080,elite,true,1097,1122.5,90.6,90.6,64,158.179.164.123,2,kr,Gangwon-do,Chuncheon,Asia/Seoul,31898,Oracle Corporation,10,2026-12-02T17:53:42.451Z,2026-12-03T04:26:13.011Z
+socks5,43.108.84.178,1080,socks5://43.108.84.178:1080,elite,false,4928,2017,72,76.5,940,43.108.84.178,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",15,2026-11-25T21:27:07.293Z,2026-12-03T04:29:29.974Z
+socks5,121.169.46.116,1090,socks5://121.169.46.116:1090,elite,true,6600,3111,80.3,66.3,954,121.169.46.116,1,kr,Gyeonggi-do,Haegok,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:50:06.749Z,2026-12-03T04:28:35.966Z
+socks5,152.70.237.238,3128,socks5://152.70.237.238:3128,elite,false,3067,2536,40.9,38.9,858,104.28.243.32,1,kr,Seoul,Seoul,Asia/Seoul,13335,"Cloudflare, Inc.",20,2026-03-18T13:34:09.638Z,2026-12-03T04:29:37.902Z

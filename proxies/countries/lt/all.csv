@@ -1,5 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,true,717,1385.5,78.7,78.7,986,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-02T04:31:42.623Z
-http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,9269,2585,70.8,73.8,930,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-02T04:26:32.259Z
-socks4,81.7.112.174,4145,socks4://81.7.112.174:4145,elite,true,1650,632.5,54.2,70.3,945,81.7.112.174,1,lt,Vilnius,Elektrėnai,Europe/Vilnius,49602,"Private Limited Liability Company ""KRENA""",16,2026-10-19T14:35:57.010Z,2026-12-02T04:25:24.568Z
-http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,7988,6530.5,62.6,65.2,900,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-02T04:33:27.789Z
+socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,false,1736,2918,67.4,77.7,985,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-03T04:27:37.422Z
+http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,535,1183.5,80.7,73.8,927,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-03T04:30:06.501Z
+socks4,81.7.112.174,4145,socks4://81.7.112.174:4145,elite,true,1656,682.5,69.9,71.2,942,81.7.112.174,1,lt,Vilnius,Elektrėnai,Europe/Vilnius,49602,"Private Limited Liability Company ""KRENA""",16,2026-10-19T14:35:57.010Z,2026-12-03T04:27:42.667Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,575,3483.5,72.7,64.6,909,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-03T04:27:21.245Z

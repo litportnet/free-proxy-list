@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,188.226.27.24,1080,socks4://188.226.27.24:1080,elite,false,2297,4369.5,80,78.8,984,88.210.12.209,2,nl,North Holland,Amsterdam,Europe/Amsterdam,216071,SERVERS TECH FZCO,14,2026-11-01T14:20:07.967Z,2026-12-02T04:29:04.046Z
-socks4,128.199.37.92,1080,socks4://128.199.37.92:1080,elite,false,2556,3538,54.8,46.3,903,128.199.37.92,1,nl,North Holland,Amsterdam,Europe/Amsterdam,14061,"DigitalOcean, LLC",20,2025-09-10T19:34:11.853Z,2026-12-02T04:23:26.316Z
-socks4,111.119.162.248,10952,socks4://111.119.162.248:10952,elite,true,1798,2046.5,17.7,25.1,366,193.29.139.198,2,nl,North Holland,Amsterdam,Europe/Amsterdam,47172,Greenhost BV,19,2026-09-09T02:45:24.859Z,2026-12-02T04:29:35.303Z
+socks4,188.226.27.24,1080,socks4://188.226.27.24:1080,elite,true,1907,4851,85.9,81,987,88.210.12.209,2,nl,North Holland,Amsterdam,Europe/Amsterdam,216071,SERVERS TECH FZCO,14,2026-11-01T14:20:07.967Z,2026-12-03T04:30:50.005Z
+socks4,37.18.73.60,5566,socks4://37.18.73.60:5566,elite,false,7816,1164,64.3,70,972,192.42.116.98,1,nl,North Holland,Amsterdam,Europe/Amsterdam,215125,Church of Cyberology,12,2025-09-10T19:33:55.836Z,2026-12-03T04:23:24.361Z
+socks4,213.176.74.119,1080,socks4://213.176.74.119:1080,elite,true,632,1637.5,36.5,30.3,590,104.28.251.143,1,nl,North Holland,Amsterdam,Europe/Amsterdam,13335,"Cloudflare, Inc.",16,2026-10-09T13:29:00.096Z,2026-12-03T04:21:23.559Z
