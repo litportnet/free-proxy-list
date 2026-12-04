@@ -6,11 +6,11 @@
     "url": "socks4://202.144.134.150:5678",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 2459,
-    "latency_median_ms": 3465.5,
-    "uptime_24h": 44.3,
-    "uptime_7d": 59.1,
-    "checks_7d": 969,
+    "latency_ms": 1464,
+    "latency_median_ms": 1462.5,
+    "uptime_24h": 52.9,
+    "uptime_7d": 57.1,
+    "checks_7d": 968,
     "exit_ip": "202.144.134.150",
     "exit_shared": 1,
     "country": "bt",
@@ -21,6 +21,6 @@
     "asn_org": "Bhutan Telecom Ltd",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:48:55.730Z",
-    "last_checked": "2026-12-03T04:28:26.611Z"
+    "last_checked": "2026-12-04T04:29:49.774Z"
   }
 ]

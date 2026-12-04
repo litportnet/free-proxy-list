@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "202.21.106.35",
+    "port": 8080,
+    "url": "http://202.21.106.35:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 3385,
+    "latency_median_ms": 3072,
+    "uptime_24h": 12.5,
+    "uptime_7d": 1.6,
+    "checks_7d": 64,
+    "exit_ip": "202.21.106.35",
+    "exit_shared": 1,
+    "country": "mn",
+    "region": "Ulaanbaatar",
+    "city": "Ulan Bator",
+    "timezone": "Asia/Ulaanbaatar",
+    "asn": 9484,
+    "asn_org": "Mobinet LLC. AS Mobinet Internet Service Provider",
+    "sources_count": 25,
+    "first_seen": "2026-02-10T13:55:01.629Z",
+    "last_checked": "2026-12-04T04:28:19.278Z"
+  }
+]

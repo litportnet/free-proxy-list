@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,false,3607,1620.5,69.5,72.1,983,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2026-12-03T04:26:41.587Z
-socks4,190.119.41.162,1080,socks4://190.119.41.162:1080,elite,false,678,1949.5,39.2,39.4,762,190.235.160.209,1,pe,Cajamarca Department,Cajamarca,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-11-20T21:23:49.639Z,2026-12-03T04:22:26.073Z
-socks4,209.45.18.8,1080,socks4://209.45.18.8:1080,elite,false,803,1687.5,12.5,21.4,435,209.45.18.8,1,pe,Lima Province,Lima,America/Lima,269938,ADN TELECOM S.A.C.,15,2026-07-08T15:26:14.306Z,2026-12-03T04:23:04.706Z
+socks4,181.66.181.58,1080,socks4://181.66.181.58:1080,elite,false,1670,1420.5,51.1,52.8,377,181.66.181.58,1,pe,Tacna,Tacna,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-12-01T09:36:41.777Z,2026-12-04T04:24:28.257Z
+socks4,190.119.41.162,1080,socks4://190.119.41.162:1080,elite,true,1662,1693.5,54.7,42.8,775,190.43.17.52,1,pe,Cajamarca Department,Cajamarca,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-11-20T21:23:49.639Z,2026-12-04T04:30:46.954Z

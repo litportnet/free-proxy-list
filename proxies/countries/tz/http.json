@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "154.0.155.133",
+    "port": 8080,
+    "url": "http://154.0.155.133:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 4401,
+    "latency_median_ms": 4309,
+    "uptime_24h": 34.3,
+    "uptime_7d": 28.1,
+    "checks_7d": 627,
+    "exit_ip": "154.0.155.133",
+    "exit_shared": 1,
+    "country": "tz",
+    "region": "Mwanza",
+    "city": "Mwanza",
+    "timezone": "Africa/Dar_es_Salaam",
+    "asn": 36909,
+    "asn_org": "Habari Node Public Limited",
+    "sources_count": 17,
+    "first_seen": "2026-08-31T04:10:01.273Z",
+    "last_checked": "2026-12-04T04:32:25.491Z"
+  }
+]

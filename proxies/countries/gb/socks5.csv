@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.77.27.98,10805,socks5://45.77.27.98:10805,elite,true,4416,4619,73.6,83.8,438,91.124.254.77,1,gb,England,London,Europe/London,42689,Glide Student & Residential Limited,14,2026-11-30T01:19:42.649Z,2026-12-03T04:26:41.065Z
-socks5,78.129.141.197,1080,socks5://78.129.141.197:1080,elite,false,1599,3583,38.5,35.2,654,78.129.141.197,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,14,2026-11-18T04:49:50.016Z,2026-12-03T04:29:17.905Z
+socks5,45.77.27.98,10805,socks5://45.77.27.98:10805,elite,true,4805,4746,53.7,76.7,571,91.124.254.77,1,gb,England,London,Europe/London,42689,Glide Student & Residential Limited,14,2026-11-30T01:19:42.649Z,2026-12-04T04:25:58.317Z
+socks5,194.180.158.62,1080,socks5://194.180.158.62:1080,elite,false,558,2537.5,41.4,40,861,194.180.158.62,1,gb,England,London,Europe/London,39798,MivoCloud SRL,14,2026-11-24T11:09:01.514Z,2026-12-04T04:31:29.737Z
+socks5,132.145.50.180,80,socks5://132.145.50.180:80,elite,true,2385,2557.5,28.3,35.8,137,132.145.50.180,1,gb,England,London,Europe/London,31898,Oracle Corporation,10,2026-12-02T11:50:31.259Z,2026-12-04T04:32:35.137Z
+socks5,78.129.141.197,1080,socks5://78.129.141.197:1080,elite,false,3621,1593,36.7,35.7,673,78.129.141.197,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,14,2026-11-18T04:49:50.016Z,2026-12-04T04:29:40.054Z

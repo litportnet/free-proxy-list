@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,109.127.199.106,9999,http://109.127.199.106:9999,elite,false,9792,3803,33.3,3,67,153.5.82.6,1,si,Ljubljana,Ljubljana,Europe/Ljubljana,2107,ARNES,16,2026-11-12T04:33:57.808Z,2026-12-03T04:21:19.318Z

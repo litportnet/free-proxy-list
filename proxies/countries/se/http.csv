@@ -1,4 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,544,537,100,100,1003,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-03T04:26:03.073Z
-http,79.137.192.114,80,http://79.137.192.114:80,elite,false,1059,990,97.2,96.9,1003,104.22.43.16,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-03T04:24:05.053Z
-http,178.253.55.228,80,http://178.253.55.228:80,elite,false,1006,991.5,96.5,96.4,1001,104.23.221.138,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-03T04:22:07.936Z
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,520,531,97.2,99.6,1005,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-04T04:29:40.622Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,954,1000.5,97.2,97.1,1001,104.22.219.92,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-04T04:29:11.277Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,924,993,95.1,96,1001,104.22.43.17,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-04T04:23:18.378Z
+http,194.14.207.87,80,http://194.14.207.87:80,elite,false,5526,4570,24.5,29.9,700,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-06-08T13:04:45.237Z,2026-12-04T04:24:38.414Z
+http,193.181.35.170,8118,http://193.181.35.170:8118,elite,false,1075,1699,20,18.8,101,193.181.35.170,1,se,Stockholm,Stockholm,Europe/Stockholm,42201,PVDataNet AB,9,2026-03-12T14:18:09.872Z,2026-12-04T04:31:01.923Z
+http,37.204.252.225,10808,http://37.204.252.225:10808,elite,true,4124,3764,85.7,,21,143.246.193.76,1,se,Stockholm,Stockholm,Europe/Stockholm,200019,ALEXHOST S.R.L.,8,2026-12-04T01:10:02.085Z,2026-12-04T04:32:00.852Z

@@ -7,10 +7,10 @@
     "anonymity": "elite",
     "https": false,
     "latency_ms": 1423,
-    "latency_median_ms": 1794.5,
-    "uptime_24h": 52.6,
-    "uptime_7d": 54.2,
-    "checks_7d": 868,
+    "latency_median_ms": 615.5,
+    "uptime_24h": 54.3,
+    "uptime_7d": 53.7,
+    "checks_7d": 870,
     "exit_ip": "45.190.13.194",
     "exit_shared": 1,
     "country": "hn",
@@ -21,6 +21,6 @@
     "asn_org": "AIR NETWORK S. DE R. L. DE C.V.",
     "sources_count": 14,
     "first_seen": "2026-11-17T15:42:58.923Z",
-    "last_checked": "2026-12-03T04:25:45.340Z"
+    "last_checked": "2026-12-04T04:24:29.326Z"
   }
 ]

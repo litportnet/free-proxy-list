@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,89.216.117.200,3128,http://89.216.117.200:3128,anonymous,true,2246,1698.5,93.8,,16,89.216.117.200,1,rs,Central Serbia,Ovča,Europe/Belgrade,31042,Yettel d.o.o.,7,2026-12-03T01:57:56.397Z,2026-12-03T04:29:02.121Z
+http,79.175.100.126,6666,http://79.175.100.126:6666,anonymous,false,2056,3404.5,31.4,26.8,557,79.175.100.126,1,rs,Central Serbia,Smederevo,Europe/Belgrade,9125,Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun,19,2026-11-10T10:11:38.214Z,2026-12-04T04:28:20.340Z

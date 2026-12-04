@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,88.218.92.64,3128,http://88.218.92.64:3128,anonymous,false,3790,1696.5,75.4,55.7,122,88.218.92.64,1,am,Yerevan,Yerevan,Asia/Yerevan,196709,GNC-Alfa CJSC,18,2026-09-29T13:29:17.383Z,2026-12-03T04:27:25.426Z
+http,45.133.107.246,81,http://45.133.107.246:81,anonymous,false,879,2214,13.6,13.1,199,45.133.107.246,1,am,Yerevan,Yerevan,Asia/Yerevan,216086,ART-NET LLC,15,2025-09-05T20:05:40.863Z,2026-12-04T04:28:37.979Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "34.140.137.151",
+    "port": 80,
+    "url": "http://34.140.137.151:80",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 468,
+    "latency_median_ms": 3200.5,
+    "uptime_24h": 59.7,
+    "uptime_7d": 58.8,
+    "checks_7d": 866,
+    "exit_ip": "34.140.137.151",
+    "exit_shared": 1,
+    "country": "be",
+    "region": "Brussels Capital",
+    "city": "Brussels",
+    "timezone": "Europe/Brussels",
+    "asn": 396982,
+    "asn_org": "Google LLC",
+    "sources_count": 19,
+    "first_seen": "2025-10-14T21:28:47.989Z",
+    "last_checked": "2026-12-04T04:25:40.058Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "5.75.133.113",
+    "port": 10805,
+    "url": "socks5://5.75.133.113:10805",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 7512,
+    "latency_median_ms": 2009,
+    "uptime_24h": 79.6,
+    "uptime_7d": 69.6,
+    "checks_7d": 844,
+    "exit_ip": "149.88.20.205",
+    "exit_shared": 1,
+    "country": "pt",
+    "region": "Lisbon",
+    "city": "Lisbon",
+    "timezone": "Europe/Lisbon",
+    "asn": 212238,
+    "asn_org": "Datacamp Limited",
+    "sources_count": 20,
+    "first_seen": "2026-09-20T17:57:13.183Z",
+    "last_checked": "2026-12-04T04:26:19.217Z"
+  }
+]

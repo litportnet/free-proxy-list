@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "49.13.22.249",
+    "port": 10808,
+    "url": "socks5://49.13.22.249:10808",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2619,
+    "latency_median_ms": 3527,
+    "uptime_24h": 53.9,
+    "uptime_7d": 48.9,
+    "checks_7d": 575,
+    "exit_ip": "103.27.203.82",
+    "exit_shared": 1,
+    "country": "th",
+    "region": "Bangkok",
+    "city": "Bangkok",
+    "timezone": "Asia/Bangkok",
+    "asn": 58955,
+    "asn_org": "Bangmod Enterprise Co., Ltd.",
+    "sources_count": 20,
+    "first_seen": "2026-08-24T12:42:33.832Z",
+    "last_checked": "2026-12-04T04:32:02.440Z"
+  }
+]

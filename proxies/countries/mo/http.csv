@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,27.109.158.122,80,http://27.109.158.122:80,elite,false,1865,894.5,91,85,970,27.109.158.122,1,mo,Macao,Macau,Asia/Macau,4609,Companhia de Telecomunicacoes de Macau SARL,3,2026-04-14T08:16:21.091Z,2026-12-03T04:28:40.124Z
+http,27.109.158.122,80,http://27.109.158.122:80,elite,false,844,881,88.8,83.5,968,27.109.158.122,1,mo,Macao,Macau,Asia/Macau,4609,Companhia de Telecomunicacoes de Macau SARL,3,2026-04-14T08:16:21.091Z,2026-12-04T04:29:57.763Z

@@ -6,11 +6,11 @@
     "url": "http://195.158.8.123:3128",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3650,
-    "latency_median_ms": 3117,
-    "uptime_24h": 82.9,
-    "uptime_7d": 77.2,
-    "checks_7d": 982,
+    "latency_ms": 9461,
+    "latency_median_ms": 2580,
+    "uptime_24h": 74.6,
+    "uptime_7d": 75.8,
+    "checks_7d": 979,
     "exit_ip": "195.158.8.123",
     "exit_shared": 1,
     "country": "uz",
@@ -21,7 +21,7 @@
     "asn_org": "Uzbektelekom Joint Stock Company",
     "sources_count": 25,
     "first_seen": "2025-09-08T17:35:24.862Z",
-    "last_checked": "2026-12-03T04:23:37.010Z"
+    "last_checked": "2026-12-04T04:25:22.915Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://31.135.214.17:8026",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 1023,
-    "latency_median_ms": 4804.5,
-    "uptime_24h": 29.4,
-    "uptime_7d": 27.2,
-    "checks_7d": 593,
+    "latency_ms": 3873,
+    "latency_median_ms": 2855,
+    "uptime_24h": 24.8,
+    "uptime_7d": 24.7,
+    "checks_7d": 570,
     "exit_ip": "31.135.214.17",
     "exit_shared": 1,
     "country": "uz",
@@ -45,6 +45,6 @@
     "asn_org": "Inform-Service TV Ltd.",
     "sources_count": 25,
     "first_seen": "2026-05-18T15:43:14.336Z",
-    "last_checked": "2026-12-03T04:30:27.934Z"
+    "last_checked": "2026-12-04T04:27:10.724Z"
   }
 ]

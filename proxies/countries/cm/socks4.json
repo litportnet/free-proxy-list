@@ -6,11 +6,11 @@
     "url": "socks4://102.132.17.30:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 9125,
-    "latency_median_ms": 2054,
-    "uptime_24h": 70,
+    "latency_ms": 8198,
+    "latency_median_ms": 1532,
+    "uptime_24h": 64.3,
     "uptime_7d": 71.2,
-    "checks_7d": 970,
+    "checks_7d": 971,
     "exit_ip": "102.132.17.30",
     "exit_shared": 1,
     "country": "cm",
@@ -21,6 +21,6 @@
     "asn_org": "SWECOM PLC",
     "sources_count": 14,
     "first_seen": "2026-07-04T16:35:29.162Z",
-    "last_checked": "2026-12-03T04:21:14.561Z"
+    "last_checked": "2026-12-04T04:24:16.495Z"
   }
 ]

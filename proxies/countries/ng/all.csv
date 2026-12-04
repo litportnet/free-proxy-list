@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,41.75.84.86,4153,socks4://41.75.84.86:4153,elite,true,3929,2932.5,61.2,57.3,904,41.75.84.86,1,ng,Lagos,Lagos,Africa/Lagos,37282,Main one Cable Company Nigeria Limited,21,2026-07-05T00:42:24.200Z,2026-12-03T04:28:03.600Z
-http,41.203.83.242,8080,http://41.203.83.242:8080,anonymous,false,5472,4840.5,26.1,19.9,542,41.203.83.242,1,ng,Lagos,Lagos,Africa/Lagos,37148,Globacom Limited,22,2025-09-04T23:49:48.657Z,2026-12-03T04:23:45.973Z
+socks4,41.75.84.86,4153,socks4://41.75.84.86:4153,elite,true,8077,924.5,59.7,59.5,937,41.75.84.86,1,ng,Lagos,Lagos,Africa/Lagos,37282,Main one Cable Company Nigeria Limited,21,2026-07-05T00:42:24.200Z,2026-12-04T04:26:16.068Z
+socks4,196.1.182.130,1080,socks4://196.1.182.130:1080,elite,true,1081,2112.5,52.8,58.5,944,196.1.182.130,1,ng,Lagos,Lagos,Africa/Lagos,37629,eStream Networks,14,2026-07-06T20:02:55.749Z,2026-12-04T04:30:42.672Z
+http,41.184.92.221,80,http://41.184.92.221:80,anonymous,false,1044,1023.5,66.1,45.7,698,41.73.242.219,1,ng,Lagos,Lagos,Africa/Lagos,16284,Inq. Digital Nigeria,18,2026-08-28T02:30:34.573Z,2026-12-04T04:29:02.184Z
+http,102.134.19.170,8080,http://102.134.19.170:8080,anonymous,true,1756,2522,29.8,22.8,478,102.134.19.170,1,ng,Lagos,Lagos,Africa/Lagos,37662,West Indian Ocean Cable Company,23,2026-08-06T11:36:44.728Z,2026-12-04T04:23:35.904Z
+socks4,154.113.170.145,5678,socks4://154.113.170.145:5678,elite,false,911,1970.5,9.7,12,299,154.113.167.70,1,ng,Lagos,Lagos,Africa/Lagos,37282,Main one Cable Company Nigeria Limited,12,2025-09-07T02:43:09.445Z,2026-12-04T04:23:51.472Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,5.75.133.113,10814,socks5://5.75.133.113:10814,elite,true,3696,4159.5,37.7,38,756,195.80.150.173,1,si,Ljubljana,Ljubljana,Europe/Ljubljana,206804,EstNOC GLOBAL,20,2026-09-16T10:21:51.712Z,2026-12-04T04:25:32.090Z

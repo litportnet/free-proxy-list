@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,41.203.83.242,8080,http://41.203.83.242:8080,anonymous,false,5472,4840.5,26.1,19.9,542,41.203.83.242,1,ng,Lagos,Lagos,Africa/Lagos,37148,Globacom Limited,22,2025-09-04T23:49:48.657Z,2026-12-03T04:23:45.973Z
+http,41.184.92.221,80,http://41.184.92.221:80,anonymous,false,1044,1023.5,66.1,45.7,698,41.73.242.219,1,ng,Lagos,Lagos,Africa/Lagos,16284,Inq. Digital Nigeria,18,2026-08-28T02:30:34.573Z,2026-12-04T04:29:02.184Z
+http,102.134.19.170,8080,http://102.134.19.170:8080,anonymous,true,1756,2522,29.8,22.8,478,102.134.19.170,1,ng,Lagos,Lagos,Africa/Lagos,37662,West Indian Ocean Cable Company,23,2026-08-06T11:36:44.728Z,2026-12-04T04:23:35.904Z

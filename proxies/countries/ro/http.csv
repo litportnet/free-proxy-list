@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.128.240.2,3128,http://185.128.240.2:3128,anonymous,false,2629,4043.5,33.9,38.4,842,185.128.240.2,1,ro,Mehedinți County,Drobeta-Turnu Severin,Europe/Bucharest,49052,DATA ZYX SRL,17,2025-09-11T19:14:42.877Z,2026-12-03T04:23:39.129Z
+http,185.128.240.2,3128,http://185.128.240.2:3128,anonymous,false,1572,1808.5,38.7,37.9,823,185.128.240.2,1,ro,Mehedinți County,Drobeta-Turnu Severin,Europe/Bucharest,49052,DATA ZYX SRL,17,2025-09-11T19:14:42.877Z,2026-12-04T04:25:17.081Z
+http,92.86.207.198,8080,http://92.86.207.198:8080,anonymous,true,5124,4170.5,26.4,24.6,574,92.86.207.198,1,ro,Dâmbovița County,Târgovişte,Europe/Bucharest,9050,Orange Romania S.A.,25,2025-09-05T20:06:33.735Z,2026-12-04T04:29:15.614Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,62.210.189.192,14360,http://62.210.189.192:14360,elite,false,9377,6712.5,12.5,,44,91.237.167.192,1,kz,Almaty,Almaty,Asia/Almaty,200590,NLS Kazakhstan LLC,11,2026-09-29T21:33:46.154Z,2026-12-04T04:28:02.653Z

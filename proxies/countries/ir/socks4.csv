@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.100.44.35,1086,socks4://46.100.44.35:1086,elite,true,947,3961.5,52.9,48.2,863,46.100.44.35,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,15,2026-11-26T12:35:02.107Z,2026-12-03T04:26:09.344Z
-socks4,81.12.89.73,4153,socks4://81.12.89.73:4153,elite,false,947,1700,20.4,24.6,598,81.12.89.73,1,ir,Tehran,Tehran,Asia/Tehran,42337,Respina Networks & Beyond PJSC,15,2026-11-25T16:24:33.048Z,2026-12-03T04:29:13.671Z
+socks4,93.118.135.176,1080,socks4://93.118.135.176:1080,elite,false,1948,1936.5,50.4,54,890,93.118.135.176,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,13,2025-11-07T14:11:06.011Z,2026-12-04T04:24:27.732Z

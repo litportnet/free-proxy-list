@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "98.94.14.234",
+    "port": 8008,
+    "url": "http://98.94.14.234:8008",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 3770,
+    "latency_median_ms": 3941.5,
+    "uptime_24h": 66.9,
+    "uptime_7d": 63.3,
+    "checks_7d": 982,
+    "exit_ip": "178.17.170.225",
+    "exit_shared": 1,
+    "country": "md",
+    "region": "Chișinău Municipality",
+    "city": "Chisinau",
+    "timezone": "Europe/Chisinau",
+    "asn": 43289,
+    "asn_org": "Trabia SRL",
+    "sources_count": 2,
+    "first_seen": "2026-09-19T00:35:27.866Z",
+    "last_checked": "2026-12-04T04:31:16.356Z"
+  }
+]

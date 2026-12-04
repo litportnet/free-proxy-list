@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "62.210.189.192",
+    "port": 14360,
+    "url": "http://62.210.189.192:14360",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 9377,
+    "latency_median_ms": 6712.5,
+    "uptime_24h": 12.5,
+    "uptime_7d": null,
+    "checks_7d": 44,
+    "exit_ip": "91.237.167.192",
+    "exit_shared": 1,
+    "country": "kz",
+    "region": "Almaty",
+    "city": "Almaty",
+    "timezone": "Asia/Almaty",
+    "asn": 200590,
+    "asn_org": "NLS Kazakhstan LLC",
+    "sources_count": 11,
+    "first_seen": "2026-09-29T21:33:46.154Z",
+    "last_checked": "2026-12-04T04:28:02.653Z"
+  }
+]

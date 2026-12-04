@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,159.148.146.65,5678,socks4://159.148.146.65:5678,elite,true,3738,1712,62.7,56.9,934,159.148.146.65,1,lv,Riga,Riga,Europe/Riga,2588,SIA BITE Latvija,22,2025-09-04T23:49:06.204Z,2026-12-03T04:23:30.154Z
+socks4,91.208.42.2,7890,socks4://91.208.42.2:7890,elite,false,5316,5300,23.5,23.5,243,185.145.245.179,1,lv,Riga,Riga,Europe/Riga,42532,SIA VEESP,15,2026-11-24T14:10:37.196Z,2026-12-04T04:32:21.190Z

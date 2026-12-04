@@ -1,4 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,true,220,1239,56.1,56.3,927,24.37.245.42,1,ca,Quebec,Montréal,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2026-12-03T04:24:53.661Z
-socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,7645,3377,44.4,47.6,890,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-03T04:29:29.968Z
-socks4,148.113.175.17,1090,socks4://148.113.175.17:1090,elite,true,123,138,100,,46,148.113.175.17,2,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,13,2026-10-12T19:09:49.877Z,2026-12-03T04:24:41.086Z
+socks4,148.113.175.17,1090,socks4://148.113.175.17:1090,elite,true,127,144.5,100,100,189,148.113.175.17,2,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,13,2026-10-12T19:09:49.877Z,2026-12-04T04:23:09.303Z
+socks4,142.93.159.33,10000,socks4://142.93.159.33:10000,elite,true,96,113,76,76,50,142.93.159.33,2,ca,Ontario,Toronto,America/Toronto,14061,"DigitalOcean, LLC",9,2026-12-03T20:07:35.469Z,2026-12-04T04:28:45.031Z
+socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,true,1211,1335.5,48.9,56,934,24.37.245.42,1,ca,Quebec,Montréal,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2026-12-04T04:30:10.029Z
+socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,true,3373,1372.5,49,48.1,870,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-04T04:30:13.769Z
+socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,true,176,208.5,61.3,46,750,104.28.214.50,3,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2026-12-04T04:29:42.762Z

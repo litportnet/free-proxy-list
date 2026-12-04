@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,185.157.111.3,5678,socks4://185.157.111.3:5678,elite,true,7892,1301,95.1,84.4,973,185.157.111.3,1,ee,Võrumaa,Vana-Antsla,Europe/Tallinn,202652,Elevi AS,22,2026-07-04T17:38:40.433Z,2026-12-03T04:29:49.820Z
-socks4,178.46.158.212,10801,socks4://178.46.158.212:10801,elite,true,2462,1447.5,100,,4,45.86.60.55,1,ee,Harjumaa,Tallinn,Europe/Tallinn,219359,Edge Core FZE,3,2026-12-03T03:58:58.805Z,2026-12-03T04:28:55.285Z
+socks4,185.157.111.3,5678,socks4://185.157.111.3:5678,elite,true,7723,2727,86.5,84.1,972,185.157.111.3,1,ee,Võrumaa,Vana-Antsla,Europe/Tallinn,202652,Elevi AS,22,2026-07-04T17:38:40.433Z,2026-12-04T04:23:27.964Z

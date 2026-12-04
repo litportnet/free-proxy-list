@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,90.182.147.170,4145,socks4://90.182.147.170:4145,elite,true,3777,732.5,62.1,69.4,924,90.182.147.170,1,cz,Central Bohemia,Příbram,Europe/Prague,5610,"O2 Czech Republic, a.s.",13,2025-09-04T23:48:54.515Z,2026-12-03T04:24:12.281Z
-socks5,176.62.229.17,1080,socks5://176.62.229.17:1080,elite,false,3889,1426,29.7,41.6,887,176.62.229.17,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-10-31T14:07:16.201Z,2026-12-03T04:30:12.773Z
+http,95.129.101.73,80,http://95.129.101.73:80,elite,false,6869,4935,55.1,37,405,95.129.101.73,1,cz,South Moravian,Brno,Europe/Prague,24641,FASTER CZ spol. s r.o.,19,2025-09-08T03:28:25.725Z,2026-12-04T04:26:20.294Z
+socks5,78.80.149.106,1080,socks5://78.80.149.106:1080,elite,false,1846,1858,39.3,34.7,760,78.80.149.106,1,cz,Prague,Prague,Europe/Prague,13036,T-Mobile Czech Republic a.s.,15,2026-11-16T13:29:10.762Z,2026-12-04T04:24:28.790Z

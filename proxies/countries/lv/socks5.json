@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "195.13.182.211",
+    "port": 8080,
+    "url": "socks5://195.13.182.211:8080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1834,
+    "latency_median_ms": 1300,
+    "uptime_24h": 50.8,
+    "uptime_7d": 59.8,
+    "checks_7d": 902,
+    "exit_ip": "195.13.182.211",
+    "exit_shared": 1,
+    "country": "lv",
+    "region": "Riga",
+    "city": "Riga",
+    "timezone": "Europe/Riga",
+    "asn": 12578,
+    "asn_org": "SIA Tet",
+    "sources_count": 17,
+    "first_seen": "2026-10-07T11:02:35.488Z",
+    "last_checked": "2026-12-04T04:28:42.291Z"
+  }
+]

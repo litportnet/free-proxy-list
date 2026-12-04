@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "84.205.229.213",
+    "port": 8080,
+    "url": "socks5://84.205.229.213:8080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1351,
+    "latency_median_ms": 1184,
+    "uptime_24h": 100,
+    "uptime_7d": null,
+    "checks_7d": 27,
+    "exit_ip": "84.205.229.213",
+    "exit_shared": 1,
+    "country": "gr",
+    "region": "Attica",
+    "city": "Athens",
+    "timezone": "Europe/Athens",
+    "asn": 35506,
+    "asn_org": "INFORMATION SOCIETY S.A.",
+    "sources_count": 9,
+    "first_seen": "2026-12-04T00:09:38.875Z",
+    "last_checked": "2026-12-04T04:30:59.269Z"
+  }
+]

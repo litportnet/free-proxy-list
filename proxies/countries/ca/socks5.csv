@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,184.107.141.142,1080,socks5://184.107.141.142:1080,elite,true,627,716.5,92.3,87.5,495,184.107.141.142,2,ca,Quebec,Montréal,America/Toronto,32613,Leaseweb Canada Inc.,15,2026-11-10T15:14:16.461Z,2026-12-03T04:21:58.960Z
-socks5,148.113.175.17,1090,socks5://148.113.175.17:1090,elite,true,200,210.5,96.7,59.9,147,148.113.175.17,2,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,15,2026-10-12T18:09:21.955Z,2026-12-03T04:30:45.795Z
-socks5,149.248.18.106,1080,socks5://149.248.18.106:1080,elite,true,9460,8186,38.7,37.3,671,178.249.214.16,1,ca,Ontario,Toronto,America/Toronto,212238,Datacamp Limited,20,2026-09-11T21:05:56.215Z,2026-12-03T04:25:47.417Z
+socks5,148.113.175.17,1090,socks5://148.113.175.17:1090,elite,true,193,217.5,100,80.8,287,148.113.175.17,2,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,15,2026-10-12T18:09:21.955Z,2026-12-04T04:24:32.518Z
+socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,true,218,241,54.8,47,778,104.28.214.50,3,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2026-12-04T04:30:55.010Z

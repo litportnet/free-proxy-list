@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,197.157.195.154,1080,socks4://197.157.195.154:1080,elite,true,1679,3692.5,56.3,71.8,962,197.157.195.154,1,bi,Bujumbura Mairie,Bujumbura,Africa/Bujumbura,37429,SPIDERNET SPRL BURUNDI,14,2026-08-08T13:03:28.732Z,2026-12-03T04:25:00.900Z
-socks4,197.157.192.168,1080,socks4://197.157.192.168:1080,elite,false,4723,2698,60.9,70,947,197.157.192.168,1,bi,Bujumbura Mairie,Bujumbura,Africa/Bujumbura,37429,SPIDERNET SPRL BURUNDI,13,2026-08-15T04:28:13.653Z,2026-12-03T04:27:31.155Z
-socks4,197.157.194.28,1080,socks4://197.157.194.28:1080,elite,false,1708,2192.5,48.4,53.8,896,197.157.194.28,1,bi,Bujumbura Mairie,Bujumbura,Africa/Bujumbura,37429,SPIDERNET SPRL BURUNDI,14,2025-11-14T22:59:39.926Z,2026-12-03T04:23:20.647Z
+socks4,197.157.194.28,1080,socks4://197.157.194.28:1080,elite,true,4692,3713,48,53.2,933,197.157.194.28,1,bi,Bujumbura Mairie,Bujumbura,Africa/Bujumbura,37429,SPIDERNET SPRL BURUNDI,14,2025-11-14T22:59:39.926Z,2026-12-04T04:30:07.368Z

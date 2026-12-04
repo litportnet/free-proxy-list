@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,81.16.9.222,3629,socks4://81.16.9.222:3629,elite,true,1339,2533,56.6,66.8,907,81.16.9.222,1,am,Yerevan,Yerevan,Asia/Yerevan,44395,Ucom CJSC,14,2025-09-04T23:49:05.823Z,2026-12-03T04:30:11.723Z
-http,88.218.92.64,3128,http://88.218.92.64:3128,anonymous,false,3790,1696.5,75.4,55.7,122,88.218.92.64,1,am,Yerevan,Yerevan,Asia/Yerevan,196709,GNC-Alfa CJSC,18,2026-09-29T13:29:17.383Z,2026-12-03T04:27:25.426Z
-socks4,185.215.53.193,3629,socks4://185.215.53.193:3629,elite,false,7976,1860.5,32,19.6,322,185.215.53.146,1,am,Yerevan,Yerevan,Asia/Yerevan,205368,Fnet LLC,20,2025-09-05T00:21:43.925Z,2026-12-03T04:23:01.000Z
+socks4,130.193.123.34,5678,socks4://130.193.123.34:5678,elite,false,1845,1952,56.8,60.6,970,130.193.123.34,1,am,Yerevan,Yerevan,Asia/Yerevan,49800,GNC-Alfa CJSC,22,2025-09-04T23:02:26.237Z,2026-12-04T04:23:48.787Z
+http,45.133.107.246,81,http://45.133.107.246:81,anonymous,false,879,2214,13.6,13.1,199,45.133.107.246,1,am,Yerevan,Yerevan,Asia/Yerevan,216086,ART-NET LLC,15,2025-09-05T20:05:40.863Z,2026-12-04T04:28:37.979Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,154.66.108.52,3629,socks4://154.66.108.52:3629,elite,true,1340,1345,53,55,892,154.66.108.52,1,ls,Maseru District,Maseru,Africa/Maseru,37642,Comnet Pty Ltd,14,2025-09-04T23:49:05.716Z,2026-12-03T04:29:20.029Z
+socks4,154.66.108.52,3629,socks4://154.66.108.52:3629,elite,false,4368,2267,55.1,54.6,900,154.66.108.52,1,ls,Maseru District,Maseru,Africa/Maseru,37642,Comnet Pty Ltd,14,2025-09-04T23:49:05.716Z,2026-12-04T04:30:31.469Z

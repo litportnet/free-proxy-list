@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,95.216.8.124,1083,socks5://95.216.8.124:1083,elite,true,2834,2618.5,33.6,38.8,559,151.242.128.81,1,ae,Fujairah,Fujairah,Asia/Dubai,212238,Datacamp Limited,15,2026-11-13T04:46:42.602Z,2026-12-04T04:31:09.429Z

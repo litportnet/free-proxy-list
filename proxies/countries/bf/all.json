@@ -6,11 +6,11 @@
     "url": "socks4://41.223.234.116:37259",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 4067,
-    "latency_median_ms": 2015.5,
-    "uptime_24h": 48.9,
-    "uptime_7d": 52,
-    "checks_7d": 952,
+    "latency_ms": 2089,
+    "latency_median_ms": 1074,
+    "uptime_24h": 60.7,
+    "uptime_7d": 52.8,
+    "checks_7d": 951,
     "exit_ip": "41.223.234.116",
     "exit_shared": 1,
     "country": "bf",
@@ -21,6 +21,6 @@
     "asn_org": "Sancfis Faso SA",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:48:59.587Z",
-    "last_checked": "2026-12-03T04:22:34.010Z"
+    "last_checked": "2026-12-04T04:26:16.043Z"
   }
 ]

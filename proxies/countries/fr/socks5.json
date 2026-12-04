@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "65.21.252.66",
+    "port": 10802,
+    "url": "socks5://65.21.252.66:10802",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 2610,
+    "latency_median_ms": 2470.5,
+    "uptime_24h": 34,
+    "uptime_7d": 33.7,
+    "checks_7d": 522,
+    "exit_ip": "185.255.126.90",
+    "exit_shared": 1,
+    "country": "fr",
+    "region": "Grand Est",
+    "city": "Strasbourg",
+    "timezone": "Europe/Paris",
+    "asn": 29066,
+    "asn_org": "velia.net Internetdienste GmbH",
+    "sources_count": 18,
+    "first_seen": "2026-09-17T05:31:54.290Z",
+    "last_checked": "2026-12-04T04:32:05.647Z"
+  }
+]
