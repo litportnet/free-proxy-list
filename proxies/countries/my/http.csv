@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,219.93.101.60,80,http://219.93.101.60:80,anonymous,false,1037,1156.5,95.8,96.4,1002,60.53.143.63,2,my,Sabah,Kota Kinabalu,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,1,2026-03-17T17:23:33.505Z,2026-12-05T19:39:40.187Z
+http,219.93.101.62,80,http://219.93.101.62:80,anonymous,false,1201,1265.5,98.6,95.6,994,60.53.143.63,2,my,Sabah,Kota Kinabalu,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,1,2026-03-17T17:23:34.046Z,2026-12-05T19:36:19.383Z

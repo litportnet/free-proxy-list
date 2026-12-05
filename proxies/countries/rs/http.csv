@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,89.216.117.200,3128,http://89.216.117.200:3128,anonymous,true,1777,2012,63.2,81.8,253,89.216.117.200,1,rs,Central Serbia,Ovča,Europe/Belgrade,31042,Yettel d.o.o.,16,2026-12-03T01:57:56.397Z,2026-12-05T19:39:44.412Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,195.158.8.123,3128,http://195.158.8.123:3128,elite,true,3809,4146.5,59.7,74.7,978,195.158.8.123,1,uz,Tashkent,Tashkent,Asia/Tashkent,8193,"""Uzbektelekom"" Joint Stock Company",25,2025-09-08T17:35:24.862Z,2026-12-05T19:36:47.667Z

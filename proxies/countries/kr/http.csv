@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,8.213.151.128,3128,http://8.213.151.128:3128,elite,false,1225,767.5,100,99.9,1005,8.213.151.128,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",1,2026-03-17T17:23:32.087Z,2026-12-05T19:37:34.664Z
+http,43.128.144.133,18080,http://43.128.144.133:18080,elite,true,1523,1600,99.3,99.5,750,43.128.144.133,1,kr,Seoul,Seoul,Asia/Seoul,132203,"Tencent Building, Kejizhongyi Avenue",19,2026-11-09T22:05:06.268Z,2026-12-05T19:30:26.321Z
+http,61.111.251.68,80,http://61.111.251.68:80,elite,false,755,910,86.7,96.5,1001,61.111.251.68,1,kr,Seoul,Seoul,Asia/Seoul,138195,MOACK.Co.LTD,13,2026-11-22T17:47:26.532Z,2026-12-05T19:36:18.854Z
+http,221.153.92.39,80,http://221.153.92.39:80,elite,false,780,732,86.1,87.5,1000,221.153.92.39,1,kr,Gyeonggi-do,Suwon,Asia/Seoul,4766,Korea Telecom,6,2025-09-10T21:05:12.372Z,2026-12-05T19:35:53.749Z
+http,175.210.254.155,80,http://175.210.254.155:80,elite,false,716,727,50.4,73.9,967,175.210.254.155,1,kr,Gyeonggi-do,Bucheon-si,Asia/Seoul,4766,Korea Telecom,7,2026-07-11T02:58:01.319Z,2026-12-05T19:31:49.644Z
+http,220.116.142.217,80,http://220.116.142.217:80,elite,false,757,774.5,55,58.5,957,220.116.142.217,1,kr,Seoul,Seoul,Asia/Seoul,4766,Korea Telecom,8,2025-09-10T21:05:11.622Z,2026-12-05T19:33:53.301Z
+http,112.184.234.229,80,http://112.184.234.229:80,elite,false,765,852,50.7,54.7,972,112.184.234.229,1,kr,Gangwon-do,Kosong,Asia/Seoul,4766,Korea Telecom,1,2025-12-07T12:47:40.543Z,2026-12-05T19:39:56.514Z

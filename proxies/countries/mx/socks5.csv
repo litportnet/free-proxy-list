@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,103.88.234.239,40006,socks5://103.88.234.239:40006,elite,true,1305,2222.5,93.7,90.1,345,104.28.193.189,5,mx,Guanajuato,León de los Aldama,America/Mexico_City,13335,"Cloudflare, Inc.",19,2026-09-17T03:30:48.634Z,2026-12-05T19:37:32.564Z
+socks5,103.88.234.239,40011,socks5://103.88.234.239:40011,elite,true,1178,1647,93,89.7,329,104.28.193.190,4,mx,Guanajuato,León de los Aldama,America/Mexico_City,13335,"Cloudflare, Inc.",20,2026-09-17T12:35:34.143Z,2026-12-05T19:32:31.457Z
+socks5,103.88.234.239,40004,socks5://103.88.234.239:40004,elite,true,4201,1595,85.7,78.8,283,104.28.225.190,2,mx,Guanajuato,León de los Aldama,America/Mexico_City,13335,"Cloudflare, Inc.",20,2026-09-17T03:30:48.634Z,2026-12-05T19:32:02.760Z
+socks5,103.88.234.239,40016,socks5://103.88.234.239:40016,elite,false,9007,2907.5,87.3,76.1,406,104.28.193.190,4,mx,Guanajuato,León de los Aldama,America/Mexico_City,13335,"Cloudflare, Inc.",17,2026-09-28T23:22:10.876Z,2026-12-05T19:33:31.142Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "154.73.29.33",
+    "port": 8080,
+    "url": "http://154.73.29.33:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 1429,
+    "latency_median_ms": 4148.5,
+    "uptime_24h": 32.7,
+    "uptime_7d": 36.7,
+    "checks_7d": 753,
+    "exit_ip": "154.73.28.75",
+    "exit_shared": 1,
+    "country": "ly",
+    "region": "Tripoli",
+    "city": "Tripoli",
+    "timezone": "Africa/Tripoli",
+    "asn": 21003,
+    "asn_org": "General Post and Telecommunication Company (GPTC)",
+    "sources_count": 17,
+    "first_seen": "2025-09-06T05:35:56.725Z",
+    "last_checked": "2026-12-05T19:34:55.452Z"
+  }
+]

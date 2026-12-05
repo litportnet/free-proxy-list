@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,452,455,98.6,98.7,1005,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-05T19:33:48.037Z
+http,45.155.226.177,3128,http://45.155.226.177:3128,anonymous,true,927,1551,94.4,98.3,1003,45.155.226.177,1,es,Madrid,Madrid,Europe/Madrid,141718,haoxiangyun,12,2026-07-22T23:32:12.809Z,2026-12-05T19:33:18.738Z
+http,45.13.185.217,3128,http://45.13.185.217:3128,anonymous,false,7260,6987.5,20.3,21.8,289,45.13.185.217,1,es,Madrid,Madrid,Europe/Madrid,201446,Soluciones web on line s.l.,13,2026-04-12T14:54:58.724Z,2026-12-05T19:33:20.950Z

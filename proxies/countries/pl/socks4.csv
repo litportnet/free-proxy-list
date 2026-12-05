@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,185.32.4.110,4153,socks4://185.32.4.110:4153,elite,false,676,693,61.3,60.6,904,185.32.4.110,1,pl,West Pomerania,Radowo Małe,Europe/Warsaw,60645,AS Consulting Sp. z o. o.,13,2025-09-04T23:49:00.317Z,2026-12-05T19:30:06.999Z
+socks4,185.79.243.153,38431,socks4://185.79.243.153:38431,elite,false,1073,1689.5,55.6,58,896,185.79.243.153,1,pl,Opole Voivodeship,Olesno,Europe/Warsaw,206957,PHU Kario-Sat Sp. z o.o.,22,2025-09-04T23:48:54.979Z,2026-12-05T19:39:27.112Z
+socks4,185.32.4.102,4153,socks4://185.32.4.102:4153,elite,true,1699,690,32.1,48.4,796,185.32.4.102,1,pl,West Pomerania,Szczecin,Europe/Warsaw,60645,AS Consulting Sp. z o. o.,14,2025-09-04T23:48:59.986Z,2026-12-05T19:32:45.844Z

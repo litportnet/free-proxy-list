@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,105.30.248.241,1080,socks4://105.30.248.241:1080,elite,true,1427,1948,71.4,67.8,796,105.23.242.198,1,za,KwaZulu-Natal,Durban,Africa/Johannesburg,37100,SEACOM Limited,15,2026-07-05T02:41:00.284Z,2026-12-05T19:33:01.065Z
+socks4,105.27.180.194,1080,socks4://105.27.180.194:1080,elite,false,1204,2239,65,65.8,972,105.27.180.194,1,za,Western Cape,Cape Town,Africa/Johannesburg,37100,SEACOM Limited,13,2026-02-08T01:22:48.172Z,2026-12-05T19:39:52.314Z
+socks4,196.216.133.18,1080,socks4://196.216.133.18:1080,elite,false,2575,2421.5,43,51.8,928,196.216.133.18,1,za,North West,Klerksdorp,Africa/Johannesburg,328471,HERO TELECOMS (PTY) LTD,12,2025-09-05T20:06:36.654Z,2026-12-05T19:37:09.558Z

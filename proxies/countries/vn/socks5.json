@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "23.141.116.9",
+    "port": 9000,
+    "url": "socks5://23.141.116.9:9000",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2307,
+    "latency_median_ms": 3353,
+    "uptime_24h": 35.8,
+    "uptime_7d": 36.4,
+    "checks_7d": 825,
+    "exit_ip": "23.141.116.9",
+    "exit_shared": 1,
+    "country": "vn",
+    "region": "Ho Chi Minh City (HCMC)",
+    "city": "Ho Chi Minh City",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "asn": 153391,
+    "asn_org": "MINIUM NET LLC",
+    "sources_count": 16,
+    "first_seen": "2026-10-19T21:39:39.299Z",
+    "last_checked": "2026-12-05T19:34:54.394Z"
+  }
+]

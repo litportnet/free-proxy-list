@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,964,854.5,100,99.9,1004,172.68.210.152,2,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-05T19:39:43.332Z
+http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,976,855.5,100,99.8,1007,172.68.210.152,2,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-05T19:31:20.936Z
+http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,1167,815,100,99.8,1004,162.158.2.122,1,au,Victoria,Melbourne,Australia/Melbourne,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-05T19:32:25.470Z
+http,51.161.131.235,8080,http://51.161.131.235:8080,elite,false,1134,1051,27.4,52.8,851,51.161.131.235,1,au,New South Wales,Sydney,Australia/Sydney,16276,OVH SAS,7,2025-11-09T09:42:56.998Z,2026-12-05T19:32:59.868Z

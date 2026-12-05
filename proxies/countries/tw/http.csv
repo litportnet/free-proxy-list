@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,182.155.254.159,80,http://182.155.254.159:80,elite,false,662,669,54.9,75.7,963,182.155.254.159,1,tw,Taiwan,Taichung,Asia/Taipei,17809,VEE TIME CORP.,9,2025-09-10T23:05:32.482Z,2026-12-05T19:40:20.145Z
+http,34.81.160.132,80,http://34.81.160.132:80,elite,false,737,3342,83.2,74,962,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-05T19:38:39.196Z
+http,164.52.11.194,18080,http://164.52.11.194:18080,elite,true,1943,7235.5,82.1,73,975,164.52.11.194,1,tw,Taiwan,Taipei,Asia/Taipei,63199,"CDS Global Cloud Co., Ltd",18,2026-07-08T04:22:19.839Z,2026-12-05T19:34:33.863Z

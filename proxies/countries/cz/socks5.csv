@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,91.199.137.21,10000,socks5://91.199.137.21:10000,elite,true,770,2873.5,52.7,63.8,105,91.184.249.101,2,cz,South Moravian,Veselí nad Moravou,Europe/Prague,62212,SmartApe OU,14,2026-12-04T10:14:51.782Z,2026-12-05T19:32:16.394Z
+socks5,176.62.229.17,1080,socks5://176.62.229.17:1080,elite,false,1910,3812,35.9,40.2,869,176.62.229.17,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-10-31T14:07:16.201Z,2026-12-05T19:31:51.217Z
+socks5,78.80.149.106,1080,socks5://78.80.149.106:1080,elite,true,8000,2175.5,39.6,36.7,779,78.80.149.106,1,cz,Prague,Prague,Europe/Prague,13036,T-Mobile Czech Republic a.s.,15,2026-11-16T13:29:10.762Z,2026-12-05T19:38:55.927Z

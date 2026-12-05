@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,82.180.146.251,10800,socks5://82.180.146.251:10800,elite,false,8586,3455,94.4,92.3,991,82.180.146.251,1,in,Maharashtra,Mumbai,Asia/Kolkata,141995,Contabo Asia Private Limited,15,2026-10-26T19:06:43.996Z,2026-12-05T19:36:13.108Z

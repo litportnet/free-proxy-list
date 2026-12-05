@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,566,4549.5,86,93.6,1001,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-05T19:33:57.561Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,1168,1272,83.8,80.8,973,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-05T19:39:47.021Z
+socks5,65.21.252.66,10805,socks5://65.21.252.66:10805,elite,true,7334,6328,55.2,69,852,178.249.211.96,1,it,Lombardy,Milan,Europe/Rome,212238,Datacamp Limited,19,2026-09-21T21:11:29.587Z,2026-12-05T19:38:03.549Z
+socks4,91.192.25.37,80,socks4://91.192.25.37:80,elite,false,705,1355.5,72.3,57.7,215,91.192.25.37,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,14,2026-08-28T21:39:30.441Z,2026-12-05T19:30:44.113Z
+socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,792,2664.5,50.8,49.8,907,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-12-05T19:34:06.011Z
+socks5,79.19.165.134,1080,socks5://79.19.165.134:1080,elite,true,1071,942,39.1,49.1,367,79.19.165.134,1,it,Sicily,Palermo,Europe/Rome,3269,Telecom Italia S.p.A.,14,2026-12-03T01:57:56.638Z,2026-12-05T19:38:29.661Z

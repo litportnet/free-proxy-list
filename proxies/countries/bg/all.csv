@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,213.149.156.87,5678,socks4://213.149.156.87:5678,elite,true,1864,1838,41.8,75.8,906,213.149.156.87,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.811Z,2026-12-05T19:37:09.539Z
+socks4,77.238.79.111,5678,socks4://77.238.79.111:5678,elite,false,706,1725.5,71.4,73.7,960,77.238.79.111,1,bg,Sofia-Capital,Sofia,Europe/Sofia,39135,Fiber 1 Ltd.,13,2025-09-04T23:48:55.201Z,2026-12-05T19:31:36.096Z
+socks4,212.50.19.150,4153,socks4://212.50.19.150:4153,elite,false,713,707.5,79.7,70.8,944,212.50.19.150,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,22,2025-09-04T23:48:54.819Z,2026-12-05T19:36:23.576Z
+socks4,91.92.78.207,4145,socks4://91.92.78.207:4145,elite,false,714,2728,58.7,67.3,969,91.92.78.207,1,bg,Plovdiv,Plovdiv,Europe/Sofia,39251,NETGUARD LLC,13,2025-09-04T23:49:05.473Z,2026-12-05T19:31:29.279Z
+socks4,79.110.118.15,1080,socks4://79.110.118.15:1080,elite,false,3946,3946,57,56.9,825,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,13,2025-09-05T20:06:32.134Z,2026-12-05T19:38:59.623Z
+socks4,78.128.124.108,5678,socks4://78.128.124.108:5678,elite,true,3827,1734,38.1,46.7,739,78.128.124.108,1,bg,Smolyan,Devin,Europe/Sofia,48584,Sarnica-Net LTD,14,2025-09-04T23:49:06.550Z,2026-12-05T19:32:40.207Z

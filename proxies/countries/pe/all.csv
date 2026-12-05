@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,181.66.181.58,1080,socks4://181.66.181.58:1080,elite,false,633,1650.5,51.1,54.6,597,181.66.181.58,1,pe,Tacna,Tacna,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-12-01T09:36:41.777Z,2026-12-05T19:31:04.910Z
+http,190.43.92.34,999,http://190.43.92.34:999,anonymous,false,1180,2635.5,31.1,28.7,321,190.43.92.34,1,pe,Tacna,Tacna,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,16,2026-11-27T12:47:49.466Z,2026-12-05T19:34:19.244Z
+http,200.39.152.161,999,http://200.39.152.161:999,anonymous,false,4622,4577,25.3,24.6,509,200.39.155.239,1,pe,Amazonas,Chachapoyas,America/Lima,270010,AIRWIZ PERU E.I.R.L,17,2025-09-07T13:18:21.651Z,2026-12-05T19:34:10.800Z
+http,38.172.128.141,999,http://38.172.128.141:999,anonymous,true,3142,4150.5,16.7,12.7,158,38.137.204.22,1,pe,Lima Province,Lima,America/Lima,274131,ANDINATEL S.A.C.,17,2026-10-22T23:18:26.671Z,2026-12-05T19:36:52.798Z
+http,177.53.154.218,999,http://177.53.154.218:999,anonymous,false,4322,3037.5,13.5,11.8,204,38.159.166.105,1,pe,Lima Province,Lima,America/Lima,274113,CINTELSUR PERU S.A.C.,19,2026-10-14T19:35:25.100Z,2026-12-05T19:30:53.960Z

@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,186.47.213.158,5678,socks4://186.47.213.158:5678,elite,false,716,653.5,40.8,77.7,945,186.47.213.158,1,ec,Guayas,Guayaquil,America/Guayaquil,28006,CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP,9,2025-09-04T23:49:06.135Z,2026-12-05T19:32:45.305Z
+socks4,190.57.131.158,1080,socks4://190.57.131.158:1080,elite,false,553,1596.5,63.5,65.2,971,190.57.131.158,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,14,2025-09-04T23:49:02.892Z,2026-12-05T19:34:26.066Z
+socks4,200.105.252.170,5678,socks4://200.105.252.170:5678,elite,false,930,1978.5,69.5,64.1,969,200.105.252.170,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,13,2025-09-05T20:06:36.438Z,2026-12-05T19:37:22.182Z
+socks4,45.238.57.1,3629,socks4://45.238.57.1:3629,elite,true,512,496,65.3,61.7,788,45.238.57.1,1,ec,Guayas,Guayaquil,America/Guayaquil,266834,INSTALACION DE SISTEMAS EN REDES INSYSRED S.A.,14,2025-09-04T23:49:13.193Z,2026-12-05T19:39:29.747Z

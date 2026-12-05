@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,176.101.220.90,8090,http://176.101.220.90:8090,elite,false,625,621.5,100,95.2,728,176.101.220.90,1,ua,Dnipropetrovsk,Dnipro,Europe/Kyiv,49588,SDS-Vostok Ltd.,9,2025-11-22T20:40:28.229Z,2026-12-05T19:39:12.341Z
+http,194.44.255.112,8080,http://194.44.255.112:8080,anonymous,false,3064,4298.5,59,51.3,480,194.44.255.112,2,ua,Lviv,Lviv,Europe/Kyiv,3255,UARNet-Eksintech,19,2026-10-01T09:52:43.632Z,2026-12-05T19:35:39.113Z
+http,195.226.213.254,8888,http://195.226.213.254:8888,anonymous,false,9730,3760.5,38.3,48.4,921,195.226.213.254,1,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,25,2026-08-07T02:43:06.398Z,2026-12-05T19:33:34.841Z
+http,188.191.18.66,15212,http://188.191.18.66:15212,anonymous,false,5440,3872,31.9,32.1,674,188.191.18.66,1,ua,Crimea,Yalta,Europe/Simferopol,28761,CrimeaCom South LLC,18,2026-11-08T19:51:27.415Z,2026-12-05T19:32:01.183Z
+http,91.228.217.195,8989,http://91.228.217.195:8989,anonymous,false,2811,3695.5,24.1,25.1,555,91.228.217.195,1,ua,Ivano-Frankivsk,Verkhovyna,Europe/Kyiv,209907,FOP Saiv Igor Stepanovich,10,2025-09-30T14:23:49.135Z,2026-12-05T19:35:08.023Z
+http,5.58.97.89,8080,http://5.58.97.89:8080,anonymous,false,2699,4200.5,22,19.5,415,5.58.97.89,1,ua,Ternopil,Ternopil,Europe/Kyiv,16223,"MAXNET TELECOM, LTD",20,2025-09-10T19:35:06.705Z,2026-12-05T19:34:04.411Z

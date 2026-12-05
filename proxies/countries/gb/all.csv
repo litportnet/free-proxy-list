@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,198.244.254.77,3128,http://198.244.254.77:3128,transparent,true,3219,5102,70.5,75.9,969,198.244.254.77,1,gb,England,London,Europe/London,16276,OVH SAS,22,2026-03-12T10:16:41.859Z,2026-12-05T19:34:25.551Z
+socks5,45.77.27.98,10805,socks5://45.77.27.98:10805,elite,false,6723,5907.5,64.3,73.5,799,91.124.254.77,1,gb,England,London,Europe/London,42689,Glide Student & Residential Limited,14,2026-11-30T01:19:42.649Z,2026-12-05T19:38:55.910Z
+socks5,78.129.141.197,1080,socks5://78.129.141.197:1080,elite,true,7772,1586.5,25.3,35.3,658,78.129.141.197,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,14,2026-11-18T04:49:50.016Z,2026-12-05T19:40:10.236Z

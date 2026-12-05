@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,154.0.153.87,8080,http://154.0.153.87:8080,anonymous,false,8003,4084.5,20.3,23.7,541,154.0.153.87,1,tz,Mwanza,Mwanza,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,16,2026-05-06T07:01:22.967Z,2026-12-05T19:35:34.398Z

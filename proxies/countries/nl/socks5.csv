@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,5.255.123.162,1080,socks5://5.255.123.162:1080,elite,true,662,1147,88.9,78.7,869,5.255.123.162,1,nl,South Holland,The Hague,Europe/Amsterdam,60404,Liteserver,20,2026-05-12T22:21:12.403Z,2026-12-05T19:39:14.984Z
+socks5,5.255.103.55,1080,socks5://5.255.103.55:1080,elite,true,4301,1113.5,70.9,74.4,987,5.255.103.55,1,nl,Flevoland,Lelystad,Europe/Amsterdam,60404,Liteserver,20,2026-04-07T02:44:01.055Z,2026-12-05T19:36:04.741Z
+socks5,5.255.117.250,1080,socks5://5.255.117.250:1080,elite,true,1624,618,85.2,68.2,873,5.255.117.250,1,nl,North Holland,Alkmaar,Europe/Amsterdam,60404,Liteserver,21,2026-01-05T12:57:36.516Z,2026-12-05T19:36:59.132Z
+socks5,5.255.113.177,1080,socks5://5.255.113.177:1080,elite,true,628,626.5,74.7,67.4,846,5.255.113.177,1,nl,South Holland,The Hague,Europe/Amsterdam,60404,Liteserver,1,2026-03-17T17:23:27.702Z,2026-12-05T19:30:17.415Z
+socks5,5.255.97.22,1080,socks5://5.255.97.22:1080,elite,true,3715,2939.5,73.2,65.8,838,5.255.97.22,1,nl,North Holland,Amsterdam,Europe/Amsterdam,60404,Liteserver,15,2026-11-29T11:12:15.703Z,2026-12-05T19:31:20.940Z
+socks5,217.12.209.4,1080,socks5://217.12.209.4:1080,elite,false,3643,2826,40.2,34.9,794,217.12.209.4,1,nl,North Holland,Amsterdam,Europe/Amsterdam,21100,ROUTE 95 LLC,20,2026-04-19T19:25:59.615Z,2026-12-05T19:32:58.181Z
+socks5,37.9.4.101,1088,socks5://37.9.4.101:1088,elite,false,1042,948.5,30.6,34.8,727,167.71.6.59,1,nl,North Holland,Amsterdam,Europe/Amsterdam,14061,"DigitalOcean, LLC",21,2026-08-15T10:30:42.572Z,2026-12-05T19:33:08.849Z

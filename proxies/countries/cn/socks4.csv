@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,27.115.33.94,4153,socks4://27.115.33.94:4153,elite,true,1341,1341.5,62.8,60.8,781,27.115.33.94,1,cn,Shanghai,Shanghai,Asia/Shanghai,17621,China Unicom Shanghai network,12,2025-09-04T23:49:04.845Z,2026-12-05T19:36:54.418Z
+socks4,218.26.101.226,53813,socks4://218.26.101.226:53813,elite,true,1143,1835,15.2,60.7,850,171.120.250.40,1,cn,Shanxi,Taiyuan,Asia/Shanghai,4837,CHINA UNICOM China169 Backbone,13,2025-09-04T23:49:06.339Z,2026-12-05T19:38:46.029Z
+socks4,210.22.100.242,1080,socks4://210.22.100.242:1080,elite,true,1190,3356,65.9,58.1,955,210.22.100.242,1,cn,Shanghai,Shanghai,Asia/Shanghai,17621,China Unicom Shanghai network,13,2025-09-05T20:06:36.277Z,2026-12-05T19:39:12.862Z
+socks4,116.233.142.167,1080,socks4://116.233.142.167:1080,elite,false,4136,2379,41.2,47.6,920,116.233.142.167,1,cn,Shanghai,Shanghai,Asia/Shanghai,4812,China Telecom (Group),16,2026-10-01T14:55:27.414Z,2026-12-05T19:33:54.868Z

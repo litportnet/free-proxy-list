@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,591,1368,100,100,199,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,11,2026-12-04T10:14:51.449Z,2026-12-05T19:32:00.653Z

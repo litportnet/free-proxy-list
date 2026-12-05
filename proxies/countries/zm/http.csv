@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,102.36.168.185,8080,http://102.36.168.185:8080,elite,false,7735,5881,43.8,28.5,228,41.174.134.134,1,zm,Lusaka Province,Lusaka,Africa/Lusaka,30844,Liquid Telecommunications Ltd,14,2025-09-21T05:36:57.504Z,2026-12-05T19:31:54.868Z

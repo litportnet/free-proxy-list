@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "181.66.181.58",
+    "port": 1080,
+    "url": "socks4://181.66.181.58:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 633,
+    "latency_median_ms": 1650.5,
+    "uptime_24h": 51.1,
+    "uptime_7d": 54.6,
+    "checks_7d": 597,
+    "exit_ip": "181.66.181.58",
+    "exit_shared": 1,
+    "country": "pe",
+    "region": "Tacna",
+    "city": "Tacna",
+    "timezone": "America/Lima",
+    "asn": 6147,
+    "asn_org": "INTEGRATEL PERÚ S.A.A.",
+    "sources_count": 15,
+    "first_seen": "2026-12-01T09:36:41.777Z",
+    "last_checked": "2026-12-05T19:31:04.910Z"
+  }
+]

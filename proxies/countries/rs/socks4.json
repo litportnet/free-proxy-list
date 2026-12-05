@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "109.245.110.145",
+    "port": 4145,
+    "url": "socks4://109.245.110.145:4145",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 705,
+    "latency_median_ms": 2768,
+    "uptime_24h": 65.3,
+    "uptime_7d": 63.1,
+    "checks_7d": 849,
+    "exit_ip": "109.245.110.145",
+    "exit_shared": 1,
+    "country": "rs",
+    "region": "Central Serbia",
+    "city": "Svilajnac",
+    "timezone": "Europe/Belgrade",
+    "asn": 15958,
+    "asn_org": "CETINdoo-NET",
+    "sources_count": 22,
+    "first_seen": "2026-07-05T16:48:25.730Z",
+    "last_checked": "2026-12-05T19:31:36.108Z"
+  }
+]

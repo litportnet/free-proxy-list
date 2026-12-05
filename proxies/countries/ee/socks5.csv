@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,49.13.22.249,10802,socks5://49.13.22.249:10802,elite,false,3939,1772,52.3,50.6,648,37.77.56.132,1,ee,Harjumaa,Hüüru,Europe/Tallinn,206804,EstNOC GLOBAL,20,2026-09-16T03:18:05.440Z,2026-12-05T19:39:27.120Z

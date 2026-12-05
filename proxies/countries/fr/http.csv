@@ -1,0 +1,11 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,51.159.110.222,8081,http://51.159.110.222:8081,elite,false,445,577,100,100,159,51.159.110.222,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,9,2026-12-04T17:18:53.464Z,2026-12-05T19:33:56.475Z
+http,109.199.119.160,80,http://109.199.119.160:80,elite,false,208,239.5,98.6,99.7,1008,109.199.119.160,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2026-07-29T19:59:31.982Z,2026-12-05T19:31:55.904Z
+http,37.187.74.125,80,http://37.187.74.125:80,elite,false,1158,609.5,85.6,89.6,982,37.187.74.125,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,11,2025-09-05T00:24:28.901Z,2026-12-05T19:39:02.229Z
+http,35.241.172.224,80,http://35.241.172.224:80,elite,false,474,474.5,95.1,87.9,1003,104.23.227.78,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",4,2025-09-04T23:49:55.187Z,2026-12-05T19:38:30.712Z
+http,51.75.206.209,80,http://51.75.206.209:80,elite,false,2981,1343,92.3,85.4,990,51.75.206.209,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,19,2025-09-10T19:35:12.669Z,2026-12-05T19:34:31.774Z
+http,173.212.207.102,1214,http://173.212.207.102:1214,elite,true,1600,1163,82.2,76,934,173.212.207.102,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,17,2026-11-24T08:07:27.226Z,2026-12-05T19:33:03.358Z
+http,51.159.28.39,80,http://51.159.28.39:80,elite,false,444,426.5,89.4,71.4,935,51.159.28.39,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,11,2025-09-10T19:34:30.596Z,2026-12-05T19:37:14.320Z
+http,188.165.199.207,80,http://188.165.199.207:80,elite,false,2239,4398.5,79.3,71.3,965,188.165.199.207,1,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,1,2026-03-17T17:23:32.315Z,2026-12-05T19:32:13.245Z
+http,163.172.167.48,80,http://163.172.167.48:80,elite,false,2111,3014.5,82.9,69.6,947,163.172.167.48,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,19,2025-09-05T23:19:59.164Z,2026-12-05T19:37:21.658Z
+http,207.180.254.198,8080,http://207.180.254.198:8080,elite,false,3339,4194,66.7,57,765,207.180.254.198,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2025-11-06T15:39:17.050Z,2026-12-05T19:37:19.569Z

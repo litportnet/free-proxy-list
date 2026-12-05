@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,102.210.40.125,8080,http://102.210.40.125:8080,anonymous,false,4371,4888.5,28.9,31.3,718,102.210.40.125,1,ke,Nairobi County,Nairobi,Africa/Nairobi,329387,Skylink Networks LTD,18,2026-11-10T21:17:20.003Z,2026-12-05T19:35:08.574Z
+http,102.213.179.113,8080,http://102.213.179.113:8080,anonymous,true,2822,3794,20,22.8,378,102.202.6.18,1,ke,Kajiado County,Ongata Rongai,Africa/Nairobi,329773,Maisha Home Broadband Limited,18,2026-08-22T06:14:57.399Z,2026-12-05T19:33:31.127Z
+http,197.248.86.237,32650,http://197.248.86.237:32650,elite,false,5667,4504.5,15.6,11.9,268,197.248.86.237,1,ke,Nairobi County,Nairobi,Africa/Nairobi,37061,Safaricom Limited,24,2025-09-05T20:06:33.600Z,2026-12-05T19:32:54.896Z

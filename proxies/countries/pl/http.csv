@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,547,540.5,100,99.9,808,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-05T19:37:42.531Z
+http,185.49.31.205,8080,http://185.49.31.205:8080,elite,false,543,547.5,97.2,98.1,1004,185.49.31.205,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2025-10-28T00:37:31.039Z,2026-12-05T19:39:03.293Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,528,546.5,100,97.5,951,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-05T19:36:10.507Z
+http,91.150.189.122,30389,http://91.150.189.122:30389,elite,false,4094,3672.5,14.6,11.2,196,91.150.189.122,1,pl,Subcarpathia,Rzeszów,Europe/Warsaw,42673,Skyware Sp. z o.o.,23,2025-09-10T21:03:21.510Z,2026-12-05T19:32:22.262Z

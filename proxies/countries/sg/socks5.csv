@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,103.248.228.166,5555,socks5://103.248.228.166:5555,elite,true,1072,1197,76.1,75.2,391,103.248.228.166,1,sg,Singapore,Singapore,Asia/Singapore,38136,Akari Networks,15,2026-11-18T00:47:46.596Z,2026-12-05T19:35:46.442Z
+socks5,38.147.162.108,1082,socks5://38.147.162.108:1082,elite,false,1418,1418,100,,7,54.251.138.91,1,sg,Singapore,Singapore,Asia/Singapore,16509,"Amazon.com, Inc.",6,2026-11-13T11:50:20.149Z,2026-12-05T19:32:39.058Z
+socks5,185.190.58.203,1080,socks5://185.190.58.203:1080,elite,false,1495,2338,64.9,,37,185.190.58.203,1,sg,Singapore,Singapore,Asia/Singapore,152900,Onidel Pty Ltd,8,2026-12-05T13:29:11.246Z,2026-12-05T19:38:34.461Z

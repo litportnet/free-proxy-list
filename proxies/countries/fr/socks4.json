@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "137.74.12.203",
+    "port": 1080,
+    "url": "socks4://137.74.12.203:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 591,
+    "latency_median_ms": 1368,
+    "uptime_24h": 100,
+    "uptime_7d": 100,
+    "checks_7d": 199,
+    "exit_ip": "137.74.12.203",
+    "exit_shared": 2,
+    "country": "fr",
+    "region": "Hauts-de-France",
+    "city": "Roubaix",
+    "timezone": "Europe/Paris",
+    "asn": 16276,
+    "asn_org": "OVH SAS",
+    "sources_count": 11,
+    "first_seen": "2026-12-04T10:14:51.449Z",
+    "last_checked": "2026-12-05T19:32:00.653Z"
+  }
+]

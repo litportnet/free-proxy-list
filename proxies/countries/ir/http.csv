@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,158.58.187.50,3128,http://158.58.187.50:3128,elite,false,8757,8549,53.5,74.3,635,158.58.187.50,1,ir,Fars,Pāsārgād,Asia/Tehran,57497,Faraso Samaneh Pasargad Ltd.,16,2026-12-01T05:34:26.223Z,2026-12-05T19:35:31.771Z
+http,185.155.15.199,8080,http://185.155.15.199:8080,anonymous,true,2996,2548.5,18.8,36,584,185.155.15.199,1,ir,Tehran,Tehran,Asia/Tehran,206388,Gostaresh Ertebat Azin Kia Company PJSC,17,2026-08-22T04:13:49.304Z,2026-12-05T19:31:31.389Z
+http,185.145.185.218,8080,http://185.145.185.218:8080,anonymous,false,1073,3353.5,20,18.2,368,185.145.185.216,1,ir,Hormozgan,Bandar-e Khamīr,Asia/Tehran,43395,Pooya Parto Qeshm Cooperative Company,15,2025-09-06T20:26:37.842Z,2026-12-05T19:31:01.286Z
+http,185.134.96.222,8080,http://185.134.96.222:8080,anonymous,true,2087,1321,69.2,,13,185.134.96.222,1,ir,Markazi,Sāveh,Asia/Tehran,50749,Yaghoot Pars Asia Cooperative Company,5,2026-06-27T07:04:41.750Z,2026-12-05T19:36:22.535Z

@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,113.249.111.67,1080,socks5://113.249.111.67:1080,elite,true,1416,1466,97.9,92.5,600,113.249.111.67,1,cn,Chongqing,Chongqing,Asia/Shanghai,134420,Chongqing Telecom,21,2026-08-26T20:12:07.501Z,2026-12-05T19:34:44.887Z
+socks5,134.175.238.113,1080,socks5://134.175.238.113:1080,elite,false,3795,2654,60.7,53.1,311,134.175.238.113,1,cn,Guangdong,Guangzhou,Asia/Shanghai,45090,Shenzhen Tencent Computer Systems Company Limited,19,2026-03-10T08:49:41.787Z,2026-12-05T19:31:29.284Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,298,283.5,100,100,1006,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-05T19:34:34.395Z
+http,70.38.101.182,40000,http://70.38.101.182:40000,elite,true,259,217.5,38,50.1,765,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",10,2026-11-20T22:24:26.050Z,2026-12-05T19:37:15.382Z
+http,184.70.113.34,3128,http://184.70.113.34:3128,anonymous,false,8175,6245,27.8,30.8,711,184.70.113.34,1,ca,Alberta,Okotoks,America/Edmonton,6327,Shaw Communications,23,2026-08-05T05:21:13.994Z,2026-12-05T19:36:19.386Z

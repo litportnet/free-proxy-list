@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,94.242.50.113,2080,socks5://94.242.50.113:2080,elite,false,2821,6278,15.2,17.2,348,5.34.213.202,1,lv,Riga,Riga,Europe/Riga,42532,SIA VEESP,17,2026-06-14T18:24:25.098Z,2026-12-05T19:39:31.328Z

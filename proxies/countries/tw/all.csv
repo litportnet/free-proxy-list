@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,182.155.254.159,80,http://182.155.254.159:80,elite,false,662,669,54.9,75.7,963,182.155.254.159,1,tw,Taiwan,Taichung,Asia/Taipei,17809,VEE TIME CORP.,9,2025-09-10T23:05:32.482Z,2026-12-05T19:40:20.145Z
+http,34.81.160.132,80,http://34.81.160.132:80,elite,false,737,3342,83.2,74,962,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-05T19:38:39.196Z
+http,164.52.11.194,18080,http://164.52.11.194:18080,elite,true,1943,7235.5,82.1,73,975,164.52.11.194,1,tw,Taiwan,Taipei,Asia/Taipei,63199,"CDS Global Cloud Co., Ltd",18,2026-07-08T04:22:19.839Z,2026-12-05T19:34:33.863Z
+socks4,211.22.151.163,60909,socks4://211.22.151.163:60909,elite,true,971,1946,51.2,53.5,938,106.104.177.158,1,tw,Taiwan,Taichung,Asia/Taipei,4780,Digital United Inc.,16,2026-11-24T19:13:17.372Z,2026-12-05T19:36:20.440Z
+socks4,103.136.250.154,1080,socks4://103.136.250.154:1080,elite,true,2213,2187.5,30.3,39.5,817,103.136.250.154,1,tw,Taiwan,Taipei,Asia/Taipei,138915,Kaopu Cloud HK Limited,14,2026-11-26T13:35:30.295Z,2026-12-05T19:34:03.886Z

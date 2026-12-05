@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "157.90.113.23",
+    "port": 9052,
+    "url": "socks4://157.90.113.23:9052",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1408,
+    "latency_median_ms": 772,
+    "uptime_24h": 25.8,
+    "uptime_7d": 35.2,
+    "checks_7d": 670,
+    "exit_ip": "82.108.206.239",
+    "exit_shared": 1,
+    "country": "de",
+    "region": "Hesse",
+    "city": "Frankfurt am Main",
+    "timezone": "Europe/Berlin",
+    "asn": 211693,
+    "asn_org": "NolimitCloud s.r.o",
+    "sources_count": 20,
+    "first_seen": "2026-08-01T19:38:38.199Z",
+    "last_checked": "2026-12-05T19:31:23.079Z"
+  }
+]

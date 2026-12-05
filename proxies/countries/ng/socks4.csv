@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,154.113.170.145,5678,socks4://154.113.170.145:5678,elite,false,3982,1446.5,22.9,12.3,301,154.113.167.70,1,ng,Lagos,Lagos,Africa/Lagos,37282,Main one Cable Company Nigeria Limited,12,2025-09-07T02:43:09.445Z,2026-12-05T19:36:30.381Z

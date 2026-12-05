@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "82.180.146.251",
+    "port": 10800,
+    "url": "socks5://82.180.146.251:10800",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 8586,
+    "latency_median_ms": 3455,
+    "uptime_24h": 94.4,
+    "uptime_7d": 92.3,
+    "checks_7d": 991,
+    "exit_ip": "82.180.146.251",
+    "exit_shared": 1,
+    "country": "in",
+    "region": "Maharashtra",
+    "city": "Mumbai",
+    "timezone": "Asia/Kolkata",
+    "asn": 141995,
+    "asn_org": "Contabo Asia Private Limited",
+    "sources_count": 15,
+    "first_seen": "2026-10-26T19:06:43.996Z",
+    "last_checked": "2026-12-05T19:36:13.108Z"
+  }
+]

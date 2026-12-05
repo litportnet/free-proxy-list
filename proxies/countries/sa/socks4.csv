@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,130.94.58.104,1080,socks4://130.94.58.104:1080,elite,true,2321,2857,84.2,,19,130.94.58.104,1,sa,Riyadh Region,Riyadh,Asia/Riyadh,154177,LIGHT NODE LIMITED,6,2026-12-05T16:31:03.403Z,2026-12-05T19:39:53.373Z

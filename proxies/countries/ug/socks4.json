@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "196.0.111.194",
+    "port": 48009,
+    "url": "socks4://196.0.111.194:48009",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4491,
+    "latency_median_ms": 3917.5,
+    "uptime_24h": 27.9,
+    "uptime_7d": 35.9,
+    "checks_7d": 418,
+    "exit_ip": "196.0.111.194",
+    "exit_shared": 2,
+    "country": "ug",
+    "region": "Northern Region",
+    "city": "Kitgum",
+    "timezone": "Africa/Kampala",
+    "asn": 21491,
+    "asn_org": "Uganda Telecom",
+    "sources_count": 14,
+    "first_seen": "2025-09-04T23:49:13.039Z",
+    "last_checked": "2026-12-05T19:31:20.938Z"
+  }
+]

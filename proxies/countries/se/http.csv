@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,2480,1513.5,100,99.6,1006,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-05T19:36:04.728Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,973,967,97.2,96.8,1001,104.22.43.16,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-05T19:34:24.463Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,965,985,95.2,95.9,1002,104.22.43.17,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-05T19:32:11.685Z
+http,194.14.207.87,80,http://194.14.207.87:80,elite,false,4108,4636,38.3,31.7,757,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-06-08T13:04:45.237Z,2026-12-05T19:32:43.038Z

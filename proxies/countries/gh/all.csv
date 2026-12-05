@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,156.38.112.11,80,http://156.38.112.11:80,elite,false,1951,1424,77.4,78.9,953,156.38.112.11,1,gh,Central,Cape Coast,Africa/Accra,328212,THE UNIVERSITY OF CAPE COAST,19,2025-09-10T19:34:54.808Z,2026-12-05T19:39:07.530Z
+socks4,196.29.231.1,4145,socks4://196.29.231.1:4145,elite,false,4277,2007,77,73.6,883,196.29.231.1,1,gh,Greater Accra,Accra,Africa/Accra,33786,K-Net,14,2025-09-04T23:49:04.507Z,2026-12-05T19:30:11.675Z
+http,41.189.171.186,8080,http://41.189.171.186:8080,anonymous,false,7178,4654.5,19.2,17.4,287,41.189.171.186,1,gh,Upper West,Jirapa,Africa/Accra,30986,Scancom Limited,16,2025-10-06T08:54:46.380Z,2026-12-05T19:39:45.985Z

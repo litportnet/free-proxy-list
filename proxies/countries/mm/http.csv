@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,103.25.79.178,4700,http://103.25.79.178:4700,anonymous,false,9422,4221.5,39.7,37.6,529,103.25.79.178,1,mm,Mandalay Region,Mandalay,Asia/Yangon,133524,"Global Technology Co., Ltd.",13,2026-06-10T20:31:21.574Z,2026-12-05T19:38:42.322Z
+http,37.111.51.146,8080,http://37.111.51.146:8080,anonymous,false,6218,4740.5,35.4,37.5,626,37.111.51.146,1,mm,Shan State,Wein Nawng,Asia/Yangon,133385,Atom Myanmar Limited,11,2025-11-23T20:53:12.983Z,2026-12-05T19:36:52.777Z
+http,204.157.171.42,8080,http://204.157.171.42:8080,anonymous,false,8425,5213.5,16.7,33.9,558,204.157.171.42,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",16,2026-11-30T05:21:41.307Z,2026-12-05T19:37:39.855Z
