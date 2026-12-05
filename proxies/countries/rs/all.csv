@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,109.245.110.145,4145,socks4://109.245.110.145:4145,elite,true,683,711,60.8,62.6,848,109.245.110.145,1,rs,Central Serbia,Svilajnac,Europe/Belgrade,15958,CETINdoo-NET,22,2026-07-05T16:48:25.730Z,2026-12-04T04:23:01.765Z
-http,79.175.100.126,6666,http://79.175.100.126:6666,anonymous,false,2056,3404.5,31.4,26.8,557,79.175.100.126,1,rs,Central Serbia,Smederevo,Europe/Belgrade,9125,Drustvo za telekomunikacije Orion telekom doo Beograd-Zemun,19,2026-11-10T10:11:38.214Z,2026-12-04T04:28:20.340Z

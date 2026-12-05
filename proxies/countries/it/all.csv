@@ -1,6 +1,9 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,2929,2617,83.7,80.3,972,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-04T04:29:36.378Z
-http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,835,717,66,70.8,967,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-04T04:24:22.920Z
-socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,true,1692,669.5,54.4,53.3,958,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-04T04:28:09.071Z
-http,185.154.237.251,8080,http://185.154.237.251:8080,anonymous,false,3138,3884,32.1,27.2,313,185.154.237.251,1,it,Sicily,Ragusa,Europe/Rome,198380,BLUNOVA S.R.L.,18,2026-11-30T17:28:12.683Z,2026-12-04T04:28:45.034Z
-http,84.8.248.36,3128,http://84.8.248.36:3128,elite,false,6707,4747.5,17.7,16.3,283,84.8.248.36,1,it,Piedmont,Rivoli,Europe/Rome,31898,Oracle Corporation,24,2026-08-12T10:52:28.127Z,2026-12-04T04:28:11.222Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,508,502.5,94.4,81.1,975,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-05T04:20:46.970Z
+http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,1255,604.5,56.1,69.7,957,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-05T04:21:09.542Z
+http,2.237.63.228,80,http://2.237.63.228:80,elite,false,1498,656.5,42.7,57.8,900,2.237.63.228,1,it,Sicily,Palermo,Europe/Rome,12874,Fastweb SpA,6,2026-11-26T10:33:59.571Z,2026-12-05T04:29:31.422Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,true,668,1666,58.3,56.2,970,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-05T04:25:11.254Z
+socks4,91.192.25.37,80,socks4://91.192.25.37:80,elite,false,4694,1910,68,48.9,131,91.192.25.37,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,14,2026-08-28T21:39:30.441Z,2026-12-05T04:29:30.890Z
+http,45.142.134.5,8080,http://45.142.134.5:8080,anonymous,false,5682,4173,24.4,19.1,330,91.204.250.40,1,it,Abruzzo,Trasacco,Europe/Rome,203540,Witel Srl,18,2026-10-21T18:02:59.697Z,2026-12-05T04:26:44.417Z
+socks5,45.74.31.42,7974,socks5://45.74.31.42:7974,elite,true,708,3677,100,,1,62.94.27.54,2,it,Lazio,Rome,Europe/Rome,3302,Retelit Digital Services S.p.A.,13,2026-10-13T02:13:32.577Z,2026-12-05T04:24:50.197Z
+socks5,45.74.31.41,9752,socks5://45.74.31.41:9752,elite,false,3502,5330,100,,1,62.94.27.54,2,it,Lazio,Rome,Europe/Rome,3302,Retelit Digital Services S.p.A.,12,2026-10-12T05:02:25.712Z,2026-12-05T04:25:13.982Z

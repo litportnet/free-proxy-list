@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "31.130.204.250",
+    "port": 10808,
+    "url": "socks5://31.130.204.250:10808",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4202,
+    "latency_median_ms": 1783,
+    "uptime_24h": 66.7,
+    "uptime_7d": null,
+    "checks_7d": 48,
+    "exit_ip": "31.130.204.250",
+    "exit_shared": 2,
+    "country": "by",
+    "region": "Minsk City",
+    "city": "Minsk",
+    "timezone": "Europe/Minsk",
+    "asn": 56740,
+    "asn_org": "DataHata Ltd",
+    "sources_count": 12,
+    "first_seen": "2026-12-04T20:20:16.515Z",
+    "last_checked": "2026-12-05T04:23:59.097Z"
+  }
+]

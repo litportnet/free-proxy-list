@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,92.205.186.129,1080,socks4://92.205.186.129:1080,elite,false,5649,7814.5,19.6,26.6,342,92.205.186.129,1,fr,Grand Est,Strasbourg,Europe/Paris,21499,Host Europe GmbH,11,2026-06-13T08:09:02.541Z,2026-12-04T04:27:27.342Z
+socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,1946,1991.5,100,100,109,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,10,2026-12-04T10:14:51.449Z,2026-12-05T04:26:21.968Z
+socks4,95.178.108.189,5678,socks4://95.178.108.189:5678,elite,false,540,566,55.7,59,964,95.178.108.189,1,fr,Auvergne-Rhône-Alpes,Tassin-la-Demi-Lune,Europe/Paris,200780,Eurofiber France SAS,23,2025-09-04T23:02:38.074Z,2026-12-05T04:20:14.110Z
+socks4,77.221.152.59,1080,socks4://77.221.152.59:1080,elite,false,8672,8771.5,41.4,38.2,498,77.221.152.59,1,fr,Île-de-France,Paris,Europe/Paris,210644,AEZA GROUP LLC,15,2026-11-23T05:53:37.693Z,2026-12-05T04:28:50.187Z

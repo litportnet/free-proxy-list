@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,181.66.181.58,1080,socks4://181.66.181.58:1080,elite,false,1670,1420.5,51.1,52.8,377,181.66.181.58,1,pe,Tacna,Tacna,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-12-01T09:36:41.777Z,2026-12-04T04:24:28.257Z
-socks4,190.119.41.162,1080,socks4://190.119.41.162:1080,elite,true,1662,1693.5,54.7,42.8,775,190.43.17.52,1,pe,Cajamarca Department,Cajamarca,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-11-20T21:23:49.639Z,2026-12-04T04:30:46.954Z
+socks4,181.66.181.58,1080,socks4://181.66.181.58:1080,elite,true,3655,1817,63,55.5,515,181.66.181.58,2,pe,Tacna,Tacna,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-12-01T09:36:41.777Z,2026-12-05T04:27:18.075Z

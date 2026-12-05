@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.128.240.2,3128,http://185.128.240.2:3128,anonymous,false,1572,1808.5,38.7,37.9,823,185.128.240.2,1,ro,Mehedinți County,Drobeta-Turnu Severin,Europe/Bucharest,49052,DATA ZYX SRL,17,2025-09-11T19:14:42.877Z,2026-12-04T04:25:17.081Z
-http,92.86.207.198,8080,http://92.86.207.198:8080,anonymous,true,5124,4170.5,26.4,24.6,574,92.86.207.198,1,ro,Dâmbovița County,Târgovişte,Europe/Bucharest,9050,Orange Romania S.A.,25,2025-09-05T20:06:33.735Z,2026-12-04T04:29:15.614Z
+http,116.203.139.209,5153,http://116.203.139.209:5153,unknown,false,275,779,42.3,55.8,197,185.100.87.140,3,ro,Bucharest,Bucharest,Europe/Bucharest,200651,FlokiNET ehf,9,2025-09-06T07:34:37.095Z,2026-12-05T04:26:33.654Z
+http,116.203.139.209,8081,http://116.203.139.209:8081,unknown,false,1024,951.5,41.7,54.2,190,185.100.87.140,3,ro,Bucharest,Bucharest,Europe/Bucharest,200651,FlokiNET ehf,11,2025-09-05T20:05:35.211Z,2026-12-05T04:10:02.047Z
+http,116.203.139.209,1080,http://116.203.139.209:1080,unknown,false,809,700.5,51.9,53,202,185.100.87.140,3,ro,Bucharest,Bucharest,Europe/Bucharest,200651,FlokiNET ehf,11,2025-09-05T20:05:53.687Z,2026-12-05T04:10:02.046Z

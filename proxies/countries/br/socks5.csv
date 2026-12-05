@@ -1,5 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.179.145.12,6080,socks5://45.179.145.12:6080,elite,true,1143,1296,48.2,44.4,883,45.179.145.12,1,br,Goiás,Valparaíso de Goiás,America/Sao_Paulo,269089,Hilan Telecom Ltda,14,2026-07-29T05:52:08.923Z,2026-12-04T04:26:57.865Z
-socks5,163.176.179.226,1080,socks5://163.176.179.226:1080,elite,false,8961,3912.5,39.6,39.6,841,163.176.179.226,1,br,São Paulo,São Paulo,America/Sao_Paulo,31898,Oracle Corporation,18,2026-09-11T01:56:09.119Z,2026-12-04T04:27:43.414Z
-socks5,186.26.95.249,61445,socks5://186.26.95.249:61445,elite,true,3874,3934,31.6,38.4,869,186.26.95.249,1,br,Rio de Janeiro,Rio de Janeiro,America/Sao_Paulo,274386,NOSSO WI-FI LTDA,20,2025-09-05T20:05:53.644Z,2026-12-04T04:27:17.211Z
-socks5,45.6.13.4,1080,socks5://45.6.13.4:1080,elite,true,3623,3286,21.4,22.8,391,45.6.13.4,1,br,Pernambuco,Recife,America/Recife,266117,G-LINK FIBRA,15,2026-11-01T10:17:50.527Z,2026-12-04T04:27:52.517Z
+socks5,186.233.119.183,1080,socks5://186.233.119.183:1080,elite,false,4302,4438.5,22.3,36.7,848,186.233.119.183,2,br,Rio de Janeiro,Rio de Janeiro,America/Sao_Paulo,266181,GOLDEN LINK,15,2026-11-19T22:11:41.036Z,2026-12-05T04:29:05.447Z

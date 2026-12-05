@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "13.40.216.56",
+    "port": 443,
+    "url": "socks4://13.40.216.56:443",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 805,
+    "latency_median_ms": 805,
+    "uptime_24h": 100,
+    "uptime_7d": null,
+    "checks_7d": 1,
+    "exit_ip": "13.40.216.56",
+    "exit_shared": 1,
+    "country": "gb",
+    "region": "England",
+    "city": "London",
+    "timezone": "Europe/London",
+    "asn": 16509,
+    "asn_org": "Amazon.com, Inc.",
+    "sources_count": 1,
+    "first_seen": "2026-12-05T04:24:31.094Z",
+    "last_checked": "2026-12-05T04:24:39.859Z"
+  }
+]

@@ -6,8 +6,8 @@
     "url": "http://16.63.207.85:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 502,
-    "latency_median_ms": 502,
+    "latency_ms": 504,
+    "latency_median_ms": 493,
     "uptime_24h": 100,
     "uptime_7d": 100,
     "checks_7d": 1005,
@@ -21,7 +21,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 3,
     "first_seen": "2025-12-30T01:00:13.793Z",
-    "last_checked": "2026-12-04T04:29:04.335Z"
+    "last_checked": "2026-12-05T04:22:17.536Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://165.225.66.41:11588",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1542,
-    "latency_median_ms": 973.5,
+    "latency_ms": 831,
+    "latency_median_ms": 1489.5,
     "uptime_24h": 100,
     "uptime_7d": 99.7,
-    "checks_7d": 980,
+    "checks_7d": 993,
     "exit_ip": "165.225.67.30",
     "exit_shared": 2,
     "country": "ch",
@@ -45,7 +45,7 @@
     "asn_org": "Zscaler Switzerland GmbH",
     "sources_count": 15,
     "first_seen": "2026-10-24T05:34:22.519Z",
-    "last_checked": "2026-12-04T04:25:50.247Z"
+    "last_checked": "2026-12-05T04:29:55.190Z"
   },
   {
     "protocol": "http",
@@ -54,11 +54,11 @@
     "url": "http://165.225.66.43:11588",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 598,
-    "latency_median_ms": 833,
+    "latency_ms": 1812,
+    "latency_median_ms": 1260.5,
     "uptime_24h": 100,
     "uptime_7d": 99.6,
-    "checks_7d": 987,
+    "checks_7d": 996,
     "exit_ip": "165.225.67.31",
     "exit_shared": 1,
     "country": "ch",
@@ -69,7 +69,7 @@
     "asn_org": "Zscaler Switzerland GmbH",
     "sources_count": 17,
     "first_seen": "2026-10-28T06:25:20.587Z",
-    "last_checked": "2026-12-04T04:31:32.382Z"
+    "last_checked": "2026-12-05T04:22:19.647Z"
   },
   {
     "protocol": "http",
@@ -78,11 +78,11 @@
     "url": "http://165.225.66.41:11589",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 988,
-    "latency_median_ms": 1136,
+    "latency_ms": 1635,
+    "latency_median_ms": 1118,
     "uptime_24h": 100,
-    "uptime_7d": 99.4,
-    "checks_7d": 968,
+    "uptime_7d": 99.5,
+    "checks_7d": 993,
     "exit_ip": "165.225.67.30",
     "exit_shared": 2,
     "country": "ch",
@@ -93,7 +93,7 @@
     "asn_org": "Zscaler Switzerland GmbH",
     "sources_count": 15,
     "first_seen": "2026-10-22T17:15:15.200Z",
-    "last_checked": "2026-12-04T04:24:01.023Z"
+    "last_checked": "2026-12-05T04:23:14.691Z"
   },
   {
     "protocol": "http",
@@ -102,11 +102,11 @@
     "url": "http://165.225.66.40:11588",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1578,
-    "latency_median_ms": 1401,
+    "latency_ms": 1522,
+    "latency_median_ms": 1132,
     "uptime_24h": 100,
     "uptime_7d": 99.4,
-    "checks_7d": 994,
+    "checks_7d": 995,
     "exit_ip": "165.225.67.26",
     "exit_shared": 1,
     "country": "ch",
@@ -117,7 +117,7 @@
     "asn_org": "Zscaler Switzerland GmbH",
     "sources_count": 17,
     "first_seen": "2026-10-28T05:24:48.424Z",
-    "last_checked": "2026-12-04T04:29:23.029Z"
+    "last_checked": "2026-12-05T04:25:06.334Z"
   },
   {
     "protocol": "http",
@@ -126,11 +126,11 @@
     "url": "http://185.85.111.18:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1034,
-    "latency_median_ms": 457,
-    "uptime_24h": 96.8,
-    "uptime_7d": 66.3,
-    "checks_7d": 418,
+    "latency_ms": 469,
+    "latency_median_ms": 467.5,
+    "uptime_24h": 97.9,
+    "uptime_7d": 73.4,
+    "checks_7d": 424,
     "exit_ip": "185.85.111.18",
     "exit_shared": 1,
     "country": "ch",
@@ -141,7 +141,7 @@
     "asn_org": "Datasource AG",
     "sources_count": 19,
     "first_seen": "2025-12-06T18:03:11.604Z",
-    "last_checked": "2026-12-04T04:24:39.481Z"
+    "last_checked": "2026-12-05T04:29:07.060Z"
   },
   {
     "protocol": "http",
@@ -150,11 +150,11 @@
     "url": "http://217.162.8.134:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 6664,
-    "latency_median_ms": 3960.5,
-    "uptime_24h": 49.6,
-    "uptime_7d": 45.6,
-    "checks_7d": 763,
+    "latency_ms": 2474,
+    "latency_median_ms": 2904,
+    "uptime_24h": 66.9,
+    "uptime_7d": 46.6,
+    "checks_7d": 760,
     "exit_ip": "217.162.8.134",
     "exit_shared": 1,
     "country": "ch",
@@ -165,6 +165,30 @@
     "asn_org": "Sunrise GmbH",
     "sources_count": 11,
     "first_seen": "2025-12-07T12:46:43.973Z",
-    "last_checked": "2026-12-04T04:29:02.719Z"
+    "last_checked": "2026-12-05T04:27:08.419Z"
+  },
+  {
+    "protocol": "http",
+    "ip": "62.220.129.81",
+    "port": 8080,
+    "url": "http://62.220.129.81:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 6199,
+    "latency_median_ms": 4070.5,
+    "uptime_24h": 29.7,
+    "uptime_7d": 23.2,
+    "checks_7d": 553,
+    "exit_ip": "62.220.129.81",
+    "exit_shared": 1,
+    "country": "ch",
+    "region": "Vaud",
+    "city": "Lausanne",
+    "timezone": "Europe/Zurich",
+    "asn": 6893,
+    "asn_org": "Saitis Network, N.Desir",
+    "sources_count": 20,
+    "first_seen": "2026-09-24T00:19:23.063Z",
+    "last_checked": "2026-12-05T04:22:06.007Z"
   }
 ]

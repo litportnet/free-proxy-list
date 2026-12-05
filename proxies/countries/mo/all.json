@@ -6,11 +6,11 @@
     "url": "http://27.109.158.122:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 844,
-    "latency_median_ms": 881,
-    "uptime_24h": 88.8,
-    "uptime_7d": 83.5,
-    "checks_7d": 968,
+    "latency_ms": 887,
+    "latency_median_ms": 934,
+    "uptime_24h": 64.1,
+    "uptime_7d": 79,
+    "checks_7d": 967,
     "exit_ip": "27.109.158.122",
     "exit_shared": 1,
     "country": "mo",
@@ -21,6 +21,6 @@
     "asn_org": "Companhia de Telecomunicacoes de Macau SARL",
     "sources_count": 3,
     "first_seen": "2026-04-14T08:16:21.091Z",
-    "last_checked": "2026-12-04T04:29:57.763Z"
+    "last_checked": "2026-12-05T04:21:13.192Z"
   }
 ]

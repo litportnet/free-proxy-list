@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.135.69.34,80,http://185.135.69.34:80,elite,false,360,365,90.7,88.8,448,185.135.69.34,1,iq,Baghdad,Baghdad,Asia/Baghdad,205889,Giga Nineveh for internet services Ltd,18,2025-12-06T17:01:45.042Z,2026-12-04T04:30:25.544Z
-http,65.20.230.118,9090,http://65.20.230.118:9090,anonymous,false,5879,4227.5,37.8,32.2,787,37.236.72.7,1,iq,Karbala,Karbala,Asia/Baghdad,203214,Hulum Almustakbal Company for Communication Engineering and Services Ltd,24,2026-07-28T06:39:25.183Z,2026-12-04T04:25:47.603Z
-http,62.201.217.194,8080,http://62.201.217.194:8080,anonymous,true,4822,4602,21.7,21.3,389,62.201.217.194,1,iq,Sulaymaniyah,Sulaymaniyah,Asia/Baghdad,44217,IQ Networks for Data and Internet Services Ltd,24,2025-09-07T15:56:06.403Z,2026-12-04T04:31:06.201Z
+http,185.135.69.34,80,http://185.135.69.34:80,elite,false,375,361.5,100,88.9,449,185.135.69.34,1,iq,Baghdad,Baghdad,Asia/Baghdad,205889,Giga Nineveh for internet services Ltd,18,2025-12-06T17:01:45.042Z,2026-12-05T04:24:45.870Z

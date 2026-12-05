@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,95.129.101.73,80,http://95.129.101.73:80,elite,false,6869,4935,55.1,37,405,95.129.101.73,1,cz,South Moravian,Brno,Europe/Prague,24641,FASTER CZ spol. s r.o.,19,2025-09-08T03:28:25.725Z,2026-12-04T04:26:20.294Z
-socks5,78.80.149.106,1080,socks5://78.80.149.106:1080,elite,false,1846,1858,39.3,34.7,760,78.80.149.106,1,cz,Prague,Prague,Europe/Prague,13036,T-Mobile Czech Republic a.s.,15,2026-11-16T13:29:10.762Z,2026-12-04T04:24:28.790Z
+http,95.129.101.73,80,http://95.129.101.73:80,elite,false,9683,7858,51.2,42,410,95.129.101.73,1,cz,South Moravian,Brno,Europe/Prague,24641,FASTER CZ spol. s r.o.,19,2025-09-08T03:28:25.725Z,2026-12-05T04:28:44.383Z
+socks5,78.80.149.106,1080,socks5://78.80.149.106:1080,elite,false,765,1791.5,40.8,36.5,761,78.80.149.106,1,cz,Prague,Prague,Europe/Prague,13036,T-Mobile Czech Republic a.s.,15,2026-11-16T13:29:10.762Z,2026-12-05T04:25:13.938Z
+socks4,188.120.198.182,1080,socks4://188.120.198.182:1080,elite,false,3716,1699.5,25.5,21.7,383,188.120.198.182,1,cz,South Bohemian Region,České Budějovice,Europe/Prague,49985,IP4ISP z.s.p.o,12,2026-11-06T22:27:34.981Z,2026-12-05T04:19:58.874Z
+http,46.23.61.97,8080,http://46.23.61.97:8080,anonymous,true,1211,4563.5,16.3,21.1,559,46.23.61.97,1,cz,Central Bohemia,Lužná,Europe/Prague,197296,United Networks SE,18,2026-11-07T08:32:50.739Z,2026-12-05T04:22:30.638Z

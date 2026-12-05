@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,45.133.107.246,81,http://45.133.107.246:81,anonymous,false,879,2214,13.6,13.1,199,45.133.107.246,1,am,Yerevan,Yerevan,Asia/Yerevan,216086,ART-NET LLC,15,2025-09-05T20:05:40.863Z,2026-12-04T04:28:37.979Z

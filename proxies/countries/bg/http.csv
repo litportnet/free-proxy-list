@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,78.154.10.164,3128,http://78.154.10.164:3128,elite,false,4068,4530,21.4,14.9,202,78.154.10.164,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,18,2026-10-17T02:03:57.448Z,2026-12-04T04:25:28.309Z
-http,5.104.174.199,23500,http://5.104.174.199:23500,elite,false,3686,3638.5,22.2,14,186,5.104.174.199,1,bg,Dobrich,Dobrich,Europe/Sofia,57344,Telehouse EAD,23,2025-09-05T00:24:27.786Z,2026-12-04T04:24:40.009Z
+http,85.187.224.21,8080,http://85.187.224.21:8080,anonymous,false,2927,2808,33.3,18.7,241,85.187.224.21,1,bg,Kardzhali,Kardzhali,Europe/Sofia,199173,TechnoLux Ltd.,23,2025-09-05T20:05:36.749Z,2026-12-05T04:21:21.600Z

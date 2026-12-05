@@ -1,5 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,519,538,100,99.8,572,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-04T04:24:14.363Z
-http,185.49.31.205,8080,http://185.49.31.205:8080,elite,false,582,566,97.2,98.5,1004,185.49.31.205,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2025-10-28T00:37:31.039Z,2026-12-04T04:29:36.899Z
-http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,588,545,95.8,97.6,950,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-04T04:23:39.090Z
-http,23.132.28.60,3128,http://23.132.28.60:3128,elite,true,1857,1177,22.6,15.9,320,91.206.26.26,1,pl,Greater Poland,Poznań,Europe/Warsaw,51290,BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ WASZAK LUKASZ GROSZEWSKI,14,2026-11-23T00:50:58.378Z,2026-12-04T04:30:30.921Z
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,549,550.5,100,100,1008,162.158.102.185,1,pl,Mazovia,Warsaw,Europe/Warsaw,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-05T04:27:50.633Z
+http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,539,531,100,99.9,716,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-05T04:24:03.277Z
+http,185.49.31.205,8080,http://185.49.31.205:8080,elite,false,518,533,97.9,98.2,1004,185.49.31.205,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,7,2025-10-28T00:37:31.039Z,2026-12-05T04:28:07.040Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,504,534.5,99.3,97.5,951,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-05T04:23:27.754Z

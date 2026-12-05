@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks4://111.125.154.22:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 4056,
-    "latency_median_ms": 2052.5,
-    "uptime_24h": 54.4,
-    "uptime_7d": 46.8,
-    "checks_7d": 889,
+    "https": true,
+    "latency_ms": 4114,
+    "latency_median_ms": 3042.5,
+    "uptime_24h": 43,
+    "uptime_7d": 45.5,
+    "checks_7d": 879,
     "exit_ip": "111.125.154.22",
     "exit_shared": 1,
     "country": "af",
@@ -21,6 +21,6 @@
     "asn_org": "ROSHAN",
     "sources_count": 16,
     "first_seen": "2026-10-01T22:53:09.008Z",
-    "last_checked": "2026-12-04T04:27:01.613Z"
+    "last_checked": "2026-12-05T04:28:39.621Z"
   }
 ]

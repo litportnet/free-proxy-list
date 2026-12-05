@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,116.90.224.50,8080,http://116.90.224.50:8080,anonymous,true,1744,2859.5,34.3,35.1,820,116.90.224.50,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,24550,Websurfer Nepal Internet Service Provider,16,2025-11-22T22:41:34.602Z,2026-12-04T04:32:33.524Z
-http,36.253.25.10,8181,http://36.253.25.10:8181,anonymous,false,2897,4864,22.5,14.8,243,36.253.25.10,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,38565,Ncell Pvt. Ltd.,26,2026-07-27T07:27:04.687Z,2026-12-04T04:31:52.280Z
