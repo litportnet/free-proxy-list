@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,23.173.160.140,8080,http://23.173.160.140:8080,anonymous,false,8509,3264.5,46.9,49.3,446,23.173.160.140,1,pr,Vega Alta,Vega Alta,America/Puerto_Rico,397072,InNet Connections,11,2026-07-10T09:52:33.419Z,2026-12-05T04:21:05.865Z
-http,192.203.0.142,999,http://192.203.0.142:999,anonymous,true,302,2904.5,35.7,35.3,804,192.203.0.142,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,24,2026-05-04T08:39:48.827Z,2026-12-05T04:30:09.643Z
-http,154.64.211.145,999,http://154.64.211.145:999,anonymous,true,8641,4263,25.5,26.7,647,198.52.241.102,1,pr,Humacao,Humacao,America/Puerto_Rico,21559,OSNET,15,2025-09-05T20:06:35.987Z,2026-12-05T04:28:28.044Z
+http,192.203.0.142,999,http://192.203.0.142:999,anonymous,false,4147,3191.5,25.9,34.6,765,192.203.0.142,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,24,2026-05-04T08:39:48.827Z,2026-12-06T04:27:41.296Z
+http,67.206.213.202,3120,http://67.206.213.202:3120,anonymous,true,3252,2926,24.4,30.3,663,67.206.213.202,2,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,23,2025-09-05T00:23:48.169Z,2026-12-06T04:30:42.432Z
+http,23.138.88.96,999,http://23.138.88.96:999,anonymous,true,3537,3317.5,10.3,22.3,448,23.138.88.97,1,pr,Adjuntas,Adjuntas,America/Puerto_Rico,400354,ALPHANET CORP,21,2025-09-05T20:06:26.778Z,2026-12-06T04:27:54.765Z

@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,299,286.5,100,100,1007,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-05T04:25:14.512Z
-http,148.113.202.99,3128,http://148.113.202.99:3128,anonymous,false,2312,5347.5,82.1,72.1,968,148.113.202.99,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,14,2026-07-06T09:10:05.787Z,2026-12-05T04:27:50.639Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,288,274,100,100,1007,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-06T04:28:35.882Z
+http,148.113.202.99,3128,http://148.113.202.99:3128,anonymous,false,6275,6570,42,69.5,943,148.113.202.99,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,14,2026-07-06T09:10:05.787Z,2026-12-06T04:22:02.597Z
+http,70.38.101.182,40000,http://70.38.101.182:40000,elite,true,3304,1251.5,56.4,50.2,767,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",10,2026-11-20T22:24:26.050Z,2026-12-06T04:25:34.784Z
+http,151.243.236.236,80,http://151.243.236.236:80,elite,false,4104,3586.5,37.8,37.7,753,151.243.236.236,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,19,2026-07-10T05:49:58.494Z,2026-12-06T04:30:00.770Z

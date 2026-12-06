@@ -1,5 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,455,455,100,98.9,1006,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-05T04:27:31.423Z
-http,45.155.226.177,3128,http://45.155.226.177:3128,anonymous,true,635,539.5,100,98.1,1002,45.155.226.177,1,es,Madrid,Madrid,Europe/Madrid,141718,haoxiangyun,12,2026-07-22T23:32:12.809Z,2026-12-05T04:24:56.611Z
-http,185.174.80.7,3128,http://185.174.80.7:3128,anonymous,false,909,4035,55.2,40.5,874,185.174.80.7,1,es,Andalusia,Tarifa,Europe/Madrid,206853,NOLU NETWORK S.L.,18,2026-08-20T00:46:23.768Z,2026-12-05T04:28:22.762Z
-http,37.152.91.187,8080,http://37.152.91.187:8080,anonymous,false,5955,3112.5,35.4,34.2,777,37.152.91.187,1,es,Balearic Islands,Manacor,Europe/Madrid,57910,"Soluciones Corporativas IP, SL",14,2026-06-04T12:15:03.830Z,2026-12-05T04:29:20.849Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,546,453.5,98.6,98.7,1006,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-06T04:29:24.225Z
+http,45.155.226.177,3128,http://45.155.226.177:3128,anonymous,true,556,674.5,94.4,98.3,1003,45.155.226.177,1,es,Madrid,Madrid,Europe/Madrid,141718,haoxiangyun,12,2026-07-22T23:32:12.809Z,2026-12-06T04:27:25.308Z
+http,81.34.115.5,3128,http://81.34.115.5:3128,elite,false,2936,3109,23.3,22.4,468,81.34.115.5,1,es,Castille-La Mancha,Tarancón,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,18,2026-11-24T14:10:36.828Z,2026-12-06T04:22:48.600Z
+http,62.210.189.192,19144,http://62.210.189.192:19144,elite,false,8660,7652,13.3,3.2,62,79.117.198.58,1,es,Madrid,Madrid,Europe/Madrid,57269,DIGI SPAIN TELECOM S.A,12,2026-09-26T12:51:18.273Z,2026-12-06T04:24:32.476Z

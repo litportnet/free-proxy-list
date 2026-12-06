@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks5",
-    "ip": "216.234.216.39",
+    "ip": "216.234.216.76",
     "port": 1080,
-    "url": "socks5://216.234.216.39:1080",
+    "url": "socks5://216.234.216.76:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1754,
-    "latency_median_ms": 2062.5,
-    "uptime_24h": 23.3,
-    "uptime_7d": 26.6,
-    "checks_7d": 590,
-    "exit_ip": "216.234.216.39",
+    "latency_ms": 1761,
+    "latency_median_ms": 2878,
+    "uptime_24h": 23,
+    "uptime_7d": 26,
+    "checks_7d": 557,
+    "exit_ip": "216.234.216.76",
     "exit_shared": 1,
     "country": "mw",
     "region": "Central Region",
@@ -21,6 +21,6 @@
     "asn_org": "Space Exploration Technologies Corporation",
     "sources_count": 15,
     "first_seen": "2026-11-21T02:26:33.608Z",
-    "last_checked": "2026-12-05T04:23:30.911Z"
+    "last_checked": "2026-12-06T04:21:30.851Z"
   }
 ]

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,154.73.87.241,8080,http://154.73.87.241:8080,anonymous,false,2911,5837.5,13.9,11.8,170,102.134.172.163,1,bw,Gaborone,Gaborone,Africa/Gaborone,327776,STATURE (PTY) LTD,17,2025-09-05T20:06:36.033Z,2026-12-06T04:27:40.252Z

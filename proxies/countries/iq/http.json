@@ -6,11 +6,11 @@
     "url": "http://185.135.69.34:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 375,
-    "latency_median_ms": 361.5,
-    "uptime_24h": 100,
-    "uptime_7d": 88.9,
-    "checks_7d": 449,
+    "latency_ms": 356,
+    "latency_median_ms": 363,
+    "uptime_24h": 95.8,
+    "uptime_7d": 87.5,
+    "checks_7d": 447,
     "exit_ip": "185.135.69.34",
     "exit_shared": 1,
     "country": "iq",
@@ -21,6 +21,6 @@
     "asn_org": "Giga Nineveh for internet services Ltd",
     "sources_count": 18,
     "first_seen": "2025-12-06T17:01:45.042Z",
-    "last_checked": "2026-12-05T04:24:45.870Z"
+    "last_checked": "2026-12-06T04:29:56.568Z"
   }
 ]

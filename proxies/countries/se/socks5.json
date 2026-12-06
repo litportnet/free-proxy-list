@@ -6,11 +6,11 @@
     "url": "socks5://171.25.158.95:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3631,
-    "latency_median_ms": 2908,
-    "uptime_24h": 95.1,
-    "uptime_7d": 91.9,
-    "checks_7d": 991,
+    "latency_ms": 5566,
+    "latency_median_ms": 3277.5,
+    "uptime_24h": 96.5,
+    "uptime_7d": 92.5,
+    "checks_7d": 992,
     "exit_ip": "171.25.158.95",
     "exit_shared": 1,
     "country": "se",
@@ -21,6 +21,6 @@
     "asn_org": "Patrik Lagerman",
     "sources_count": 20,
     "first_seen": "2026-05-02T10:06:59.800Z",
-    "last_checked": "2026-12-05T04:27:16.503Z"
+    "last_checked": "2026-12-06T04:24:55.332Z"
   }
 ]

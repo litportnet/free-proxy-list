@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,186.233.119.183,1080,socks5://186.233.119.183:1080,elite,false,4302,4438.5,22.3,36.7,848,186.233.119.183,2,br,Rio de Janeiro,Rio de Janeiro,America/Sao_Paulo,266181,GOLDEN LINK,15,2026-11-19T22:11:41.036Z,2026-12-05T04:29:05.447Z
+socks5,5.75.133.113,10805,socks5://5.75.133.113:10805,elite,true,9946,5782.5,74.4,69,842,155.2.219.38,1,br,Ceará,Fortaleza,America/Fortaleza,21859,Zenlayer Inc,20,2026-09-20T17:57:13.183Z,2026-12-06T04:30:31.966Z
+socks5,186.26.95.249,61445,socks5://186.26.95.249:61445,elite,false,850,848.5,34.4,36.7,862,186.26.95.249,1,br,Rio de Janeiro,Rio de Janeiro,America/Sao_Paulo,274386,NOSSO WI-FI LTDA,20,2025-09-05T20:05:53.644Z,2026-12-06T04:24:15.406Z

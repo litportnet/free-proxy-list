@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.74.31.42,7974,socks5://45.74.31.42:7974,elite,true,708,3677,100,,1,62.94.27.54,2,it,Lazio,Rome,Europe/Rome,3302,Retelit Digital Services S.p.A.,13,2026-10-13T02:13:32.577Z,2026-12-05T04:24:50.197Z
-socks5,45.74.31.41,9752,socks5://45.74.31.41:9752,elite,false,3502,5330,100,,1,62.94.27.54,2,it,Lazio,Rome,Europe/Rome,3302,Retelit Digital Services S.p.A.,12,2026-10-12T05:02:25.712Z,2026-12-05T04:25:13.982Z

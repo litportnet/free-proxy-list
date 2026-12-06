@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,94.43.164.242,8080,http://94.43.164.242:8080,anonymous,false,3219,3573.5,20.2,18.3,460,94.43.164.242,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",25,2025-09-10T22:03:43.249Z,2026-12-05T04:23:55.973Z

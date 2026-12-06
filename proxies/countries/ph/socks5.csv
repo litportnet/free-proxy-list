@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,103.239.201.50,58765,socks5://103.239.201.50:58765,elite,false,2368,2352.5,18.4,38.1,749,103.239.201.50,1,ph,National Capital Region,Quezon City,Asia/Manila,17970,SKYBroadband SKYCable Corporation,22,2025-09-04T23:49:09.482Z,2026-12-05T04:29:37.757Z
+socks5,150.228.188.60,1080,socks5://150.228.188.60:1080,elite,false,5179,3829.5,22,26.8,385,150.228.188.60,1,ph,National Capital Region,Manila,Asia/Manila,14593,Space Exploration Technologies Corporation,15,2026-11-12T07:35:32.757Z,2026-12-06T04:22:29.255Z

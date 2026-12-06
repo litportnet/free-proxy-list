@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,65.21.252.66,10802,socks5://65.21.252.66:10802,elite,true,2273,2280,46.6,34.8,503,185.192.16.194,1,ie,Leinster,Dublin,Europe/Dublin,206092,F.N.S. HOLDINGS LIMITED,18,2026-09-17T05:31:54.290Z,2026-12-05T04:23:09.480Z
+socks5,65.21.252.66,10808,socks5://65.21.252.66:10808,elite,false,2697,3420.5,27.3,34.7,551,217.138.222.66,1,ie,Leinster,Dublin,Europe/Dublin,9009,M247 Europe SRL,19,2026-08-17T06:52:34.557Z,2026-12-06T04:26:21.534Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,211.22.151.163,60909,socks4://211.22.151.163:60909,elite,true,957,1471,57.1,55.9,947,106.104.177.158,1,tw,Taiwan,Taichung,Asia/Taipei,4780,Digital United Inc.,16,2026-11-24T19:13:17.372Z,2026-12-05T04:22:18.585Z
+socks4,211.22.151.163,60909,socks4://211.22.151.163:60909,elite,false,8026,1790,36.3,51.7,930,106.104.177.158,1,tw,Taiwan,Taichung,Asia/Taipei,4780,Digital United Inc.,16,2026-11-24T19:13:17.372Z,2026-12-06T04:29:06.634Z

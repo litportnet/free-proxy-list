@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,true,356,356.5,56.3,49.8,898,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-05T04:20:12.557Z
-socks4,149.248.18.106,1081,socks4://149.248.18.106:1081,elite,true,5352,6606,43.1,42.9,860,149.22.81.195,2,ca,British Columbia,Vancouver,America/Vancouver,212238,Datacamp Limited,16,2026-09-12T09:12:25.731Z,2026-12-05T04:26:26.326Z
-socks4,149.248.18.106,1080,socks4://149.248.18.106:1080,elite,false,9833,7986.5,27.7,28.6,578,178.249.214.16,1,ca,Ontario,Toronto,America/Toronto,212238,Datacamp Limited,19,2026-09-12T00:07:29.017Z,2026-12-05T04:22:16.489Z
+socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,true,336,852,48.2,49.4,899,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-06T04:29:19.660Z
+socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,true,1259,418.5,54.1,45.8,694,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2026-12-06T04:25:23.393Z

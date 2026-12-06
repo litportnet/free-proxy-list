@@ -6,11 +6,11 @@
     "url": "http://216.250.14.220:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 827,
-    "latency_median_ms": 821,
+    "latency_ms": 842,
+    "latency_median_ms": 816.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 768,
+    "checks_7d": 909,
     "exit_ip": "216.250.14.220",
     "exit_shared": 1,
     "country": "tm",
@@ -21,6 +21,6 @@
     "asn_org": "State Company of Electro Communications Turkmentelecom",
     "sources_count": 1,
     "first_seen": "2026-11-29T18:15:50.547Z",
-    "last_checked": "2026-12-05T04:23:34.016Z"
+    "last_checked": "2026-12-06T04:22:29.241Z"
   }
 ]

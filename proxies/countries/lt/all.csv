@@ -1,5 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,false,1703,1696,55.7,72.5,978,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-05T04:24:01.188Z
-socks4,81.7.112.174,4145,socks4://81.7.112.174:4145,elite,true,647,634.5,63.8,69.6,844,81.7.112.174,1,lt,Vilnius,Elektrėnai,Europe/Vilnius,49602,"Private Limited Liability Company ""KRENA""",16,2026-10-19T14:35:57.010Z,2026-12-05T04:29:06.513Z
-http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,5632,6255,89.6,65.3,922,84.55.46.85,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-05T04:24:26.023Z
-http,85.143.71.188,10809,http://85.143.71.188:10809,elite,true,1030,1449,33.3,29.4,279,89.124.11.17,1,lt,Vilnius,Vilnius,Europe/Vilnius,215373,Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,14,2026-11-23T04:53:07.225Z,2026-12-05T04:22:56.358Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,8478,6940.5,68.2,68.5,942,84.55.46.85,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-06T04:23:56.710Z

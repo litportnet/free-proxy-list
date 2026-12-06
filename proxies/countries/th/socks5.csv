@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.74.31.41,7659,socks5://45.74.31.41:7659,elite,false,7067,7067,100,,1,147.50.252.213,1,th,Bangkok,Bangkok,Asia/Bangkok,142299,"CLOUDFOREST CO., LTD.",9,2026-10-16T05:53:20.611Z,2026-12-05T04:24:52.884Z

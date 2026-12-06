@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,129.205.244.158,1080,socks4://129.205.244.158:1080,elite,true,2411,2418.5,48.4,56.2,934,129.205.244.158,1,bw,Gaborone,Gaborone,Africa/Gaborone,37678,BOTSWANA FIBRE NETWORKS (Proprietary) Limited,14,2025-09-04T23:02:33.696Z,2026-12-05T04:30:12.831Z
-socks4,83.143.24.66,1080,socks4://83.143.24.66:1080,elite,false,2332,2332.5,30.2,34,686,83.143.24.66,2,bw,Gaborone,Gaborone,Africa/Gaborone,328459,VBN Services,13,2025-09-05T20:06:32.554Z,2026-12-05T04:26:28.449Z
-socks4,83.143.29.225,1080,socks4://83.143.29.225:1080,elite,false,2360,2336,19.8,28.9,734,83.143.24.66,2,bw,Gaborone,Gaborone,Africa/Gaborone,328459,VBN Services,13,2025-09-04T23:49:07.897Z,2026-12-05T04:26:34.189Z
+http,154.73.87.241,8080,http://154.73.87.241:8080,anonymous,false,2911,5837.5,13.9,11.8,170,102.134.172.163,1,bw,Gaborone,Gaborone,Africa/Gaborone,327776,STATURE (PTY) LTD,17,2025-09-05T20:06:36.033Z,2026-12-06T04:27:40.252Z

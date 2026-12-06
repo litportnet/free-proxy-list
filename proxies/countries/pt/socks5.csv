@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,65.21.252.66,10813,socks5://65.21.252.66:10813,elite,true,7650,2293,25.8,25.9,432,128.90.168.12,1,pt,Lisbon,Lisbon,Europe/Lisbon,22363,"Powerhouse Management, Inc.",21,2026-09-16T19:26:32.370Z,2026-12-05T04:23:16.813Z

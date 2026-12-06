@@ -5,12 +5,12 @@
     "port": 60909,
     "url": "socks4://211.22.151.163:60909",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 957,
-    "latency_median_ms": 1471,
-    "uptime_24h": 57.1,
-    "uptime_7d": 55.9,
-    "checks_7d": 947,
+    "https": false,
+    "latency_ms": 8026,
+    "latency_median_ms": 1790,
+    "uptime_24h": 36.3,
+    "uptime_7d": 51.7,
+    "checks_7d": 930,
     "exit_ip": "106.104.177.158",
     "exit_shared": 1,
     "country": "tw",
@@ -21,6 +21,6 @@
     "asn_org": "Digital United Inc.",
     "sources_count": 16,
     "first_seen": "2026-11-24T19:13:17.372Z",
-    "last_checked": "2026-12-05T04:22:18.585Z"
+    "last_checked": "2026-12-06T04:29:06.634Z"
   }
 ]

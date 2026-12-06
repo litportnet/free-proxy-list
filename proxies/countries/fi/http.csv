@@ -1,5 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.221.142.205,80,http://77.221.142.205:80,elite,false,620,614,100,100,1006,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-05T04:27:15.457Z
-http,45.130.127.10,80,http://45.130.127.10:80,elite,false,491,494,100,99.5,1009,45.130.127.10,1,fi,Uusimaa,Helsinki,Europe/Helsinki,215540,GLOBAL CONNECTIVITY SOLUTIONS LLP,7,2026-10-13T20:23:27.401Z,2026-12-05T04:24:29.142Z
-http,185.40.7.196,80,http://185.40.7.196:80,elite,false,6702,6156,32.2,43.5,363,185.40.7.196,1,fi,Uusimaa,Helsinki,Europe/Helsinki,214602,AI DATACENTER LIMITED,19,2026-12-02T00:44:41.087Z,2026-12-05T04:24:57.183Z
-http,13.140.90.178,8080,http://13.140.90.178:8080,elite,true,1094,912,40.4,38.2,136,13.140.90.178,1,fi,Uusimaa,Helsinki,Europe/Helsinki,218764,Cloud Software - FZCO,8,2026-12-03T22:08:34.850Z,2026-12-05T04:24:27.574Z
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,609,602,100,100,1008,162.158.238.63,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-06T04:28:06.724Z
+http,45.130.127.10,80,http://45.130.127.10:80,elite,false,501,503,100,99.5,1009,45.130.127.10,1,fi,Uusimaa,Helsinki,Europe/Helsinki,215540,GLOBAL CONNECTIVITY SOLUTIONS LLP,7,2026-10-13T20:23:27.401Z,2026-12-06T04:26:12.675Z
+http,185.247.141.86,3128,http://185.247.141.86:3128,elite,true,666,810,55.4,56.9,947,185.247.141.86,2,fi,Uusimaa,Helsinki,Europe/Helsinki,51765,Oy Creanova Hosting Solutions Ltd.,17,2026-11-24T17:12:14.089Z,2026-12-06T04:30:03.903Z
+http,185.40.7.196,80,http://185.40.7.196:80,elite,false,3571,3599.5,21.8,39.2,449,185.40.7.196,1,fi,Uusimaa,Helsinki,Europe/Helsinki,214602,AI DATACENTER LIMITED,19,2026-12-02T00:44:41.087Z,2026-12-06T04:22:18.260Z

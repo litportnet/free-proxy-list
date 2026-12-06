@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,181.66.181.58,1080,socks4://181.66.181.58:1080,elite,true,3655,1817,63,55.5,515,181.66.181.58,2,pe,Tacna,Tacna,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-12-01T09:36:41.777Z,2026-12-05T04:27:18.075Z

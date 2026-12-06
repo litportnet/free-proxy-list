@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "154.73.87.241",
+    "port": 8080,
+    "url": "http://154.73.87.241:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 2911,
+    "latency_median_ms": 5837.5,
+    "uptime_24h": 13.9,
+    "uptime_7d": 11.8,
+    "checks_7d": 170,
+    "exit_ip": "102.134.172.163",
+    "exit_shared": 1,
+    "country": "bw",
+    "region": "Gaborone",
+    "city": "Gaborone",
+    "timezone": "Africa/Gaborone",
+    "asn": 327776,
+    "asn_org": "STATURE (PTY) LTD",
+    "sources_count": 17,
+    "first_seen": "2025-09-05T20:06:36.033Z",
+    "last_checked": "2026-12-06T04:27:40.252Z"
+  }
+]

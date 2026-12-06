@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.196.182.29,8080,http://185.196.182.29:8080,anonymous,false,4491,2104,40.3,30.6,654,185.196.182.22,1,al,Kukës County,Kukës,Europe/Tirane,206088,shqiponjaisp.al LLC,20,2026-10-01T11:53:48.940Z,2026-12-05T04:28:07.044Z
-http,79.106.229.208,8989,http://79.106.229.208:8989,anonymous,false,2525,3445.5,29.4,23.5,480,79.106.229.208,1,al,Berat County,Berat,Europe/Tirane,42313,ONE ALBANIA SH.A.,19,2026-10-14T19:35:19.748Z,2026-12-05T04:19:19.124Z

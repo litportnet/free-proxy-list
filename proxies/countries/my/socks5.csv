@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,49.13.22.249,10813,socks5://49.13.22.249:10813,elite,true,6350,5228.5,52.6,47,693,45.120.203.1,1,my,Kuala Lumpur,Kuala Lumpur,Asia/Kuala_Lumpur,22363,"Powerhouse Management, Inc.",20,2026-09-16T03:18:05.440Z,2026-12-06T04:24:52.741Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,13.40.216.56,443,socks4://13.40.216.56:443,elite,true,805,805,100,,1,13.40.216.56,1,gb,England,London,Europe/London,16509,"Amazon.com, Inc.",1,2026-12-05T04:24:31.094Z,2026-12-05T04:24:39.859Z

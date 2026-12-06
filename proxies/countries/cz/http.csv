@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,95.129.101.73,80,http://95.129.101.73:80,elite,false,9683,7858,51.2,42,410,95.129.101.73,1,cz,South Moravian,Brno,Europe/Prague,24641,FASTER CZ spol. s r.o.,19,2025-09-08T03:28:25.725Z,2026-12-05T04:28:44.383Z
-http,46.23.61.97,8080,http://46.23.61.97:8080,anonymous,true,1211,4563.5,16.3,21.1,559,46.23.61.97,1,cz,Central Bohemia,Lužná,Europe/Prague,197296,United Networks SE,18,2026-11-07T08:32:50.739Z,2026-12-05T04:22:30.638Z
