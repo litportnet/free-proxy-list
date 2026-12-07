@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,66.186.199.33,8080,http://66.186.199.33:8080,anonymous,false,3385,5018.5,18.9,19.9,417,66.186.199.33,1,al,Vlorë County,Vlorë,Europe/Tirane,21183,Vodafone Albania Sh.A.,26,2026-04-12T11:53:22.452Z,2026-12-07T04:29:44.190Z
+http,79.106.33.26,8079,http://79.106.33.26:8079,anonymous,true,2741,3471.5,20.3,19.8,449,79.106.33.26,1,al,Tirana,Kamëz,Europe/Tirane,42313,ONE ALBANIA SH.A.,20,2025-09-05T00:24:09.730Z,2026-12-07T04:24:56.902Z
+http,77.242.21.133,8080,http://77.242.21.133:8080,anonymous,false,2335,3238,20,17.2,232,77.242.21.133,1,al,Tirana,Tirana,Europe/Tirane,35047,Abissnet sh.a.,25,2025-09-05T20:06:31.953Z,2026-12-07T04:33:56.638Z
+http,185.89.156.2,44224,http://185.89.156.2:44224,elite,false,3532,3217.5,21.2,17.1,393,185.89.156.2,1,al,Elbasan County,Cërrik,Europe/Tirane,198279,Albanian Telecommunications Union SH. P.K.,22,2025-09-05T20:06:33.506Z,2026-12-07T04:34:25.665Z

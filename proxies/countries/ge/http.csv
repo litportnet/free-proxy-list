@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,80.241.251.54,8080,http://80.241.251.54:8080,anonymous,false,9239,1765,33.3,30.8,740,80.241.251.54,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,16010,Magticom Ltd.,20,2025-09-10T20:03:30.659Z,2026-12-07T04:32:06.158Z
+http,85.117.56.41,8080,http://85.117.56.41:8080,anonymous,false,1841,2472,13,11.9,236,85.117.56.42,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,13,2025-09-05T00:23:14.888Z,2026-12-07T04:34:07.241Z
+http,85.117.56.104,8080,http://85.117.56.104:8080,anonymous,false,3120,3783.5,19.5,9.3,151,85.117.56.104,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,24,2026-04-09T02:09:05.237Z,2026-12-07T04:31:29.395Z
+http,45.143.108.118,8080,http://45.143.108.118:8080,anonymous,false,3968,4523,14.3,8.6,139,45.143.108.114,1,ge,Imereti,Zestaponi,Asia/Tbilisi,208320,AIRMAX LLC,17,2025-09-08T03:28:27.171Z,2026-12-07T04:33:26.032Z
+http,85.117.61.110,8080,http://85.117.61.110:8080,anonymous,false,3507,3961,14.3,7.1,112,85.117.61.108,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,22,2026-05-09T16:45:46.717Z,2026-12-07T04:33:21.842Z

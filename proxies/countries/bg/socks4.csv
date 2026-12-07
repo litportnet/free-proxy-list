@@ -1,5 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,93.183.175.6,5678,socks4://93.183.175.6:5678,elite,false,1519,1616,60.8,76.4,928,93.183.175.6,1,bg,Haskovo,Svilengrad,Europe/Sofia,25374,ESCOM Ltd. - Haskovo,9,2025-10-02T16:20:43.210Z,2026-12-06T04:25:17.668Z
-socks4,213.149.156.87,5678,socks4://213.149.156.87:5678,elite,false,2463,2044.5,57,73.6,905,213.149.156.87,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.811Z,2026-12-06T04:29:29.391Z
-socks4,212.50.19.150,4153,socks4://212.50.19.150:4153,elite,false,7825,717.5,62,70.2,930,212.50.19.150,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,1,2026-03-17T17:23:29.595Z,2026-12-06T04:26:18.913Z
-socks4,91.92.78.207,4145,socks4://91.92.78.207:4145,elite,false,738,1217.5,52,65,958,91.92.78.207,1,bg,Plovdiv,Plovdiv,Europe/Sofia,39251,NETGUARD LLC,13,2025-09-04T23:49:05.473Z,2026-12-06T04:27:39.693Z
+socks4,93.183.175.6,5678,socks4://93.183.175.6:5678,elite,false,3749,1748,37.6,68.7,887,93.183.175.6,1,bg,Haskovo,Svilengrad,Europe/Sofia,25374,ESCOM Ltd. - Haskovo,9,2025-10-02T16:20:43.210Z,2026-12-07T04:31:03.324Z
+socks4,212.5.132.74,5678,socks4://212.5.132.74:5678,elite,true,748,1760,42.3,58.8,842,212.5.132.74,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,14,2025-09-04T23:48:55.238Z,2026-12-07T04:26:15.141Z
+socks4,88.213.214.254,4145,socks4://88.213.214.254:4145,elite,false,726,729.5,49,52.2,716,88.213.215.28,1,bg,Shumen,Venets,Europe/Sofia,61071,NETBOX LTD,13,2025-09-04T23:49:06.901Z,2026-12-07T04:31:03.841Z

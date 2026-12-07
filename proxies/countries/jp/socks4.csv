@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,158.101.152.7,7890,socks4://158.101.152.7:7890,elite,false,7810,1554.5,75.7,79.1,942,158.101.152.7,2,jp,Tokyo,Tokyo,Asia/Tokyo,31898,Oracle Corporation,14,2026-11-28T05:56:45.360Z,2026-12-06T04:29:13.952Z
-socks4,176.32.70.190,1080,socks4://176.32.70.190:1080,elite,true,2541,2612.5,68.8,68.8,80,176.32.70.190,2,jp,Tokyo,Tokyo,Asia/Tokyo,16509,"Amazon.com, Inc.",9,2026-12-05T12:28:43.540Z,2026-12-06T04:23:11.575Z
+socks4,176.32.70.190,1080,socks4://176.32.70.190:1080,elite,true,2298,3500,87.3,80.6,222,176.32.70.190,2,jp,Tokyo,Tokyo,Asia/Tokyo,16509,"Amazon.com, Inc.",11,2026-12-05T12:28:43.540Z,2026-12-07T04:26:40.608Z

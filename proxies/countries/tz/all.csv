@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,154.0.153.87,8080,http://154.0.153.87:8080,anonymous,false,3507,3948,24.6,24.4,570,154.0.153.87,1,tz,Mwanza,Mwanza,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,16,2026-05-06T07:01:22.967Z,2026-12-06T04:25:47.317Z
-socks5,41.75.211.54,1080,socks5://41.75.211.54:1080,elite,false,2623,2627,12.5,18,255,41.75.211.54,1,tz,Mtwara,Mtwara,Africa/Dar_es_Salaam,37133,Airtel Tanzania,13,2026-11-30T01:19:54.481Z,2026-12-06T04:24:37.161Z

@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,43.160.245.155,8080,socks4://43.160.245.155:8080,elite,false,9943,4852.5,51.9,54.7,946,43.160.245.155,1,sg,Singapore,Singapore,Asia/Singapore,132203,"Tencent Building, Kejizhongyi Avenue",21,2026-08-12T12:53:42.463Z,2026-12-06T04:27:13.927Z
-socks4,185.190.58.203,1080,socks4://185.190.58.203:1080,elite,true,3817,1742,46.6,46.6,88,185.190.58.203,2,sg,Singapore,Singapore,Asia/Singapore,152900,Onidel Pty Ltd,10,2026-12-05T13:29:10.925Z,2026-12-06T04:24:13.339Z
+socks4,43.160.245.155,8080,socks4://43.160.245.155:8080,elite,true,1130,4610.5,55.5,54.1,932,43.160.245.155,1,sg,Singapore,Singapore,Asia/Singapore,132203,"Tencent Building, Kejizhongyi Avenue",21,2026-08-12T12:53:42.463Z,2026-12-07T04:31:35.705Z

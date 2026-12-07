@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,152.231.81.19,1080,socks4://152.231.81.19:1080,elite,true,1855,1848.5,37.5,49.1,927,152.231.81.18,1,cl,Valparaiso,Viña del Mar,America/Santiago,27651,ENTEL CHILE S.A.,16,2026-10-05T23:44:01.078Z,2026-12-06T04:22:32.918Z
+socks4,190.13.147.241,5678,socks4://190.13.147.241:5678,elite,true,906,1892.5,44.9,55.2,950,190.13.147.241,1,cl,Los Lagos Region,Osorno,America/Santiago,14117,Telefonica del Sur S.A.,22,2025-09-05T20:06:27.862Z,2026-12-07T04:26:45.310Z
+socks4,152.231.81.18,1080,socks4://152.231.81.18:1080,elite,true,816,2869.5,43.9,47.9,914,152.231.81.18,2,cl,Valparaiso,Viña del Mar,America/Santiago,27651,ENTEL CHILE S.A.,15,2026-10-30T02:48:42.459Z,2026-12-07T04:24:39.780Z
+socks4,152.231.81.19,1080,socks4://152.231.81.19:1080,elite,false,836,1845,44.2,47.8,917,152.231.81.18,2,cl,Valparaiso,Viña del Mar,America/Santiago,27651,ENTEL CHILE S.A.,16,2026-10-05T23:44:01.078Z,2026-12-07T04:28:57.734Z

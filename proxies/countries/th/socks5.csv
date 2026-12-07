@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,124.121.112.82,1080,socks5://124.121.112.82:1080,elite,true,1521,2119.5,42.1,42.1,107,124.121.112.82,1,th,Bangkok,Bangkok,Asia/Bangkok,17552,True Online,11,2026-12-06T08:39:21.505Z,2026-12-07T04:32:37.586Z

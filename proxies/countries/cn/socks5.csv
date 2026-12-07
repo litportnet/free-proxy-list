@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,113.249.111.67,1080,socks5://113.249.111.67:1080,elite,true,1471,1636.5,97.2,94.4,643,113.249.111.67,1,cn,Chongqing,Chongqing,Asia/Shanghai,134420,Chongqing Telecom,21,2026-08-26T20:12:07.501Z,2026-12-06T04:29:59.181Z
-socks5,134.175.238.113,1080,socks5://134.175.238.113:1080,elite,true,1912,4065,66,57.3,361,134.175.238.113,1,cn,Guangdong,Guangzhou,Asia/Shanghai,45090,Shenzhen Tencent Computer Systems Company Limited,19,2026-03-10T08:49:41.787Z,2026-12-06T04:30:27.306Z
-socks5,117.50.223.75,1080,socks5://117.50.223.75:1080,elite,true,8644,3783,37.9,46.7,901,117.50.223.75,1,cn,Beijing,Beijing,Asia/Shanghai,23724,"IDC, China Telecommunications Corporation",13,2026-11-18T05:50:21.886Z,2026-12-06T04:31:06.415Z
+socks5,113.249.111.67,1080,socks5://113.249.111.67:1080,elite,true,1761,2151,95.1,95.5,778,113.249.111.67,1,cn,Chongqing,Chongqing,Asia/Shanghai,134420,Chongqing Telecom,21,2026-08-26T20:12:07.501Z,2026-12-07T04:34:05.673Z

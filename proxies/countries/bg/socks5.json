@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "31.13.239.6",
+    "port": 1080,
+    "url": "socks5://31.13.239.6:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4370,
+    "latency_median_ms": 3927.5,
+    "uptime_24h": 48.7,
+    "uptime_7d": null,
+    "checks_7d": 39,
+    "exit_ip": "31.13.239.6",
+    "exit_shared": 1,
+    "country": "bg",
+    "region": "Yambol",
+    "city": "Elhovo",
+    "timezone": "Europe/Sofia",
+    "asn": 34224,
+    "asn_org": "Neterra Ltd.",
+    "sources_count": 9,
+    "first_seen": "2026-12-06T21:46:15.536Z",
+    "last_checked": "2026-12-07T04:25:44.302Z"
+  }
+]

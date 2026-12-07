@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,196.0.113.10,31651,socks4://196.0.113.10:31651,elite,false,5546,4496.5,44.8,54.2,912,196.0.113.10,1,ug,Central Region,Kampala,Africa/Kampala,21491,Uganda Telecom,1,2026-03-17T17:23:30.342Z,2026-12-06T04:31:29.906Z
+socks4,196.0.111.186,46048,socks4://196.0.111.186:46048,elite,false,2438,4413.5,55.7,65.5,974,196.0.111.186,1,ug,Central Region,Kampala,Africa/Kampala,21491,Uganda Telecom,13,2025-09-04T23:49:04.470Z,2026-12-07T04:28:23.934Z
+socks4,196.0.113.10,31651,socks4://196.0.113.10:31651,elite,false,9610,5367,26.6,46.6,874,196.0.113.10,1,ug,Central Region,Kampala,Africa/Kampala,21491,Uganda Telecom,14,2025-09-04T23:48:58.150Z,2026-12-07T04:32:57.107Z

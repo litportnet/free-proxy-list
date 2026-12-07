@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,false,3695,2923,83.9,80.5,985,104.28.239.219,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2026-12-06T04:26:22.571Z
-socks5,45.77.27.98,10801,socks5://45.77.27.98:10801,elite,true,6406,5840.5,62.6,75.1,735,188.215.87.110,1,de,State of Berlin,Berlin,Europe/Berlin,42689,Glide Student & Residential Limited,14,2026-11-30T21:30:19.521Z,2026-12-06T04:22:42.823Z
+socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,true,5134,3499.5,82.3,81.4,987,104.28.239.219,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2026-12-07T04:27:42.250Z
+socks5,45.77.27.98,10801,socks5://45.77.27.98:10801,elite,false,6117,5447,46.7,70.7,870,188.215.87.110,1,de,State of Berlin,Berlin,Europe/Berlin,42689,Glide Student & Residential Limited,14,2026-11-30T21:30:19.521Z,2026-12-07T04:23:52.520Z
+socks5,5.75.133.113,10805,socks5://5.75.133.113:10805,elite,true,6343,6334,66.1,66.9,828,152.233.51.21,1,de,State of Berlin,Berlin,Europe/Berlin,212238,Datacamp Limited,20,2026-09-20T17:57:13.183Z,2026-12-07T04:25:33.371Z

@@ -6,11 +6,11 @@
     "url": "http://34.140.137.151:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 423,
-    "latency_median_ms": 437.5,
-    "uptime_24h": 69.9,
-    "uptime_7d": 61.9,
-    "checks_7d": 876,
+    "latency_ms": 427,
+    "latency_median_ms": 474,
+    "uptime_24h": 80.9,
+    "uptime_7d": 67.5,
+    "checks_7d": 953,
     "exit_ip": "34.140.137.151",
     "exit_shared": 1,
     "country": "be",
@@ -21,6 +21,6 @@
     "asn_org": "Google LLC",
     "sources_count": 19,
     "first_seen": "2025-10-14T21:28:47.989Z",
-    "last_checked": "2026-12-06T04:23:30.229Z"
+    "last_checked": "2026-12-07T04:28:48.899Z"
   }
 ]

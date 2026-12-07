@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.232.249.209,40001,socks4://46.232.249.209:40001,elite,false,2490,608,42.2,48.8,818,104.28.225.121,2,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-20T00:41:14.743Z,2026-12-06T04:30:43.465Z
-socks4,49.13.150.79,9050,socks4://49.13.150.79:9050,elite,false,8166,5751,22.4,14.1,191,185.220.101.177,1,de,State of Berlin,Berlin,Europe/Berlin,60729,Stiftung Erneuerbare Freiheit,21,2026-08-16T03:41:15.089Z,2026-12-06T04:23:11.579Z
+socks4,193.158.12.140,4153,socks4://193.158.12.140:4153,elite,false,588,582.5,49.6,66.1,722,193.158.12.140,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,13,2025-09-05T20:06:32.865Z,2026-12-07T04:31:31.515Z
+socks4,193.158.12.141,4153,socks4://193.158.12.141:4153,elite,false,603,595,43.1,50.4,715,193.158.12.141,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,21,2026-08-09T00:08:37.800Z,2026-12-07T04:33:55.059Z
+socks4,46.232.249.209,40001,socks4://46.232.249.209:40001,elite,false,583,619.5,46.9,47,809,104.28.193.122,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-20T00:41:14.743Z,2026-12-07T04:31:01.192Z
+socks4,208.87.128.239,9150,socks4://208.87.128.239:9150,elite,true,8126,8884,17.5,10.3,126,185.220.101.20,1,de,State of Berlin,Berlin,Europe/Berlin,60729,Stiftung Erneuerbare Freiheit,10,2026-06-03T14:03:53.486Z,2026-12-07T04:31:50.414Z

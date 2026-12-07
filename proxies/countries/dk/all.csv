@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,194.150.110.134,80,http://194.150.110.134:80,anonymous,false,3490,4212,83.1,76,882,194.150.110.70,1,dk,Capital Region,Brøndbyvester,Europe/Copenhagen,31590,Rackhosting.com ApS,17,2025-09-06T05:36:00.329Z,2026-12-06T04:24:34.569Z
+http,194.150.110.134,80,http://194.150.110.134:80,anonymous,false,1403,1557,61.4,75.7,882,194.150.110.70,1,dk,Capital Region,Brøndbyvester,Europe/Copenhagen,31590,Rackhosting.com ApS,17,2025-09-06T05:36:00.329Z,2026-12-07T04:31:46.745Z

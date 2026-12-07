@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,57.128.249.250,9052,socks4://57.128.249.250:9052,elite,true,1277,1452,38.4,38,771,31.58.214.77,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,21,2026-07-31T20:24:15.555Z,2026-12-07T04:31:50.939Z
+socks4,111.119.162.248,10932,socks4://111.119.162.248:10932,elite,false,7267,5362,29.3,31.3,706,8.208.75.96,2,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-16T15:44:52.122Z,2026-12-07T04:28:22.906Z
+socks4,18.171.144.0,443,socks4://18.171.144.0:443,elite,true,468,474,100,,23,18.171.144.0,2,gb,England,London,Europe/London,16509,"Amazon.com, Inc.",1,2026-12-07T00:47:48.211Z,2026-12-07T04:28:13.002Z

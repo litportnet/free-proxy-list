@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,84.236.185.247,61710,socks4://84.236.185.247:61710,elite,false,3680,3647.5,47.3,54.3,944,84.236.185.247,1,es,Madrid,Madrid,Europe/Madrid,29119,AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL,14,2025-09-04T23:02:13.590Z,2026-12-06T04:27:58.407Z
-socks4,185.130.219.12,4153,socks4://185.130.219.12:4153,elite,false,1618,597.5,37.7,37.8,661,185.130.219.10,1,es,Valencia,Javea,Europe/Madrid,56697,SUIS BOGA TELECOM SL,13,2025-09-06T19:42:47.705Z,2026-12-06T04:22:54.362Z
+socks4,83.56.15.57,5678,socks4://83.56.15.57:5678,elite,false,1694,1706,38.2,63.9,817,83.56.15.57,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,1,2026-03-17T17:23:30.560Z,2026-12-07T04:34:32.991Z

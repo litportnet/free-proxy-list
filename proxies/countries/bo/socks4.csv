@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.104.26.227,33638,socks4://190.104.26.227:33638,elite,false,634,1651.5,50.4,57.3,903,190.104.26.227,1,bo,La Paz Department,La Paz,America/La_Paz,27882,Telefónica Celular de Bolivia S.A.,22,2025-09-04T23:49:14.390Z,2026-12-06T04:27:34.079Z
-socks4,181.115.207.115,1080,socks4://181.115.207.115:1080,elite,true,1797,2845.5,26.2,32.7,661,181.115.207.114,1,bo,La Paz Department,La Paz,America/La_Paz,6568,EMPRESA NACIONAL DE TELECOMUNICACIONES SOCIEDAD ANONIMA,21,2025-09-04T23:48:59.072Z,2026-12-06T04:22:03.633Z
+socks4,190.104.26.227,33638,socks4://190.104.26.227:33638,elite,false,1650,2676,50.8,55.1,895,190.104.26.227,1,bo,La Paz Department,La Paz,America/La_Paz,27882,Telefónica Celular de Bolivia S.A.,22,2025-09-04T23:49:14.390Z,2026-12-07T04:25:02.179Z

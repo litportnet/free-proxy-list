@@ -6,22 +6,22 @@
     "url": "http://172.65.90.46:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 791,
-    "latency_median_ms": 761.5,
+    "latency_ms": 750,
+    "latency_median_ms": 751.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1006,
-    "exit_ip": "172.69.124.170",
+    "checks_7d": 1007,
+    "exit_ip": "172.70.203.138",
     "exit_shared": 1,
     "country": "sa",
-    "region": "Riyadh Region",
-    "city": "Riyadh",
+    "region": "Mecca Region",
+    "city": "Jeddah",
     "timezone": "Asia/Riyadh",
-    "asn": 14789,
+    "asn": 13335,
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-10-15T04:33:23.028Z",
-    "last_checked": "2026-12-06T04:22:42.298Z"
+    "last_checked": "2026-12-07T04:34:35.116Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://172.65.90.47:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 806,
-    "latency_median_ms": 745.5,
+    "latency_ms": 763,
+    "latency_median_ms": 765,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1007,
+    "checks_7d": 1009,
     "exit_ip": "172.70.158.132",
     "exit_shared": 1,
     "country": "sa",
@@ -45,6 +45,6 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-10-14T23:38:12.602Z",
-    "last_checked": "2026-12-06T04:31:06.929Z"
+    "last_checked": "2026-12-07T04:34:24.039Z"
   }
 ]

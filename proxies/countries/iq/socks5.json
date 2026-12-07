@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "130.255.95.177",
+    "port": 4080,
+    "url": "socks5://130.255.95.177:4080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4208,
+    "latency_median_ms": 2153,
+    "uptime_24h": 27.2,
+    "uptime_7d": 40.8,
+    "checks_7d": 822,
+    "exit_ip": "130.255.95.177",
+    "exit_shared": 1,
+    "country": "iq",
+    "region": "Duhok",
+    "city": "Zaxo",
+    "timezone": "Asia/Baghdad",
+    "asn": 197882,
+    "asn_org": "Tarin General Trading and Setting Up Internet Device LTD",
+    "sources_count": 17,
+    "first_seen": "2026-10-04T21:30:14.325Z",
+    "last_checked": "2026-12-07T04:25:10.502Z"
+  }
+]

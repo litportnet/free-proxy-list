@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,84.205.229.213,8080,socks5://84.205.229.213:8080,elite,true,1242,1922.5,89.4,92.9,310,84.205.229.213,1,gr,Attica,Athens,Europe/Athens,35506,INFORMATION SOCIETY S.A.,15,2026-12-04T00:09:38.875Z,2026-12-06T04:21:37.120Z

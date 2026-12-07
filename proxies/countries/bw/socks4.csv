@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,83.143.24.29,5678,socks4://83.143.24.29:5678,elite,false,2322,2330.5,46.1,53.5,837,83.143.24.29,2,bw,Gaborone,Gaborone,Africa/Gaborone,328459,VBN Services,14,2025-09-04T23:48:58.196Z,2026-12-07T04:34:32.998Z
+socks4,129.205.244.185,5678,socks4://129.205.244.185:5678,elite,true,2380,3384.5,40,51.3,919,83.143.24.29,2,bw,Gaborone,Gaborone,Africa/Gaborone,328459,VBN Services,13,2025-09-04T23:49:04.209Z,2026-12-07T04:33:57.694Z
+socks4,129.205.244.158,1080,socks4://129.205.244.158:1080,elite,true,8564,3376.5,42.6,51,834,129.205.244.158,1,bw,Gaborone,Gaborone,Africa/Gaborone,37678,BOTSWANA FIBRE NETWORKS (Proprietary) Limited,14,2025-09-04T23:02:33.696Z,2026-12-07T04:33:06.662Z

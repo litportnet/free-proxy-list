@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,130.255.95.177,4080,socks5://130.255.95.177:4080,elite,false,4208,2153,27.2,40.8,822,130.255.95.177,1,iq,Duhok,Zaxo,Asia/Baghdad,197882,Tarin General Trading and Setting Up Internet Device LTD,17,2026-10-04T21:30:14.325Z,2026-12-07T04:25:10.502Z

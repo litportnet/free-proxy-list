@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,216.250.14.220,1080,http://216.250.14.220:1080,elite,false,842,816.5,100,100,909,216.250.14.220,1,tm,Ashgabat,Ashgabat,Asia/Ashgabat,20661,State Company of Electro Communications Turkmentelecom,1,2026-11-29T18:15:50.547Z,2026-12-06T04:22:29.241Z
+http,216.250.14.220,1080,http://216.250.14.220:1080,elite,false,787,803,100,100,990,216.250.14.220,1,tm,Ashgabat,Ashgabat,Asia/Ashgabat,20661,State Company of Electro Communications Turkmentelecom,1,2026-11-29T18:15:50.547Z,2026-12-07T04:26:16.704Z

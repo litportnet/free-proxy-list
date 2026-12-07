@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,27.54.121.90,8090,http://27.54.121.90:8090,elite,false,3041,3747,17.3,27.7,575,27.54.121.90,1,pk,Azad Kashmir,New Mirpur City,Asia/Karachi,55453,SKYTELECOM,19,2026-09-25T14:39:31.047Z,2026-12-06T04:22:51.739Z
-http,58.27.213.133,8080,http://58.27.213.133:8080,elite,false,4641,4418.5,19.8,24,380,58.27.213.133,1,pk,Punjab,Lahore,Asia/Karachi,38264,National WiMAX/IMS environment,20,2026-10-08T08:13:36.510Z,2026-12-06T04:31:37.680Z
-http,157.10.226.93,8080,http://157.10.226.93:8080,elite,false,5717,3748,25.6,21.8,399,157.10.226.93,1,pk,Punjab,Lahore,Asia/Karachi,135660,ROUTE 1 DIGITAL (PVT.) LIMITED,20,2026-10-06T18:54:02.478Z,2026-12-06T04:29:24.801Z
+http,182.176.164.41,8080,http://182.176.164.41:8080,anonymous,false,4349,2940.5,30,26,400,182.185.204.136,1,pk,Punjab,Lahore,Asia/Karachi,17557,Pakistan Telecommunication Company Limited,26,2025-09-05T20:06:35.274Z,2026-12-07T04:25:16.769Z
+http,103.134.1.14,8080,http://103.134.1.14:8080,elite,true,4475,2808.5,40.9,25.8,500,103.134.1.14,1,pk,Punjab,Multan,Asia/Karachi,138590,Prime Networks,22,2026-06-06T19:42:14.684Z,2026-12-07T04:28:03.124Z
+http,202.154.241.199,808,http://202.154.241.199:808,anonymous,false,9415,3516,28.6,20.3,380,202.154.241.199,1,pk,Punjab,Lahore,Asia/Karachi,23966,LINKdotNET Telecom Limited,15,2025-09-06T05:36:00.467Z,2026-12-07T04:33:13.884Z
+http,175.107.30.126,8080,http://175.107.30.126:8080,elite,false,5227,5106.5,30,13.3,173,175.107.30.126,1,pk,Punjab,Lahore,Asia/Karachi,23888,"National Telecommunication Corporation HQ,",20,2026-10-17T04:05:02.059Z,2026-12-07T04:24:41.843Z
