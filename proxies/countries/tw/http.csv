@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,34.81.160.132,80,http://34.81.160.132:80,elite,false,1476,4096.5,73.4,75.2,963,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-07T04:26:12.520Z
-http,164.52.11.194,18080,http://164.52.11.194:18080,elite,false,17757,7652,82.7,74.4,976,164.52.11.194,1,tw,Taiwan,Taipei,Asia/Taipei,63199,"CDS Global Cloud Co., Ltd",18,2026-07-08T04:22:19.839Z,2026-12-07T04:28:47.330Z
-http,182.155.254.159,80,http://182.155.254.159:80,elite,false,662,663.5,52.8,73.7,925,182.155.254.159,1,tw,Taiwan,Taichung,Asia/Taipei,17809,VEE TIME CORP.,9,2025-09-10T23:05:32.482Z,2026-12-07T04:32:55.537Z
+http,125.227.164.60,8080,http://125.227.164.60:8080,elite,false,779,743.5,98.3,98.3,58,125.227.164.60,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,3,2026-12-07T18:57:25.839Z,2026-12-08T04:19:54.662Z
+http,164.52.11.194,18080,http://164.52.11.194:18080,elite,false,4246,3658.5,75.7,76.6,977,164.52.11.194,1,tw,Taiwan,Taipei,Asia/Taipei,63199,"CDS Global Cloud Co., Ltd",18,2026-07-08T04:22:19.839Z,2026-12-08T04:28:03.606Z
+http,182.155.254.159,80,http://182.155.254.159:80,elite,false,664,661.5,40.4,69,918,182.155.254.159,1,tw,Taiwan,Taichung,Asia/Taipei,17809,VEE TIME CORP.,9,2025-09-10T23:05:32.482Z,2026-12-08T04:23:12.310Z

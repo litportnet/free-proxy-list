@@ -1,8 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.77.27.98,10805,socks5://45.77.27.98:10805,elite,false,9520,7007.5,44.5,69.2,959,91.124.254.77,1,gb,England,London,Europe/London,42689,Glide Student & Residential Limited,14,2026-11-30T01:19:42.649Z,2026-12-07T04:28:20.817Z
-socks5,5.78.181.0,9052,socks5://5.78.181.0:9052,elite,true,3318,1470,38.2,42.6,829,81.168.83.136,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,13,2026-11-11T06:22:10.001Z,2026-12-07T04:33:58.761Z
-socks5,5.75.133.113,10806,socks5://5.75.133.113:10806,elite,true,1352,2594.5,50,38.3,426,217.146.93.171,1,gb,England,London,Europe/London,25369,Hydra Communications Ltd,19,2026-09-18T09:46:47.006Z,2026-12-07T04:29:04.568Z
-socks5,78.129.141.197,1080,socks5://78.129.141.197:1080,elite,false,3593,1604.5,21.1,34.1,745,78.129.141.197,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,14,2026-11-18T04:49:50.016Z,2026-12-07T04:26:02.074Z
-socks5,111.119.162.248,10932,socks5://111.119.162.248:10932,elite,false,3791,3086,21.4,31.2,552,8.208.75.96,2,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",19,2026-08-15T23:39:04.478Z,2026-12-07T04:25:56.830Z
-socks5,18.171.144.0,443,socks5://18.171.144.0:443,elite,true,562,575,100,,23,18.171.144.0,2,gb,England,London,Europe/London,16509,"Amazon.com, Inc.",1,2026-12-07T00:47:48.523Z,2026-12-07T04:31:03.312Z
-socks5,18.171.224.11,443,socks5://18.171.224.11:443,elite,true,4914,1563,100,,23,18.171.224.11,1,gb,England,London,Europe/London,16509,"Amazon.com, Inc.",1,2026-12-07T00:47:48.523Z,2026-12-07T04:31:07.539Z

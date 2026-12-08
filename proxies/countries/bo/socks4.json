@@ -6,11 +6,11 @@
     "url": "socks4://190.104.26.227:33638",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1650,
-    "latency_median_ms": 2676,
-    "uptime_24h": 50.8,
-    "uptime_7d": 55.1,
-    "checks_7d": 895,
+    "latency_ms": 3686,
+    "latency_median_ms": 2655.5,
+    "uptime_24h": 46.6,
+    "uptime_7d": 53.9,
+    "checks_7d": 892,
     "exit_ip": "190.104.26.227",
     "exit_shared": 1,
     "country": "bo",
@@ -21,6 +21,6 @@
     "asn_org": "Telefónica Celular de Bolivia S.A.",
     "sources_count": 22,
     "first_seen": "2025-09-04T23:49:14.390Z",
-    "last_checked": "2026-12-07T04:25:02.179Z"
+    "last_checked": "2026-12-08T04:19:21.262Z"
   }
 ]

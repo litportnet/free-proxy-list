@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,216.234.216.39,1080,socks5://216.234.216.39:1080,elite,false,4984,4840,35.2,25.7,560,216.234.216.39,1,mw,Central Region,Lilongwe,Africa/Blantyre,14593,Space Exploration Technologies Corporation,15,2026-11-21T02:26:33.608Z,2026-12-07T04:31:44.652Z
-socks5,216.234.216.76,1080,socks5://216.234.216.76:1080,elite,false,8966,3781.5,20.5,23.9,548,216.234.216.76,1,mw,Central Region,Lilongwe,Africa/Blantyre,14593,Space Exploration Technologies Corporation,15,2026-11-21T02:26:33.608Z,2026-12-07T04:29:53.614Z

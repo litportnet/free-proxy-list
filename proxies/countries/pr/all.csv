@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,67.206.213.202,55555,socks4://67.206.213.202:55555,elite,false,1748,1380.5,40.7,55.4,940,67.206.213.202,1,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,13,2025-09-04T23:49:14.427Z,2026-12-07T04:26:02.603Z
-http,192.203.0.142,999,http://192.203.0.142:999,anonymous,true,2888,2668.5,34.3,34,757,192.203.0.142,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,24,2026-05-04T08:39:48.827Z,2026-12-07T04:34:32.463Z
+socks4,67.206.213.202,55555,socks4://67.206.213.202:55555,elite,false,474,616,41,51.8,915,67.206.213.202,1,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,13,2025-09-04T23:49:14.427Z,2026-12-08T04:23:49.332Z

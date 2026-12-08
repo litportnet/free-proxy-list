@@ -5,12 +5,12 @@
     "port": 10808,
     "url": "socks5://64.176.7.157:10808",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 1062,
-    "latency_median_ms": 1451.5,
-    "uptime_24h": 56.3,
-    "uptime_7d": 61.2,
-    "checks_7d": 178,
+    "https": false,
+    "latency_ms": 997,
+    "latency_median_ms": 1009.5,
+    "uptime_24h": 60.3,
+    "uptime_7d": 60.7,
+    "checks_7d": 313,
     "exit_ip": "64.176.7.157",
     "exit_shared": 1,
     "country": "cl",
@@ -19,8 +19,8 @@
     "timezone": "America/Santiago",
     "asn": 20473,
     "asn_org": "The Constant Company, LLC",
-    "sources_count": 13,
+    "sources_count": 14,
     "first_seen": "2026-12-05T22:34:03.938Z",
-    "last_checked": "2026-12-07T04:30:03.063Z"
+    "last_checked": "2026-12-08T04:21:21.891Z"
   }
 ]

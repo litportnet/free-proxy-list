@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "141.11.31.20",
+    "port": 2080,
+    "url": "socks5://141.11.31.20:2080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 6355,
+    "latency_median_ms": 2831.5,
+    "uptime_24h": 63.2,
+    "uptime_7d": null,
+    "checks_7d": 19,
+    "exit_ip": "141.11.31.20",
+    "exit_shared": 1,
+    "country": "ch",
+    "region": "Zurich",
+    "city": "Zürich",
+    "timezone": "Europe/Zurich",
+    "asn": 63023,
+    "asn_org": "GTHost",
+    "sources_count": 6,
+    "first_seen": "2026-12-08T01:00:37.962Z",
+    "last_checked": "2026-12-08T04:22:24.189Z"
+  }
+]

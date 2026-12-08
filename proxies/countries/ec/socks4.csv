@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,200.105.252.170,5678,socks4://200.105.252.170:5678,elite,false,2650,2027.5,41.1,63,943,200.105.252.170,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,13,2025-09-05T20:06:36.438Z,2026-12-07T04:32:17.187Z
-socks4,190.57.131.158,1080,socks4://190.57.131.158:1080,elite,true,602,823.5,41.9,62.2,964,190.57.131.158,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,14,2025-09-04T23:49:02.892Z,2026-12-07T04:27:02.636Z
+socks4,186.47.213.158,5678,socks4://186.47.213.158:5678,elite,true,628,2934,62.9,71.5,915,186.47.213.158,1,ec,Guayas,Guayaquil,America/Guayaquil,28006,CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP,9,2025-09-04T23:49:06.135Z,2026-12-08T04:24:29.956Z
+socks4,200.105.252.170,5678,socks4://200.105.252.170:5678,elite,true,4038,1009.5,48.8,60,925,200.105.252.170,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,13,2025-09-05T20:06:36.438Z,2026-12-08T04:28:23.838Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,213.6.240.211,19000,http://213.6.240.211:19000,anonymous,false,3105,3217.5,24.1,28.3,258,213.6.240.211,1,ps,Gaza Strip,An Nuşayrāt,Asia/Gaza,12975,PALTEL Autonomous System,24,2026-08-27T15:23:44.016Z,2026-12-07T04:28:18.218Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,185.100.85.64,1080,socks5://185.100.85.64:1080,elite,true,1137,1138.5,20,28.2,719,88.218.50.172,1,pl,Pomerania,Gdańsk,Europe/Warsaw,200088,Artnet Sp. z o.o.,15,2026-11-20T21:23:53.788Z,2026-12-08T04:29:52.641Z

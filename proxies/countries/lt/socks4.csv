@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,85.143.71.188,10808,socks4://85.143.71.188:10808,elite,true,3316,2634.5,20,34.2,345,89.124.11.17,3,lt,Vilnius,Vilnius,Europe/Vilnius,215373,Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,13,2026-11-19T13:06:53.010Z,2026-12-08T04:23:56.610Z

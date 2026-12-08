@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "185.100.85.64",
+    "port": 1080,
+    "url": "socks5://185.100.85.64:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1137,
+    "latency_median_ms": 1138.5,
+    "uptime_24h": 20,
+    "uptime_7d": 28.2,
+    "checks_7d": 719,
+    "exit_ip": "88.218.50.172",
+    "exit_shared": 1,
+    "country": "pl",
+    "region": "Pomerania",
+    "city": "Gdańsk",
+    "timezone": "Europe/Warsaw",
+    "asn": 200088,
+    "asn_org": "Artnet Sp. z o.o.",
+    "sources_count": 15,
+    "first_seen": "2026-11-20T21:23:53.788Z",
+    "last_checked": "2026-12-08T04:29:52.641Z"
+  }
+]

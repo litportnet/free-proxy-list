@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,176.32.70.190,1080,socks4://176.32.70.190:1080,elite,true,2298,3500,87.3,80.6,222,176.32.70.190,2,jp,Tokyo,Tokyo,Asia/Tokyo,16509,"Amazon.com, Inc.",11,2026-12-05T12:28:43.540Z,2026-12-07T04:26:40.608Z
+socks4,176.32.70.190,1080,socks4://176.32.70.190:1080,elite,true,1099,4624,80.9,80.7,362,176.32.70.190,2,jp,Tokyo,Tokyo,Asia/Tokyo,16509,"Amazon.com, Inc.",11,2026-12-05T12:28:43.540Z,2026-12-08T04:20:57.015Z
+socks4,27.152.176.84,30000,socks4://27.152.176.84:30000,elite,false,4499,4780,53.3,,15,23.162.24.34,1,jp,Tokyo,Tokyo,Asia/Tokyo,12198,JSMSR Network,7,2026-12-08T02:01:10.176Z,2026-12-08T04:27:50.635Z

@@ -6,11 +6,11 @@
     "url": "socks5://113.249.111.67:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1761,
-    "latency_median_ms": 2151,
+    "latency_ms": 2280,
+    "latency_median_ms": 1997.5,
     "uptime_24h": 95.1,
-    "uptime_7d": 95.5,
-    "checks_7d": 778,
+    "uptime_7d": 96,
+    "checks_7d": 915,
     "exit_ip": "113.249.111.67",
     "exit_shared": 1,
     "country": "cn",
@@ -21,6 +21,6 @@
     "asn_org": "Chongqing Telecom",
     "sources_count": 21,
     "first_seen": "2026-08-26T20:12:07.501Z",
-    "last_checked": "2026-12-07T04:34:05.673Z"
+    "last_checked": "2026-12-08T04:29:14.704Z"
   }
 ]

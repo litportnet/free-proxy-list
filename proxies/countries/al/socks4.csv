@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,80.78.74.66,65530,socks4://80.78.74.66:65530,elite,true,3723,715,31.3,59.4,759,80.78.74.66,1,al,Durrës County,Nikël,Europe/Tirane,21183,Vodafone Albania Sh.A.,13,2025-09-05T20:06:32.078Z,2026-12-07T04:30:29.210Z
-socks4,80.78.78.106,65530,socks4://80.78.78.106:65530,elite,false,3716,2717,52.8,58,843,80.78.78.106,1,al,Tirana,Tirana,Europe/Tirane,21183,Vodafone Albania Sh.A.,13,2025-09-05T20:06:27.738Z,2026-12-07T04:31:31.518Z
+socks4,185.190.90.2,4145,socks4://185.190.90.2:4145,elite,false,675,679,56.2,57.1,673,185.190.90.2,1,al,Durrës County,Durrës,Europe/Tirane,212637,LightNet Sh.p.k.,21,2025-09-04T23:49:13.395Z,2026-12-08T04:21:35.363Z

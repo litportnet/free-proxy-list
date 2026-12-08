@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "185.143.176.162",
+    "port": 1080,
+    "url": "socks5://185.143.176.162:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4164,
+    "latency_median_ms": 4164,
+    "uptime_24h": 43.6,
+    "uptime_7d": 45.1,
+    "checks_7d": 175,
+    "exit_ip": "185.143.176.162",
+    "exit_shared": 1,
+    "country": "ge",
+    "region": "Samegrelo and Zemo Svaneti",
+    "city": "Zugdidi",
+    "timezone": "Asia/Tbilisi",
+    "asn": 203136,
+    "asn_org": "LLC Ordunet",
+    "sources_count": 11,
+    "first_seen": "2026-12-06T19:45:12.607Z",
+    "last_checked": "2026-12-08T04:26:25.656Z"
+  }
+]

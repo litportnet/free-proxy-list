@@ -1,5 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,91.211.100.35,44744,socks4://91.211.100.35:44744,elite,true,654,647,45.8,63.5,869,91.211.100.35,1,pl,Mazovia,Warsaw,Europe/Warsaw,34494,Lukman Multimedia Sp. z o.o,14,2025-09-04T23:49:06.759Z,2026-12-07T04:33:40.842Z
-socks4,31.42.2.113,5678,socks4://31.42.2.113:5678,elite,false,669,665,50,61.2,905,31.42.1.124,1,pl,Silesia,Częstochowa,Europe/Warsaw,49528,MARCIN MALOLEPSZY @ALFANET,14,2025-09-04T23:49:13.919Z,2026-12-07T04:28:24.975Z
-socks4,185.32.4.65,4153,socks4://185.32.4.65:4153,elite,false,1853,698.5,17.6,41.9,766,185.32.4.102,1,pl,West Pomerania,Szczecin,Europe/Warsaw,60645,AS Consulting Sp. z o. o.,22,2025-09-04T23:49:05.562Z,2026-12-07T04:30:52.236Z
-socks4,46.151.118.108,5678,socks4://46.151.118.108:5678,elite,false,3784,1781,44.4,40.7,831,46.151.118.108,1,pl,Mazovia,Lipsko,Europe/Warsaw,197418,NET-KONT@KT P. Janicki i M. Pastuszka S.C.,22,2026-09-13T01:20:45.307Z,2026-12-07T04:33:21.318Z
+socks4,91.211.100.35,44744,socks4://91.211.100.35:44744,elite,true,781,736.5,69.3,63,867,91.211.100.35,1,pl,Mazovia,Warsaw,Europe/Warsaw,34494,Lukman Multimedia Sp. z o.o,14,2025-09-04T23:49:06.759Z,2026-12-08T04:24:14.378Z
+socks4,77.65.50.118,34159,socks4://77.65.50.118:34159,elite,false,3655,1307.5,51.8,62.7,903,77.65.50.118,1,pl,Greater Poland,Poznań,Europe/Warsaw,13110,INEA sp. z o.o.,14,2025-09-05T00:23:10.617Z,2026-12-08T04:27:00.350Z

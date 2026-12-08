@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,81.196.115.184,1080,socks5://81.196.115.184:1080,elite,false,965,1890.5,54,52.7,150,81.196.115.184,1,ro,Galați County,Galaţi,Europe/Bucharest,8708,DIGI ROMANIA S.A.,12,2026-12-06T02:36:09.876Z,2026-12-07T04:31:01.195Z
-socks5,81.196.21.238,1080,socks5://81.196.21.238:1080,elite,true,1837,1826,23.5,24.8,113,81.196.21.238,1,ro,Bucharest,Bucharest,Europe/Bucharest,8708,DIGI ROMANIA S.A.,10,2026-12-06T02:36:10.585Z,2026-12-07T04:26:09.373Z
+socks5,57.128.249.250,9052,socks5://57.128.249.250:9052,elite,true,1665,1698.5,36.9,35.7,718,45.128.116.4,1,ro,Giurgiu County,Giurgiu,Europe/Bucharest,51177,TIPZOR MEDIA SRL,20,2026-07-31T18:22:54.655Z,2026-12-08T04:21:40.055Z

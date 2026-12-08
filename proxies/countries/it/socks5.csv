@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,951,1976.5,64.7,64.7,68,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,10,2026-12-07T16:56:21.682Z,2026-12-08T04:27:14.899Z

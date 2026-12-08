@@ -1,5 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,103.248.228.166,5555,socks5://103.248.228.166:5555,elite,true,1107,1203.5,83.3,77.5,583,103.248.228.166,1,sg,Singapore,Singapore,Asia/Singapore,38136,Akari Networks,15,2026-11-18T00:47:46.596Z,2026-12-07T04:28:33.844Z
-socks5,185.190.58.203,1080,socks5://185.190.58.203:1080,elite,false,7933,2962,45.3,50.7,205,185.190.58.203,1,sg,Singapore,Singapore,Asia/Singapore,152900,Onidel Pty Ltd,14,2026-12-05T13:29:11.246Z,2026-12-07T04:27:54.791Z
-socks5,111.119.162.248,10924,socks5://111.119.162.248:10924,elite,true,6928,6824,47.6,32,565,47.236.210.224,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",21,2026-08-15T15:31:43.155Z,2026-12-07T04:26:51.072Z
-socks5,165.22.107.222,1080,socks5://165.22.107.222:1080,elite,true,1309,1326.5,72.7,,11,165.22.107.222,1,sg,Singapore,Singapore,Asia/Singapore,14061,"DigitalOcean, LLC",4,2026-12-07T02:48:56.087Z,2026-12-07T04:28:08.314Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "65.108.159.129",
+    "port": 8080,
+    "url": "http://65.108.159.129:8080",
+    "anonymity": "unknown",
+    "https": false,
+    "latency_ms": 651,
+    "latency_median_ms": 999.5,
+    "uptime_24h": 57.6,
+    "uptime_7d": 40.9,
+    "checks_7d": 181,
+    "exit_ip": "185.181.60.204",
+    "exit_shared": 1,
+    "country": "no",
+    "region": "Vestfold",
+    "city": "Sandefjord",
+    "timezone": "Europe/Oslo",
+    "asn": 56655,
+    "asn_org": "Gigahost AS",
+    "sources_count": 19,
+    "first_seen": "2025-10-15T14:38:47.521Z",
+    "last_checked": "2026-12-08T04:24:08.636Z"
+  }
+]

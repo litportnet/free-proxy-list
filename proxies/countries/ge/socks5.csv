@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,185.143.176.162,1080,socks5://185.143.176.162:1080,elite,false,4164,4164,43.6,45.1,175,185.143.176.162,1,ge,Samegrelo and Zemo Svaneti,Zugdidi,Asia/Tbilisi,203136,LLC Ordunet,11,2026-12-06T19:45:12.607Z,2026-12-08T04:26:25.656Z

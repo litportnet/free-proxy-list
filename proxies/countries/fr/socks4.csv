@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,2715,2072.5,100,100,396,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,11,2026-12-04T10:14:51.449Z,2026-12-07T04:27:48.521Z
+socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,777,726.5,97.9,99.4,538,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,13,2026-12-04T10:14:51.449Z,2026-12-08T04:27:26.798Z

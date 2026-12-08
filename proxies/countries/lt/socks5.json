@@ -6,13 +6,13 @@
     "url": "socks5://85.143.71.188:10808",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3832,
-    "latency_median_ms": 3360,
-    "uptime_24h": 46.8,
-    "uptime_7d": 32.5,
-    "checks_7d": 317,
+    "latency_ms": 3191,
+    "latency_median_ms": 4054,
+    "uptime_24h": 22.6,
+    "uptime_7d": 30.7,
+    "checks_7d": 303,
     "exit_ip": "89.124.11.17",
-    "exit_shared": 2,
+    "exit_shared": 3,
     "country": "lt",
     "region": "Vilnius",
     "city": "Vilnius",
@@ -21,6 +21,6 @@
     "asn_org": "Sabiedriba ar ierobezotu atbildibu DELSKA Latvia",
     "sources_count": 14,
     "first_seen": "2026-11-19T10:05:17.539Z",
-    "last_checked": "2026-12-07T04:31:57.673Z"
+    "last_checked": "2026-12-08T04:23:38.341Z"
   }
 ]

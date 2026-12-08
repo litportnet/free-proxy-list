@@ -1,7 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,31.43.63.70,4145,socks4://31.43.63.70:4145,elite,true,780,803,61.8,67.9,810,31.43.63.70,1,ua,Kyiv Oblast,Kaharlyk,Europe/Kyiv,50581,Ukrainian Telecommunication Group LLC,12,2025-09-04T23:49:01.032Z,2026-12-07T04:29:34.284Z
-socks4,193.105.62.11,58973,socks4://193.105.62.11:58973,elite,true,1651,666,50.9,58.6,802,193.105.62.11,1,ua,Zhytomyr Oblast,Baranivka,Europe/Kyiv,196906,PE Brunarsky Andrey Romanovich,21,2025-09-04T23:49:01.402Z,2026-12-07T04:25:45.866Z
-socks4,188.191.18.66,1080,socks4://188.191.18.66:1080,elite,true,892,895.5,33.7,56.4,724,188.191.18.66,1,ua,Crimea,Yalta,Europe/Simferopol,28761,CrimeaCom South LLC,13,2026-03-10T06:48:40.057Z,2026-12-07T04:30:01.474Z
-socks4,81.162.249.129,4153,socks4://81.162.249.129:4153,elite,true,7853,769.5,46.7,54,708,81.162.249.129,1,ua,Kyiv Oblast,Khotiv,Europe/Kyiv,44032,"PP ""TRC""City TV center""",21,2026-07-06T09:10:05.802Z,2026-12-07T04:25:37.459Z
-socks4,195.78.100.186,3629,socks4://195.78.100.186:3629,elite,true,694,1727.5,51.8,52.9,874,195.78.100.162,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,50772,"Ukrtranstelecom tc, ltd",21,2025-09-04T23:49:13.588Z,2026-12-07T04:24:10.184Z
-socks4,193.200.151.69,32777,socks4://193.200.151.69:32777,elite,true,2924,2040.5,35.4,42,762,193.200.151.69,1,ua,Odesa,Rozdilna,Europe/Kyiv,42905,LIMANET Ltd.,12,2025-09-05T00:23:08.492Z,2026-12-07T04:32:24.539Z
+socks4,37.52.13.164,5678,socks4://37.52.13.164:5678,elite,false,1572,1754.5,70.5,72.1,904,37.52.13.164,1,ua,Kyiv City,Kyiv,Europe/Kyiv,6849,JSC Ukrtelecom,13,2025-09-05T20:06:12.740Z,2026-12-08T04:22:57.878Z
+socks4,80.92.227.185,5678,socks4://80.92.227.185:5678,elite,false,728,765,57.1,51.5,759,80.92.227.185,1,ua,Kyiv City,Kyiv,Europe/Kyiv,1820,WNET TELECOM USA Corp.,22,2025-09-04T23:49:03.882Z,2026-12-08T04:28:23.834Z

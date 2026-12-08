@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.233.207.34,8080,http://103.233.207.34:8080,anonymous,true,3887,4277,30,40.3,377,103.233.207.34,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",15,2026-11-30T07:22:46.291Z,2026-12-07T04:30:18.789Z
-http,103.27.118.138,8080,http://103.27.118.138:8080,anonymous,false,1819,2443,72.7,33.6,143,103.27.118.138,1,mm,Yangon,Yangon,Asia/Yangon,58952,Frontiir Co. Ltd,17,2025-09-08T05:28:14.758Z,2026-12-07T04:29:55.179Z
+http,37.111.51.146,8080,http://37.111.51.146:8080,anonymous,true,1147,2663,36.3,39.9,701,37.111.51.146,1,mm,Shan State,Wein Nawng,Asia/Yangon,133385,Atom Myanmar Limited,11,2025-11-23T20:53:12.983Z,2026-12-08T04:24:45.680Z

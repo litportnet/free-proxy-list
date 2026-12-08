@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.158.8.123,3128,http://195.158.8.123:3128,elite,false,4552,3834,63.1,72.7,947,195.158.8.123,1,uz,Tashkent,Tashkent,Asia/Tashkent,8193,"""Uzbektelekom"" Joint Stock Company",25,2025-09-08T17:35:24.862Z,2026-12-07T04:29:31.654Z
-http,87.192.243.177,8080,http://87.192.243.177:8080,anonymous,false,9795,4466,23.8,19.4,304,87.192.243.177,1,uz,Tashkent,Tashkent,Asia/Tashkent,8193,"""Uzbektelekom"" Joint Stock Company",18,2026-11-18T08:52:01.084Z,2026-12-07T04:26:18.256Z

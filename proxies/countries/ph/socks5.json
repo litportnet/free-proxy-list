@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "150.228.188.60",
+    "port": 1080,
+    "url": "socks5://150.228.188.60:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1464,
+    "latency_median_ms": 3144.5,
+    "uptime_24h": 29.3,
+    "uptime_7d": 27.1,
+    "checks_7d": 495,
+    "exit_ip": "150.228.188.60",
+    "exit_shared": 1,
+    "country": "ph",
+    "region": "National Capital Region",
+    "city": "Manila",
+    "timezone": "Asia/Manila",
+    "asn": 14593,
+    "asn_org": "Space Exploration Technologies Corporation",
+    "sources_count": 15,
+    "first_seen": "2026-11-12T07:35:32.757Z",
+    "last_checked": "2026-12-08T04:21:40.066Z"
+  }
+]

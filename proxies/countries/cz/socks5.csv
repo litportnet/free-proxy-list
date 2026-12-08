@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,91.199.137.21,10000,socks5://91.199.137.21:10000,elite,true,9175,7393.5,66.4,67.7,279,91.184.249.101,2,cz,South Moravian,Veselí nad Moravou,Europe/Prague,62212,SmartApe OU,15,2026-12-04T10:14:51.782Z,2026-12-07T04:30:43.822Z
+socks5,151.249.105.106,1080,socks5://151.249.105.106:1080,elite,false,1013,2903.5,31.7,34.8,155,151.249.105.106,1,cz,Prague,Prague,Europe/Prague,44712,"eHAMnet, s.r.o.",13,2026-12-06T20:45:45.933Z,2026-12-08T04:26:47.927Z

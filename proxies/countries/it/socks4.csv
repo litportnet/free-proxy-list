@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,false,615,604,46.2,51.8,711,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-07T04:29:08.230Z
+socks4,84.247.236.86,48293,socks4://84.247.236.86:48293,elite,false,3644,3639,18.9,18,255,84.247.236.86,1,it,Trentino-Alto Adige,Canazei,Europe/Rome,31263,MYNET S.R.L.,13,2025-09-06T05:36:00.631Z,2026-12-08T04:28:07.775Z

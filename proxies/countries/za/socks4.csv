@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,196.216.133.18,1080,socks4://196.216.133.18:1080,elite,false,8425,2475.5,34.4,46.5,834,196.216.133.18,1,za,North West,Klerksdorp,Africa/Johannesburg,328471,HERO TELECOMS (PTY) LTD,12,2025-09-05T20:06:36.654Z,2026-12-07T04:30:33.411Z
