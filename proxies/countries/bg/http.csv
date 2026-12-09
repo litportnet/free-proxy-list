@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,151.237.84.9,8080,http://151.237.84.9:8080,anonymous,false,6581,5263.5,8.7,15.3,340,151.237.84.9,1,bg,Kardzhali,Kardzhali,Europe/Sofia,48233,Netroniks EOOD,26,2026-04-18T12:25:36.946Z,2026-12-08T04:29:20.995Z

@@ -6,11 +6,11 @@
     "url": "socks4://62.103.186.66:4153",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 7896,
-    "latency_median_ms": 750.5,
-    "uptime_24h": 38,
-    "uptime_7d": 49.2,
-    "checks_7d": 859,
+    "latency_ms": 8213,
+    "latency_median_ms": 1775,
+    "uptime_24h": 38.4,
+    "uptime_7d": 46.4,
+    "checks_7d": 815,
     "exit_ip": "62.103.186.66",
     "exit_shared": 1,
     "country": "gr",
@@ -21,6 +21,6 @@
     "asn_org": "Ote SA (Hellenic Telecommunications Organisation)",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:49:04.664Z",
-    "last_checked": "2026-12-08T04:25:10.019Z"
+    "last_checked": "2026-12-09T04:23:46.667Z"
   }
 ]

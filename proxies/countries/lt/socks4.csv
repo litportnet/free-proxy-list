@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,85.143.71.188,10808,socks4://85.143.71.188:10808,elite,true,3316,2634.5,20,34.2,345,89.124.11.17,3,lt,Vilnius,Vilnius,Europe/Vilnius,215373,Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,13,2026-11-19T13:06:53.010Z,2026-12-08T04:23:56.610Z
+socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,true,7739,1685.5,48.3,51.7,866,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-09T04:31:42.567Z

@@ -1,7 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,510,1031.5,79,88.5,999,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-08T04:26:48.956Z
-http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,4131,509.5,64.3,76.5,939,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-08T04:21:46.282Z
-socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,951,1976.5,64.7,64.7,68,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,10,2026-12-07T16:56:21.682Z,2026-12-08T04:27:14.899Z
-http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,1180,1200.5,41.7,54.3,878,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-08T04:27:35.610Z
-http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,2663,3473,57.9,40,720,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-08T04:26:10.667Z
-socks4,84.247.236.86,48293,socks4://84.247.236.86:48293,elite,false,3644,3639,18.9,18,255,84.247.236.86,1,it,Trentino-Alto Adige,Canazei,Europe/Rome,31263,MYNET S.R.L.,13,2025-09-06T05:36:00.631Z,2026-12-08T04:28:07.775Z
+http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,549,668,63.4,55.3,899,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-09T04:27:02.611Z
+socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,4370,5448,35.7,46.1,860,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-12-09T04:31:41.526Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,3701,3676,32.3,44,714,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-09T04:25:32.087Z
+http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,946,2055.5,53.1,43.8,774,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-09T04:29:59.011Z

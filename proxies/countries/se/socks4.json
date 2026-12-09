@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "188.150.229.60",
+    "port": 5678,
+    "url": "socks4://188.150.229.60:5678",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 947,
+    "latency_median_ms": 606,
+    "uptime_24h": 53.5,
+    "uptime_7d": 62.7,
+    "checks_7d": 856,
+    "exit_ip": "188.150.229.60",
+    "exit_shared": 1,
+    "country": "se",
+    "region": "Stockholm",
+    "city": "Kista",
+    "timezone": "Europe/Stockholm",
+    "asn": 1257,
+    "asn_org": "Tele2 Sverige AB",
+    "sources_count": 10,
+    "first_seen": "2026-03-19T00:40:14.786Z",
+    "last_checked": "2026-12-09T04:27:28.057Z"
+  }
+]

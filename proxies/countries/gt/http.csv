@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,200.119.141.114,999,http://200.119.141.114:999,anonymous,false,6883,4981,28.6,31.3,630,200.119.141.114,1,gt,Guatemala,Guatemala City,America/Guatemala,13682,"TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",16,2025-09-05T20:06:36.713Z,2026-12-08T04:23:18.497Z
-http,45.233.67.226,999,http://45.233.67.226:999,anonymous,false,4374,3644.5,21.7,24.5,473,45.233.64.2,1,gt,Jalapa,Jalapa,America/Guatemala,266755,CONECTIVIDAD Y TECNOLOGIA S.A.,16,2025-09-05T20:06:32.330Z,2026-12-08T04:27:02.413Z

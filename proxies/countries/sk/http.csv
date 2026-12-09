@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,188.121.168.60,8080,http://188.121.168.60:8080,anonymous,false,5621,4136,13.9,18,378,188.121.168.60,1,sk,Bratislava Region,Bratislava,Europe/Bratislava,43451,Slovanet a.s.,18,2026-04-13T02:01:01.423Z,2026-12-08T04:25:45.824Z

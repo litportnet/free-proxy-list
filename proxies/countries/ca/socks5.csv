@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,false,3015,828.5,41.1,49.1,772,104.28.214.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2026-12-08T04:29:10.525Z
+socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,false,220,211.5,47.6,48.3,768,104.28.246.50,1,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2026-12-09T04:27:21.304Z

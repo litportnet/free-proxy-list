@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,185.98.208.98,28000,socks4://185.98.208.98:28000,elite,true,665,672.5,48.8,55.3,824,185.98.208.98,1,sk,Trnava Region,Cífer,Europe/Bratislava,30929,GOLEM TECH s.r.o.,13,2026-02-25T19:09:07.562Z,2026-12-08T04:29:10.523Z
-http,188.121.168.60,8080,http://188.121.168.60:8080,anonymous,false,5621,4136,13.9,18,378,188.121.168.60,1,sk,Bratislava Region,Bratislava,Europe/Bratislava,43451,Slovanet a.s.,18,2026-04-13T02:01:01.423Z,2026-12-08T04:25:45.824Z

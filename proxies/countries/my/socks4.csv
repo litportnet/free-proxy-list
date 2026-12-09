@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,175.144.198.226,31694,socks4://175.144.198.226:31694,elite,false,3235,4201.5,9.1,12.6,167,175.144.198.13,1,my,Perak,Ipoh,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,13,2025-09-04T23:49:03.216Z,2026-12-08T04:20:04.580Z
+socks4,60.54.19.46,1080,socks4://60.54.19.46:1080,elite,false,2729,2952,22.2,18.7,411,60.54.19.45,1,my,Sarawak,Kuching,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,11,2026-03-10T04:47:34.369Z,2026-12-09T04:24:37.195Z

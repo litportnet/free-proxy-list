@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,31.13.239.6,1080,socks5://31.13.239.6:1080,elite,false,3955,3945,42.1,43.3,164,31.13.239.6,1,bg,Yambol,Elhovo,Europe/Sofia,34224,Neterra Ltd.,13,2026-12-06T21:46:15.536Z,2026-12-08T04:23:21.097Z

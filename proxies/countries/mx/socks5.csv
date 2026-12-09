@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,148.230.242.66,1080,socks5://148.230.242.66:1080,elite,true,628,1385,55.7,55.7,61,148.230.242.66,1,mx,Jalisco,Las Pintitas,America/Mexico_City,22884,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",10,2026-12-07T17:56:54.795Z,2026-12-08T04:24:38.937Z
+socks5,103.88.234.239,40011,socks5://103.88.234.239:40011,elite,true,305,331.5,68.9,81.4,720,104.28.193.189,1,mx,Guanajuato,León de los Aldama,America/Mexico_City,13335,"Cloudflare, Inc.",20,2026-09-17T12:35:34.143Z,2026-12-09T04:30:19.959Z

@@ -6,13 +6,13 @@
     "url": "socks5://183.106.215.208:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1040,
-    "latency_median_ms": 1107.5,
-    "uptime_24h": 88.2,
-    "uptime_7d": 86.7,
-    "checks_7d": 999,
+    "latency_ms": 1127,
+    "latency_median_ms": 1084,
+    "uptime_24h": 79.3,
+    "uptime_7d": 84.7,
+    "checks_7d": 1001,
     "exit_ip": "59.24.42.101",
-    "exit_shared": 1,
+    "exit_shared": 2,
     "country": "kr",
     "region": "Gyeongsangbuk-do",
     "city": "Gyeongju",
@@ -21,7 +21,7 @@
     "asn_org": "Korea Telecom",
     "sources_count": 16,
     "first_seen": "2026-10-05T02:32:54.806Z",
-    "last_checked": "2026-12-08T04:30:08.230Z"
+    "last_checked": "2026-12-09T04:24:50.051Z"
   },
   {
     "protocol": "socks5",
@@ -30,11 +30,11 @@
     "url": "socks5://121.169.46.116:1090",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1089,
-    "latency_median_ms": 1115.5,
-    "uptime_24h": 65,
-    "uptime_7d": 71.7,
-    "checks_7d": 978,
+    "latency_ms": 1066,
+    "latency_median_ms": 1397.5,
+    "uptime_24h": 75.4,
+    "uptime_7d": 72.9,
+    "checks_7d": 979,
     "exit_ip": "121.169.46.116",
     "exit_shared": 1,
     "country": "kr",
@@ -45,6 +45,6 @@
     "asn_org": "Korea Telecom",
     "sources_count": 23,
     "first_seen": "2025-09-04T23:50:06.749Z",
-    "last_checked": "2026-12-08T04:28:51.302Z"
+    "last_checked": "2026-12-09T04:26:12.899Z"
   }
 ]

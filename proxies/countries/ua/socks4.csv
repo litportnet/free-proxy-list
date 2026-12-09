@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,37.52.13.164,5678,socks4://37.52.13.164:5678,elite,false,1572,1754.5,70.5,72.1,904,37.52.13.164,1,ua,Kyiv City,Kyiv,Europe/Kyiv,6849,JSC Ukrtelecom,13,2025-09-05T20:06:12.740Z,2026-12-08T04:22:57.878Z
-socks4,80.92.227.185,5678,socks4://80.92.227.185:5678,elite,false,728,765,57.1,51.5,759,80.92.227.185,1,ua,Kyiv City,Kyiv,Europe/Kyiv,1820,WNET TELECOM USA Corp.,22,2025-09-04T23:49:03.882Z,2026-12-08T04:28:23.834Z
+socks4,80.92.227.185,5678,socks4://80.92.227.185:5678,elite,true,746,741.5,73.1,53.8,772,80.92.227.185,1,ua,Kyiv City,Kyiv,Europe/Kyiv,1820,WNET TELECOM USA Corp.,22,2025-09-04T23:49:03.882Z,2026-12-09T04:33:07.771Z

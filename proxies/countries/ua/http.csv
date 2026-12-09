@@ -1,6 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,194.44.255.112,8080,http://194.44.255.112:8080,anonymous,false,2326,3491.5,57.6,52.1,440,194.44.255.112,2,ua,Lviv,Lviv,Europe/Kyiv,3255,UARNet-Eksintech,19,2026-10-01T09:52:43.632Z,2026-12-08T04:23:00.470Z
-http,77.52.187.196,18080,http://77.52.187.196:18080,anonymous,true,3280,3712.5,32.6,28.1,555,77.52.187.196,1,ua,Dnipropetrovsk,Kryvyy Rih,Europe/Kyiv,21497,PrJSC VF UKRAINE,10,2025-09-05T23:20:39.584Z,2026-12-08T04:28:35.251Z
-http,92.249.110.22,8080,http://92.249.110.22:8080,anonymous,true,3301,2497.5,41,28,586,178.150.37.113,1,ua,Kyiv City,Kyiv,Europe/Kyiv,13188,CONTENT DELIVERY NETWORK LTD,19,2026-10-11T04:49:46.625Z,2026-12-08T04:30:03.554Z
-http,193.24.30.50,37777,http://193.24.30.50:37777,anonymous,false,4789,3925.5,31.4,26.1,590,193.24.30.50,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,31187,Ukrtechstroy Ltd,14,2025-09-05T20:06:28.189Z,2026-12-08T04:20:25.859Z
-http,91.210.117.184,8080,http://91.210.117.184:8080,anonymous,true,3359,2713.5,17.8,21.9,503,91.210.117.184,1,ua,Odesa,Odesa,Europe/Kyiv,203447,Miratel Ltd,18,2026-10-28T11:27:59.586Z,2026-12-08T04:25:52.540Z

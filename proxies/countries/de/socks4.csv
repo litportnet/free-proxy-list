@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,193.158.12.140,4153,socks4://193.158.12.140:4153,elite,true,1627,574,64,56.4,686,193.158.12.140,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,13,2025-09-05T20:06:32.865Z,2026-12-09T04:25:56.219Z
+socks4,179.253.66.78,1080,socks4://179.253.66.78:1080,elite,true,5793,5105.5,29.1,33,657,179.253.66.78,1,de,Hesse,Frankfurt am Main,Europe/Berlin,210546,CHSL ONE LTD,14,2026-11-25T09:20:42.319Z,2026-12-09T04:28:53.374Z
+socks4,176.115.192.185,1080,socks4://176.115.192.185:1080,elite,false,1544,1154,25,29,713,31.76.64.124,1,de,Hesse,Frankfurt am Main,Europe/Berlin,207957,SERV.HOST GROUP LTD,15,2026-11-18T04:49:49.582Z,2026-12-09T04:26:13.978Z

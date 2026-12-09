@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,109.160.97.49,4145,socks4://109.160.97.49:4145,elite,false,834,1072,43.4,46.2,691,109.160.97.49,1,bg,Ruse,Ruse,Europe/Sofia,205352,KABELNET LTD,23,2025-09-04T23:01:46.884Z,2026-12-08T04:27:35.579Z
-socks5,31.13.239.6,1080,socks5://31.13.239.6:1080,elite,false,3955,3945,42.1,43.3,164,31.13.239.6,1,bg,Yambol,Elhovo,Europe/Sofia,34224,Neterra Ltd.,13,2026-12-06T21:46:15.536Z,2026-12-08T04:23:21.097Z
-http,151.237.84.9,8080,http://151.237.84.9:8080,anonymous,false,6581,5263.5,8.7,15.3,340,151.237.84.9,1,bg,Kardzhali,Kardzhali,Europe/Sofia,48233,Netroniks EOOD,26,2026-04-18T12:25:36.946Z,2026-12-08T04:29:20.995Z
+socks4,77.238.79.111,5678,socks4://77.238.79.111:5678,elite,true,1743,1795.5,35.1,58.2,910,77.238.79.111,1,bg,Sofia-Capital,Sofia,Europe/Sofia,39135,Fiber 1 Ltd.,13,2025-09-04T23:48:55.201Z,2026-12-09T04:30:59.154Z
+socks4,79.110.118.15,1080,socks4://79.110.118.15:1080,elite,true,858,3861.5,58.3,51.2,812,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,13,2025-09-05T20:06:32.134Z,2026-12-09T04:26:22.450Z
+socks4,212.5.132.74,5678,socks4://212.5.132.74:5678,elite,false,718,1746,46.8,47.4,802,212.5.132.74,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,14,2025-09-04T23:48:55.238Z,2026-12-09T04:24:03.185Z
+socks4,109.160.97.49,4145,socks4://109.160.97.49:4145,elite,false,826,2517,41.3,43.8,694,109.160.97.49,1,bg,Ruse,Ruse,Europe/Sofia,205352,KABELNET LTD,23,2025-09-04T23:01:46.884Z,2026-12-09T04:26:37.163Z

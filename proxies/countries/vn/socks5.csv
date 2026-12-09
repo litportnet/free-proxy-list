@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,23.141.116.9,9000,socks5://23.141.116.9:9000,elite,false,9675,5337.5,33.3,32.9,803,23.141.116.9,1,vn,Ho Chi Minh City (HCMC),Ho Chi Minh City,Asia/Ho_Chi_Minh,153391,MINIUM NET LLC,16,2026-10-19T21:39:39.299Z,2026-12-08T04:25:22.450Z
-socks5,115.74.200.4,1080,socks5://115.74.200.4:1080,elite,false,4779,2682.5,30.5,29.2,708,115.74.200.4,1,vn,Ho Chi Minh City (HCMC),Thủ Dầu Một,Asia/Ho_Chi_Minh,7552,Viettel Group,20,2026-08-24T19:47:38.434Z,2026-12-08T04:22:26.261Z
+socks5,1.53.40.240,1080,socks5://1.53.40.240:1080,elite,false,2483,2795,28.9,29,668,118.69.218.132,1,vn,Ho Chi Minh City (HCMC),Ho Chi Minh City,Asia/Ho_Chi_Minh,18403,FPT Telecom Company,15,2026-10-29T11:40:59.812Z,2026-12-09T04:26:02.178Z

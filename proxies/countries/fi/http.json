@@ -1,16 +1,40 @@
 [
   {
     "protocol": "http",
+    "ip": "89.125.3.229",
+    "port": 80,
+    "url": "http://89.125.3.229:80",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 544,
+    "latency_median_ms": 569,
+    "uptime_24h": 100,
+    "uptime_7d": 100,
+    "checks_7d": 86,
+    "exit_ip": "89.125.3.229",
+    "exit_shared": 1,
+    "country": "fi",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "timezone": "Europe/Helsinki",
+    "asn": 57043,
+    "asn_org": "HOSTKEY B.V.",
+    "sources_count": 6,
+    "first_seen": "2026-12-08T14:07:40.437Z",
+    "last_checked": "2026-12-09T04:23:36.906Z"
+  },
+  {
+    "protocol": "http",
     "ip": "77.221.142.205",
     "port": 80,
     "url": "http://77.221.142.205:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 575,
+    "latency_ms": 585,
     "latency_median_ms": 577.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1007,
+    "checks_7d": 1005,
     "exit_ip": "104.22.167.38",
     "exit_shared": 1,
     "country": "fi",
@@ -21,6 +45,6 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 3,
     "first_seen": "2026-09-18T15:36:04.858Z",
-    "last_checked": "2026-12-08T04:24:08.092Z"
+    "last_checked": "2026-12-09T04:26:10.262Z"
   }
 ]

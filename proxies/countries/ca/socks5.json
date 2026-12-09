@@ -6,13 +6,13 @@
     "url": "socks5://70.38.101.182:40000",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 3015,
-    "latency_median_ms": 828.5,
-    "uptime_24h": 41.1,
-    "uptime_7d": 49.1,
-    "checks_7d": 772,
-    "exit_ip": "104.28.214.50",
-    "exit_shared": 2,
+    "latency_ms": 220,
+    "latency_median_ms": 211.5,
+    "uptime_24h": 47.6,
+    "uptime_7d": 48.3,
+    "checks_7d": 768,
+    "exit_ip": "104.28.246.50",
+    "exit_shared": 1,
     "country": "ca",
     "region": "Quebec",
     "city": "Montréal",
@@ -21,6 +21,6 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 16,
     "first_seen": "2026-11-19T19:10:04.602Z",
-    "last_checked": "2026-12-08T04:29:10.525Z"
+    "last_checked": "2026-12-09T04:27:21.304Z"
   }
 ]

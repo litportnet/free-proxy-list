@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,102.36.133.62,8080,http://102.36.133.62:8080,anonymous,false,6212,6141.5,11.1,22.4,517,102.36.133.62,1,ng,Lagos,Lagos,Africa/Lagos,328556,SYSCODES COMMUNICATIONS LIMITED,22,2025-09-05T20:06:36.945Z,2026-12-09T04:27:01.049Z

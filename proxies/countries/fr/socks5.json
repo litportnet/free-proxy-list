@@ -6,11 +6,11 @@
     "url": "socks5://51.159.222.74:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 595,
-    "latency_median_ms": 608.5,
+    "latency_ms": 603,
+    "latency_median_ms": 622.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 64,
+    "checks_7d": 207,
     "exit_ip": "51.159.222.74",
     "exit_shared": 1,
     "country": "fr",
@@ -19,9 +19,9 @@
     "timezone": "Europe/Paris",
     "asn": 12876,
     "asn_org": "Scaleway SAS",
-    "sources_count": 8,
+    "sources_count": 14,
     "first_seen": "2026-12-07T17:56:54.795Z",
-    "last_checked": "2026-12-08T04:29:07.395Z"
+    "last_checked": "2026-12-09T04:28:32.016Z"
   },
   {
     "protocol": "socks5",
@@ -30,11 +30,11 @@
     "url": "socks5://137.74.12.203:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 673,
-    "latency_median_ms": 1656.5,
-    "uptime_24h": 97.2,
-    "uptime_7d": 98.7,
-    "checks_7d": 537,
+    "latency_ms": 1036,
+    "latency_median_ms": 1854.5,
+    "uptime_24h": 99.3,
+    "uptime_7d": 98.8,
+    "checks_7d": 679,
     "exit_ip": "137.74.12.203",
     "exit_shared": 2,
     "country": "fr",
@@ -45,6 +45,6 @@
     "asn_org": "OVH SAS",
     "sources_count": 14,
     "first_seen": "2026-12-04T10:14:51.782Z",
-    "last_checked": "2026-12-08T04:25:32.893Z"
+    "last_checked": "2026-12-09T04:28:37.231Z"
   }
 ]

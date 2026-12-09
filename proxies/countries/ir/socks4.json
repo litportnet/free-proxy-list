@@ -6,11 +6,11 @@
     "url": "socks4://46.100.44.35:1086",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 8085,
-    "latency_median_ms": 2979.5,
-    "uptime_24h": 43.1,
-    "uptime_7d": 46.1,
-    "checks_7d": 825,
+    "latency_ms": 998,
+    "latency_median_ms": 1978,
+    "uptime_24h": 50.8,
+    "uptime_7d": 48.3,
+    "checks_7d": 843,
     "exit_ip": "46.100.44.35",
     "exit_shared": 1,
     "country": "ir",
@@ -21,6 +21,6 @@
     "asn_org": "Iran Telecommunication Company PJS",
     "sources_count": 15,
     "first_seen": "2026-11-26T12:35:02.107Z",
-    "last_checked": "2026-12-08T04:22:40.276Z"
+    "last_checked": "2026-12-09T04:23:09.098Z"
   }
 ]

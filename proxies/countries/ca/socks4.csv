@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,true,3090,1083,44.9,51.1,743,104.28.214.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2026-12-08T04:28:20.176Z
-socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,331,1359,43.6,45.1,884,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-08T04:23:37.298Z
+socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,3371,1354,49.6,46.3,887,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-09T04:28:33.597Z

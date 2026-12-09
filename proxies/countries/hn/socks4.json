@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "45.190.13.12",
+    "port": 1080,
+    "url": "socks4://45.190.13.12:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 475,
+    "latency_median_ms": 1457,
+    "uptime_24h": 42.2,
+    "uptime_7d": 47.1,
+    "checks_7d": 788,
+    "exit_ip": "45.190.13.194",
+    "exit_shared": 1,
+    "country": "hn",
+    "region": "Cortés Department",
+    "city": "Puerto Cortez",
+    "timezone": "America/Tegucigalpa",
+    "asn": 269934,
+    "asn_org": "AIR NETWORK S. DE R. L. DE C.V.",
+    "sources_count": 14,
+    "first_seen": "2026-11-17T15:42:58.923Z",
+    "last_checked": "2026-12-09T04:28:20.031Z"
+  }
+]

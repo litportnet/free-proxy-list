@@ -6,11 +6,11 @@
     "url": "http://8.208.98.106:3128",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 555,
-    "latency_median_ms": 709,
+    "latency_ms": 1439,
+    "latency_median_ms": 553,
     "uptime_24h": 98.6,
-    "uptime_7d": 99,
-    "checks_7d": 304,
+    "uptime_7d": 98.9,
+    "checks_7d": 446,
     "exit_ip": "8.208.98.106",
     "exit_shared": 1,
     "country": "gb",
@@ -21,7 +21,7 @@
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
     "sources_count": 12,
     "first_seen": "2026-12-06T01:35:47.817Z",
-    "last_checked": "2026-12-08T04:29:27.752Z"
+    "last_checked": "2026-12-09T04:25:22.217Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://198.244.254.77:3128",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 3256,
-    "latency_median_ms": 3921.5,
-    "uptime_24h": 67.6,
-    "uptime_7d": 72.8,
-    "checks_7d": 967,
+    "latency_ms": 8241,
+    "latency_median_ms": 4811.5,
+    "uptime_24h": 59.6,
+    "uptime_7d": 70.3,
+    "checks_7d": 963,
     "exit_ip": "198.244.254.77",
     "exit_shared": 1,
     "country": "gb",
@@ -45,6 +45,6 @@
     "asn_org": "OVH SAS",
     "sources_count": 22,
     "first_seen": "2026-03-12T10:16:41.859Z",
-    "last_checked": "2026-12-08T04:21:22.408Z"
+    "last_checked": "2026-12-09T04:27:12.999Z"
   }
 ]

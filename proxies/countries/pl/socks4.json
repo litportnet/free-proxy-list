@@ -1,40 +1,16 @@
 [
   {
     "protocol": "socks4",
-    "ip": "91.211.100.35",
-    "port": 44744,
-    "url": "socks4://91.211.100.35:44744",
-    "anonymity": "elite",
-    "https": true,
-    "latency_ms": 781,
-    "latency_median_ms": 736.5,
-    "uptime_24h": 69.3,
-    "uptime_7d": 63,
-    "checks_7d": 867,
-    "exit_ip": "91.211.100.35",
-    "exit_shared": 1,
-    "country": "pl",
-    "region": "Mazovia",
-    "city": "Warsaw",
-    "timezone": "Europe/Warsaw",
-    "asn": 34494,
-    "asn_org": "Lukman Multimedia Sp. z o.o",
-    "sources_count": 14,
-    "first_seen": "2025-09-04T23:49:06.759Z",
-    "last_checked": "2026-12-08T04:24:14.378Z"
-  },
-  {
-    "protocol": "socks4",
     "ip": "77.65.50.118",
     "port": 34159,
     "url": "socks4://77.65.50.118:34159",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 3655,
-    "latency_median_ms": 1307.5,
-    "uptime_24h": 51.8,
-    "uptime_7d": 62.7,
-    "checks_7d": 903,
+    "latency_ms": 2096,
+    "latency_median_ms": 1622.5,
+    "uptime_24h": 38.2,
+    "uptime_7d": 61,
+    "checks_7d": 847,
     "exit_ip": "77.65.50.118",
     "exit_shared": 1,
     "country": "pl",
@@ -45,6 +21,6 @@
     "asn_org": "INEA sp. z o.o.",
     "sources_count": 14,
     "first_seen": "2025-09-05T00:23:10.617Z",
-    "last_checked": "2026-12-08T04:27:00.350Z"
+    "last_checked": "2026-12-09T04:32:00.965Z"
   }
 ]

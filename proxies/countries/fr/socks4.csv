@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,777,726.5,97.9,99.4,538,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,13,2026-12-04T10:14:51.449Z,2026-12-08T04:27:26.798Z
+socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,573,1316,98.6,99.3,682,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,13,2026-12-04T10:14:51.449Z,2026-12-09T04:27:11.959Z
+socks4,77.221.152.59,1080,socks4://77.221.152.59:1080,elite,true,2297,7257.5,32.6,32.8,534,77.221.152.59,1,fr,Île-de-France,Paris,Europe/Paris,210644,AEZA GROUP LLC,15,2026-11-23T05:53:37.693Z,2026-12-09T04:33:17.197Z
+socks4,92.205.186.129,1080,socks4://92.205.186.129:1080,elite,false,5493,6902,26.3,31.9,549,92.205.186.129,1,fr,Grand Est,Strasbourg,Europe/Paris,21499,Host Europe GmbH,12,2026-06-13T08:09:02.541Z,2026-12-09T04:24:34.576Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "45.182.22.249",
+    "port": 999,
+    "url": "http://45.182.22.249:999",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 7639,
+    "latency_median_ms": 4588.5,
+    "uptime_24h": 16.7,
+    "uptime_7d": 6.4,
+    "checks_7d": 94,
+    "exit_ip": "177.10.184.202",
+    "exit_shared": 1,
+    "country": "hn",
+    "region": "Cortés Department",
+    "city": "San Pedro Sula",
+    "timezone": "America/Tegucigalpa",
+    "asn": 263725,
+    "asn_org": "MULTICABLE DE HONDURAS",
+    "sources_count": 13,
+    "first_seen": "2026-06-29T12:30:39.712Z",
+    "last_checked": "2026-12-09T04:28:42.438Z"
+  }
+]

@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,176.32.70.190,1080,socks4://176.32.70.190:1080,elite,true,1099,4624,80.9,80.7,362,176.32.70.190,2,jp,Tokyo,Tokyo,Asia/Tokyo,16509,"Amazon.com, Inc.",11,2026-12-05T12:28:43.540Z,2026-12-08T04:20:57.015Z
-socks4,27.152.176.84,30000,socks4://27.152.176.84:30000,elite,false,4499,4780,53.3,,15,23.162.24.34,1,jp,Tokyo,Tokyo,Asia/Tokyo,12198,JSMSR Network,7,2026-12-08T02:01:10.176Z,2026-12-08T04:27:50.635Z
+socks4,111.119.162.248,10934,socks4://111.119.162.248:10934,elite,false,9402,4279.5,8,29.4,255,8.216.119.64,2,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",18,2026-08-15T15:31:46.214Z,2026-12-09T04:31:50.466Z
+socks4,111.119.162.248,10918,socks4://111.119.162.248:10918,elite,true,1874,5639,16.7,16.5,200,8.216.119.64,2,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",21,2026-08-15T15:31:45.859Z,2026-12-09T04:30:04.787Z

@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,110.93.218.62,8080,http://110.93.218.62:8080,elite,false,3894,3962.5,16.7,17.5,275,110.93.218.62,1,pk,Sindh,Karachi,Asia/Karachi,38193,Transworld Associates (Pvt.) Ltd.,20,2026-10-09T15:30:04.299Z,2026-12-08T04:24:14.381Z
-http,163.128.74.6,8080,http://163.128.74.6:8080,elite,true,1288,3997,33.3,,24,163.128.74.6,1,pk,Sindh,Karachi,Asia/Karachi,154553,NetClick (Private) Limited,11,2026-12-07T23:59:58.307Z,2026-12-08T04:22:29.361Z

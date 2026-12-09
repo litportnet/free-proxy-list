@@ -1,7 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,542,542,89.1,97.7,994,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-08T04:24:22.170Z
-http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,521,529,89.6,96.7,1004,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-08T04:27:20.057Z
-http,45.94.21.125,10809,http://45.94.21.125:10809,elite,true,1250,1876.5,93,93,57,2.59.253.251,1,pl,Mazovia,Warsaw,Europe/Warsaw,215730,H2NEXUS CLOUD SERVICES - FZCO,13,2026-12-07T18:57:26.898Z,2026-12-08T04:21:03.810Z
-socks4,91.211.100.35,44744,socks4://91.211.100.35:44744,elite,true,781,736.5,69.3,63,867,91.211.100.35,1,pl,Mazovia,Warsaw,Europe/Warsaw,34494,Lukman Multimedia Sp. z o.o,14,2025-09-04T23:49:06.759Z,2026-12-08T04:24:14.378Z
-socks4,77.65.50.118,34159,socks4://77.65.50.118:34159,elite,false,3655,1307.5,51.8,62.7,903,77.65.50.118,1,pl,Greater Poland,Poznań,Europe/Warsaw,13110,INEA sp. z o.o.,14,2025-09-05T00:23:10.617Z,2026-12-08T04:27:00.350Z
-socks5,185.100.85.64,1080,socks5://185.100.85.64:1080,elite,true,1137,1138.5,20,28.2,719,88.218.50.172,1,pl,Pomerania,Gdańsk,Europe/Warsaw,200088,Artnet Sp. z o.o.,15,2026-11-20T21:23:53.788Z,2026-12-08T04:29:52.641Z
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,586,513,100,100,1007,162.158.102.185,1,pl,Mazovia,Warsaw,Europe/Warsaw,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-09T04:33:05.092Z
+socks4,77.65.50.118,34159,socks4://77.65.50.118:34159,elite,false,2096,1622.5,38.2,61,847,77.65.50.118,1,pl,Greater Poland,Poznań,Europe/Warsaw,13110,INEA sp. z o.o.,14,2025-09-05T00:23:10.617Z,2026-12-09T04:32:00.965Z
+http,23.132.28.60,3137,http://23.132.28.60:3137,elite,false,1911,1145.5,12.5,16,125,199.19.77.18,1,pl,Pomerania,Gdańsk,Europe/Warsaw,203662,3K33 sp. z o.o.,14,2026-12-06T09:39:53.956Z,2026-12-09T04:22:43.800Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,64.176.7.157,10808,socks5://64.176.7.157:10808,elite,false,997,1009.5,60.3,60.7,313,64.176.7.157,1,cl,Santiago Metropolitan,Santiago,America/Santiago,20473,"The Constant Company, LLC",14,2026-12-05T22:34:03.938Z,2026-12-08T04:21:21.891Z
+socks5,64.176.7.157,10808,socks5://64.176.7.157:10808,elite,false,1003,1090.5,45.5,56.2,445,64.176.7.157,1,cl,Santiago Metropolitan,Santiago,America/Santiago,20473,"The Constant Company, LLC",14,2026-12-05T22:34:03.938Z,2026-12-09T04:28:03.899Z

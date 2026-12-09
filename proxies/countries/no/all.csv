@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,65.108.159.129,8080,http://65.108.159.129:8080,unknown,false,651,999.5,57.6,40.9,181,185.181.60.204,1,no,Vestfold,Sandefjord,Europe/Oslo,56655,Gigahost AS,19,2025-10-15T14:38:47.521Z,2026-12-08T04:24:08.636Z

@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,88.245.138.87,1080,socks4://88.245.138.87:1080,elite,true,871,1160.5,64,63,964,88.245.138.87,1,tr,Yalova,Yalova,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,1,2026-03-17T17:23:30.403Z,2026-12-08T04:23:45.676Z
-socks4,176.235.182.90,1080,socks4://176.235.182.90:1080,elite,false,1005,813.5,48.2,54.6,933,176.235.182.90,1,tr,Bursa Province,İznik,Europe/Istanbul,34984,Superonline Iletisim Hizmetleri A.S.,13,2025-09-05T20:06:15.400Z,2026-12-08T04:23:00.468Z
-socks4,176.88.166.190,5678,socks4://176.88.166.190:5678,elite,false,771,798.5,38.5,45.7,877,176.88.166.190,1,tr,Burdur,Gölhisar,Europe/Istanbul,34984,Superonline Iletisim Hizmetleri A.S.,21,2025-09-04T23:49:01.725Z,2026-12-08T04:26:05.453Z
+socks4,88.245.138.87,1080,socks4://88.245.138.87:1080,elite,false,1852,839,52.1,59.6,961,88.245.138.87,1,tr,Uşak,Uşak,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,1,2026-03-17T17:23:30.403Z,2026-12-09T04:25:34.221Z

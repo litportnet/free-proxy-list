@@ -1,2 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,151.249.105.106,1080,socks5://151.249.105.106:1080,elite,false,1013,2903.5,31.7,34.8,155,151.249.105.106,1,cz,Prague,Prague,Europe/Prague,44712,"eHAMnet, s.r.o.",13,2026-12-06T20:45:45.933Z,2026-12-08T04:26:47.927Z
+socks5,91.199.137.21,10000,socks5://91.199.137.21:10000,elite,true,7916,5459.5,76.5,69,474,91.184.249.101,2,cz,South Moravian,Veselí nad Moravou,Europe/Prague,62212,SmartApe OU,15,2026-12-04T10:14:51.782Z,2026-12-09T04:31:07.498Z
+socks5,176.62.237.51,1080,socks5://176.62.237.51:1080,elite,false,3885,1436,17.1,31.1,637,176.62.237.51,1,cz,South Bohemian Region,Vlachovo Březí,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-11-06T06:18:58.776Z,2026-12-09T04:24:18.213Z
+socks5,178.213.42.122,1080,socks5://178.213.42.122:1080,elite,true,4185,3891.5,27.6,27.6,87,178.213.42.122,1,cz,South Moravian,Slavkov u Brna,Europe/Prague,51524,Ales Tesacek,8,2026-12-08T09:04:51.544Z,2026-12-09T04:32:23.702Z
+socks5,91.139.81.211,1080,socks5://91.139.81.211:1080,elite,false,7917,2836,23.6,23.6,89,91.139.81.211,1,cz,Central Bohemia,Lužec nad Vltavou,Europe/Prague,13036,T-Mobile Czech Republic a.s.,8,2026-12-08T06:03:15.760Z,2026-12-09T04:26:35.605Z
+socks5,176.62.229.96,1080,socks5://176.62.229.96:1080,elite,false,7954,4988,75,,8,176.62.229.96,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,49985,IP4ISP z.s.p.o,5,2026-12-09T03:14:24.009Z,2026-12-09T04:28:17.434Z

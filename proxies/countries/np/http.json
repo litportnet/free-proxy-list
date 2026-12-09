@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "110.34.8.110",
+    "port": 8080,
+    "url": "http://110.34.8.110:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 2259,
+    "latency_median_ms": 3273,
+    "uptime_24h": 15.9,
+    "uptime_7d": 14.5,
+    "checks_7d": 235,
+    "exit_ip": "110.34.13.4",
+    "exit_shared": 1,
+    "country": "np",
+    "region": "Lumbini Province",
+    "city": "Butwāl",
+    "timezone": "Asia/Kathmandu",
+    "asn": 4007,
+    "asn_org": "Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",
+    "sources_count": 21,
+    "first_seen": "2025-09-05T20:06:38.031Z",
+    "last_checked": "2026-12-09T04:25:50.866Z"
+  }
+]

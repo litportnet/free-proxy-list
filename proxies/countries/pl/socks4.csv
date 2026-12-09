@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,91.211.100.35,44744,socks4://91.211.100.35:44744,elite,true,781,736.5,69.3,63,867,91.211.100.35,1,pl,Mazovia,Warsaw,Europe/Warsaw,34494,Lukman Multimedia Sp. z o.o,14,2025-09-04T23:49:06.759Z,2026-12-08T04:24:14.378Z
-socks4,77.65.50.118,34159,socks4://77.65.50.118:34159,elite,false,3655,1307.5,51.8,62.7,903,77.65.50.118,1,pl,Greater Poland,Poznań,Europe/Warsaw,13110,INEA sp. z o.o.,14,2025-09-05T00:23:10.617Z,2026-12-08T04:27:00.350Z
+socks4,77.65.50.118,34159,socks4://77.65.50.118:34159,elite,false,2096,1622.5,38.2,61,847,77.65.50.118,1,pl,Greater Poland,Poznań,Europe/Warsaw,13110,INEA sp. z o.o.,14,2025-09-05T00:23:10.617Z,2026-12-09T04:32:00.965Z

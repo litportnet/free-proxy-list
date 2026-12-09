@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,175.107.30.126,1080,socks5://175.107.30.126:1080,elite,false,3220,3231.5,31,35.1,402,175.107.30.126,1,pk,Punjab,Lahore,Asia/Karachi,23888,"National Telecommunication Corporation HQ,",16,2026-10-12T10:05:07.974Z,2026-12-08T04:24:33.712Z
-socks5,149.40.242.118,1080,socks5://149.40.242.118:1080,elite,false,4394,2489.5,29.6,31.9,617,149.40.242.118,1,pk,Punjab,Lahore,Asia/Karachi,174,"Cogent Communications, LLC",15,2026-10-13T21:23:42.316Z,2026-12-08T04:23:37.822Z
+socks5,103.4.95.90,1080,socks5://103.4.95.90:1080,elite,false,1588,2688,27.4,35.1,733,103.4.95.90,1,pk,Punjab,Lahore,Asia/Karachi,45773,"PERN AS Content Servie Provider, Islamabad, Pakistan",16,2026-10-19T06:31:42.799Z,2026-12-09T04:29:28.833Z
+socks5,110.93.218.62,1080,socks5://110.93.218.62:1080,elite,true,3302,3284,20,34.5,740,110.93.218.62,1,pk,Sindh,Karachi,Asia/Karachi,38193,Transworld Associates (Pvt.) Ltd.,16,2026-10-10T02:35:57.144Z,2026-12-09T04:28:24.213Z
+socks5,110.93.205.254,1080,socks5://110.93.205.254:1080,elite,false,2176,3209,21.4,20.1,423,117.20.28.218,1,pk,Punjab,Lahore,Asia/Karachi,38193,Transworld Associates (Pvt.) Ltd.,16,2026-10-12T12:06:06.955Z,2026-12-09T04:27:46.660Z
