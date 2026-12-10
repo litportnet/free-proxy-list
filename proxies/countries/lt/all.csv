@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,7182,5105.5,67.1,76.3,968,84.55.46.85,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-09T04:23:48.218Z
-socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,true,7739,1685.5,48.3,51.7,866,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-09T04:31:42.567Z
+http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,4109,3998.5,55.8,73,962,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-10T04:28:52.502Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,5817,4679,50.8,64,940,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-10T04:24:46.780Z
+socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,false,1656,2701,53.4,49.5,857,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-10T04:22:50.250Z

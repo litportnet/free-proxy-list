@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,192.82.55.118,1080,socks5://192.82.55.118:1080,elite,true,6511,3685.5,32.4,44.2,344,192.82.55.118,1,ph,Calabarzon,Taytay,Asia/Manila,137074,Responsible Internet Sustainability Effort,14,2026-12-06T03:36:41.454Z,2026-12-09T04:32:22.106Z
-socks5,180.194.2.118,1080,socks5://180.194.2.118:1080,elite,false,1362,2383,39.8,41.4,326,180.194.2.118,1,ph,Zamboanga Peninsula,Dipolog,Asia/Manila,9299,Philippine Long Distance Telephone Company,13,2026-12-06T11:40:56.589Z,2026-12-09T04:32:31.601Z
+socks5,192.82.55.118,1080,socks5://192.82.55.118:1080,elite,false,1463,1963,41.3,43.3,469,192.82.55.118,1,ph,Calabarzon,Taytay,Asia/Manila,137074,Responsible Internet Sustainability Effort,14,2026-12-06T03:36:41.454Z,2026-12-10T04:28:27.671Z

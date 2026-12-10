@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,185.114.89.74,1080,socks4://185.114.89.74:1080,elite,false,746,1491,60.8,56.4,679,185.114.89.74,1,lb,North Lebanon,Tripoli,Asia/Beirut,50500,BITAR NET SARL,14,2025-12-18T07:04:07.164Z,2026-12-09T04:29:37.601Z
+socks4,185.114.89.74,1080,socks4://185.114.89.74:1080,elite,false,759,772.5,55.9,53.5,665,185.114.89.74,1,lb,North Lebanon,Tripoli,Asia/Beirut,50500,BITAR NET SARL,14,2025-12-18T07:04:07.164Z,2026-12-10T04:23:44.133Z

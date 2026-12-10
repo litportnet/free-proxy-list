@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "85.122.120.46",
+    "port": 30000,
+    "url": "socks4://85.122.120.46:30000",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4632,
+    "latency_median_ms": 4466.5,
+    "uptime_24h": 13.3,
+    "uptime_7d": null,
+    "checks_7d": 47,
+    "exit_ip": "85.122.120.46",
+    "exit_shared": 1,
+    "country": "ro",
+    "region": "Constanța County",
+    "city": "Năvodari",
+    "timezone": "Europe/Bucharest",
+    "asn": 39347,
+    "asn_org": "STYLISH BY A&L SRL",
+    "sources_count": 13,
+    "first_seen": "2026-07-12T05:19:05.582Z",
+    "last_checked": "2026-12-10T04:27:08.550Z"
+  }
+]

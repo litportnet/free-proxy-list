@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,182.53.197.41,3128,http://182.53.197.41:3128,anonymous,true,1101,5376,19.3,31,690,182.53.197.41,1,th,Chiang Mai,Chiang Mai,Asia/Bangkok,23969,TOT Public Company Limited,18,2026-11-29T04:08:24.114Z,2026-12-09T04:23:48.742Z
-http,180.180.156.111,80,http://180.180.156.111:80,anonymous,false,1218,3793,19.3,27.4,605,180.180.156.111,1,th,Chon Buri,Phan Thong,Asia/Bangkok,23969,TOT Public Company Limited,19,2026-10-21T11:59:49.537Z,2026-12-09T04:23:35.878Z
-http,182.52.136.41,8080,http://182.52.136.41:8080,anonymous,true,2194,4295.5,8.2,8.8,147,182.52.136.41,1,th,Bangkok,Bangkok,Asia/Bangkok,23969,TOT Public Company Limited,20,2026-10-18T13:22:34.644Z,2026-12-09T04:28:35.679Z
+http,182.52.136.39,80,http://182.52.136.39:80,anonymous,false,8344,6488.5,6.9,15.6,231,182.52.136.39,1,th,Bangkok,Bangkok,Asia/Bangkok,23969,TOT Public Company Limited,20,2026-10-16T21:01:34.822Z,2026-12-10T04:19:12.506Z
+http,49.48.88.132,8080,http://49.48.88.132:8080,anonymous,true,4715,1603,45.5,,22,49.48.88.132,1,th,Surin,Surin,Asia/Bangkok,45758,Advanced Wireless Network Company Limited,9,2026-12-10T00:25:34.734Z,2026-12-10T04:24:45.746Z
+http,203.150.113.234,8080,http://203.150.113.234:8080,anonymous,false,7809,4051.5,66.7,,12,203.150.113.234,1,th,Bangkok,Bangkok,Asia/Bangkok,4618,Internet Thailand Company Limited,9,2026-01-04T03:39:58.801Z,2026-12-10T04:20:09.365Z

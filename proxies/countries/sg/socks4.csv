@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,43.160.245.155,8080,socks4://43.160.245.155:8080,elite,true,2579,4405,43.2,52.1,933,43.160.245.155,1,sg,Singapore,Singapore,Asia/Singapore,132203,"Tencent Building, Kejizhongyi Avenue",21,2026-08-12T12:53:42.463Z,2026-12-09T04:24:35.640Z
-socks4,111.119.162.248,10911,socks4://111.119.162.248:10911,elite,true,1160,3330.5,36.6,,41,8.219.29.193,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",4,2026-08-04T20:13:55.428Z,2026-12-09T04:29:14.261Z
+socks4,125.122.85.62,50000,socks4://125.122.85.62:50000,elite,false,8185,4134,71.6,61.8,186,172.104.48.64,3,sg,Singapore,Singapore,Asia/Singapore,63949,Akamai Connected Cloud,14,2026-12-08T14:07:30.885Z,2026-12-10T04:21:57.987Z

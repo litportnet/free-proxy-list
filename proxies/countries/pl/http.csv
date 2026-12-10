@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,586,513,100,100,1007,162.158.102.185,1,pl,Mazovia,Warsaw,Europe/Warsaw,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-09T04:33:05.092Z
-http,23.132.28.60,3137,http://23.132.28.60:3137,elite,false,1911,1145.5,12.5,16,125,199.19.77.18,1,pl,Pomerania,Gdańsk,Europe/Warsaw,203662,3K33 sp. z o.o.,14,2026-12-06T09:39:53.956Z,2026-12-09T04:22:43.800Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,601,540,87.1,91.6,900,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-10T04:24:39.530Z

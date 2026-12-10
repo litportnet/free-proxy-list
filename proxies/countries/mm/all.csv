@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,37.111.51.146,8080,http://37.111.51.146:8080,anonymous,false,2285,4686.5,37.9,40.1,713,37.111.51.146,1,mm,Shan State,Wein Nawng,Asia/Yangon,133385,Atom Myanmar Limited,11,2025-11-23T20:53:12.983Z,2026-12-09T04:26:15.594Z
-http,103.233.207.34,8080,http://103.233.207.34:8080,anonymous,false,4515,4844.5,15,37,476,103.233.207.34,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",15,2026-11-30T07:22:46.291Z,2026-12-09T04:28:32.029Z
+socks4,154.18.220.190,5678,socks4://154.18.220.190:5678,elite,false,2370,2347,64.8,59.4,838,154.18.220.190,1,mm,Yangon,Yangon,Asia/Yangon,136975,Global Technology,10,2025-11-01T10:33:30.995Z,2026-12-10T04:28:05.584Z
+socks5,103.233.207.34,1080,socks5://103.233.207.34:1080,elite,false,5634,6520.5,31.7,44.8,890,103.233.207.34,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",14,2026-11-30T18:28:43.854Z,2026-12-10T04:20:18.644Z

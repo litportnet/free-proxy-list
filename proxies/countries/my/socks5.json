@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "111.119.162.248",
+    "port": 10911,
+    "url": "socks5://111.119.162.248:10911",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 2325,
+    "latency_median_ms": 3600,
+    "uptime_24h": 36,
+    "uptime_7d": 22.1,
+    "checks_7d": 68,
+    "exit_ip": "47.250.100.4",
+    "exit_shared": 3,
+    "country": "my",
+    "region": "Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "timezone": "Asia/Kuala_Lumpur",
+    "asn": 45102,
+    "asn_org": "Alibaba (US) Technology Co., Ltd.",
+    "sources_count": 12,
+    "first_seen": "2026-08-04T18:14:00.181Z",
+    "last_checked": "2026-12-10T04:27:40.576Z"
+  }
+]

@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,1045,1075,100,99.9,1003,172.68.210.152,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-09T04:23:30.651Z
-http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,949,1204,100,99.8,1007,108.162.249.88,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-09T04:32:26.860Z
-http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,2331,1227,100,99.7,1004,104.22.127.45,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-09T04:30:37.254Z
+http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,883,817.5,100,99.9,1003,162.158.168.158,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-10T04:27:26.459Z
+http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,810,830,100,99.8,1003,172.68.210.152,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-10T04:21:38.487Z
+http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,869,825.5,100,99.8,1007,162.158.164.148,1,au,Queensland,Brisbane,Australia/Brisbane,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-10T04:29:13.099Z

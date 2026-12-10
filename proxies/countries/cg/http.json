@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "102.36.168.185",
+    "port": 8080,
+    "url": "http://102.36.168.185:8080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 10252,
+    "latency_median_ms": 4556.5,
+    "uptime_24h": 16.3,
+    "uptime_7d": 19.5,
+    "checks_7d": 164,
+    "exit_ip": "102.129.88.50",
+    "exit_shared": 1,
+    "country": "cg",
+    "region": "Brazzaville",
+    "city": "Brazzaville",
+    "timezone": "Africa/Brazzaville",
+    "asn": 37451,
+    "asn_org": "CONGO TELECOM",
+    "sources_count": 14,
+    "first_seen": "2025-09-21T05:36:57.504Z",
+    "last_checked": "2026-12-10T04:26:44.395Z"
+  }
+]

@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,212.112.115.211,1080,socks5://212.112.115.211:1080,elite,false,1332,1376,54.7,55.8,154,212.112.115.211,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-08T02:01:08.166Z,2026-12-09T04:27:59.174Z
-socks5,212.112.98.72,1080,socks5://212.112.98.72:1080,elite,false,7613,7507,39.8,41.3,138,212.112.98.72,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-08T02:01:08.166Z,2026-12-09T04:29:25.686Z
-socks5,212.112.115.242,1080,socks5://212.112.115.242:1080,elite,false,9908,2094,39.1,39.9,143,212.112.115.242,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,11,2026-12-08T02:01:08.166Z,2026-12-09T04:30:55.496Z
+socks5,212.112.113.67,1080,socks5://212.112.113.67:1080,elite,false,4420,4331,32.1,31.2,247,212.112.113.67,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,12,2026-12-08T02:01:08.166Z,2026-12-10T04:29:53.308Z
+socks5,80.72.180.122,1080,socks5://80.72.180.122:1080,elite,true,9179,3731,28.6,27.3,469,80.72.180.122,1,kg,Bishkek,Bishkek,Asia/Bishkek,12997,OJSC Kyrgyztelecom,21,2026-04-16T06:47:08.732Z,2026-12-10T04:28:56.126Z

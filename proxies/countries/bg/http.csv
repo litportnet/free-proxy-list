@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,82.137.90.192,80,http://82.137.90.192:80,elite,false,1785,1854.5,36.8,24.4,254,82.137.90.192,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,6,2025-09-09T02:11:19.746Z,2026-12-10T04:20:58.597Z

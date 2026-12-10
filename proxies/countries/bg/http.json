@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "82.137.90.192",
+    "port": 80,
+    "url": "http://82.137.90.192:80",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1785,
+    "latency_median_ms": 1854.5,
+    "uptime_24h": 36.8,
+    "uptime_7d": 24.4,
+    "checks_7d": 254,
+    "exit_ip": "82.137.90.192",
+    "exit_shared": 1,
+    "country": "bg",
+    "region": "Plovdiv",
+    "city": "Karlovo",
+    "timezone": "Europe/Sofia",
+    "asn": 8866,
+    "asn_org": "Vivacom Bulgaria EAD",
+    "sources_count": 6,
+    "first_seen": "2025-09-09T02:11:19.746Z",
+    "last_checked": "2026-12-10T04:20:58.597Z"
+  }
+]

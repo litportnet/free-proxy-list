@@ -1,5 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,125.227.164.60,8080,http://125.227.164.60:8080,elite,false,727,740,89.5,92.1,202,125.227.164.60,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,3,2026-12-07T18:57:25.839Z,2026-12-09T04:31:27.351Z
-http,34.81.160.132,80,http://34.81.160.132:80,elite,false,2852,2441,51.7,72.6,950,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-09T04:24:44.911Z
-http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,745,742,45.4,65.8,966,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-09T04:30:51.344Z
-http,210.61.216.63,60808,http://210.61.216.63:60808,elite,false,6402,4447.5,13.6,20.9,527,111.248.65.77,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,25,2025-09-05T20:06:26.024Z,2026-12-09T04:25:21.703Z
+http,34.81.160.132,80,http://34.81.160.132:80,elite,false,1612,1739.5,62.4,70.3,918,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-10T04:29:30.532Z
+http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,742,740,46.7,58.3,942,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-10T04:25:59.204Z
+http,182.155.254.159,80,http://182.155.254.159:80,elite,false,658,662,54.5,57.4,921,182.155.254.159,1,tw,Taiwan,Taichung,Asia/Taipei,17809,VEE TIME CORP.,9,2025-09-10T23:05:32.482Z,2026-12-10T04:26:37.247Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,177.253.196.99,1080,socks5://177.253.196.99:1080,elite,false,3620,1674,44.2,44.2,77,177.253.196.99,1,co,Antioquia,Medellín,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,8,2026-12-09T14:20:17.004Z,2026-12-10T04:27:12.146Z
+socks5,177.253.103.74,1080,socks5://177.253.103.74:1080,elite,false,2000,2017,72.2,,18,177.253.103.74,1,co,Bogota D.C.,Bogotá,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,5,2026-12-10T01:26:05.037Z,2026-12-10T04:22:52.295Z
+socks5,177.253.83.186,1080,socks5://177.253.83.186:1080,elite,true,2638,931.5,85.7,,7,177.253.83.186,1,co,Bogota D.C.,Bogotá,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,2,2026-12-10T03:27:10.013Z,2026-12-10T04:28:38.993Z

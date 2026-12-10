@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,105.30.248.241,1080,socks4://105.30.248.241:1080,elite,false,2397,2399.5,49.3,59.7,942,105.23.242.198,1,za,KwaZulu-Natal,Durban,Africa/Johannesburg,37100,SEACOM Limited,15,2026-07-05T02:41:00.284Z,2026-12-09T04:27:19.734Z
-socks4,105.27.180.194,1080,socks4://105.27.180.194:1080,elite,false,2234,2213,64.3,58.2,964,105.27.180.194,1,za,Western Cape,Cape Town,Africa/Johannesburg,37100,SEACOM Limited,13,2026-02-08T01:22:48.172Z,2026-12-09T04:30:19.442Z
+socks4,105.27.180.194,1080,socks4://105.27.180.194:1080,elite,false,1350,2264,60,57.6,964,105.27.180.194,1,za,Western Cape,Cape Town,Africa/Johannesburg,37100,SEACOM Limited,13,2026-02-08T01:22:48.172Z,2026-12-10T04:27:38.130Z
+socks4,160.226.220.30,1080,socks4://160.226.220.30:1080,elite,true,4276,2233,38,44.9,652,160.226.220.30,1,za,Free State,Bloemfontein,Africa/Johannesburg,37542,Iclix (PTY) Ltd,12,2026-07-04T15:36:58.878Z,2026-12-10T04:22:16.953Z
+socks4,160.226.138.129,5678,socks4://160.226.138.129:5678,elite,true,1165,4193,24.4,28.3,626,160.226.142.254,1,za,Western Cape,Worcester,Africa/Johannesburg,328178,The Computer Hut cc,11,2025-09-04T23:48:58.447Z,2026-12-10T04:22:12.346Z
+socks4,105.214.99.109,5678,socks4://105.214.99.109:5678,elite,true,1294,1335,92,,25,105.214.99.109,1,za,Gauteng,Johannesburg,Africa/Johannesburg,16637,MTN SA,5,2025-09-05T23:19:35.189Z,2026-12-10T04:30:05.159Z

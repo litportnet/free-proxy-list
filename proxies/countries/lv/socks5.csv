@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,195.13.182.212,443,socks5://195.13.182.212:443,elite,false,4533,3377.5,11.8,9.4,170,195.13.182.212,1,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,16,2026-11-05T08:07:23.314Z,2026-12-09T04:31:39.436Z

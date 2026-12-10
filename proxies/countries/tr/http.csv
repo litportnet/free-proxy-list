@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.87.182.10,9090,http://195.87.182.10:9090,anonymous,false,3096,4331.5,9.1,20.4,304,62.244.206.114,1,tr,Istanbul,Istanbul,Europe/Istanbul,15924,Vodafone Net Iletisim Hizmetler AS,24,2025-09-10T08:57:21.071Z,2026-12-09T04:29:35.500Z
+http,201.4.69.19,8080,http://201.4.69.19:8080,anonymous,false,6334,3495,30,30,60,201.4.69.19,1,tr,Kilis,Kilis,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,11,2026-12-09T16:21:18.679Z,2026-12-10T04:24:54.991Z
+http,201.7.31.56,8080,http://201.7.31.56:8080,anonymous,true,2834,4540,18.2,22.6,380,201.7.31.56,1,tr,Adana,Adana,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,19,2026-10-04T00:19:04.366Z,2026-12-10T04:23:08.174Z
+http,201.4.69.21,8080,http://201.4.69.21:8080,anonymous,false,4663,4091,21.2,21.2,52,201.4.69.21,1,tr,Kilis,Kilis,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,11,2026-12-09T16:21:18.679Z,2026-12-10T04:25:05.257Z
+http,212.252.73.66,8080,http://212.252.73.66:8080,anonymous,false,3273,3704.5,23.1,13.9,144,212.252.73.66,1,tr,Istanbul,Maltepe,Europe/Istanbul,34984,Superonline Iletisim Hizmetleri A.S.,14,2025-11-20T16:12:41.655Z,2026-12-10T04:25:39.677Z

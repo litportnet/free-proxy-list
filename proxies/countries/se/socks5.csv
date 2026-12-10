@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,185.87.199.40,1080,socks5://185.87.199.40:1080,elite,false,7765,6782.5,37.7,21.8,133,62.182.195.22,1,se,Stockholm,Stockholm,Europe/Stockholm,42532,SIA VEESP,16,2026-10-15T04:40:05.497Z,2026-12-10T04:28:30.793Z

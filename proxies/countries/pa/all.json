@@ -6,11 +6,11 @@
     "url": "socks4://200.108.50.254:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1986,
-    "latency_median_ms": 3512,
-    "uptime_24h": 35.3,
-    "uptime_7d": 43.9,
-    "checks_7d": 417,
+    "latency_ms": 6437,
+    "latency_median_ms": 3693,
+    "uptime_24h": 47.7,
+    "uptime_7d": 44.8,
+    "checks_7d": 547,
     "exit_ip": "200.108.50.254",
     "exit_shared": 1,
     "country": "pa",
@@ -21,6 +21,6 @@
     "asn_org": "Cable Onda",
     "sources_count": 15,
     "first_seen": "2026-12-05T22:34:02.521Z",
-    "last_checked": "2026-12-09T04:26:56.888Z"
+    "last_checked": "2026-12-10T04:28:06.153Z"
   }
 ]

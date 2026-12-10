@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,212.112.98.248,1080,socks4://212.112.98.248:1080,elite,false,2014,968.5,60.6,60.6,132,212.112.98.248,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,12,2026-12-09T06:15:59.922Z,2026-12-10T04:29:02.297Z
+socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,true,950,962.5,59.7,59.7,62,212.112.106.210,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,9,2026-12-09T16:21:18.679Z,2026-12-10T04:24:32.832Z
+socks4,92.62.74.75,1080,socks4://92.62.74.75:1080,elite,false,1011,1027.5,57.1,57.1,77,92.62.74.75,1,kg,Bishkek,Bishkek,Asia/Bishkek,29061,CJSC SAIMA TELECOM,8,2026-12-09T15:20:46.376Z,2026-12-10T04:26:57.180Z

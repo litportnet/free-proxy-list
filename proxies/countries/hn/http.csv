@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,45.182.22.249,999,http://45.182.22.249:999,anonymous,false,7639,4588.5,16.7,6.4,94,177.10.184.202,1,hn,Cortés Department,San Pedro Sula,America/Tegucigalpa,263725,MULTICABLE DE HONDURAS,13,2026-06-29T12:30:39.712Z,2026-12-09T04:28:42.438Z
+http,179.49.115.201,8080,http://179.49.115.201:8080,anonymous,false,5275,3821.5,18.2,31,567,131.108.232.235,1,hn,Cortés Department,San Pedro Sula,America/Tegucigalpa,262234,ASOCIACION DE SERVICIO DE INTERNET S. DE RL.,18,2026-11-19T23:12:04.545Z,2026-12-10T04:27:13.174Z

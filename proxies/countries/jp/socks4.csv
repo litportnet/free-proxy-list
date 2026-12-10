@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,111.119.162.248,10934,socks4://111.119.162.248:10934,elite,false,9402,4279.5,8,29.4,255,8.216.119.64,2,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",18,2026-08-15T15:31:46.214Z,2026-12-09T04:31:50.466Z
-socks4,111.119.162.248,10918,socks4://111.119.162.248:10918,elite,true,1874,5639,16.7,16.5,200,8.216.119.64,2,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",21,2026-08-15T15:31:45.859Z,2026-12-09T04:30:04.787Z
+socks4,205.177.85.130,39593,socks4://205.177.85.130:39593,elite,true,774,775,42.1,41.8,601,205.177.85.130,1,jp,Tokyo,Tokyo,Asia/Tokyo,63199,"CDS Global Cloud Co., Ltd",14,2025-09-04T23:48:53.699Z,2026-12-10T04:29:32.083Z

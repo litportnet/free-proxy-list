@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "2.56.179.30",
+    "port": 1080,
+    "url": "socks5://2.56.179.30:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 3016,
+    "latency_median_ms": 1019.5,
+    "uptime_24h": 55.1,
+    "uptime_7d": 55.1,
+    "checks_7d": 89,
+    "exit_ip": "82.117.84.1",
+    "exit_shared": 2,
+    "country": "fi",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "timezone": "Europe/Helsinki",
+    "asn": 210644,
+    "asn_org": "AEZA GROUP LLC",
+    "sources_count": 10,
+    "first_seen": "2026-12-09T13:19:38.491Z",
+    "last_checked": "2026-12-10T04:30:04.644Z"
+  }
+]

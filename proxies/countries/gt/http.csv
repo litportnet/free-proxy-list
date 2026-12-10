@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,38.199.88.1,999,http://38.199.88.1:999,anonymous,false,5959,4962.5,44.3,62.4,955,38.199.88.5,1,gt,Guatemala,Guatemala City,America/Guatemala,274038,"INVERSIONES Y NEGOCIOS IOT DE GUATEMALA, SOCIEDAD ANÓNIMA",15,2026-05-05T23:00:53.229Z,2026-12-10T04:27:43.868Z
