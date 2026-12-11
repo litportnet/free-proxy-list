@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "200.62.236.154",
+    "port": 1080,
+    "url": "socks4://200.62.236.154:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1684,
+    "latency_median_ms": 2193,
+    "uptime_24h": 69.8,
+    "uptime_7d": 69.8,
+    "checks_7d": 53,
+    "exit_ip": "200.62.236.154",
+    "exit_shared": 1,
+    "country": "pe",
+    "region": "Ancash",
+    "city": "Sihuas",
+    "timezone": "America/Lima",
+    "asn": 12252,
+    "asn_org": "America Movil Peru S.A.C.",
+    "sources_count": 8,
+    "first_seen": "2026-12-10T19:35:39.549Z",
+    "last_checked": "2026-12-11T04:31:05.501Z"
+  }
+]

@@ -1,5 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,81.196.115.184,1080,socks5://81.196.115.184:1080,elite,false,1140,1950.5,33.9,40.7,519,81.196.115.184,1,ro,Galați County,Galaţi,Europe/Bucharest,8708,DIGI ROMANIA S.A.,15,2026-12-06T02:36:09.876Z,2026-12-10T04:24:47.295Z
-socks5,93.100.74.173,8088,socks5://93.100.74.173:8088,elite,false,964,974.5,22.6,32.3,707,217.156.108.82,1,ro,Tulcea County,Tulcea,Europe/Bucharest,61002,Smart Solutions & Soft SRL,17,2026-09-30T00:35:17.073Z,2026-12-10T04:23:38.453Z
-socks5,81.196.21.238,1080,socks5://81.196.21.238:1080,elite,true,808,1652,25.3,25,404,81.196.21.238,1,ro,Bucharest,Bucharest,Europe/Bucharest,8708,DIGI ROMANIA S.A.,14,2026-12-06T02:36:10.585Z,2026-12-10T04:26:53.038Z
-socks5,31.14.20.246,1080,socks5://31.14.20.246:1080,elite,false,1974,6159,50,,6,31.14.20.246,1,ro,Buzău County,Buzău,Europe/Bucharest,9050,Orange Romania S.A.,6,2026-12-10T03:27:09.131Z,2026-12-10T04:21:33.401Z

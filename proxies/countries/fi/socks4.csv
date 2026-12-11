@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,2.56.179.30,1080,socks4://2.56.179.30:1080,elite,true,8862,1034.5,72.2,72.2,90,82.117.84.1,2,fi,Uusimaa,Helsinki,Europe/Helsinki,210644,AEZA GROUP LLC,9,2026-12-09T13:19:38.300Z,2026-12-10T04:28:10.206Z
+socks4,2.56.179.30,1080,socks4://2.56.179.30:1080,elite,true,988,790,72.7,72.5,233,82.117.84.1,1,fi,Uusimaa,Helsinki,Europe/Helsinki,210644,AEZA GROUP LLC,11,2026-12-09T13:19:38.300Z,2026-12-11T04:29:12.592Z

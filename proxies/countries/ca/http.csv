@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,289,284.5,100,100,1008,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-10T04:27:42.264Z
-http,148.113.202.99,3128,http://148.113.202.99:3128,anonymous,false,7257,7162,27.1,59.9,883,148.113.202.99,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,14,2026-07-06T09:10:05.787Z,2026-12-10T04:27:27.029Z
-http,151.243.236.236,80,http://151.243.236.236:80,elite,false,2084,2200.5,42.3,37,789,151.243.236.236,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,19,2026-07-10T05:49:58.494Z,2026-12-10T04:29:44.020Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,272,284,100,100,1007,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-11T04:23:40.327Z

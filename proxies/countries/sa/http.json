@@ -6,11 +6,11 @@
     "url": "http://172.65.90.46:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 735,
-    "latency_median_ms": 761,
+    "latency_ms": 676,
+    "latency_median_ms": 710.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1008,
+    "checks_7d": 1009,
     "exit_ip": "172.70.203.138",
     "exit_shared": 1,
     "country": "sa",
@@ -21,7 +21,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-10-15T04:33:23.028Z",
-    "last_checked": "2026-12-10T04:23:29.734Z"
+    "last_checked": "2026-12-11T04:26:40.910Z"
   },
   {
     "protocol": "http",
@@ -30,21 +30,21 @@
     "url": "http://172.65.90.47:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 737,
-    "latency_median_ms": 763,
+    "latency_ms": 805,
+    "latency_median_ms": 779.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1009,
-    "exit_ip": "172.70.158.132",
+    "checks_7d": 1008,
+    "exit_ip": "172.69.124.170",
     "exit_shared": 1,
     "country": "sa",
-    "region": "Eastern Province",
-    "city": "Dammam",
+    "region": "Riyadh Region",
+    "city": "Riyadh",
     "timezone": "Asia/Riyadh",
     "asn": 14789,
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-10-14T23:38:12.602Z",
-    "last_checked": "2026-12-10T04:21:52.847Z"
+    "last_checked": "2026-12-11T04:29:45.444Z"
   }
 ]

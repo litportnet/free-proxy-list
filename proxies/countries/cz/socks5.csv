@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,37.44.209.68,1080,socks5://37.44.209.68:1080,elite,true,1006,2894.5,50.7,50.7,75,37.44.209.68,1,cz,Hradec Králové Region,Rohoznice,Europe/Prague,42306,EDERA Group,11,2026-12-10T14:33:00.399Z,2026-12-11T04:25:15.589Z
+socks5,176.62.237.51,1080,socks5://176.62.237.51:1080,elite,false,4437,1887.5,37.5,27.8,630,176.62.237.51,1,cz,South Bohemian Region,Vlachovo Březí,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-11-06T06:18:58.776Z,2026-12-11T04:28:10.136Z
+socks5,213.29.3.173,1080,socks5://213.29.3.173:1080,elite,true,2063,2102.5,72.2,,18,213.29.3.173,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,13036,T-Mobile Czech Republic a.s.,5,2026-12-11T01:38:53.372Z,2026-12-11T04:31:04.979Z

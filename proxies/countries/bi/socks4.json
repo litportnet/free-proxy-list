@@ -1,16 +1,40 @@
 [
   {
     "protocol": "socks4",
+    "ip": "197.157.192.168",
+    "port": 1080,
+    "url": "socks4://197.157.192.168:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2688,
+    "latency_median_ms": 2711,
+    "uptime_24h": 51.2,
+    "uptime_7d": 54.3,
+    "checks_7d": 883,
+    "exit_ip": "197.157.192.168",
+    "exit_shared": 1,
+    "country": "bi",
+    "region": "Bujumbura Mairie",
+    "city": "Bujumbura",
+    "timezone": "Africa/Bujumbura",
+    "asn": 37429,
+    "asn_org": "SPIDERNET SPRL BURUNDI",
+    "sources_count": 13,
+    "first_seen": "2026-08-15T04:28:13.653Z",
+    "last_checked": "2026-12-11T04:22:32.645Z"
+  },
+  {
+    "protocol": "socks4",
     "ip": "197.157.194.10",
     "port": 1080,
     "url": "socks4://197.157.194.10:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1694,
-    "latency_median_ms": 2320,
-    "uptime_24h": 50.8,
-    "uptime_7d": 49,
-    "checks_7d": 494,
+    "latency_ms": 1641,
+    "latency_median_ms": 2719,
+    "uptime_24h": 55.3,
+    "uptime_7d": 49.5,
+    "checks_7d": 525,
     "exit_ip": "197.157.194.10",
     "exit_shared": 1,
     "country": "bi",
@@ -21,6 +45,6 @@
     "asn_org": "SPIDERNET SPRL BURUNDI",
     "sources_count": 20,
     "first_seen": "2026-09-20T02:49:09.966Z",
-    "last_checked": "2026-12-10T04:29:03.856Z"
+    "last_checked": "2026-12-11T04:24:36.382Z"
   }
 ]

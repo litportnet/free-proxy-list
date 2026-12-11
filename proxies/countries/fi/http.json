@@ -6,11 +6,11 @@
     "url": "http://77.221.142.205:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 563,
-    "latency_median_ms": 578,
+    "latency_ms": 595,
+    "latency_median_ms": 568,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1005,
+    "checks_7d": 1007,
     "exit_ip": "104.22.167.38",
     "exit_shared": 1,
     "country": "fi",
@@ -21,6 +21,6 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 3,
     "first_seen": "2026-09-18T15:36:04.858Z",
-    "last_checked": "2026-12-10T04:25:27.347Z"
+    "last_checked": "2026-12-11T04:29:59.460Z"
   }
 ]

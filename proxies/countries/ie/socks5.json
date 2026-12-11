@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "176.61.36.121",
+    "port": 1080,
+    "url": "socks5://176.61.36.121:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1867,
+    "latency_median_ms": 1857.5,
+    "uptime_24h": 25.7,
+    "uptime_7d": 30.9,
+    "checks_7d": 317,
+    "exit_ip": "176.61.36.121",
+    "exit_shared": 1,
+    "country": "ie",
+    "region": "Leinster",
+    "city": "Lucan",
+    "timezone": "Europe/Dublin",
+    "asn": 6830,
+    "asn_org": "Liberty Global Europe Holding B.V.",
+    "sources_count": 13,
+    "first_seen": "2026-12-08T03:01:41.515Z",
+    "last_checked": "2026-12-11T04:26:05.711Z"
+  }
+]

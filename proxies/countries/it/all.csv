@@ -1,6 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,3419,2999.5,47.8,46,785,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-10T04:23:53.885Z
-socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,3913,4237,33.9,44.4,854,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-12-10T04:21:37.953Z
-socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,false,716,606.5,39,41.6,526,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-10T04:27:56.164Z
-http,223.166.31.19,10808,http://223.166.31.19:10808,elite,false,5048,2759.5,25.9,29.1,206,80.174.118.38,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,13,2026-12-08T01:00:37.033Z,2026-12-10T04:29:05.930Z
-http,148.72.173.18,30111,http://148.72.173.18:30111,elite,true,9766,2774.5,12.5,26,104,185.213.21.111,1,it,Tuscany,Arezzo,Europe/Rome,136258,"BrainStorm Network, Inc",8,2026-12-07T17:56:54.867Z,2026-12-10T04:25:32.002Z
+http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,2277,3059,46.6,48,844,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-11T04:26:31.079Z
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,3887,1880,47.1,44.6,453,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,13,2026-12-07T16:56:21.682Z,2026-12-11T04:28:31.234Z
+socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,2481,3210,38.6,41.8,844,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-12-11T04:23:29.444Z

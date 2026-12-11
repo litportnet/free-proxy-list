@@ -6,11 +6,11 @@
     "url": "http://196.1.97.198:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 4103,
-    "latency_median_ms": 3821.5,
-    "uptime_24h": 68.4,
-    "uptime_7d": 81.8,
-    "checks_7d": 987,
+    "latency_ms": 1990,
+    "latency_median_ms": 3338.5,
+    "uptime_24h": 75.4,
+    "uptime_7d": 80,
+    "checks_7d": 986,
     "exit_ip": "196.1.97.198",
     "exit_shared": 1,
     "country": "sn",
@@ -21,6 +21,6 @@
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
     "sources_count": 19,
     "first_seen": "2025-12-06T18:03:11.613Z",
-    "last_checked": "2026-12-10T04:21:33.914Z"
+    "last_checked": "2026-12-11T04:25:44.559Z"
   }
 ]

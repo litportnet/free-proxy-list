@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.209.255.13,3128,http://8.209.255.13:3128,elite,false,1116,623.5,100,99.9,1006,8.209.255.13,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",1,2026-03-17T17:23:33.386Z,2026-12-10T04:29:10.996Z
-http,133.18.234.13,80,http://133.18.234.13:80,elite,false,623,647.5,99.3,99.7,1007,133.18.234.13,2,jp,Osaka,Osaka,Asia/Tokyo,24282,KAGOYA JAPAN Inc.,9,2025-09-10T19:34:45.894Z,2026-12-10T04:24:47.813Z
-http,139.59.103.183,80,http://139.59.103.183:80,elite,false,950,959,66.9,91.8,975,133.18.234.13,2,jp,Osaka,Osaka,Asia/Tokyo,24282,KAGOYA JAPAN Inc.,14,2025-12-22T22:04:14.546Z,2026-12-10T04:20:14.505Z
+http,8.209.255.13,3128,http://8.209.255.13:3128,elite,false,1119,735.5,100,99.9,1006,8.209.255.13,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",1,2026-03-17T17:23:33.386Z,2026-12-11T04:25:04.254Z
+http,133.18.234.13,80,http://133.18.234.13:80,elite,false,641,645.5,100,99.7,1005,133.18.234.13,2,jp,Osaka,Osaka,Asia/Tokyo,24282,KAGOYA JAPAN Inc.,9,2025-09-10T19:34:45.894Z,2026-12-11T04:27:57.680Z
+http,139.59.103.183,80,http://139.59.103.183:80,elite,false,943,928.5,74.1,88.1,966,133.18.234.13,2,jp,Osaka,Osaka,Asia/Tokyo,24282,KAGOYA JAPAN Inc.,14,2025-12-22T22:04:14.546Z,2026-12-11T04:29:51.165Z
+http,43.167.221.153,8080,http://43.167.221.153:8080,elite,true,680,1354.5,45.4,50.5,307,43.167.221.153,1,jp,Tokyo,Tokyo,Asia/Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",17,2026-12-05T18:31:55.917Z,2026-12-11T04:23:29.436Z

@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,102.210.154.230,8080,http://102.210.154.230:8080,anonymous,true,1792,2343.5,25.8,33.6,357,102.210.154.230,1,ke,Machakos County,Machakos,Africa/Nairobi,329367,Tawala Networks Limited,14,2026-12-05T09:27:09.547Z,2026-12-10T04:19:54.017Z
-http,102.203.101.155,8080,http://102.203.101.155:8080,anonymous,false,1606,2867,26.1,25.5,483,102.203.101.155,1,ke,Nairobi County,Nairobi,Africa/Nairobi,329497,Avitech Solutions LTD,22,2026-08-26T22:15:04.517Z,2026-12-10T04:28:26.646Z

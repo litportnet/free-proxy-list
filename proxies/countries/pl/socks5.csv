@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,185.6.54.236,1080,socks5://185.6.54.236:1080,elite,true,1905,1901.5,55.1,55.1,69,185.6.54.236,1,pl,Lublin,Lublin,Europe/Warsaw,56391,VIRTUAL TELECOM SP. Z O.O.,9,2026-12-09T16:21:19.257Z,2026-12-10T04:29:27.409Z
-socks5,82.160.138.224,1080,socks5://82.160.138.224:1080,elite,false,876,2301.5,20.7,,29,82.160.138.224,1,pl,Greater Poland,Koźmin Wielkopolski,Europe/Warsaw,204086,Jaroslaw Wszol PHU Jaranet,6,2026-12-09T18:22:22.392Z,2026-12-10T04:21:59.045Z
+socks5,46.174.121.3,8090,socks5://46.174.121.3:8090,elite,false,786,1838.5,21.8,30.9,712,46.174.121.3,1,pl,Lublin,Lubartów,Europe/Warsaw,3255,UARNet-Eksintech,15,2026-11-12T08:36:04.264Z,2026-12-11T04:23:31.550Z

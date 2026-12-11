@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,46.232.249.209,40001,socks5://46.232.249.209:40001,elite,false,5512,3612.5,47.7,46.8,829,104.28.193.122,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-19T22:40:13.134Z,2026-12-10T04:28:11.337Z
-socks5,176.115.192.185,1080,socks5://176.115.192.185:1080,elite,false,1434,1220.5,37.7,32.4,713,31.76.64.124,1,de,Hesse,Frankfurt am Main,Europe/Berlin,207957,SERV.HOST GROUP LTD,15,2026-11-18T04:49:50.016Z,2026-12-10T04:28:08.453Z
-socks5,92.5.95.105,1080,socks5://92.5.95.105:1080,elite,false,4975,4216,15.2,17.6,301,92.5.95.105,1,de,Hesse,Frankfurt am Main,Europe/Berlin,31898,Oracle Corporation,13,2026-11-19T06:03:09.686Z,2026-12-10T04:24:12.325Z
+socks5,46.232.249.209,40001,socks5://46.232.249.209:40001,elite,true,2412,1910,36.2,46.6,845,104.28.225.120,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-19T22:40:13.134Z,2026-12-11T04:32:17.209Z

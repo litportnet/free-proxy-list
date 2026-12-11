@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,213.6.68.210,4145,socks4://213.6.68.210:4145,elite,true,3740,804.5,49.3,42.5,334,213.6.68.210,1,ps,West Bank,Nablus,Asia/Hebron,12975,PALTEL Autonomous System,13,2025-09-04T23:49:05.420Z,2026-12-11T04:30:37.044Z
+socks4,103.231.105.158,4145,socks4://103.231.105.158:4145,elite,false,997,2803,12.5,27.7,491,103.231.105.158,1,ps,West Bank,Nablus,Asia/Hebron,12975,PALTEL Autonomous System,22,2026-07-06T01:59:45.801Z,2026-12-11T04:23:35.173Z
+socks4,93.184.7.217,1080,socks4://93.184.7.217:1080,elite,false,1765,1768,23.3,17.1,339,93.184.7.26,2,ps,West Bank,Janīn,Asia/Hebron,47253,BCI Telecommunication & Advanced Technology Company,20,2026-04-14T22:23:51.684Z,2026-12-11T04:27:55.612Z
+socks4,93.184.7.26,1080,socks4://93.184.7.26:1080,elite,false,781,785,34.8,15.2,151,93.184.7.26,2,ps,West Bank,Janīn,Asia/Hebron,47253,BCI Telecommunication & Advanced Technology Company,15,2025-09-04T23:48:57.645Z,2026-12-11T04:29:44.410Z

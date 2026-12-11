@@ -6,11 +6,11 @@
     "url": "http://82.137.90.192:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1785,
-    "latency_median_ms": 1854.5,
-    "uptime_24h": 36.8,
-    "uptime_7d": 24.4,
-    "checks_7d": 254,
+    "latency_ms": 1826,
+    "latency_median_ms": 3820.5,
+    "uptime_24h": 36.1,
+    "uptime_7d": 29.8,
+    "checks_7d": 329,
     "exit_ip": "82.137.90.192",
     "exit_shared": 1,
     "country": "bg",
@@ -21,6 +21,6 @@
     "asn_org": "Vivacom Bulgaria EAD",
     "sources_count": 6,
     "first_seen": "2025-09-09T02:11:19.746Z",
-    "last_checked": "2026-12-10T04:20:58.597Z"
+    "last_checked": "2026-12-11T04:31:35.427Z"
   }
 ]

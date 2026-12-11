@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,200.62.236.154,1080,socks4://200.62.236.154:1080,elite,true,1684,2193,69.8,69.8,53,200.62.236.154,1,pe,Ancash,Sihuas,America/Lima,12252,America Movil Peru S.A.C.,8,2026-12-10T19:35:39.549Z,2026-12-11T04:31:05.501Z

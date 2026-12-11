@@ -1,6 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,46.160.90.7,1080,socks5://46.160.90.7:1080,elite,false,8194,2050,29.6,38.9,717,46.160.90.7,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,34700,"MAXNET TELECOM, LTD",14,2026-12-03T01:57:56.638Z,2026-12-10T04:22:17.985Z
-socks5,2.63.188.78,1080,socks5://2.63.188.78:1080,elite,true,1117,1236,30.2,14.7,109,2.63.188.78,1,ua,Zaporizhzhia,Melitopol,Europe/Kyiv,201776,Miranda-Media Ltd,17,2025-09-16T03:38:42.674Z,2026-12-10T04:21:37.959Z
-socks5,31.128.185.48,1080,socks5://31.128.185.48:1080,elite,false,1832,2029.5,50,,12,31.128.185.48,1,ua,Volyn,Volodymyr-Volynskyi,Europe/Kyiv,50648,PE UAinet,6,2026-12-10T02:26:37.276Z,2026-12-10T04:20:40.192Z
-socks5,178.158.198.112,1080,socks5://178.158.198.112:1080,elite,false,3911,1244,30.8,,26,178.158.198.112,1,ua,Kyiv Oblast,Hlevakha,Europe/Kyiv,43139,Maximum-Net LLC,4,2026-12-09T23:25:16.982Z,2026-12-10T04:27:32.176Z
-socks5,178.158.197.164,1080,socks5://178.158.197.164:1080,elite,true,6756,1216.5,77.8,,18,178.158.197.164,1,ua,Kyiv Oblast,Kozyn,Europe/Kyiv,43139,Maximum-Net LLC,6,2026-12-10T01:26:06.130Z,2026-12-10T04:20:21.723Z
+socks5,31.128.187.20,1080,socks5://31.128.187.20:1080,elite,false,8218,3911,41.3,43.2,139,31.128.187.20,1,ua,Volyn,Volodymyr-Volynskyi,Europe/Kyiv,50648,PE UAinet,11,2026-12-10T02:26:37.276Z,2026-12-11T04:30:14.376Z
+socks5,91.225.109.154,1080,socks5://91.225.109.154:1080,elite,false,2076,2043,28.2,37.8,656,91.225.109.154,1,ua,Dnipropetrovsk,Kryvyy Rih,Europe/Kyiv,56354,IT-INVEST LTD,15,2026-11-30T08:23:24.928Z,2026-12-11T04:26:44.955Z
+socks5,31.128.185.98,1080,socks5://31.128.185.98:1080,elite,false,3848,1798.5,36.5,37.7,138,31.128.185.98,1,ua,Volyn,Volodymyr-Volynskyi,Europe/Kyiv,50648,PE UAinet,13,2026-12-10T02:26:37.276Z,2026-12-11T04:26:52.203Z
+socks5,85.90.205.156,1080,socks5://85.90.205.156:1080,elite,true,1887,1903,25.7,16.8,250,85.90.205.156,1,ua,Kyiv City,Kyiv,Europe/Kyiv,202422,G-Core Labs S.A.,12,2026-11-30T08:23:24.928Z,2026-12-11T04:27:49.932Z

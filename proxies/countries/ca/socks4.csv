@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,149.248.18.106,1081,socks4://149.248.18.106:1081,elite,true,5221,7101,45.7,40.8,826,149.22.81.195,1,ca,British Columbia,Vancouver,America/Vancouver,212238,Datacamp Limited,16,2026-09-12T09:12:25.731Z,2026-12-10T04:22:01.618Z
-socks4,149.248.18.106,1080,socks4://149.248.18.106:1080,elite,true,4726,6611,38.3,30.8,802,178.249.214.3,1,ca,Ontario,Toronto,America/Toronto,212238,Datacamp Limited,19,2026-09-12T00:07:29.017Z,2026-12-10T04:22:53.857Z
+socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,true,1220,968,31.8,47.7,780,104.28.246.50,1,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2026-12-11T04:30:06.645Z
+socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,false,3230,872.5,37,40.2,904,24.37.245.42,1,ca,Quebec,Montréal,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2026-12-11T04:23:29.441Z
+socks4,149.248.18.106,1080,socks4://149.248.18.106:1080,elite,false,6465,6957.5,25.8,30.7,785,23.234.85.144,2,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",19,2026-09-12T00:07:29.017Z,2026-12-11T04:30:59.789Z

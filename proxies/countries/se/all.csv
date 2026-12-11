@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,6921,1449,99.3,98.3,1002,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-10T04:23:30.765Z
-http,194.14.207.87,8001,http://194.14.207.87:8001,elite,false,2778,2994.5,34.4,32.7,771,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-07-08T17:29:52.111Z,2026-12-10T04:21:33.916Z
-socks5,185.87.199.40,1080,socks5://185.87.199.40:1080,elite,false,7765,6782.5,37.7,21.8,133,62.182.195.22,1,se,Stockholm,Stockholm,Europe/Stockholm,42532,SIA VEESP,16,2026-10-15T04:40:05.497Z,2026-12-10T04:28:30.793Z
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,2145,2867.5,98.6,98.5,1001,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-11T04:31:11.177Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,902,948.5,99.3,97.4,1001,104.22.219.92,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-11T04:30:50.954Z
+socks4,188.150.229.60,5678,socks4://188.150.229.60:5678,elite,false,582,588.5,62.7,56.3,725,188.150.229.60,1,se,Stockholm,Kista,Europe/Stockholm,1257,Tele2 Sverige AB,10,2026-03-19T00:40:14.786Z,2026-12-11T04:28:02.341Z
+socks4,81.228.44.187,65530,socks4://81.228.44.187:65530,elite,false,794,2337,39.1,32.4,614,81.228.44.187,1,se,Skåne,Malmö,Europe/Stockholm,3301,Telia Company AB,10,2025-09-04T23:49:15.216Z,2026-12-11T04:22:35.737Z

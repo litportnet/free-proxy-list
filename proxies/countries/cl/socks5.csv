@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,200.114.67.56,1080,socks5://200.114.67.56:1080,elite,true,4321,3059,83.3,,18,200.114.67.56,1,cl,Coquimbo Region,Los Vilos,America/Santiago,270065,CHILE TV CABLE S.A.,5,2026-12-10T01:26:06.130Z,2026-12-10T04:21:47.184Z
+socks5,200.114.67.49,1080,socks5://200.114.67.49:1080,elite,false,4213,4125.5,66.7,,12,200.114.67.49,1,cl,Coquimbo Region,Los Vilos,America/Santiago,270065,CHILE TV CABLE S.A.,1,2026-12-11T02:39:36.380Z,2026-12-11T04:30:08.716Z

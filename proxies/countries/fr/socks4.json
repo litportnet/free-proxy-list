@@ -6,11 +6,11 @@
     "url": "socks4://137.74.12.203:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 703,
-    "latency_median_ms": 1476.5,
-    "uptime_24h": 99.3,
-    "uptime_7d": 99.3,
-    "checks_7d": 824,
+    "latency_ms": 3493,
+    "latency_median_ms": 2432.5,
+    "uptime_24h": 98.6,
+    "uptime_7d": 99.2,
+    "checks_7d": 966,
     "exit_ip": "137.74.12.203",
     "exit_shared": 2,
     "country": "fr",
@@ -21,6 +21,6 @@
     "asn_org": "OVH SAS",
     "sources_count": 13,
     "first_seen": "2026-12-04T10:14:51.449Z",
-    "last_checked": "2026-12-10T04:22:48.707Z"
+    "last_checked": "2026-12-11T04:25:41.957Z"
   }
 ]

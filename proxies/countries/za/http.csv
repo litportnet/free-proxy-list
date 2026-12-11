@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,20.33.10.79,9480,http://20.33.10.79:9480,elite,false,5109,7429.5,37.5,44.8,703,20.33.10.79,2,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,18,2026-11-25T08:20:11.671Z,2026-12-10T04:26:40.819Z
-http,20.33.10.79,9400,http://20.33.10.79:9400,elite,false,8562,4351,44.6,44.6,765,20.33.10.79,2,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,17,2026-12-01T21:43:04.102Z,2026-12-10T04:25:52.054Z
+http,196.251.131.84,8080,http://196.251.131.84:8080,elite,false,1082,1078.5,100,78.4,134,196.251.131.84,1,za,Gauteng,Johannesburg,Africa/Johannesburg,327996,Accelerit Technologies PTY LTD,3,2025-11-22T07:33:32.411Z,2026-12-11T04:24:56.528Z
+http,20.33.10.79,9443,http://20.33.10.79:9443,elite,false,2739,3641,39.3,43,758,20.33.10.79,3,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,19,2026-10-22T16:14:42.508Z,2026-12-11T04:28:16.831Z
+http,20.33.10.132,80,http://20.33.10.132:80,elite,false,7467,4008,39.2,41.8,696,20.33.10.79,3,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,14,2026-06-06T09:36:48.987Z,2026-12-11T04:30:06.637Z
+http,20.33.10.79,9400,http://20.33.10.79:9400,elite,false,2061,4108,41.2,41.3,758,20.33.10.79,3,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,18,2026-12-01T21:43:04.102Z,2026-12-11T04:23:47.095Z

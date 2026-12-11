@@ -6,11 +6,11 @@
     "url": "socks5://180.93.202.202:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1839,
-    "latency_median_ms": 2252.5,
-    "uptime_24h": 66.7,
-    "uptime_7d": 66.7,
-    "checks_7d": 78,
+    "latency_ms": 2092,
+    "latency_median_ms": 1883,
+    "uptime_24h": 76.2,
+    "uptime_7d": 72.9,
+    "checks_7d": 221,
     "exit_ip": "180.93.202.202",
     "exit_shared": 1,
     "country": "vn",
@@ -19,9 +19,9 @@
     "timezone": "Asia/Ho_Chi_Minh",
     "asn": 7602,
     "asn_org": "Sai gon Postel Corporation",
-    "sources_count": 12,
+    "sources_count": 15,
     "first_seen": "2026-12-09T15:20:42.281Z",
-    "last_checked": "2026-12-10T04:22:17.464Z"
+    "last_checked": "2026-12-11T04:23:53.849Z"
   },
   {
     "protocol": "socks5",
@@ -30,11 +30,11 @@
     "url": "socks5://180.148.4.168:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 2513,
-    "latency_median_ms": 3146.5,
-    "uptime_24h": 36.8,
-    "uptime_7d": 35.4,
-    "checks_7d": 447,
+    "latency_ms": 4327,
+    "latency_median_ms": 3324.5,
+    "uptime_24h": 23.1,
+    "uptime_7d": 34.2,
+    "checks_7d": 485,
     "exit_ip": "180.148.4.168",
     "exit_shared": 1,
     "country": "vn",
@@ -45,6 +45,6 @@
     "asn_org": "Vietnam Technology and Telecommunication JSC",
     "sources_count": 15,
     "first_seen": "2026-12-06T05:37:46.552Z",
-    "last_checked": "2026-12-10T04:29:48.671Z"
+    "last_checked": "2026-12-11T04:24:43.602Z"
   }
 ]

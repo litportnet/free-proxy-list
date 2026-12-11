@@ -1,6 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.100.44.35,1086,socks4://46.100.44.35:1086,elite,false,3952,3944,44.9,47,843,46.100.44.35,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,15,2026-11-26T12:35:02.107Z,2026-12-10T04:24:28.720Z
-socks4,93.118.135.176,1080,socks4://93.118.135.176:1080,elite,false,1925,1940,29.6,44,737,93.118.135.176,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,13,2025-11-07T14:11:06.011Z,2026-12-10T04:25:20.184Z
-socks4,81.91.157.133,5678,socks4://81.91.157.133:5678,elite,true,4027,1620,43.4,42.9,741,81.91.157.133,1,ir,Tehran,Tehran,Asia/Tehran,206065,Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS,12,2026-08-15T07:27:55.360Z,2026-12-10T04:22:51.786Z
-socks4,80.191.46.61,1099,socks4://80.191.46.61:1099,elite,false,947,951,31.6,29.5,536,80.191.46.61,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,15,2026-11-24T18:12:45.532Z,2026-12-10T04:25:42.785Z
-socks4,84.241.3.199,1080,socks4://84.241.3.199:1080,elite,true,902,2155.5,13,14.4,104,84.241.3.199,1,ir,Tehran,Tehran,Asia/Tehran,31549,Aria Shatel PJSC,7,2026-05-29T17:03:22.423Z,2026-12-10T04:23:48.233Z
+socks4,78.38.67.210,3636,socks4://78.38.67.210:3636,elite,false,1968,1975,61,49.1,717,78.38.67.210,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,13,2025-09-04T23:49:11.801Z,2026-12-11T04:27:05.689Z
+socks4,80.191.46.61,1099,socks4://80.191.46.61:1099,elite,false,1906,1902.5,41.4,31.6,569,80.191.46.61,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,15,2026-11-24T18:12:45.532Z,2026-12-11T04:24:59.627Z

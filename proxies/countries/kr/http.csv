@@ -1,7 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.213.151.128,3128,http://8.213.151.128:3128,elite,false,772,748.5,98.6,99,1006,8.213.151.128,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",21,2025-09-06T14:20:07.319Z,2026-12-10T04:29:53.304Z
-http,221.153.92.39,80,http://221.153.92.39:80,elite,false,717,736,77.6,83.3,990,221.153.92.39,1,kr,Gyeonggi-do,Suwon,Asia/Seoul,4766,Korea Telecom,6,2025-09-10T21:05:12.372Z,2026-12-10T04:24:36.962Z
-http,175.210.254.155,80,http://175.210.254.155:80,elite,false,728,724,52.3,61.8,939,175.210.254.155,1,kr,Gyeonggi-do,Bucheon-si,Asia/Seoul,4766,Korea Telecom,7,2026-07-11T02:58:01.319Z,2026-12-10T04:24:58.080Z
-http,119.194.72.67,80,http://119.194.72.67:80,elite,false,737,727.5,54.7,60,968,119.194.72.67,1,kr,Gyeonggi-do,Pyeongtaek,Asia/Seoul,4766,Korea Telecom,7,2025-12-07T02:42:24.845Z,2026-12-10T04:26:21.789Z
-http,220.116.142.217,80,http://220.116.142.217:80,elite,false,1761,736.5,39.8,50.3,939,220.116.142.217,1,kr,Seoul,Seoul,Asia/Seoul,4766,Korea Telecom,8,2025-09-10T21:05:11.622Z,2026-12-10T04:21:20.617Z
-http,112.184.234.229,80,http://112.184.234.229:80,elite,false,7971,1268.5,49.2,48.4,931,112.184.234.229,1,kr,Gangwon-do,Kosong,Asia/Seoul,4766,Korea Telecom,1,2025-12-07T12:47:40.543Z,2026-12-10T04:22:30.712Z
+http,8.213.151.128,3128,http://8.213.151.128:3128,elite,false,2998,1374,100,99,1005,8.213.151.128,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",21,2025-09-06T14:20:07.319Z,2026-12-11T04:31:38.519Z
+http,61.111.251.68,80,http://61.111.251.68:80,elite,false,3064,1240.5,95.1,91.8,972,61.111.251.68,1,kr,Seoul,Seoul,Asia/Seoul,138195,MOACK.Co.LTD,13,2026-11-22T17:47:26.532Z,2026-12-11T04:25:25.322Z
+http,221.153.92.39,80,http://221.153.92.39:80,elite,false,712,726.5,76.9,82.7,993,221.153.92.39,1,kr,Gyeonggi-do,Suwon,Asia/Seoul,4766,Korea Telecom,6,2025-09-10T21:05:12.372Z,2026-12-11T04:23:11.371Z
+http,119.194.72.67,80,http://119.194.72.67:80,elite,false,756,756,89.6,62.1,969,119.194.72.67,1,kr,Gyeonggi-do,Pyeongtaek,Asia/Seoul,4766,Korea Telecom,7,2025-12-07T02:42:24.845Z,2026-12-11T04:25:05.285Z
+http,175.210.254.155,80,http://175.210.254.155:80,elite,false,722,739,87.6,61.4,940,175.210.254.155,1,kr,Gyeonggi-do,Bucheon-si,Asia/Seoul,4766,Korea Telecom,7,2026-07-11T02:58:01.319Z,2026-12-11T04:30:22.185Z
+http,220.116.142.217,80,http://220.116.142.217:80,elite,false,740,1239.5,40.8,48.4,905,220.116.142.217,1,kr,Seoul,Seoul,Asia/Seoul,4766,Korea Telecom,8,2025-09-10T21:05:11.622Z,2026-12-11T04:25:29.014Z

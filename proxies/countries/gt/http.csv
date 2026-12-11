@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,38.199.88.1,999,http://38.199.88.1:999,anonymous,false,5959,4962.5,44.3,62.4,955,38.199.88.5,1,gt,Guatemala,Guatemala City,America/Guatemala,274038,"INVERSIONES Y NEGOCIOS IOT DE GUATEMALA, SOCIEDAD ANÓNIMA",15,2026-05-05T23:00:53.229Z,2026-12-10T04:27:43.868Z
+http,45.228.233.78,999,http://45.228.233.78:999,anonymous,true,8782,4542.5,22.2,25.8,559,45.228.233.78,1,gt,Quetzaltenango,Colomba,America/Guatemala,52468,UFINET PANAMA S.A.,16,2025-12-09T22:18:25.098Z,2026-12-11T04:26:11.431Z

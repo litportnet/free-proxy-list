@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,154.18.220.190,5678,socks4://154.18.220.190:5678,elite,false,2370,2347,64.8,59.4,838,154.18.220.190,1,mm,Yangon,Yangon,Asia/Yangon,136975,Global Technology,10,2025-11-01T10:33:30.995Z,2026-12-10T04:28:05.584Z
-socks5,103.233.207.34,1080,socks5://103.233.207.34:1080,elite,false,5634,6520.5,31.7,44.8,890,103.233.207.34,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",14,2026-11-30T18:28:43.854Z,2026-12-10T04:20:18.644Z
+socks4,154.18.220.190,5678,socks4://154.18.220.190:5678,elite,false,4376,2743,68.4,60.2,879,154.18.220.190,1,mm,Yangon,Yangon,Asia/Yangon,136975,Global Technology,10,2025-11-01T10:33:30.995Z,2026-12-11T04:23:38.769Z
+http,185.133.213.86,8074,http://185.133.213.86:8074,anonymous,true,1287,2914,37,41,818,185.133.213.86,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",23,2026-01-11T19:16:30.748Z,2026-12-11T04:31:25.130Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,27.109.207.84,80,http://27.109.207.84:80,elite,false,975,887,18.2,26.6,545,27.109.207.84,1,mo,Macao,Macau,Asia/Macau,4609,Companhia de Telecomunicacoes de Macau SARL,6,2026-07-19T02:40:11.103Z,2026-12-10T04:23:44.135Z

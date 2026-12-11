@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,125.122.85.62,50000,socks4://125.122.85.62:50000,elite,false,8185,4134,71.6,61.8,186,172.104.48.64,3,sg,Singapore,Singapore,Asia/Singapore,63949,Akamai Connected Cloud,14,2026-12-08T14:07:30.885Z,2026-12-10T04:21:57.987Z

@@ -1,7 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,152.230.215.123,80,http://152.230.215.123:80,elite,false,764,767.5,61.5,69.7,905,152.230.215.123,1,cl,Santiago Metropolitan,Santiago,America/Santiago,14259,Gtd Internet S.A.,20,2025-09-10T19:34:24.265Z,2026-12-10T04:21:52.336Z
-http,38.7.195.136,999,http://38.7.195.136:999,anonymous,true,7389,3763,26.7,24,621,38.20.7.94,1,cl,Santiago Metropolitan,Santiago,America/Santiago,64161,GRUPO ZGH SPA,13,2026-02-17T10:23:09.192Z,2026-12-10T04:23:07.142Z
-http,45.180.26.1,999,http://45.180.26.1:999,anonymous,false,3952,4858,13,17.6,381,201.236.21.58,1,cl,Coquimbo Region,Ovalle,America/Santiago,15311,TELEFONICA EMPRESAS CHILE SA,24,2026-01-17T14:50:21.487Z,2026-12-10T04:29:42.985Z
-http,190.13.151.244,999,http://190.13.151.244:999,anonymous,true,4246,4439.5,46.9,,32,190.13.151.244,1,cl,Araucania,Melipeuco,America/Santiago,14117,Telefonica del Sur S.A.,15,2026-11-27T03:43:03.510Z,2026-12-10T04:23:03.089Z
-http,45.225.207.163,999,http://45.225.207.163:999,anonymous,false,5082,5082,100,,5,151.241.83.2,1,cl,O'Higgins Region,San Vicente de Tagua Tagua,America/Santiago,274099,VALLENET SPA,3,2026-12-06T18:44:41.291Z,2026-12-10T04:28:09.634Z
-http,201.220.112.106,999,http://201.220.112.106:999,anonymous,false,5219,5219,100,,1,190.121.50.86,1,cl,Araucania,Lautaro,America/Santiago,14117,Telefonica del Sur S.A.,4,2026-12-10T04:27:41.035Z,2026-12-10T04:27:41.725Z
