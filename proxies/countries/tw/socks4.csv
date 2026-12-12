@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,220.132.41.160,1088,socks4://220.132.41.160:1088,elite,true,2025,1009.5,47,43.5,790,220.132.41.160,1,tw,Taiwan,Chiayi City,Asia/Taipei,3462,Data Communication Business Group,13,2025-09-04T23:49:14.627Z,2026-12-11T04:22:08.534Z
+socks4,220.132.41.160,1088,socks4://220.132.41.160:1088,elite,false,8186,2011.5,46.1,44.9,811,220.132.41.160,1,tw,Taiwan,Chiayi City,Asia/Taipei,3462,Data Communication Business Group,13,2025-09-04T23:49:14.627Z,2026-12-12T04:23:09.143Z

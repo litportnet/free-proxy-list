@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "200.125.40.38",
+    "port": 5678,
+    "url": "socks4://200.125.40.38:5678",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1880,
+    "latency_median_ms": 1882,
+    "uptime_24h": 50.8,
+    "uptime_7d": 51.6,
+    "checks_7d": 829,
+    "exit_ip": "200.125.40.38",
+    "exit_shared": 1,
+    "country": "uy",
+    "region": "Montevideo Department",
+    "city": "Montevideo",
+    "timezone": "America/Montevideo",
+    "asn": 6057,
+    "asn_org": "Administracion Nacional de Telecomunicaciones",
+    "sources_count": 14,
+    "first_seen": "2025-09-04T23:49:00.001Z",
+    "last_checked": "2026-12-12T04:25:34.196Z"
+  }
+]

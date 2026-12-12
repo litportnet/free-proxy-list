@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,3887,1880,47.1,44.6,453,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,13,2026-12-07T16:56:21.682Z,2026-12-11T04:28:31.234Z
+socks5,178.237.2.123,1080,socks5://178.237.2.123:1080,elite,true,3807,1796,54.6,54.6,110,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,11,2026-12-11T09:43:08.579Z,2026-12-12T04:30:55.460Z
+socks5,178.237.3.29,1080,socks5://178.237.3.29:1080,elite,false,1177,1327,45.8,45.8,96,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,10,2026-12-11T11:44:11.961Z,2026-12-12T04:28:54.117Z
+socks5,195.36.25.63,1080,socks5://195.36.25.63:1080,elite,false,4294,2926.5,64.3,,28,195.36.25.63,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,8,2026-12-11T23:50:35.439Z,2026-12-12T04:23:36.780Z

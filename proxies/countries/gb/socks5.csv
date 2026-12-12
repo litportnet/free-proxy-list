@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,5.78.181.0,9052,socks5://5.78.181.0:9052,elite,true,1203,1331,25.6,40.9,788,31.58.214.137,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,13,2026-11-11T06:22:10.001Z,2026-12-11T04:29:48.050Z
-socks5,57.128.249.250,9052,socks5://57.128.249.250:9052,elite,false,6605,2779,44.6,37.5,853,31.58.214.214,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T18:22:54.655Z,2026-12-11T04:28:36.420Z

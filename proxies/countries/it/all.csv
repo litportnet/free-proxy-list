@@ -1,4 +1,11 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,2277,3059,46.6,48,844,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-11T04:26:31.079Z
-socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,3887,1880,47.1,44.6,453,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,13,2026-12-07T16:56:21.682Z,2026-12-11T04:28:31.234Z
-socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,2481,3210,38.6,41.8,844,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-12-11T04:23:29.444Z
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,501,541.5,54.8,70.3,956,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-12T04:25:23.425Z
+socks5,178.237.2.123,1080,socks5://178.237.2.123:1080,elite,true,3807,1796,54.6,54.6,110,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,11,2026-12-11T09:43:08.579Z,2026-12-12T04:30:55.460Z
+http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,8485,3828,46.2,49.5,841,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-12T04:20:44.586Z
+socks5,178.237.3.29,1080,socks5://178.237.3.29:1080,elite,false,1177,1327,45.8,45.8,96,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,10,2026-12-11T11:44:11.961Z,2026-12-12T04:28:54.117Z
+socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,620,606,43.9,43.2,653,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-12T04:26:05.103Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,1657,1682.5,41.3,34.7,665,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-12T04:21:13.490Z
+http,111.119.162.248,10947,http://111.119.162.248:10947,elite,false,2338,3109.5,14.3,17.7,203,80.174.118.151,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,10,2026-10-11T04:49:38.822Z,2026-12-12T04:28:08.917Z
+http,185.191.106.0,8081,http://185.191.106.0:8081,anonymous,false,2267,4206,23.5,17.5,280,185.191.106.0,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,24,2026-04-11T23:47:05.291Z,2026-12-12T04:24:27.740Z
+socks4,45.66.207.175,1080,socks4://45.66.207.175:1080,elite,false,1503,1959,100,,4,45.66.205.17,1,it,Sicily,Sortino,Europe/Rome,209410,SiciLink s.r.l.s,16,2026-10-04T21:30:09.919Z,2026-12-12T04:24:00.985Z
+socks5,195.36.25.63,1080,socks5://195.36.25.63:1080,elite,false,4294,2926.5,64.3,,28,195.36.25.63,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,8,2026-12-11T23:50:35.439Z,2026-12-12T04:23:36.780Z

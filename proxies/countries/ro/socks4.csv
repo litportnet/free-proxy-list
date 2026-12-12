@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,81.18.90.43,4153,socks4://81.18.90.43:4153,elite,true,3710,699,45,46.9,750,81.18.90.43,1,ro,Mureș County,Târgu Mureş,Europe/Bucharest,8708,DIGI ROMANIA S.A.,20,2025-09-05T00:23:08.743Z,2026-12-12T04:26:08.717Z
+socks4,93.115.174.1,1080,socks4://93.115.174.1:1080,elite,false,652,1671,38.4,30.6,621,194.50.50.100,2,ro,Covasna County,Sfântu Gheorghe,Europe/Bucharest,39531,Alter-NET SRL,16,2026-10-10T03:36:30.009Z,2026-12-12T04:22:34.128Z
+socks4,194.50.50.100,1080,socks4://194.50.50.100:1080,elite,true,1673,1674.5,42.6,29.8,698,194.50.50.100,2,ro,Covasna County,Sfântu Gheorghe,Europe/Bucharest,39531,Alter-NET SRL,15,2026-10-30T09:52:45.759Z,2026-12-12T04:25:14.204Z

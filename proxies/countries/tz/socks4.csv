@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,165.16.192.6,1080,socks4://165.16.192.6:1080,elite,false,1443,1449,50,58.6,215,165.16.192.6,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,13,2026-12-09T14:20:14.456Z,2026-12-11T04:23:59.051Z
-socks4,165.16.192.45,1080,socks4://165.16.192.45:1080,elite,false,1446,1955.5,40.3,43,193,169.255.48.38,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,9,2026-12-09T14:20:14.456Z,2026-12-11T04:27:45.337Z
-socks4,169.255.48.50,1080,socks4://169.255.48.50:1080,elite,false,2445,2455.5,42.2,37,820,169.255.48.26,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,16,2026-10-04T01:19:38.223Z,2026-12-11T04:31:20.503Z

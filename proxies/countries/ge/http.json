@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "85.117.61.111",
+    "port": 8080,
+    "url": "http://85.117.61.111:8080",
+    "anonymity": "anonymous",
+    "https": true,
+    "latency_ms": 4903,
+    "latency_median_ms": 4730.5,
+    "uptime_24h": 17.4,
+    "uptime_7d": 11,
+    "checks_7d": 200,
+    "exit_ip": "85.117.61.108",
+    "exit_shared": 1,
+    "country": "ge",
+    "region": "Tbilisi",
+    "city": "Tbilisi",
+    "timezone": "Asia/Tbilisi",
+    "asn": 20771,
+    "asn_org": "Caucasus Online Ltd.",
+    "sources_count": 21,
+    "first_seen": "2026-05-09T16:45:14.490Z",
+    "last_checked": "2026-12-12T04:22:59.411Z"
+  }
+]

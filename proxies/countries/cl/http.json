@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "38.7.195.136",
+    "port": 999,
+    "url": "http://38.7.195.136:999",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 3527,
+    "latency_median_ms": 4559,
+    "uptime_24h": 28.1,
+    "uptime_7d": 24.5,
+    "checks_7d": 653,
+    "exit_ip": "38.20.7.94",
+    "exit_shared": 1,
+    "country": "cl",
+    "region": "Santiago Metropolitan",
+    "city": "Santiago",
+    "timezone": "America/Santiago",
+    "asn": 64161,
+    "asn_org": "GRUPO ZGH SPA",
+    "sources_count": 13,
+    "first_seen": "2026-02-17T10:23:09.192Z",
+    "last_checked": "2026-12-12T04:27:31.924Z"
+  }
+]

@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,223.254.131.51,10802,socks4://223.254.131.51:10802,elite,false,2215,3338,48.2,48.8,842,223.254.131.51,1,hk,Tsuen Wan,Tsuen Wan,Asia/Hong_Kong,40004,"CONRADIT, LLC",15,2026-12-05T08:26:31.926Z,2026-12-12T04:30:47.702Z
+socks4,101.36.112.205,1081,socks4://101.36.112.205:1081,elite,false,3713,3790,42.9,40.9,727,101.36.112.205,2,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,21,2026-09-16T00:16:41.363Z,2026-12-12T04:30:30.576Z
+socks4,45.207.198.78,1080,socks4://45.207.198.78:1080,elite,true,1969,2968,76.5,,34,45.207.198.78,3,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,401701,cognetcloud INC,7,2026-12-11T22:50:02.023Z,2026-12-12T04:29:35.803Z
+socks4,45.207.198.253,1080,socks4://45.207.198.253:1080,elite,false,8716,3363,79.4,,34,45.207.198.78,3,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,401701,cognetcloud INC,8,2026-12-11T22:50:02.023Z,2026-12-12T04:29:48.703Z

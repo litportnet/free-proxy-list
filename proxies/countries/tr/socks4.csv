@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,88.245.138.87,1080,socks4://88.245.138.87:1080,elite,false,3853,870.5,52.6,54.7,959,88.245.138.87,1,tr,Uşak,Uşak,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,13,2025-09-04T23:02:52.967Z,2026-12-11T04:25:06.312Z
-socks4,88.247.31.164,4153,socks4://88.247.31.164:4153,elite,false,874,1335.5,54.5,53.2,926,88.247.31.164,1,tr,Ankara,Ankara,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,21,2026-07-04T21:40:45.641Z,2026-12-11T04:30:57.144Z
-socks4,176.235.182.90,1080,socks4://176.235.182.90:1080,elite,true,818,825,54.9,50.5,931,176.235.182.90,1,tr,Bursa Province,İznik,Europe/Istanbul,34984,Superonline Iletisim Hizmetleri A.S.,13,2025-09-05T20:06:15.400Z,2026-12-11T04:28:52.430Z
+socks4,88.245.138.87,1080,socks4://88.245.138.87:1080,elite,true,1823,875,59.1,53.9,956,88.245.138.87,1,tr,Uşak,Uşak,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,13,2025-09-04T23:02:52.967Z,2026-12-12T04:22:19.173Z
+socks4,79.98.32.110,1080,socks4://79.98.32.110:1080,elite,true,3855,2867.5,42.6,42.5,756,213.247.41.52,1,tr,Adana,Adana,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,15,2026-11-06T18:25:25.205Z,2026-12-12T04:26:54.383Z

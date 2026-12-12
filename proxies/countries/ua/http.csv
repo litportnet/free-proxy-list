@@ -1,6 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.101.220.90,8090,http://176.101.220.90:8090,elite,false,619,625.5,100,94.3,751,176.101.220.90,1,ua,Dnipropetrovsk,Dnipro,Europe/Kyiv,49588,SDS-Vostok Ltd.,9,2025-11-22T20:40:28.229Z,2026-12-11T04:27:10.884Z
-http,31.148.207.153,80,http://31.148.207.153:80,elite,false,645,716.5,84.7,53.4,952,31.148.207.153,1,ua,Khmelnytskyi,Khmelnytskyi,Europe/Kyiv,43301,MAGICOM Ltd,8,2025-09-10T19:34:41.041Z,2026-12-11T04:32:22.937Z
-http,85.238.106.201,28089,http://85.238.106.201:28089,anonymous,false,5335,4116.5,46,46,50,85.238.106.201,1,ua,Odesa,Odesa,Europe/Kyiv,6876,TENET Scientific Production Enterprise LLC,8,2026-05-18T22:54:19.302Z,2026-12-11T04:29:56.345Z
-http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,false,6228,5558,33,36.8,831,195.226.213.254,1,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2026-12-11T04:30:41.219Z
-http,5.58.97.89,8080,http://5.58.97.89:8080,anonymous,false,5631,4667,10,20.4,372,5.58.97.89,1,ua,Ternopil,Ternopil,Europe/Kyiv,16223,"MAXNET TELECOM, LTD",20,2025-09-10T19:35:06.705Z,2026-12-11T04:28:57.009Z
+http,176.101.220.90,8090,http://176.101.220.90:8090,elite,false,638,630,95.8,94.1,790,176.101.220.90,1,ua,Dnipropetrovsk,Dnipro,Europe/Kyiv,49588,SDS-Vostok Ltd.,9,2025-11-22T20:40:28.229Z,2026-12-12T04:30:54.402Z
+http,31.148.207.153,80,http://31.148.207.153:80,elite,false,733,663,77.6,56.3,956,31.148.207.153,1,ua,Khmelnytskyi,Khmelnytskyi,Europe/Kyiv,43301,MAGICOM Ltd,8,2025-09-10T19:34:41.041Z,2026-12-12T04:21:08.342Z
+http,185.218.202.182,8080,http://185.218.202.182:8080,anonymous,false,4160,2599.5,31.2,26.9,514,185.218.202.182,1,ua,Kyiv Oblast,Irpin,Europe/Kyiv,45017,"""DOMINET"" LLC",12,2025-09-07T08:16:51.260Z,2026-12-12T04:31:01.621Z
+http,77.52.187.196,18080,http://77.52.187.196:18080,anonymous,false,3698,3872,15.8,25.1,414,77.52.187.196,1,ua,Dnipropetrovsk,Kryvyy Rih,Europe/Kyiv,21497,PrJSC VF UKRAINE,10,2025-09-05T23:20:39.584Z,2026-12-12T04:28:37.075Z

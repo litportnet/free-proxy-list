@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,2277,3059,46.6,48,844,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-11T04:26:31.079Z
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,501,541.5,54.8,70.3,956,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-12T04:25:23.425Z
+http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,8485,3828,46.2,49.5,841,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-12T04:20:44.586Z
+http,111.119.162.248,10947,http://111.119.162.248:10947,elite,false,2338,3109.5,14.3,17.7,203,80.174.118.151,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,10,2026-10-11T04:49:38.822Z,2026-12-12T04:28:08.917Z
+http,185.191.106.0,8081,http://185.191.106.0:8081,anonymous,false,2267,4206,23.5,17.5,280,185.191.106.0,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,24,2026-04-11T23:47:05.291Z,2026-12-12T04:24:27.740Z

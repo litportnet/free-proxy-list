@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,177.253.163.98,1080,socks5://177.253.163.98:1080,elite,false,4680,1701,34.4,33,185,177.253.163.98,1,co,Antioquia,Medellín,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,11,2026-12-09T17:21:51.338Z,2026-12-11T04:28:30.213Z
-socks5,177.253.220.187,1080,socks5://177.253.220.187:1080,elite,true,674,3820,30.4,32.8,186,177.253.220.187,1,co,Antioquia,Medellín,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,13,2026-12-09T12:19:10.166Z,2026-12-11T04:31:00.820Z
+socks5,177.253.83.186,1080,socks5://177.253.83.186:1080,elite,false,2141,1953,41.2,43.3,247,177.253.83.186,1,co,Bogota D.C.,Bogotá,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,15,2026-12-10T03:27:10.013Z,2026-12-12T04:22:17.113Z
+socks5,177.253.115.250,1080,socks5://177.253.115.250:1080,elite,true,3775,1259.5,21.4,40.5,227,177.253.115.250,1,co,Meta Department,Villavicencio,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,14,2026-12-09T23:25:03.277Z,2026-12-12T04:27:17.492Z

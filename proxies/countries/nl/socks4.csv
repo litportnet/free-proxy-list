@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,188.226.27.24,1080,socks4://188.226.27.24:1080,elite,false,3248,3730.5,56.6,55.8,893,88.210.12.209,1,nl,North Holland,Amsterdam,Europe/Amsterdam,216071,SERVERS TECH FZCO,14,2026-11-01T14:20:07.967Z,2026-12-11T04:22:21.353Z
+socks4,188.226.27.24,1080,socks4://188.226.27.24:1080,elite,true,7497,3620.5,64.3,54.9,893,88.210.12.209,2,nl,North Holland,Amsterdam,Europe/Amsterdam,216071,SERVERS TECH FZCO,14,2026-11-01T14:20:07.967Z,2026-12-12T04:25:37.816Z
+socks4,128.199.37.92,1080,socks4://128.199.37.92:1080,elite,true,563,5447.5,25.5,34.9,679,128.199.37.92,1,nl,North Holland,Amsterdam,Europe/Amsterdam,14061,"DigitalOcean, LLC",1,2026-03-17T17:23:30.289Z,2026-12-12T04:25:30.102Z
+socks4,111.119.162.248,10932,socks4://111.119.162.248:10932,elite,false,6741,4316.5,29.6,25.6,501,193.29.139.234,1,nl,North Holland,Amsterdam,Europe/Amsterdam,47172,Greenhost BV,20,2026-08-16T15:44:52.122Z,2026-12-12T04:27:29.318Z
+socks4,178.18.147.109,9050,socks4://178.18.147.109:9050,elite,false,9298,6229.5,17.7,12.4,251,192.42.116.58,1,nl,North Holland,Amsterdam,Europe/Amsterdam,215125,Church of Cyberology,22,2026-07-21T06:10:57.882Z,2026-12-12T04:25:24.451Z

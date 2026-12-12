@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,185.143.176.180,1080,socks4://185.143.176.180:1080,elite,true,896,1638,64.8,63,208,185.143.176.180,1,ge,Samegrelo and Zemo Svaneti,Zugdidi,Asia/Tbilisi,203136,LLC Ordunet,14,2026-12-09T17:21:51.196Z,2026-12-11T04:30:43.294Z
-socks4,85.117.32.166,4153,socks4://85.117.32.166:4153,elite,false,3892,1821.5,47.8,43.5,763,85.117.32.166,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-07-04T18:38:41.976Z,2026-12-11T04:27:15.457Z
+socks4,85.117.32.166,4153,socks4://85.117.32.166:4153,elite,false,3845,801.5,41.4,43.4,835,85.117.32.166,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-07-04T18:38:41.976Z,2026-12-12T04:30:30.046Z
+socks5,185.143.176.162,1080,socks5://185.143.176.162:1080,elite,false,8577,1898.5,34.3,37.9,543,185.143.176.162,1,ge,Samegrelo and Zemo Svaneti,Zugdidi,Asia/Tbilisi,203136,LLC Ordunet,13,2026-12-06T19:45:12.607Z,2026-12-12T04:29:07.493Z
+http,85.117.61.111,8080,http://85.117.61.111:8080,anonymous,true,4903,4730.5,17.4,11,200,85.117.61.108,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-05-09T16:45:14.490Z,2026-12-12T04:22:59.411Z

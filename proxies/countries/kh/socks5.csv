@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,202.178.116.246,1080,socks5://202.178.116.246:1080,elite,false,1656,1633,30.1,36.5,493,202.178.116.246,1,kh,Phnom Penh,Phnom Penh,Asia/Phnom_Penh,38235,ANGKOR DATA COMMUNICATION,15,2026-12-07T01:48:24.377Z,2026-12-11T04:27:17.544Z
+socks5,203.189.151.98,1080,socks5://203.189.151.98:1080,elite,false,1469,2507.5,33.3,41.4,292,203.189.151.98,1,kh,Phnom Penh,Phnom Penh,Asia/Phnom_Penh,23673,"Cogetel Online, Cambodia, ISP",14,2026-12-09T16:21:18.679Z,2026-12-12T04:29:56.474Z
+socks5,43.230.193.154,1080,socks5://43.230.193.154:1080,elite,false,2935,2148,22.7,22.6,550,43.230.193.154,1,kh,Phnom Penh,Phnom Penh,Asia/Phnom_Penh,23673,"Cogetel Online, Cambodia, ISP",19,2026-03-04T08:32:52.949Z,2026-12-12T04:23:27.559Z

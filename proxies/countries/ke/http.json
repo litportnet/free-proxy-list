@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "102.0.42.136",
+    "port": 8080,
+    "url": "http://102.0.42.136:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 2115,
+    "latency_median_ms": 2104.5,
+    "uptime_24h": 28.2,
+    "uptime_7d": 23.5,
+    "checks_7d": 434,
+    "exit_ip": "102.0.42.136",
+    "exit_shared": 1,
+    "country": "ke",
+    "region": "Nairobi County",
+    "city": "Nairobi",
+    "timezone": "Africa/Nairobi",
+    "asn": 36926,
+    "asn_org": "Airtel Networks Kenya Limited",
+    "sources_count": 18,
+    "first_seen": "2026-11-27T14:48:53.247Z",
+    "last_checked": "2026-12-12T04:30:54.429Z"
+  }
+]

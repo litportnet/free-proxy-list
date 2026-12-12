@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,38.7.195.136,999,http://38.7.195.136:999,anonymous,false,3527,4559,28.1,24.5,653,38.20.7.94,1,cl,Santiago Metropolitan,Santiago,America/Santiago,64161,GRUPO ZGH SPA,13,2026-02-17T10:23:09.192Z,2026-12-12T04:27:31.924Z

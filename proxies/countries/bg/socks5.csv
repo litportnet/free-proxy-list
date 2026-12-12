@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,4019,1451,43,45.3,148,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,14,2026-12-10T02:26:37.276Z,2026-12-11T04:30:26.332Z
-socks5,31.13.239.6,1080,socks5://31.13.239.6:1080,elite,true,8221,4018.5,36.5,35.8,475,31.13.239.6,1,bg,Yambol,Elhovo,Europe/Sofia,34224,Neterra Ltd.,14,2026-12-06T21:46:15.536Z,2026-12-11T04:23:53.338Z
-socks5,31.211.142.115,8192,socks5://31.211.142.115:8192,elite,false,3882,1356,29.6,31.7,793,31.211.142.115,1,bg,Pleven,Pleven,Europe/Sofia,197897,5KOM OOD,23,2025-09-04T23:48:55.053Z,2026-12-11T04:26:39.887Z
+socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,999,2083.5,43.3,44.1,281,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,14,2026-12-10T02:26:37.276Z,2026-12-12T04:28:30.923Z
+socks5,31.211.142.115,8192,socks5://31.211.142.115:8192,elite,false,1856,1860,24,28.9,762,31.211.142.115,1,bg,Pleven,Pleven,Europe/Sofia,197897,5KOM OOD,23,2025-09-04T23:48:55.053Z,2026-12-12T04:31:03.162Z

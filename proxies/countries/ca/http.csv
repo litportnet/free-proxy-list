@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,272,284,100,100,1007,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-11T04:23:40.327Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,280,288.5,100,100,1008,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-12T04:28:16.620Z
+http,96.1.101.113,80,http://96.1.101.113:80,elite,false,9449,9046,13.9,8.5,106,96.1.101.113,1,ca,Alberta,Calgary,America/Edmonton,852,TELUS Communications Inc.,16,2025-09-06T05:35:56.706Z,2026-12-12T04:24:30.326Z

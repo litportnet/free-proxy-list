@@ -1,16 +1,16 @@
 [
   {
     "protocol": "http",
-    "ip": "185.196.182.29",
+    "ip": "185.196.182.22",
     "port": 8080,
-    "url": "http://185.196.182.29:8080",
+    "url": "http://185.196.182.22:8080",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 3597,
-    "latency_median_ms": 3054.5,
-    "uptime_24h": 20.9,
-    "uptime_7d": 27.1,
-    "checks_7d": 680,
+    "latency_ms": 4718,
+    "latency_median_ms": 3011,
+    "uptime_24h": 24,
+    "uptime_7d": 29.5,
+    "checks_7d": 584,
     "exit_ip": "185.196.182.22",
     "exit_shared": 1,
     "country": "al",
@@ -19,8 +19,8 @@
     "timezone": "Europe/Tirane",
     "asn": 206088,
     "asn_org": "shqiponjaisp.al LLC",
-    "sources_count": 20,
-    "first_seen": "2026-10-01T11:53:48.940Z",
-    "last_checked": "2026-12-11T04:30:45.876Z"
+    "sources_count": 26,
+    "first_seen": "2026-03-03T22:27:34.847Z",
+    "last_checked": "2026-12-12T04:30:41.913Z"
   }
 ]

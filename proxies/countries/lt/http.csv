@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,88.119.139.237,53281,http://88.119.139.237:53281,anonymous,false,6895,4114,17.7,14,200,88.119.139.237,1,lt,Klaipėda County,Klaipėda,Europe/Vilnius,8764,"Telia Lietuva, AB",28,2025-09-10T20:03:31.003Z,2026-12-12T04:30:48.772Z

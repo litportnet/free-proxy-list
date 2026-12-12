@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,38.183.183.114,999,http://38.183.183.114:999,anonymous,false,6991,4178,25,17.1,222,38.183.183.116,1,pe,Lima region,Huaura,America/Lima,273084,FORZA BUSSINES S.A.C.,21,2025-09-05T00:23:29.920Z,2026-12-12T04:29:02.329Z

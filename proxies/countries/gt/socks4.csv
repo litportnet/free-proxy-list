@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,181.189.132.74,5678,socks4://181.189.132.74:5678,elite,false,3555,947,42.4,32.8,540,181.189.132.74,1,gt,Guatemala,Guatemala City,America/Guatemala,26617,Navega.com S.A.,21,2026-08-08T18:05:33.990Z,2026-12-11T04:24:55.493Z
+socks4,38.41.225.174,8888,socks4://38.41.225.174:8888,elite,true,475,1362.5,44.4,40.4,758,38.41.225.174,1,gt,Guatemala,Guatemala City,America/Guatemala,264764,Innova Outsourcing S.A,13,2026-07-06T07:56:30.881Z,2026-12-12T04:20:44.598Z
+socks4,190.14.5.164,5678,socks4://190.14.5.164:5678,elite,false,596,1022.5,43.3,39.7,736,190.14.5.164,1,gt,Guatemala,Guatemala City,America/Guatemala,26617,Navega.com S.A.,12,2026-05-31T05:22:35.276Z,2026-12-12T04:27:06.210Z
+socks4,181.189.132.74,5678,socks4://181.189.132.74:5678,elite,true,369,375.5,48.2,36.8,655,181.189.132.74,1,gt,Guatemala,Guatemala City,America/Guatemala,26617,Navega.com S.A.,21,2026-08-08T18:05:33.990Z,2026-12-12T04:31:09.370Z

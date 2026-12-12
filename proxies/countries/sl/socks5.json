@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "102.207.107.0",
+    "port": 1080,
+    "url": "socks5://102.207.107.0:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 7739,
+    "latency_median_ms": 3529,
+    "uptime_24h": 70,
+    "uptime_7d": null,
+    "checks_7d": 10,
+    "exit_ip": "102.207.107.0",
+    "exit_shared": 1,
+    "country": "sl",
+    "region": "Western Area",
+    "city": "Freetown",
+    "timezone": "Africa/Freetown",
+    "asn": 328581,
+    "asn_org": "Fiber One (SL) LIMITED",
+    "sources_count": 3,
+    "first_seen": "2026-12-12T02:52:09.545Z",
+    "last_checked": "2026-12-12T04:25:38.326Z"
+  }
+]

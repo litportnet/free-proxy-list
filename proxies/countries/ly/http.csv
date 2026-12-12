@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,102.38.29.36,8080,http://102.38.29.36:8080,anonymous,false,1212,4756,21.9,19.5,442,102.38.29.36,1,ly,An Nuqat al Khams,Sīdī Bin Zīnah,Africa/Tripoli,328539,Giga for Telecommunication and Technology Limited,20,2025-09-05T00:23:15.498Z,2026-12-11T04:21:20.883Z
+http,154.73.29.33,8080,http://154.73.29.33:8080,anonymous,false,7856,4360.5,25.8,28.1,505,154.73.28.74,1,ly,Tripoli,Tripoli,Africa/Tripoli,21003,General Post and Telecommunication Company (GPTC),17,2025-09-06T05:35:56.725Z,2026-12-12T04:29:58.570Z

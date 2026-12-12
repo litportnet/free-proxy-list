@@ -6,8 +6,8 @@
     "url": "http://216.250.14.220:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 813,
-    "latency_median_ms": 820,
+    "latency_ms": 842,
+    "latency_median_ms": 818,
     "uptime_24h": 100,
     "uptime_7d": 100,
     "checks_7d": 989,
@@ -21,6 +21,6 @@
     "asn_org": "State Company of Electro Communications Turkmentelecom",
     "sources_count": 1,
     "first_seen": "2026-11-29T18:15:50.547Z",
-    "last_checked": "2026-12-11T04:21:59.277Z"
+    "last_checked": "2026-12-12T04:29:58.051Z"
   }
 ]

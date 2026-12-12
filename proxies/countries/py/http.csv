@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,190.110.226.122,80,http://190.110.226.122:80,elite,false,5035,4471,61.3,69.6,921,201.222.53.102,2,py,Central Department,San Lorenzo,America/Asuncion,28103,TECNOLOGIA EN ELECTRONICA E INFORMATICA SOCIEDAD ANONIMA (T.E.I.S.A),20,2025-09-10T19:34:28.101Z,2026-12-12T04:25:07.464Z
+http,201.222.50.218,80,http://201.222.50.218:80,elite,false,3904,4533.5,35.7,53.2,826,201.222.53.102,2,py,Central Department,San Lorenzo,America/Asuncion,28103,TECNOLOGIA EN ELECTRONICA E INFORMATICA SOCIEDAD ANONIMA (T.E.I.S.A),20,2025-09-10T21:05:12.430Z,2026-12-12T04:22:47.066Z

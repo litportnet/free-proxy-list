@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,200.105.252.170,5678,socks4://200.105.252.170:5678,elite,false,3984,3010.5,63.6,57.5,767,200.105.252.170,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,13,2025-09-05T20:06:36.438Z,2026-12-11T04:31:13.239Z
-socks4,45.185.163.111,1080,socks4://45.185.163.111:1080,elite,false,3551,1564,37.5,31.1,627,45.185.163.111,1,ec,Guayas,Guayaquil,America/Guayaquil,52468,UFINET PANAMA S.A.,14,2026-11-15T13:16:24.747Z,2026-12-11T04:29:14.659Z
-socks4,45.238.57.129,1080,socks4://45.238.57.129:1080,elite,false,1523,1513.5,20.5,22.3,404,45.238.57.129,1,ec,Guayas,Guayaquil,America/Guayaquil,266834,INSTALACION DE SISTEMAS EN REDES INSYSRED S.A.,15,2026-11-12T21:42:59.301Z,2026-12-11T04:27:05.154Z
+socks4,45.238.57.1,3629,socks4://45.238.57.1:3629,elite,false,544,543,48.8,47,751,45.238.57.1,1,ec,Guayas,Guayaquil,America/Guayaquil,266834,INSTALACION DE SISTEMAS EN REDES INSYSRED S.A.,14,2025-09-04T23:49:13.193Z,2026-12-12T04:24:53.465Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "88.119.139.237",
+    "port": 53281,
+    "url": "http://88.119.139.237:53281",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 6895,
+    "latency_median_ms": 4114,
+    "uptime_24h": 17.7,
+    "uptime_7d": 14,
+    "checks_7d": 200,
+    "exit_ip": "88.119.139.237",
+    "exit_shared": 1,
+    "country": "lt",
+    "region": "Klaipėda County",
+    "city": "Klaipėda",
+    "timezone": "Europe/Vilnius",
+    "asn": 8764,
+    "asn_org": "Telia Lietuva, AB",
+    "sources_count": 28,
+    "first_seen": "2025-09-10T20:03:31.003Z",
+    "last_checked": "2026-12-12T04:30:48.772Z"
+  }
+]
