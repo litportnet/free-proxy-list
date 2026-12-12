@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "202.144.134.150",
+    "port": 5678,
+    "url": "socks4://202.144.134.150:5678",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1453,
+    "latency_median_ms": 1974.5,
+    "uptime_24h": 41.2,
+    "uptime_7d": 43.4,
+    "checks_7d": 708,
+    "exit_ip": "202.144.134.150",
+    "exit_shared": 1,
+    "country": "bt",
+    "region": "Thimphu District",
+    "city": "Thimphu",
+    "timezone": "Asia/Thimphu",
+    "asn": 18024,
+    "asn_org": "Bhutan Telecom Ltd",
+    "sources_count": 14,
+    "first_seen": "2025-09-04T23:48:55.730Z",
+    "last_checked": "2026-12-12T13:26:56.979Z"
+  }
+]

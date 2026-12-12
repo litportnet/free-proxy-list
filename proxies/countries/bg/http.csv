@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,79.110.118.15,8085,http://79.110.118.15:8085,anonymous,true,996,1677.5,10.5,13.4,314,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,15,2026-05-28T19:52:14.036Z,2026-12-12T13:29:52.053Z

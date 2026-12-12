@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "102.223.120.93",
+    "port": 1080,
+    "url": "socks5://102.223.120.93:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1895,
+    "latency_median_ms": 4379.5,
+    "uptime_24h": 26.5,
+    "uptime_7d": 36.3,
+    "checks_7d": 262,
+    "exit_ip": "102.223.120.93",
+    "exit_shared": 1,
+    "country": "km",
+    "region": "Anjouan",
+    "city": "Moutsamoudou",
+    "timezone": "Indian/Comoro",
+    "asn": 328061,
+    "asn_org": "TELECOM COMORES S.A (TELCO S.A)",
+    "sources_count": 12,
+    "first_seen": "2026-12-10T05:28:14.451Z",
+    "last_checked": "2026-12-12T13:28:16.440Z"
+  }
+]

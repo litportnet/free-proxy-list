@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,200.62.236.154,1080,socks4://200.62.236.154:1080,elite,false,670,1682.5,50,55.4,242,200.62.236.154,2,pe,Ancash,Sihuas,America/Lima,12252,America Movil Peru S.A.C.,14,2026-12-10T19:35:39.549Z,2026-12-12T13:32:39.391Z
+socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,true,3687,2916.5,61.9,51.9,914,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2026-12-12T13:26:29.385Z
+socks4,209.45.18.8,1080,socks4://209.45.18.8:1080,elite,false,1710,906,25.8,17.1,217,209.45.18.8,1,pe,Lima Province,Lima,America/Lima,269938,ADN TELECOM S.A.C.,15,2026-07-08T15:26:14.306Z,2026-12-12T13:32:02.452Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,523,547,100,100,1007,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-12T13:23:39.696Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,9439,6175,31,45.6,862,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,1,2026-03-17T17:23:29.086Z,2026-12-12T13:24:11.374Z
+http,159.195.246.123,3128,http://159.195.246.123:3128,elite,true,523,529.5,100,,4,159.195.246.123,1,at,Vienna,Vienna,Europe/Vienna,197540,netcup GmbH,2,2026-12-12T12:57:28.915Z,2026-12-12T13:27:55.843Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,200.114.67.56,1080,socks5://200.114.67.56:1080,elite,false,932,2503,33.3,38.5,312,200.114.67.56,1,cl,Coquimbo Region,Los Vilos,America/Santiago,270065,CHILE TV CABLE S.A.,14,2026-12-10T01:26:06.130Z,2026-12-12T13:24:36.385Z

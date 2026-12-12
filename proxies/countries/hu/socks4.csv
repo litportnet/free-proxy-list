@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,46.107.230.122,1080,socks4://46.107.230.122:1080,elite,false,631,1650.5,33.3,44.5,559,46.107.230.122,1,hu,Bács-Kiskun,Lajosmizse,Europe/Budapest,58098,Szatmarnet Bt.,12,2025-09-04T23:49:05.711Z,2026-12-12T13:23:35.614Z

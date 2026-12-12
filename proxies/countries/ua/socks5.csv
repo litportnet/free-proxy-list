@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,178.158.197.164,1080,socks5://178.158.197.164:1080,elite,false,1835,1955,49.6,48.6,317,178.158.197.164,1,ua,Kyiv Oblast,Kozyn,Europe/Kyiv,43139,Maximum-Net LLC,14,2026-12-10T01:26:06.130Z,2026-12-12T13:22:11.200Z
+socks5,95.47.149.79,8090,socks5://95.47.149.79:8090,elite,false,1997,2022.5,44.4,44.4,72,95.47.149.79,1,ua,Sumy,Sumy,Europe/Kyiv,41967,Sumski Telecom Systems Ltd,10,2026-12-11T23:50:34.603Z,2026-12-12T13:30:44.181Z
+socks5,31.128.187.20,1080,socks5://31.128.187.20:1080,elite,false,3981,2182.5,41.1,40.3,313,31.128.187.20,1,ua,Volyn,Volodymyr-Volynskyi,Europe/Kyiv,50648,PE UAinet,11,2026-12-10T02:26:37.276Z,2026-12-12T13:29:51.526Z
+socks5,139.100.18.39,1080,socks5://139.100.18.39:1080,elite,true,1967,2465,34.5,35.3,781,139.100.18.39,1,ua,Vinnytsia,Vinnytsya,Europe/Kyiv,211190,QUICKNET LLC,14,2026-12-05T21:33:44.036Z,2026-12-12T13:30:11.065Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "46.232.249.209",
+    "port": 40001,
+    "url": "socks5://46.232.249.209:40001",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 2846,
+    "latency_median_ms": 2428.5,
+    "uptime_24h": 54.1,
+    "uptime_7d": 46.2,
+    "checks_7d": 847,
+    "exit_ip": "104.28.225.120",
+    "exit_shared": 1,
+    "country": "de",
+    "region": "Bavaria",
+    "city": "Nuremberg",
+    "timezone": "Europe/Berlin",
+    "asn": 13335,
+    "asn_org": "Cloudflare, Inc.",
+    "sources_count": 16,
+    "first_seen": "2026-10-19T22:40:13.134Z",
+    "last_checked": "2026-12-12T13:23:17.692Z"
+  }
+]

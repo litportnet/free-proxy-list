@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,45.135.241.234,1081,socks5://45.135.241.234:1081,elite,true,1270,1203,100,,46,45.135.241.234,1,ir,Tehran,Tehran,Asia/Tehran,48147,Asre Pardazeshe Ettelaate Amin Institute,10,2026-12-12T05:53:40.913Z,2026-12-12T13:25:29.546Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,154.72.202.230,1080,socks5://154.72.202.230:1080,elite,false,3750,3359.5,22,22.7,484,154.72.202.230,1,ug,Western Region,Kabale,Africa/Kampala,327724,National Information Technology Authority Uganda,15,2026-12-06T17:44:23.331Z,2026-12-12T13:26:35.036Z

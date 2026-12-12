@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.223.120.93,1080,socks5://102.223.120.93:1080,elite,true,1895,4379.5,26.5,36.3,262,102.223.120.93,1,km,Anjouan,Moutsamoudou,Indian/Comoro,328061,TELECOM COMORES S.A (TELCO S.A),12,2026-12-10T05:28:14.451Z,2026-12-12T13:28:16.440Z

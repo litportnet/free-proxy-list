@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,197.211.192.146,1080,socks5://197.211.192.146:1080,elite,true,4319,3831,48.7,,39,197.211.192.146,1,zw,Harare,Harare,Africa/Harare,37332,Zimbabwe Online,9,2026-12-12T06:54:16.706Z,2026-12-12T13:28:50.644Z

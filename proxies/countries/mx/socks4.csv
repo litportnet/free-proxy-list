@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,201.165.187.252,1080,socks4://201.165.187.252:1080,elite,false,1395,1399,55.6,64.4,773,201.165.187.252,1,mx,Chiapas,Las Margaritas,America/Merida,13999,"Mega Cable, S.A. de C.V.",15,2026-12-05T18:31:55.730Z,2026-12-12T13:24:40.494Z
+socks4,148.230.247.181,1080,socks4://148.230.247.181:1080,elite,true,298,314,45.7,54.9,388,148.230.247.181,1,mx,Quintana Roo,Cancún,America/Cancun,22884,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",14,2026-12-09T16:21:18.679Z,2026-12-12T13:22:16.276Z
+socks4,189.202.204.53,1080,socks4://189.202.204.53:1080,elite,true,1320,2321,52.7,48,764,189.202.204.53,1,mx,Nuevo León,Monterrey,America/Monterrey,18734,"Operbes, S.A. de C.V.",20,2026-03-10T17:54:30.145Z,2026-12-12T13:29:48.409Z

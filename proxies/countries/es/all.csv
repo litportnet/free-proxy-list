@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,438,1527.5,90.9,96.1,1004,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2026-12-12T13:31:25.436Z
+socks4,83.56.15.57,5678,socks4://83.56.15.57:5678,elite,true,702,1721,47.5,47,754,83.56.15.57,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,23,2025-09-04T23:48:54.216Z,2026-12-12T13:30:05.995Z
+socks4,84.236.185.247,61710,socks4://84.236.185.247:61710,elite,false,1605,1603,39.1,37.5,750,84.236.185.247,1,es,Madrid,Madrid,Europe/Madrid,29119,AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL,14,2025-09-04T23:02:13.590Z,2026-12-12T13:23:22.791Z
+socks4,185.130.219.10,4153,socks4://185.130.219.10:4153,elite,false,586,1114,27.2,31.6,592,185.130.219.10,1,es,Valencia,Javea,Europe/Madrid,56697,SUIS BOGA TELECOM SL,13,2025-09-04T23:49:12.078Z,2026-12-12T13:28:17.985Z

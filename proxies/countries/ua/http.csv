@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,31.148.207.153,80,http://31.148.207.153:80,elite,false,658,698,72,57.5,959,31.148.207.153,1,ua,Khmelnytskyi,Khmelnytskyi,Europe/Kyiv,43301,MAGICOM Ltd,8,2025-09-10T19:34:41.041Z,2026-12-12T13:29:27.736Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,65.21.252.66,10805,socks5://65.21.252.66:10805,elite,true,4050,3960,57.6,59.3,819,62.93.167.180,1,ca,Quebec,Montréal,America/Toronto,212238,Datacamp Limited,19,2026-09-21T21:11:29.587Z,2026-12-12T13:25:34.622Z

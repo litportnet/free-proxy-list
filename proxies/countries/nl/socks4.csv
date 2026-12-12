@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,37.18.73.60,5566,socks4://37.18.73.60:5566,elite,false,905,1038.5,39.9,73.4,981,94.142.241.194,1,nl,North Holland,Amsterdam,Europe/Amsterdam,8283,Netwerkvereniging Coloclue,12,2025-09-10T19:33:55.836Z,2026-12-12T13:24:32.297Z
+socks4,188.226.27.24,1080,socks4://188.226.27.24:1080,elite,false,8206,3320,62.6,54.7,899,88.210.12.209,1,nl,North Holland,Amsterdam,Europe/Amsterdam,216071,SERVERS TECH FZCO,14,2026-11-01T14:20:07.967Z,2026-12-12T13:30:04.423Z
+socks4,158.101.8.92,1080,socks4://158.101.8.92:1080,elite,false,2926,5179.5,29.1,30.6,720,192.42.116.98,1,nl,North Holland,Amsterdam,Europe/Amsterdam,215125,Church of Cyberology,12,2026-03-20T06:56:22.155Z,2026-12-12T13:27:35.886Z
+socks4,91.202.5.45,1080,socks4://91.202.5.45:1080,elite,false,1609,4405,18.2,11.4,141,91.202.5.45,1,nl,North Holland,Haarlem,Europe/Amsterdam,43641,SOLLUTIUM EU Sp z.o.o.,11,2025-09-06T09:36:33.038Z,2026-12-12T13:30:52.445Z

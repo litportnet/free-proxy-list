@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,104.164.62.155,1080,socks5://104.164.62.155:1080,elite,false,6597,4610.5,38.1,,21,104.164.62.155,1,fi,Uusimaa,Helsinki,Europe/Helsinki,41745,Ilia Baikov,7,2026-12-12T09:55:53.401Z,2026-12-12T13:26:35.551Z

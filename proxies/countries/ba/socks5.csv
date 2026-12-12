@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,92.36.202.20,1080,socks5://92.36.202.20:1080,elite,true,2670,3274,84.9,,33,92.36.202.20,1,ba,Federation of B&H,Sarajevo,Europe/Sarajevo,9146,BIHNET Autonomus System,8,2026-12-12T07:54:50.134Z,2026-12-12T13:21:36.418Z

@@ -1,0 +1,9 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,41.196.16.231,1976,http://41.196.16.231:1976,anonymous,false,3747,1673.5,88,85.6,340,41.196.16.231,1,eg,Giza,Giza,Africa/Cairo,24863,Link Egypt (Link.NET),10,2025-12-26T22:55:50.491Z,2026-12-12T13:26:48.289Z
+http,213.131.85.28,1976,http://213.131.85.28:1976,anonymous,false,7823,1398,75,81.9,850,213.131.85.28,2,eg,Beheira,An Nūbārīyah,Africa/Cairo,24863,Link Egypt (Link.NET),15,2025-09-04T23:49:25.247Z,2026-12-12T13:31:24.921Z
+http,213.131.85.28,1981,http://213.131.85.28:1981,anonymous,false,3694,1406,85.1,78.5,850,213.131.85.28,2,eg,Beheira,An Nūbārīyah,Africa/Cairo,24863,Link Egypt (Link.NET),13,2025-09-05T20:06:34.611Z,2026-12-12T13:27:10.843Z
+http,197.164.101.14,1981,http://197.164.101.14:1981,anonymous,false,823,1314.5,68.4,72.2,958,197.164.101.14,1,eg,Gharbia,Al Maḩallah al Kubrá,Africa/Cairo,24863,Link Egypt (Link.NET),17,2025-11-05T04:49:04.909Z,2026-12-12T13:28:35.860Z
+http,45.245.208.180,8080,http://45.245.208.180:8080,anonymous,false,2591,2404,79.4,71.7,978,45.245.208.180,1,eg,Cairo,Cairo,Africa/Cairo,24863,Link Egypt (Link.NET),12,2026-08-19T10:42:47.569Z,2026-12-12T13:23:10.524Z
+http,45.240.232.62,8080,http://45.240.232.62:8080,anonymous,false,2096,2703,32.2,37.2,740,45.240.232.62,1,eg,Sharqia,Hihyā,Africa/Cairo,24863,Link Egypt (Link.NET),22,2026-05-24T05:52:20.739Z,2026-12-12T13:25:39.215Z
+http,196.204.26.243,1976,http://196.204.26.243:1976,anonymous,false,3373,3754,32.4,22.6,430,196.204.26.243,1,eg,Giza,Giza,Africa/Cairo,24835,Vodafone Data,24,2026-09-15T11:51:34.740Z,2026-12-12T13:32:11.170Z
+http,41.33.89.100,1976,http://41.33.89.100:1976,anonymous,false,3543,6752.5,26.8,19.9,221,41.33.89.100,1,eg,Minya,Maghāghah,Africa/Cairo,8452,TE-AS,23,2026-01-16T17:39:06.385Z,2026-12-12T13:25:13.164Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.0.42.122,1080,socks5://102.0.42.122:1080,elite,false,2811,2845,23,23.1,182,102.0.42.122,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,12,2026-12-09T04:14:55.849Z,2026-12-12T13:28:53.231Z

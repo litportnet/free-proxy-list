@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,45.66.207.175,1080,socks4://45.66.207.175:1080,elite,false,9103,3358,82.5,82.5,57,45.66.205.17,1,it,Sicily,Sortino,Europe/Rome,209410,SiciLink s.r.l.s,16,2026-10-04T21:30:09.919Z,2026-12-12T13:26:44.217Z
+socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,false,2443,3398.5,51.8,40.1,835,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-12-12T13:23:02.317Z
+socks4,185.195.129.116,4153,socks4://185.195.129.116:4153,elite,false,3779,2893,16,12,184,185.195.129.116,1,it,Sicily,Maletto,Europe/Rome,212696,Wicomm SRLS,14,2025-09-04T23:49:00.297Z,2026-12-12T13:24:14.464Z

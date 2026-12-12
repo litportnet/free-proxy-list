@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,165.16.192.86,1080,socks4://165.16.192.86:1080,elite,false,1428,1454.5,46.8,53.5,381,165.16.192.86,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,13,2026-12-09T14:20:14.456Z,2026-12-12T13:26:07.322Z
+http,41.220.138.55,8080,http://41.220.138.55:8080,anonymous,false,4789,4893,11.4,18.4,250,41.220.138.55,1,tz,Arusha,Arusha,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,13,2026-10-30T01:48:09.514Z,2026-12-12T13:22:43.428Z
+http,41.78.170.178,8040,http://41.78.170.178:8040,anonymous,true,9239,8170.5,15.6,14.8,243,41.78.170.178,1,tz,Kilimanjaro,Moshi,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,21,2026-09-02T14:40:55.994Z,2026-12-12T13:30:29.709Z

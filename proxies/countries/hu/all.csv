@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,89.134.180.27,1080,socks5://89.134.180.27:1080,elite,false,7213,1628,44.6,45.6,125,89.134.180.27,1,hu,Bács-Kiskun,Kiskunmajsa,Europe/Budapest,21334,2Connect Telecommunications Infrastructure & Network Services Ltd.,11,2026-12-11T12:44:43.819Z,2026-12-12T13:25:14.186Z
+socks4,46.107.230.122,1080,socks4://46.107.230.122:1080,elite,false,631,1650.5,33.3,44.5,559,46.107.230.122,1,hu,Bács-Kiskun,Lajosmizse,Europe/Budapest,58098,Szatmarnet Bt.,12,2025-09-04T23:49:05.711Z,2026-12-12T13:23:35.614Z
+socks5,81.182.104.195,1080,socks5://81.182.104.195:1080,elite,true,1996,2038.5,21.7,19.9,311,81.182.104.195,1,hu,Budapest,Budapest,Europe/Budapest,5483,Magyar Telekom Plc.,13,2026-12-08T13:07:02.378Z,2026-12-12T13:31:04.308Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,213.6.193.90,1080,socks5://213.6.193.90:1080,elite,true,1010,2003,41.9,46.9,388,213.6.193.90,1,ps,Gaza Strip,An Nuşayrāt,Asia/Gaza,12975,PALTEL Autonomous System,15,2026-12-09T15:20:42.281Z,2026-12-12T13:21:58.898Z

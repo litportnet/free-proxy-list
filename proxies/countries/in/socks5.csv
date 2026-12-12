@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,82.180.146.251,10800,socks5://82.180.146.251:10800,elite,false,4638,5243.5,90.1,89.8,985,82.180.146.251,1,in,Maharashtra,Mumbai,Asia/Kolkata,141995,Contabo Asia Private Limited,15,2026-10-26T19:06:43.996Z,2026-12-12T13:32:30.650Z
+socks5,47.247.131.106,1080,socks5://47.247.131.106:1080,elite,false,5512,5259,41.7,44.1,422,47.247.131.106,1,in,Jharkhand,Jamshedpur,Asia/Kolkata,55836,Reliance Jio Infocomm Limited,15,2026-12-09T04:14:55.849Z,2026-12-12T13:23:13.589Z
+socks5,47.247.129.218,1080,socks5://47.247.129.218:1080,elite,true,4940,3157.5,40.2,39.8,176,47.247.129.218,1,in,Jharkhand,Jamshedpur,Asia/Kolkata,55836,Reliance Jio Infocomm Limited,15,2026-12-09T06:15:55.465Z,2026-12-12T13:31:45.033Z
+socks5,47.247.131.166,1080,socks5://47.247.131.166:1080,elite,true,4038,4804.5,41.1,38,250,47.247.131.166,1,in,Jharkhand,Jamshedpur,Asia/Kolkata,55836,Reliance Jio Infocomm Limited,13,2026-12-09T04:14:55.849Z,2026-12-12T13:24:59.417Z
+socks5,178.92.72.205,1080,socks5://178.92.72.205:1080,elite,true,1308,1334,32.3,33.6,839,178.92.72.205,1,in,Maharashtra,Mumbai,Asia/Kolkata,134926,Micro Hosting Private Limited,20,2026-09-19T02:36:27.799Z,2026-12-12T13:32:08.076Z

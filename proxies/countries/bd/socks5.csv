@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,118.179.136.122,9090,socks5://118.179.136.122:9090,elite,false,1616,1669.5,37,35,354,118.179.136.122,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,23956,AmberIT Limited,17,2026-09-29T11:28:24.329Z,2026-12-12T13:31:56.786Z
+socks5,103.118.85.75,1080,socks5://103.118.85.75:1080,elite,false,2655,2632.5,13.9,16.6,435,103.118.85.147,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,137961,MD. Mokhlesur Rahman,18,2026-08-17T15:59:07.205Z,2026-12-12T13:32:25.030Z
+socks5,103.85.159.201,1080,socks5://103.85.159.201:1080,elite,true,1653,1653,90,,10,103.85.159.201,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,63969,Race Online Limited,1,2026-12-12T11:57:09.779Z,2026-12-12T13:27:43.599Z

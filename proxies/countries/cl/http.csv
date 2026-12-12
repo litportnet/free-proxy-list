@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,45.166.73.129,999,http://45.166.73.129:999,anonymous,false,4744,3338.5,26.2,30.3,195,45.166.73.129,1,cl,Valparaiso,Valparaíso,America/Santiago,266771,MAKRONET CONSULTING TECNOLOGIA E INFORMATICA LIMITADA,11,2026-12-10T12:31:57.446Z,2026-12-12T13:25:17.269Z
+http,45.230.38.193,999,http://45.230.38.193:999,anonymous,false,3909,4094,8.7,17.8,73,38.3.162.157,1,cl,Santiago Metropolitan,Puente Alto,America/Santiago,274025,SERVICIOS INTEGRALES METFY TELECOM SPA,16,2026-12-10T23:37:48.628Z,2026-12-12T13:25:18.804Z
+http,167.249.29.105,999,http://167.249.29.105:999,anonymous,false,2301,5717.5,17.4,16.1,317,167.249.29.105,1,cl,Santiago Metropolitan,Santiago,America/Santiago,64139,GRUPO METROWAN TELECOM SPA,19,2026-10-02T11:59:59.584Z,2026-12-12T13:27:46.679Z

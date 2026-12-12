@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,185.235.16.12,80,http://185.235.16.12:80,unknown,false,796,791,100,100,1006,185.235.16.12,1,sy,Aleppo,Aleppo,Asia/Damascus,29256,STE PDN Internal AS,11,2025-09-10T20:03:32.461Z,2026-12-12T13:24:35.831Z
+http,116.204.166.205,8080,http://116.204.166.205:8080,anonymous,false,2435,4333.5,34.2,20.2,223,116.204.166.205,1,sy,Idlib,Idlib,Asia/Damascus,216472,High Speed For Internet Services L.L.C,24,2026-09-16T21:27:37.299Z,2026-12-12T13:22:51.103Z
+http,116.204.166.199,8080,http://116.204.166.199:8080,anonymous,false,4013,3730,19.4,19.5,436,116.204.166.199,1,sy,Idlib,Idlib,Asia/Damascus,216472,High Speed For Internet Services L.L.C,25,2026-09-16T03:18:07.184Z,2026-12-12T13:22:31.681Z

@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,571,573.5,100,100,1006,162.158.238.63,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-12T13:23:09.498Z
+http,65.108.159.129,8080,http://65.108.159.129:8080,unknown,false,1080,789,71,51.5,198,37.228.129.168,1,fi,Uusimaa,Helsinki,Europe/Helsinki,200651,FlokiNET ehf,19,2025-10-15T14:38:47.521Z,2026-12-12T13:25:45.333Z
+http,147.45.72.17,3128,http://147.45.72.17:3128,elite,false,5138,3330.5,34.9,41.2,199,104.28.222.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",12,2026-12-11T01:38:53.548Z,2026-12-12T13:27:12.386Z
+socks5,104.164.62.155,1080,socks5://104.164.62.155:1080,elite,false,6597,4610.5,38.1,,21,104.164.62.155,1,fi,Uusimaa,Helsinki,Europe/Helsinki,41745,Ilia Baikov,7,2026-12-12T09:55:53.401Z,2026-12-12T13:26:35.551Z

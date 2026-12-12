@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,95.174.104.9,1080,socks5://95.174.104.9:1080,elite,false,1017,1553.5,48.5,44.1,247,95.174.104.9,1,ru,Rostov,Taganrog,Europe/Moscow,60246,Consumer Internet Cooperative PG-19,13,2026-12-10T14:32:59.467Z,2026-12-12T13:25:53.522Z
+socks5,80.82.40.129,1080,socks5://80.82.40.129:1080,elite,false,9103,4544,42.6,37.4,372,80.82.40.129,1,ru,Voronezh Oblast,Voronezh,Europe/Moscow,21017,PJSC Rostelecom,16,2026-02-13T06:29:21.968Z,2026-12-12T13:23:46.288Z
+socks5,91.215.189.234,1080,socks5://91.215.189.234:1080,elite,false,890,1092.5,26.7,34.9,278,91.215.189.234,1,ru,Bryansk Oblast,Bryansk,Europe/Moscow,49701,RIA Link Ltd,20,2026-08-04T21:15:32.974Z,2026-12-12T13:26:48.276Z
+socks5,83.237.214.70,1080,socks5://83.237.214.70:1080,elite,false,889,1957.5,17.7,25.4,623,83.237.214.70,1,ru,Moscow,Moscow,Europe/Moscow,8359,MTS PJSC,20,2026-09-19T02:36:27.799Z,2026-12-12T13:28:10.309Z
+socks5,95.83.152.62,1080,socks5://95.83.152.62:1080,elite,false,1810,1352.5,27.3,24.3,214,95.83.152.62,1,ru,Ryazan Oblast,Ryazan’,Europe/Moscow,15774,"Limited Liability Company ""TTK-Svyaz""",20,2026-09-17T05:31:54.290Z,2026-12-12T13:25:45.312Z
+socks5,84.42.63.113,1080,socks5://84.42.63.113:1080,elite,false,1563,1791.5,16,22.7,578,84.42.63.113,1,ru,Bryansk Oblast,Bryansk,Europe/Moscow,34267,PJSC Rostelecom,20,2026-09-15T23:15:57.694Z,2026-12-12T13:26:36.574Z
+socks5,80.72.116.106,1080,socks5://80.72.116.106:1080,elite,true,4109,2953.5,20,17.3,168,80.72.116.106,1,ru,Ryazan Oblast,Ryazan’,Europe/Moscow,34467,"JSC Telephone Company ""Sotcom""",9,2026-12-09T10:18:06.868Z,2026-12-12T13:23:46.297Z

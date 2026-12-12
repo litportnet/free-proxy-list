@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,190.104.8.142,14888,socks4://190.104.8.142:14888,elite,true,691,1651.5,93,94.2,328,190.104.8.142,1,bo,La Paz Department,La Paz,America/La_Paz,27882,Telefónica Celular de Bolivia S.A.,9,2025-09-05T23:19:54.278Z,2026-12-12T13:31:58.854Z

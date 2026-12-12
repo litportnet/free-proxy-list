@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,186.233.3.240,1080,socks5://186.233.3.240:1080,elite,true,2199,2199.5,36.9,35.1,228,186.233.3.240,1,br,Mato Grosso,Araguainha,America/Cuiaba,270755,GLOBAL TELECOMUNICACOES LTDA,14,2026-12-08T19:10:10.129Z,2026-12-12T13:30:24.506Z
+socks5,177.99.199.51,1080,socks5://177.99.199.51:1080,elite,false,8621,3487.5,22.6,30.8,302,177.99.199.51,1,br,Minas Gerais,Governador Valadares,America/Sao_Paulo,18881,TELEFÔNICA BRASIL S.A,13,2026-12-09T22:24:30.397Z,2026-12-12T13:24:35.851Z
+socks5,45.179.145.12,6080,socks5://45.179.145.12:6080,elite,false,4077,3090.5,33,30.5,715,45.179.145.12,1,br,Goiás,Valparaíso de Goiás,America/Sao_Paulo,269089,Hilan Telecom Ltda,14,2026-07-29T05:52:08.923Z,2026-12-12T13:23:59.588Z

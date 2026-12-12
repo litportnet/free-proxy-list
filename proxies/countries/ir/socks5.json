@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "45.135.241.234",
+    "port": 1081,
+    "url": "socks5://45.135.241.234:1081",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1270,
+    "latency_median_ms": 1203,
+    "uptime_24h": 100,
+    "uptime_7d": null,
+    "checks_7d": 46,
+    "exit_ip": "45.135.241.234",
+    "exit_shared": 1,
+    "country": "ir",
+    "region": "Tehran",
+    "city": "Tehran",
+    "timezone": "Asia/Tehran",
+    "asn": 48147,
+    "asn_org": "Asre Pardazeshe Ettelaate Amin Institute",
+    "sources_count": 10,
+    "first_seen": "2026-12-12T05:53:40.913Z",
+    "last_checked": "2026-12-12T13:25:29.546Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "104.238.232.210",
+    "port": 999,
+    "url": "http://104.238.232.210:999",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 7594,
+    "latency_median_ms": 6700,
+    "uptime_24h": 18.8,
+    "uptime_7d": 8.9,
+    "checks_7d": 135,
+    "exit_ip": "104.238.232.210",
+    "exit_shared": 1,
+    "country": "pr",
+    "region": "San Juan",
+    "city": "San Juan",
+    "timezone": "America/Puerto_Rico",
+    "asn": 21559,
+    "asn_org": "OSNET",
+    "sources_count": 16,
+    "first_seen": "2025-09-05T20:06:16.618Z",
+    "last_checked": "2026-12-12T13:31:26.971Z"
+  }
+]

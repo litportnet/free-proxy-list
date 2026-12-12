@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,175.139.233.76,80,http://175.139.233.76:80,anonymous,false,5678,5670,77.5,76,775,175.143.116.46,2,my,Sabah,Kota Kinabalu,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,11,2025-09-10T21:05:12.463Z,2026-12-12T13:28:33.810Z
+http,175.139.233.79,80,http://175.139.233.79:80,anonymous,false,5243,4905,61,72.4,787,175.143.116.46,2,my,Sabah,Kota Kinabalu,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,12,2025-09-10T21:05:12.360Z,2026-12-12T13:23:55.010Z
+http,175.139.233.78,80,http://175.139.233.78:80,anonymous,false,9248,4897,70.2,71.7,753,175.139.233.77,1,my,Sabah,Kota Kinabalu,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,9,2025-09-10T22:05:25.964Z,2026-12-12T13:24:52.751Z

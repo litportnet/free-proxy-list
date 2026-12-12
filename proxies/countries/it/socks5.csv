@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,false,7959,3811,35.2,39.3,150,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,12,2026-12-11T09:43:08.579Z,2026-12-12T13:24:49.153Z

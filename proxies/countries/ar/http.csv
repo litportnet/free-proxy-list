@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,190.103.205.253,9097,http://190.103.205.253:9097,anonymous,false,7022,5598.5,60.6,48.4,859,190.103.205.253,1,ar,Buenos Aires,Pigüé,America/Argentina/Buenos_Aires,264790,COOPERATIVA DE PROVISION DE SERVICIO ELECTRICO Y OTROS SERV DE PIGUE,10,2025-09-04T23:49:52.863Z,2026-12-12T13:22:28.615Z
+http,181.191.223.180,999,http://181.191.223.180:999,anonymous,true,2412,3833.5,33.3,24.1,485,181.191.223.178,1,ar,Buenos Aires,Canning,America/Argentina/Buenos_Aires,264619,Wireless Provider,11,2026-10-14T23:37:26.364Z,2026-12-12T13:31:44.524Z
+http,45.172.142.186,999,http://45.172.142.186:999,anonymous,false,6193,5417,12.5,16,374,45.172.142.190,1,ar,Mendoza,San Martín,America/Argentina/Mendoza,264800,TECHTRON ARGENTINA S.A.,17,2026-06-08T02:58:27.541Z,2026-12-12T13:30:55.022Z

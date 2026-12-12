@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,102.38.6.149,1080,socks4://102.38.6.149:1080,elite,true,717,736,62.9,62,342,102.38.6.133,1,ly,Tripoli,Tripoli,Africa/Tripoli,328539,Giga for Telecommunication and Technology Limited,13,2026-12-10T02:26:38.058Z,2026-12-12T13:32:06.531Z
+socks4,102.38.6.151,1080,socks4://102.38.6.151:1080,elite,false,728,732,46.8,57.5,329,102.38.6.134,1,ly,Tripoli,Tripoli,Africa/Tripoli,328539,Giga for Telecommunication and Technology Limited,13,2026-12-10T02:26:38.058Z,2026-12-12T13:25:23.879Z
+http,154.73.28.89,8080,http://154.73.28.89:8080,anonymous,false,3699,3249,20.2,23.2,555,154.73.28.73,1,ly,Tripoli,Tripoli,Africa/Tripoli,21003,General Post and Telecommunication Company (GPTC),16,2025-09-05T20:06:29.985Z,2026-12-12T13:23:04.890Z
+http,165.16.2.250,9999,http://165.16.2.250:9999,anonymous,false,3309,3175,22.2,18.6,388,165.16.2.250,1,ly,Banghazi,Benghazi,Africa/Tripoli,37284,Aljeel Aljadeed For Technology,15,2025-12-28T14:16:34.176Z,2026-12-12T13:26:20.652Z

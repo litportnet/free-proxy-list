@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,178.253.103.255,1080,socks5://178.253.103.255:1080,elite,true,9872,3493,42.8,42.7,471,178.253.103.255,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,14,2026-12-08T11:05:55.666Z,2026-12-12T13:26:34.009Z
+socks5,178.253.99.53,1080,socks5://178.253.99.53:1080,elite,false,6721,2156,50,38.9,489,178.253.99.53,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,13,2026-12-08T11:05:55.666Z,2026-12-12T13:28:37.401Z
+socks5,178.253.103.168,1080,socks5://178.253.103.168:1080,elite,false,8648,4065.5,34.4,36.8,468,178.253.103.168,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,13,2026-12-08T11:05:55.666Z,2026-12-12T13:28:25.616Z

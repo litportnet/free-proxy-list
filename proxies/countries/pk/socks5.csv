@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,103.100.188.21,1080,socks5://103.100.188.21:1080,elite,false,3044,5336,20.8,29.8,104,103.100.188.21,1,pk,Punjab,Lahore,Asia/Karachi,17911,Brain Telecommunication Ltd.,14,2026-12-11T03:39:56.532Z,2026-12-12T13:32:24.518Z

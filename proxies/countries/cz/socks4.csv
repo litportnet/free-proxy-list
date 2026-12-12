@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,91.199.137.21,10000,socks4://91.199.137.21:10000,elite,true,9185,5411,55,63.3,900,91.184.249.101,2,cz,South Moravian,Veselí nad Moravou,Europe/Prague,62212,SmartApe OU,15,2026-12-04T10:14:51.449Z,2026-12-12T13:31:03.793Z
+socks4,176.62.226.36,1080,socks4://176.62.226.36:1080,elite,false,1638,1620,56.4,58.4,387,176.62.226.36,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,49985,IP4ISP z.s.p.o,14,2026-12-09T19:22:54.235Z,2026-12-12T13:27:31.304Z
+socks4,176.62.237.44,1080,socks4://176.62.237.44:1080,elite,true,645,639,52.5,56.4,394,176.62.237.44,1,cz,South Bohemian Region,České Budějovice,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-12-09T17:21:51.196Z,2026-12-12T13:26:40.634Z

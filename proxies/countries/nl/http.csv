@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,5.253.191.114,80,http://5.253.191.114:80,elite,false,450,446,100,100,888,162.159.113.90,1,nl,North Holland,Amsterdam,Europe/Amsterdam,13335,"Cloudflare, Inc.",3,2026-10-06T17:53:44.269Z,2026-12-12T13:24:31.764Z
+http,72.56.73.23,80,http://72.56.73.23:80,elite,false,502,492,100,99.1,1003,72.56.73.23,1,nl,North Holland,Amsterdam,Europe/Amsterdam,210976,"Timeweb, LLP",10,2026-08-27T12:22:51.054Z,2026-12-12T13:23:58.536Z
+http,95.211.198.233,3128,http://95.211.198.233:3128,elite,false,1597,479,98.6,87.4,531,95.211.198.233,1,nl,North Holland,Amsterdam,Europe/Amsterdam,60781,LeaseWeb Netherlands B.V.,18,2026-12-08T19:10:09.554Z,2026-12-12T13:32:24.515Z
+http,85.137.90.190,80,http://85.137.90.190:80,elite,false,409,414,72,86.1,1003,85.137.90.190,1,nl,North Holland,Amsterdam,Europe/Amsterdam,216154,CLODO CLOUD SERVICE CO. L.L.C,13,2026-12-02T08:48:46.454Z,2026-12-12T13:30:33.341Z
+http,13.209.65.136,30000,http://13.209.65.136:30000,elite,false,1387,3264.5,65.3,64.8,980,192.42.116.67,1,nl,North Holland,Amsterdam,Europe/Amsterdam,215125,Church of Cyberology,3,2026-10-09T02:23:16.385Z,2026-12-12T13:26:07.332Z
+http,62.84.245.79,80,http://62.84.245.79:80,elite,false,4668,5522,48.8,60.2,939,62.84.245.79,1,nl,North Holland,Amsterdam,Europe/Amsterdam,48635,Your Hosting B.V.,9,2025-09-10T19:34:57.308Z,2026-12-12T13:26:42.167Z
+http,162.243.172.237,8118,http://162.243.172.237:8118,elite,false,686,1118.5,13.3,9.2,130,192.42.116.144,1,nl,North Holland,Aalsmeer,Europe/Amsterdam,215125,Church of Cyberology,22,2026-07-21T13:14:01.667Z,2026-12-12T13:23:31.531Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "1.1.180.176",
+    "port": 1080,
+    "url": "socks5://1.1.180.176:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4572,
+    "latency_median_ms": 2620,
+    "uptime_24h": 68.2,
+    "uptime_7d": null,
+    "checks_7d": 22,
+    "exit_ip": "1.1.180.176",
+    "exit_shared": 1,
+    "country": "th",
+    "region": "Surin",
+    "city": "Chom Phra",
+    "timezone": "Asia/Bangkok",
+    "asn": 23969,
+    "asn_org": "TOT Public Company Limited",
+    "sources_count": 6,
+    "first_seen": "2026-12-12T09:55:53.401Z",
+    "last_checked": "2026-12-12T13:32:14.249Z"
+  }
+]

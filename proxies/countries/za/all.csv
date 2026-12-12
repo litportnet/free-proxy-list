@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,196.251.131.84,8080,http://196.251.131.84:8080,elite,false,1081,1074.5,100,91.3,332,196.251.131.84,1,za,Gauteng,Johannesburg,Africa/Johannesburg,327996,Accelerit Technologies PTY LTD,3,2025-11-22T07:33:32.411Z,2026-12-12T13:24:49.674Z
+http,196.223.129.21,80,http://196.223.129.21:80,elite,false,3503,3773,59.6,67.7,950,196.223.129.21,1,za,Western Cape,Cape Town,Africa/Johannesburg,328471,HERO TELECOMS (PTY) LTD,18,2025-09-10T19:34:27.161Z,2026-12-12T13:29:25.637Z
+http,20.33.10.79,9443,http://20.33.10.79:9443,elite,false,9432,6078.5,38.3,41.4,859,20.33.10.79,3,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,19,2026-10-22T16:14:42.508Z,2026-12-12T13:32:14.768Z
+http,20.33.10.79,9480,http://20.33.10.79:9480,elite,false,2744,4601.5,40.5,40.6,806,20.33.10.79,3,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,18,2026-11-25T08:20:11.671Z,2026-12-12T13:30:46.773Z
+http,20.33.10.79,80,http://20.33.10.79:80,elite,false,1051,2776.5,38.1,39.4,837,20.33.10.79,3,za,Gauteng,Johannesburg,Africa/Johannesburg,8069,Microsoft Corporation,20,2026-10-14T18:34:43.448Z,2026-12-12T13:25:41.278Z
+http,154.66.159.34,800,http://154.66.159.34:800,anonymous,false,5720,7491.5,17.8,19.2,318,154.66.159.34,1,za,Gauteng,Johannesburg,Africa/Johannesburg,37564,Wirulink Pty Ltd,16,2025-09-07T12:18:27.902Z,2026-12-12T13:28:07.725Z

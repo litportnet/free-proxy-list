@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "102.0.42.122",
+    "port": 1080,
+    "url": "socks5://102.0.42.122:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2811,
+    "latency_median_ms": 2845,
+    "uptime_24h": 23,
+    "uptime_7d": 23.1,
+    "checks_7d": 182,
+    "exit_ip": "102.0.42.122",
+    "exit_shared": 1,
+    "country": "ke",
+    "region": "Nairobi County",
+    "city": "Nairobi",
+    "timezone": "Africa/Nairobi",
+    "asn": 36926,
+    "asn_org": "Airtel Networks Kenya Limited",
+    "sources_count": 12,
+    "first_seen": "2026-12-09T04:14:55.849Z",
+    "last_checked": "2026-12-12T13:28:53.231Z"
+  }
+]

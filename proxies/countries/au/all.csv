@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,654,808,100,100,1004,162.158.2.122,2,au,Victoria,Melbourne,Australia/Melbourne,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-12T13:28:43.002Z
+http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,793,840.5,100,100,1005,104.22.127.45,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-12T13:31:51.647Z
+http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,1528,842,100,99.9,1005,162.158.2.122,2,au,Victoria,Melbourne,Australia/Melbourne,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-12T13:28:14.853Z
+http,210.8.69.104,808,http://210.8.69.104:808,elite,true,1874,2385,96,96,75,210.8.69.104,1,au,South Australia,Adelaide,Australia/Adelaide,7600,Escape.net,15,2026-12-12T00:51:07.749Z,2026-12-12T13:32:30.648Z
+http,61.29.96.146,80,http://61.29.96.146:80,anonymous,false,9506,7164.5,13.5,7.3,137,61.29.96.146,1,au,New South Wales,Hornsby,Australia/Sydney,2764,AAPT Limited,23,2025-09-08T23:11:07.370Z,2026-12-12T13:31:30.635Z

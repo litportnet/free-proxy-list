@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,38.50.165.125,999,http://38.50.165.125:999,anonymous,false,3098,3941,34.7,29.9,722,38.50.165.122,1,do,Dajabón,Dajabón,America/Santo_Domingo,273009,"NEXTELECOM, S.R.L.",23,2026-07-03T01:16:34.381Z,2026-12-12T13:32:39.393Z
+http,154.88.136.182,999,http://154.88.136.182:999,anonymous,false,8608,5188.5,16.7,16.7,246,154.88.136.182,1,do,La Vega,La Vega,America/Santo_Domingo,64126,"DOMINICAN TELECOM PRIME, DTP, S.R.L.",19,2026-10-09T00:22:08.315Z,2026-12-12T13:30:29.192Z
+http,38.159.37.150,999,http://38.159.37.150:999,anonymous,false,2103,3998.5,14.5,14.1,170,154.59.207.197,1,do,Santo Domingo Province,Santo Domingo Este,America/Santo_Domingo,273217,"ACOLME TECH, SRL",5,2026-12-08T21:11:07.204Z,2026-12-12T13:25:03.960Z

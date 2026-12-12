@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "46.107.230.122",
+    "port": 1080,
+    "url": "socks4://46.107.230.122:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 631,
+    "latency_median_ms": 1650.5,
+    "uptime_24h": 33.3,
+    "uptime_7d": 44.5,
+    "checks_7d": 559,
+    "exit_ip": "46.107.230.122",
+    "exit_shared": 1,
+    "country": "hu",
+    "region": "Bács-Kiskun",
+    "city": "Lajosmizse",
+    "timezone": "Europe/Budapest",
+    "asn": 58098,
+    "asn_org": "Szatmarnet Bt.",
+    "sources_count": 12,
+    "first_seen": "2025-09-04T23:49:05.711Z",
+    "last_checked": "2026-12-12T13:23:35.614Z"
+  }
+]

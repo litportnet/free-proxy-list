@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "200.108.50.254",
+    "port": 1080,
+    "url": "socks4://200.108.50.254:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1513,
+    "latency_median_ms": 586,
+    "uptime_24h": 65.5,
+    "uptime_7d": 47.6,
+    "checks_7d": 843,
+    "exit_ip": "200.108.50.254",
+    "exit_shared": 1,
+    "country": "pa",
+    "region": "Panamá",
+    "city": "Panama City",
+    "timezone": "America/Panama",
+    "asn": 18809,
+    "asn_org": "Cable Onda",
+    "sources_count": 15,
+    "first_seen": "2026-12-05T22:34:02.521Z",
+    "last_checked": "2026-12-12T13:29:30.316Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "103.100.188.21",
+    "port": 1080,
+    "url": "socks5://103.100.188.21:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 3044,
+    "latency_median_ms": 5336,
+    "uptime_24h": 20.8,
+    "uptime_7d": 29.8,
+    "checks_7d": 104,
+    "exit_ip": "103.100.188.21",
+    "exit_shared": 1,
+    "country": "pk",
+    "region": "Punjab",
+    "city": "Lahore",
+    "timezone": "Asia/Karachi",
+    "asn": 17911,
+    "asn_org": "Brain Telecommunication Ltd.",
+    "sources_count": 14,
+    "first_seen": "2026-12-11T03:39:56.532Z",
+    "last_checked": "2026-12-12T13:32:24.518Z"
+  }
+]

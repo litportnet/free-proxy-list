@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,16.63.207.85,80,http://16.63.207.85:80,elite,false,475,483,100,100,1006,172.71.141.42,1,ch,Zurich,Zürich,Europe/Zurich,13335,"Cloudflare, Inc.",3,2025-12-30T01:00:13.793Z,2026-12-12T13:26:53.895Z
+http,165.225.66.43,11588,http://165.225.66.43:11588,elite,false,1693,1628,97.9,98,984,165.225.67.43,1,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,17,2026-10-28T06:25:20.587Z,2026-12-12T13:29:06.594Z
+http,165.225.66.40,11588,http://165.225.66.40:11588,elite,false,1034,1169,98.6,95.4,761,165.225.67.37,1,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,17,2026-10-28T05:24:48.424Z,2026-12-12T13:28:08.234Z
+http,165.225.66.42,11589,http://165.225.66.42:11589,elite,false,1745,1130,95,93.9,590,165.225.67.23,2,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,18,2026-09-26T21:55:51.962Z,2026-12-12T13:31:57.824Z
+http,165.225.66.42,11588,http://165.225.66.42:11588,elite,false,1674,1521,95.7,93.6,592,165.225.67.23,2,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,18,2026-09-28T05:12:18.632Z,2026-12-12T13:26:54.917Z

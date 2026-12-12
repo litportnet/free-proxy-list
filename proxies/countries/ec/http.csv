@@ -1,0 +1,9 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,177.234.217.93,999,http://177.234.217.93:999,anonymous,false,4687,3276,66.2,61.4,957,177.234.217.92,1,ec,Pichincha,Quito,America/Guayaquil,52468,UFINET PANAMA S.A.,12,2025-09-05T20:06:35.415Z,2026-12-12T13:30:56.048Z
+http,177.234.217.43,999,http://177.234.217.43:999,anonymous,true,1552,3273.5,42.1,38.5,834,177.234.217.42,2,ec,Pichincha,Quito,America/Guayaquil,52468,UFINET PANAMA S.A.,24,2025-09-05T20:06:33.719Z,2026-12-12T13:32:45.004Z
+http,177.234.217.42,999,http://177.234.217.42:999,anonymous,false,7263,4104,32.9,38.5,719,177.234.217.42,2,ec,Pichincha,Quito,America/Guayaquil,52468,UFINET PANAMA S.A.,18,2025-09-10T21:03:57.324Z,2026-12-12T13:26:24.250Z
+http,177.234.217.85,999,http://177.234.217.85:999,anonymous,false,4183,4626,46.6,38.2,817,177.234.217.83,1,ec,Pichincha,Quito,America/Guayaquil,52468,UFINET PANAMA S.A.,27,2026-04-30T01:39:46.580Z,2026-12-12T13:23:08.474Z
+http,157.100.52.7,999,http://157.100.52.7:999,anonymous,false,3690,3607.5,15.6,20.3,374,157.100.52.7,1,ec,Guayas,Guayaquil,America/Guayaquil,52468,UFINET PANAMA S.A.,19,2026-11-27T11:47:16.465Z,2026-12-12T13:32:37.340Z
+http,177.234.199.88,999,http://177.234.199.88:999,anonymous,false,8578,3813.5,26.7,15.7,197,177.234.199.88,1,ec,Guayas,Guayaquil,America/Guayaquil,52468,UFINET PANAMA S.A.,16,2025-10-08T06:19:52.272Z,2026-12-12T13:22:55.207Z
+http,181.224.175.240,999,http://181.224.175.240:999,anonymous,false,5867,5414.5,18,15.5,393,181.224.175.78,1,ec,Guayas,Naranjal,America/Guayaquil,273141,MICARMITA S.A.S,23,2025-09-05T20:06:31.321Z,2026-12-12T13:31:12.027Z
+http,177.234.192.68,999,http://177.234.192.68:999,anonymous,false,5665,4398,16.1,9.8,143,45.190.87.41,1,ec,Los Ríos,Vinces,America/Guayaquil,274063,RIMTEL S.A.,19,2026-10-04T09:23:50.359Z,2026-12-12T13:29:45.305Z

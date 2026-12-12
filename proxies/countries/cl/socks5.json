@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "200.114.67.56",
+    "port": 1080,
+    "url": "socks5://200.114.67.56:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 932,
+    "latency_median_ms": 2503,
+    "uptime_24h": 33.3,
+    "uptime_7d": 38.5,
+    "checks_7d": 312,
+    "exit_ip": "200.114.67.56",
+    "exit_shared": 1,
+    "country": "cl",
+    "region": "Coquimbo Region",
+    "city": "Los Vilos",
+    "timezone": "America/Santiago",
+    "asn": 270065,
+    "asn_org": "CHILE TV CABLE S.A.",
+    "sources_count": 14,
+    "first_seen": "2026-12-10T01:26:06.130Z",
+    "last_checked": "2026-12-12T13:24:36.385Z"
+  }
+]

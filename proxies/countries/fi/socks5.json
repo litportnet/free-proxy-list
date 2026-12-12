@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "104.164.62.155",
+    "port": 1080,
+    "url": "socks5://104.164.62.155:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 6597,
+    "latency_median_ms": 4610.5,
+    "uptime_24h": 38.1,
+    "uptime_7d": null,
+    "checks_7d": 21,
+    "exit_ip": "104.164.62.155",
+    "exit_shared": 1,
+    "country": "fi",
+    "region": "Uusimaa",
+    "city": "Helsinki",
+    "timezone": "Europe/Helsinki",
+    "asn": 41745,
+    "asn_org": "Ilia Baikov",
+    "sources_count": 7,
+    "first_seen": "2026-12-12T09:55:53.401Z",
+    "last_checked": "2026-12-12T13:26:35.551Z"
+  }
+]
