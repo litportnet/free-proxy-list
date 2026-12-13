@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,27.54.121.90,1080,socks5://27.54.121.90:1080,elite,false,8632,2902,28.3,33.9,660,27.54.121.90,1,pk,Azad Kashmir,New Mirpur City,Asia/Karachi,55453,SKYTELECOM,16,2026-09-25T06:35:19.677Z,2026-12-12T04:30:40.358Z
-socks5,58.27.213.133,1080,socks5://58.27.213.133:1080,elite,false,6110,3892,26.9,23.7,490,58.27.213.133,1,pk,Punjab,Lahore,Asia/Karachi,38264,National WiMAX/IMS environment,16,2026-10-07T05:59:55.579Z,2026-12-12T04:24:58.675Z
+socks5,149.40.242.118,1080,socks5://149.40.242.118:1080,elite,false,1567,2930.5,23.3,21.1,478,149.40.242.118,1,pk,Punjab,Lahore,Asia/Karachi,174,"Cogent Communications, LLC",15,2026-10-13T21:23:42.316Z,2026-12-13T04:24:54.119Z

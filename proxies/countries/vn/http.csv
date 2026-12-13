@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.82.20.76,8080,http://103.82.20.76:8080,elite,true,1479,1607,26.8,23.4,466,42.113.87.210,1,vn,Thai Nguyen,Thái Nguyên,Asia/Bangkok,18403,FPT Telecom Company,25,2026-07-03T00:15:40.783Z,2026-12-12T04:22:03.260Z
+http,160.22.74.10,1080,http://160.22.74.10:1080,elite,false,972,979.5,42,44.4,230,104.28.254.75,1,vn,Hanoi,Hanoi,Asia/Bangkok,13335,"Cloudflare, Inc.",9,2026-12-11T11:44:10.513Z,2026-12-13T04:31:04.947Z
+http,123.58.199.232,8168,http://123.58.199.232:8168,elite,false,3379,3856,29.7,24.6,414,123.58.199.232,1,vn,Ho Chi Minh City (HCMC),Ho Chi Minh City,Asia/Ho_Chi_Minh,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2025-09-10T20:15:51.630Z,2026-12-13T04:22:55.580Z
+http,118.69.182.184,8082,http://118.69.182.184:8082,anonymous,false,4433,4546,22.7,16.9,361,118.69.182.184,1,vn,Ho Chi Minh City (HCMC),Ho Chi Minh City,Asia/Ho_Chi_Minh,18403,FPT Telecom Company,20,2026-07-28T06:39:42.677Z,2026-12-13T04:24:13.520Z

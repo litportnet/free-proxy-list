@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "93.91.156.65",
+    "port": 8080,
+    "url": "http://93.91.156.65:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 9602,
+    "latency_median_ms": 4906.5,
+    "uptime_24h": 15.2,
+    "uptime_7d": 5.9,
+    "checks_7d": 118,
+    "exit_ip": "217.75.208.178",
+    "exit_shared": 1,
+    "country": "cz",
+    "region": "Hradec Králové Region",
+    "city": "Nové Město",
+    "timezone": "Europe/Prague",
+    "asn": 210712,
+    "asn_org": "ISP Alliance a.s.",
+    "sources_count": 22,
+    "first_seen": "2026-09-04T01:43:47.014Z",
+    "last_checked": "2026-12-13T04:25:08.102Z"
+  }
+]

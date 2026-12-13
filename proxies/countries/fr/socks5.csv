@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,62.210.91.185,1080,socks5://62.210.91.185:1080,elite,true,584,660.5,95.8,97.4,230,62.210.91.185,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,14,2026-12-10T13:32:28.602Z,2026-12-12T04:22:31.540Z
-socks5,83.171.225.199,1080,socks5://83.171.225.199:1080,elite,true,645,744.5,82.4,31.1,90,83.171.225.199,1,fr,Île-de-France,Paris,Europe/Paris,41745,Ilia Baikov,12,2026-10-10T15:42:50.655Z,2026-12-12T04:27:38.570Z
+socks5,62.210.91.185,1080,socks5://62.210.91.185:1080,elite,true,642,1201,89.5,94.4,373,62.210.91.185,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,15,2026-12-10T13:32:28.602Z,2026-12-13T04:27:35.209Z

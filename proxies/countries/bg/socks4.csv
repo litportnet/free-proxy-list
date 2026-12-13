@@ -1,7 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,77.238.79.111,5678,socks4://77.238.79.111:5678,elite,true,743,1780,65.3,53.9,885,77.238.79.111,1,bg,Sofia-Capital,Sofia,Europe/Sofia,39135,Fiber 1 Ltd.,13,2025-09-04T23:48:55.201Z,2026-12-12T04:30:46.134Z
-socks4,212.5.132.74,5678,socks4://212.5.132.74:5678,elite,false,1125,1117.5,68.1,53.5,851,212.5.132.74,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,14,2025-09-04T23:48:55.238Z,2026-12-12T04:23:37.811Z
-socks4,213.149.154.213,5678,socks4://213.149.154.213:5678,elite,false,1768,2779.5,58.9,46.6,820,213.149.154.213,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.147Z,2026-12-12T04:30:10.456Z
-socks4,88.213.214.254,4145,socks4://88.213.214.254:4145,elite,false,732,733,48.6,43.3,633,88.213.215.28,1,bg,Shumen,Venets,Europe/Sofia,61071,NETBOX LTD,13,2025-09-04T23:49:06.901Z,2026-12-12T04:23:40.381Z
-socks4,85.187.5.66,48293,socks4://85.187.5.66:48293,elite,true,3840,1929.5,43.9,41.6,806,85.187.5.66,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,12,2026-05-06T23:12:12.223Z,2026-12-12T04:21:42.234Z
-socks4,78.128.124.108,5678,socks4://78.128.124.108:5678,elite,false,697,706,40.2,38.3,604,78.128.124.108,1,bg,Smolyan,Devin,Europe/Sofia,48584,Sarnica-Net LTD,1,2026-03-17T17:23:29.950Z,2026-12-12T04:24:41.666Z
+socks4,79.110.118.15,1080,socks4://79.110.118.15:1080,elite,false,1879,1896,43.4,48.7,838,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,13,2025-09-05T20:06:32.134Z,2026-12-13T04:22:20.049Z
+socks4,213.149.154.213,5678,socks4://213.149.154.213:5678,elite,true,7907,2321.5,62.4,48.6,838,213.149.154.213,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.147Z,2026-12-13T04:29:24.030Z
+socks4,94.72.158.129,4153,socks4://94.72.158.129:4153,elite,false,710,693,38.5,43.2,643,94.72.158.1,1,bg,Plovdiv,Plovdiv,Europe/Sofia,57344,Telehouse AD,14,2025-09-04T23:49:06.669Z,2026-12-13T04:30:22.517Z
+socks4,78.128.124.108,5678,socks4://78.128.124.108:5678,elite,false,705,1713,37,41.7,744,78.128.124.108,1,bg,Smolyan,Devin,Europe/Sofia,48584,Sarnica-Net LTD,14,2025-09-04T23:49:06.550Z,2026-12-13T04:24:14.580Z
+socks4,85.187.5.66,48293,socks4://85.187.5.66:48293,elite,false,942,1396,35.8,40.2,806,85.187.5.66,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,12,2026-05-06T23:12:12.223Z,2026-12-13T04:28:12.199Z
+socks4,91.92.80.199,4145,socks4://91.92.80.199:4145,elite,false,6815,1227.5,51.2,33.5,496,91.92.80.199,1,bg,Plovdiv,Plovdiv,Europe/Sofia,39251,NETGUARD LLC,14,2025-09-04T23:49:05.509Z,2026-12-13T04:26:17.389Z

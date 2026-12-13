@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,false,981,1016,62.8,73.6,977,104.28.207.220,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2026-12-12T04:27:40.125Z
-socks5,46.232.249.209,40001,socks5://46.232.249.209:40001,elite,true,3454,3442,51.1,46.2,852,104.28.225.121,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-19T22:40:13.134Z,2026-12-12T04:22:06.851Z
-socks5,111.119.162.248,10952,socks5://111.119.162.248:10952,elite,false,2175,2213.5,19.2,8.6,81,185.176.204.143,1,de,Hesse,Frankfurt am Main,Europe/Berlin,63023,GTHost,17,2026-09-09T02:45:21.027Z,2026-12-12T04:21:04.223Z
+socks5,13.60.163.69,9080,socks5://13.60.163.69:9080,elite,true,4497,1310.5,79.5,79.5,73,185.220.100.241,1,de,Bavaria,Nuremberg,Europe/Berlin,205100,F3 Netze e.V.,1,2026-12-12T15:59:00.915Z,2026-12-13T04:23:33.661Z
+socks5,179.253.66.78,1080,socks5://179.253.66.78:1080,elite,false,4046,4562,32.4,27,638,179.253.66.78,1,de,Hesse,Frankfurt am Main,Europe/Berlin,210546,CHSL ONE LTD,14,2026-11-25T08:20:10.929Z,2026-12-13T04:30:50.629Z

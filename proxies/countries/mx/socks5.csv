@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,189.237.5.88,1080,socks5://189.237.5.88:1080,elite,true,1359,2470,44,46.3,285,189.237.5.88,1,mx,Chihuahua,Chihuahua,America/Chihuahua,8151,Uninet S.A. de C.V.,14,2026-12-09T23:24:58.417Z,2026-12-12T04:20:56.010Z
-socks5,148.230.240.83,1080,socks5://148.230.240.83:1080,elite,false,3406,3401.5,33.6,43.6,298,148.230.240.83,1,mx,Jalisco,Zapopan,America/Mexico_City,22884,"TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V.",14,2026-12-09T19:22:54.341Z,2026-12-12T04:30:16.146Z
+socks5,103.88.234.239,40011,socks5://103.88.234.239:40011,elite,false,331,310.5,38.5,57.7,842,104.28.225.189,2,mx,Guanajuato,León de los Aldama,America/Mexico_City,13335,"Cloudflare, Inc.",20,2026-09-17T12:35:34.143Z,2026-12-13T04:26:14.291Z
+socks5,189.237.5.88,1080,socks5://189.237.5.88:1080,elite,false,337,2578.5,49.2,47.2,411,189.237.5.88,1,mx,Chihuahua,Chihuahua,America/Chihuahua,8151,Uninet S.A. de C.V.,14,2026-12-09T23:24:58.417Z,2026-12-13T04:28:51.687Z

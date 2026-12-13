@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,1.1.176.212,1080,socks5://1.1.176.212:1080,elite,false,1497,1756,48.3,48.3,116,1.1.176.212,1,th,Bangkok,Bangkok,Asia/Bangkok,23969,TOT Public Company Limited,10,2026-12-12T07:54:49.389Z,2026-12-13T04:22:43.810Z
+socks5,1.1.180.176,1080,socks5://1.1.180.176:1080,elite,false,4422,1734.5,46.2,46.2,104,1.1.180.176,1,th,Surin,Chom Phra,Asia/Bangkok,23969,TOT Public Company Limited,10,2026-12-12T09:55:53.401Z,2026-12-13T04:26:21.040Z
+socks5,114.131.76.65,1080,socks5://114.131.76.65:1080,elite,false,1479,2981.5,6.9,19.8,182,114.131.74.90,1,th,Bangkok,Bangkok,Asia/Bangkok,9931,National Telecom Public Company Limited,11,2026-12-10T13:32:27.382Z,2026-12-13T04:28:38.455Z

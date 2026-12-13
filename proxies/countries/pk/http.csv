@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.251.254.66,9090,http://103.251.254.66:9090,anonymous,true,4157,6654.5,21,22.9,571,103.251.254.66,1,pk,Punjab,Faisalabad,Asia/Karachi,140594,New Pakistan Cable Network (Firm),13,2026-11-27T05:43:58.305Z,2026-12-12T04:21:52.494Z
-http,110.93.218.62,8080,http://110.93.218.62:8080,elite,false,4430,6013.5,24.3,17.6,267,110.93.218.62,1,pk,Sindh,Karachi,Asia/Karachi,38193,Transworld Associates (Pvt.) Ltd.,20,2026-10-09T15:30:04.299Z,2026-12-12T04:25:24.964Z
-http,110.93.244.217,8080,http://110.93.244.217:8080,elite,false,3789,4279,12.3,13.8,224,110.93.244.217,1,pk,Sindh,Karachi,Asia/Karachi,135407,Trans World Enterprise Services (Private) Limited,20,2026-10-17T07:06:57.379Z,2026-12-12T04:26:16.946Z
+http,137.59.195.198,8081,http://137.59.195.198:8081,elite,false,5428,5154,26.7,14.7,75,137.59.195.198,1,pk,Islamabad,Islamabad,Asia/Karachi,55453,SKYTELECOM,19,2026-09-24T11:25:20.071Z,2026-12-13T04:31:48.599Z

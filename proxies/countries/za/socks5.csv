@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,168.253.92.93,10808,socks5://168.253.92.93:10808,elite,false,2693,2619.5,27.9,28.2,515,168.253.92.93,1,za,Gauteng,Johannesburg,Africa/Johannesburg,37650,CM Value Added Services (Pty) Ltd,20,2025-11-06T12:07:21.653Z,2026-12-12T04:22:28.462Z
-socks5,102.207.93.111,1080,socks5://102.207.93.111:1080,elite,false,1617,4085,70,,10,102.207.93.111,1,za,Mpumalanga,Burgersfort,Africa/Johannesburg,329303,Splizr Networks (Pty) Ltd,7,2026-12-12T02:52:05.559Z,2026-12-12T04:27:55.076Z

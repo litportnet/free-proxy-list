@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,193.158.12.141,4153,socks4://193.158.12.141:4153,elite,false,620,588,49.3,43.8,608,193.158.12.141,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,21,2026-08-09T00:08:37.800Z,2026-12-12T04:28:22.711Z
-socks4,176.115.192.185,1080,socks4://176.115.192.185:1080,elite,false,926,1063,27.6,30.2,784,31.76.64.124,1,de,Hesse,Frankfurt am Main,Europe/Berlin,207957,SERV.HOST GROUP LTD,15,2026-11-18T04:49:49.582Z,2026-12-12T04:21:47.371Z
-socks4,179.253.66.78,1080,socks4://179.253.66.78:1080,elite,true,4642,4733,17,26.7,543,179.253.66.78,1,de,Hesse,Frankfurt am Main,Europe/Berlin,210546,CHSL ONE LTD,14,2026-11-25T09:20:42.319Z,2026-12-12T04:20:44.705Z
+socks4,13.60.163.69,9080,socks4://13.60.163.69:9080,elite,true,770,860,72.7,55.8,104,45.133.9.43,1,de,Lower Saxony,Gifhorn,Europe/Berlin,216188,Bieber IT GmbH,12,2026-12-10T18:35:07.795Z,2026-12-13T04:25:14.356Z

@@ -1,17 +1,17 @@
 [
   {
     "protocol": "http",
-    "ip": "202.21.124.132",
-    "port": 1011,
-    "url": "http://202.21.124.132:1011",
+    "ip": "202.21.115.178",
+    "port": 8080,
+    "url": "http://202.21.115.178:8080",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 4500,
-    "latency_median_ms": 4197,
-    "uptime_24h": 10,
-    "uptime_7d": 9.4,
-    "checks_7d": 191,
-    "exit_ip": "202.21.124.129",
+    "latency_ms": 8159,
+    "latency_median_ms": 2240,
+    "uptime_24h": 11.1,
+    "uptime_7d": 3.9,
+    "checks_7d": 77,
+    "exit_ip": "202.21.115.178",
     "exit_shared": 1,
     "country": "mn",
     "region": "Ulaanbaatar",
@@ -19,8 +19,8 @@
     "timezone": "Asia/Ulaanbaatar",
     "asn": 9484,
     "asn_org": "Mobinet LLC. AS Mobinet Internet Service Provider",
-    "sources_count": 23,
-    "first_seen": "2026-09-19T02:37:14.782Z",
-    "last_checked": "2026-12-12T04:30:05.318Z"
+    "sources_count": 16,
+    "first_seen": "2025-09-10T21:05:11.822Z",
+    "last_checked": "2026-12-13T04:24:25.553Z"
   }
 ]

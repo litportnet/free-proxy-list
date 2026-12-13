@@ -1,6 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,280,288.5,100,100,1008,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-12T04:28:16.620Z
-socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,false,816,912,42.2,45.8,731,104.28.214.50,1,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2026-12-12T04:22:13.038Z
-socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,false,5740,4347.5,47.1,40.3,930,104.193.135.101,1,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-12T04:20:21.505Z
-socks5,149.248.18.106,1080,socks5://149.248.18.106:1080,elite,false,9635,8900.5,38.4,28.5,720,23.234.85.144,1,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",20,2026-09-11T21:05:56.215Z,2026-12-12T04:22:24.333Z
-http,96.1.101.113,80,http://96.1.101.113:80,elite,false,9449,9046,13.9,8.5,106,96.1.101.113,1,ca,Alberta,Calgary,America/Edmonton,852,TELUS Communications Inc.,16,2025-09-06T05:35:56.706Z,2026-12-12T04:24:30.326Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,266,278.5,100,100,1008,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-13T04:29:51.148Z
+socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,false,5767,7389,36.2,39.3,924,104.193.135.101,1,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-13T04:25:15.933Z
+socks4,149.248.18.106,1080,socks4://149.248.18.106:1080,elite,true,4643,6219,37.1,31.4,758,23.234.85.144,1,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",19,2026-09-12T00:07:29.017Z,2026-12-13T04:32:02.501Z
