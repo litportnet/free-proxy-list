@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,188.132.150.252,1080,socks4://188.132.150.252:1080,elite,true,787,794.5,46.7,50.8,585,188.132.150.252,1,sy,Aleppo,Aleppo,Asia/Damascus,216472,High Speed For Internet Services L.L.C,15,2026-11-21T07:29:07.710Z,2026-12-13T04:29:14.675Z
-socks4,193.43.159.161,1080,socks4://193.43.159.161:1080,elite,false,1811,1045.5,35.9,40.5,857,193.43.159.161,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,11,2026-05-31T07:16:37.570Z,2026-12-13T04:25:53.672Z
+socks4,188.132.150.252,1080,socks4://188.132.150.252:1080,elite,true,803,802.5,41.8,46.3,577,188.132.150.252,1,sy,Aleppo,Aleppo,Asia/Damascus,216472,High Speed For Internet Services L.L.C,15,2026-11-21T07:29:07.710Z,2026-12-14T04:26:38.320Z

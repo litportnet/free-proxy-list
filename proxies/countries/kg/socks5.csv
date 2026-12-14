@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,92.62.73.8,1080,socks5://92.62.73.8:1080,elite,false,2411,3059,36.8,34.3,73,92.62.73.8,1,kg,Chuy Region,Lebedinovka,Asia/Bishkek,29061,CJSC SAIMA TELECOM,12,2026-12-09T15:20:42.281Z,2026-12-14T04:29:24.449Z
+socks5,212.112.106.79,1080,socks5://212.112.106.79:1080,elite,false,1259,4405.5,32.7,33.2,626,212.112.106.79,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-14T04:24:10.601Z
+socks5,213.109.69.84,1080,socks5://213.109.69.84:1080,elite,false,8709,4085.5,10.5,11.3,238,213.109.69.84,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,13,2026-12-07T02:48:56.709Z,2026-12-14T04:23:52.866Z
+socks5,85.113.24.224,1080,socks5://85.113.24.224:1080,elite,false,4807,3111.5,64,,25,89.237.199.205,1,kg,Osh Region,Osh,Asia/Bishkek,12997,OJSC Kyrgyztelecom,8,2026-12-14T00:16:00.273Z,2026-12-14T04:24:16.812Z

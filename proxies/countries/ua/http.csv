@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.226.213.254,8888,http://195.226.213.254:8888,anonymous,false,1798,3619,51.5,37.4,851,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,25,2026-08-07T02:43:06.398Z,2026-12-13T04:26:49.358Z
-http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,false,4919,5102,33.6,34.7,835,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2026-12-13T04:28:22.530Z
+http,195.226.213.254,8888,http://195.226.213.254:8888,anonymous,true,1721,3343,42.8,38.9,851,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,25,2026-08-07T02:43:06.398Z,2026-12-14T04:19:37.070Z
+http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,true,5679,4990.5,49.3,36,838,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2026-12-14T04:21:12.946Z
+http,95.67.121.206,45554,http://95.67.121.206:45554,anonymous,true,9481,4917,23.5,25.2,377,95.67.121.206,1,ua,Kyiv City,Kyiv,Europe/Kyiv,34867,Cosmonova LLC,11,2025-09-10T08:57:11.759Z,2026-12-14T04:23:10.121Z

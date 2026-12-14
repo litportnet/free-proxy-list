@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,178.237.3.29,1080,socks5://178.237.3.29:1080,elite,false,1834,1825.5,42.4,43.6,220,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,12,2026-12-11T11:44:11.961Z,2026-12-13T04:26:56.614Z
-socks5,178.237.2.123,1080,socks5://178.237.2.123:1080,elite,false,812,2861,29.8,41.6,231,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-13T04:31:24.392Z
+socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,true,1839,1841.5,31.9,38.7,354,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,13,2026-12-11T09:43:08.579Z,2026-12-14T04:25:46.721Z

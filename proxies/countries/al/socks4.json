@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "185.190.90.2",
+    "port": 4145,
+    "url": "socks4://185.190.90.2:4145",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 3725,
+    "latency_median_ms": 677,
+    "uptime_24h": 41.5,
+    "uptime_7d": 47.1,
+    "checks_7d": 922,
+    "exit_ip": "185.190.90.2",
+    "exit_shared": 1,
+    "country": "al",
+    "region": "Durrës County",
+    "city": "Durrës",
+    "timezone": "Europe/Tirane",
+    "asn": 212637,
+    "asn_org": "LightNet Sh.p.k.",
+    "sources_count": 21,
+    "first_seen": "2025-09-04T23:49:13.395Z",
+    "last_checked": "2026-12-14T04:26:30.514Z"
+  }
+]

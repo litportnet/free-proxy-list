@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks5://129.222.104.24:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 4952,
-    "latency_median_ms": 4448.5,
-    "uptime_24h": 17,
-    "uptime_7d": 38.4,
-    "checks_7d": 414,
+    "https": true,
+    "latency_ms": 4386,
+    "latency_median_ms": 2494.5,
+    "uptime_24h": 29.9,
+    "uptime_7d": 36.5,
+    "checks_7d": 520,
     "exit_ip": "129.222.104.24",
     "exit_shared": 1,
     "country": "ne",
@@ -21,6 +21,6 @@
     "asn_org": "Space Exploration Technologies Corporation",
     "sources_count": 14,
     "first_seen": "2026-12-09T04:14:55.849Z",
-    "last_checked": "2026-12-13T04:23:04.871Z"
+    "last_checked": "2026-12-14T04:21:32.646Z"
   }
 ]

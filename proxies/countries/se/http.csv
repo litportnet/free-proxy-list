@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,1329,3070,100,98.4,998,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-13T04:30:05.538Z
-http,194.14.207.87,8001,http://194.14.207.87:8001,elite,false,2895,3284,42.7,33.7,811,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-07-08T17:29:52.111Z,2026-12-13T04:29:52.172Z
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,1271,805.5,100,98.4,997,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-14T04:27:17.069Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,855,923,98.6,98.3,1001,104.22.43.17,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-14T04:25:44.676Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,890,897,98.6,97.8,1001,162.158.182.50,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-14T04:24:23.561Z
+http,13.51.171.185,8080,http://13.51.171.185:8080,elite,true,3185,4420.5,83.3,83.3,84,13.51.171.185,1,se,Stockholm,Stockholm,Europe/Stockholm,16509,"Amazon.com, Inc.",12,2026-12-13T14:10:46.451Z,2026-12-14T04:25:36.936Z
+http,194.14.207.87,80,http://194.14.207.87:80,elite,false,9795,4824.5,36.1,31.6,767,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-06-08T13:04:45.237Z,2026-12-14T04:19:42.766Z

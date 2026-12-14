@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,13.60.163.69,9080,socks4://13.60.163.69:9080,elite,true,770,860,72.7,55.8,104,45.133.9.43,1,de,Lower Saxony,Gifhorn,Europe/Berlin,216188,Bieber IT GmbH,12,2026-12-10T18:35:07.795Z,2026-12-13T04:25:14.356Z
+socks4,104.238.176.200,10808,socks4://104.238.176.200:10808,elite,true,447,447,96.5,96.5,85,104.238.176.200,3,de,Hesse,Frankfurt am Main,Europe/Berlin,20473,"The Constant Company, LLC",10,2026-12-13T14:10:49.229Z,2026-12-14T04:20:53.423Z

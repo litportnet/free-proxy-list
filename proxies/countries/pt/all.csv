@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,65.21.252.66,10809,socks5://65.21.252.66:10809,elite,true,1459,2776,27.9,21,372,195.158.248.232,1,pt,Lisbon,Lisbon,Europe/Lisbon,203020,HostRoyale Technologies Pvt Ltd,20,2026-08-17T09:54:16.024Z,2026-12-14T04:28:21.998Z

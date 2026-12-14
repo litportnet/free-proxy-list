@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,45.133.107.128,81,http://45.133.107.128:81,anonymous,false,4378,3346.5,20.8,17.6,250,45.133.107.238,1,am,Yerevan,Yerevan,Asia/Yerevan,216086,ART-NET LLC,21,2026-09-16T17:25:31.374Z,2026-12-13T04:22:18.907Z
-http,91.204.190.140,81,http://91.204.190.140:81,anonymous,false,9448,4152.5,14.7,12.1,166,91.204.190.140,1,am,Yerevan,Yerevan,Asia/Yerevan,42991,BioNet LLC,24,2025-09-06T15:38:29.945Z,2026-12-13T04:25:15.927Z

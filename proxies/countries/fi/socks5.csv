@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.145.12.217,1080,socks5://45.145.12.217:1080,elite,true,826,827.5,30.7,32.9,307,45.145.12.217,1,fi,Uusimaa,Helsinki,Europe/Helsinki,212171,Local NCC Ltd.,14,2026-12-09T16:21:18.679Z,2026-12-13T04:26:48.337Z

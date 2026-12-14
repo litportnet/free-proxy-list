@@ -1,7 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,513,542,100,100,1007,172.68.50.248,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-13T04:24:49.453Z
-http,159.195.246.123,3128,http://159.195.246.123:3128,elite,true,2825,1431,100,100,93,159.195.246.123,1,at,Vienna,Vienna,Europe/Vienna,197540,netcup GmbH,14,2026-12-12T12:57:28.915Z,2026-12-13T04:28:18.365Z
-socks5,176.9.107.170,1083,socks5://176.9.107.170:1083,elite,true,926,1656.5,61.8,64.9,308,87.249.133.18,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,15,2026-11-24T09:07:59.441Z,2026-12-13T04:24:59.304Z
-socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,false,787,851,62.5,64.8,230,87.249.133.18,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-13T04:28:19.398Z
-socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,924,3523.5,49.6,48,848,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-13T04:28:39.479Z
-socks4,178.189.56.158,4153,socks4://178.189.56.158:4153,elite,true,7949,799.5,40.7,40.6,660,178.189.56.158,1,at,Styria,Vorstadt,Europe/Vienna,8447,A1 Telekom Austria AG,14,2026-07-06T13:59:25.623Z,2026-12-13T04:30:11.750Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,505,527.5,100,100,1007,104.23.162.148,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-14T04:26:04.255Z
+http,159.195.246.123,3128,http://159.195.246.123:3128,elite,true,1125,605.5,100,100,235,159.195.246.123,1,at,Vienna,Vienna,Europe/Vienna,197540,netcup GmbH,17,2026-12-12T12:57:28.915Z,2026-12-14T04:26:12.430Z
+socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,true,1272,1058,77.3,69.2,289,87.249.133.18,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-14T04:29:28.136Z
+socks5,176.9.107.170,1083,socks5://176.9.107.170:1083,elite,false,933,882.5,78.8,69,365,87.249.133.18,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,15,2026-11-24T09:07:59.441Z,2026-12-14T04:26:17.101Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,1746,2338,56.2,50.4,871,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-14T04:27:34.247Z

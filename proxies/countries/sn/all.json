@@ -6,10 +6,10 @@
     "url": "http://196.1.97.198:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 8481,
-    "latency_median_ms": 1032.5,
-    "uptime_24h": 82.4,
-    "uptime_7d": 74.1,
+    "latency_ms": 2648,
+    "latency_median_ms": 2153,
+    "uptime_24h": 71.9,
+    "uptime_7d": 73.6,
     "checks_7d": 978,
     "exit_ip": "196.1.97.198",
     "exit_shared": 1,
@@ -21,7 +21,7 @@
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
     "sources_count": 19,
     "first_seen": "2025-12-06T18:03:11.613Z",
-    "last_checked": "2026-12-13T04:32:16.883Z"
+    "last_checked": "2026-12-14T04:23:12.227Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://196.1.93.10:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 2840,
-    "latency_median_ms": 4164.5,
-    "uptime_24h": 73.1,
-    "uptime_7d": 62.6,
-    "checks_7d": 778,
+    "latency_ms": 2518,
+    "latency_median_ms": 3464,
+    "uptime_24h": 71.7,
+    "uptime_7d": 64.7,
+    "checks_7d": 842,
     "exit_ip": "196.1.93.10",
     "exit_shared": 1,
     "country": "sn",
@@ -45,7 +45,7 @@
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
     "sources_count": 11,
     "first_seen": "2025-09-04T23:49:29.089Z",
-    "last_checked": "2026-12-13T04:24:27.638Z"
+    "last_checked": "2026-12-14T04:24:38.092Z"
   },
   {
     "protocol": "http",
@@ -54,11 +54,11 @@
     "url": "http://196.1.93.16:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 686,
-    "latency_median_ms": 3061.5,
-    "uptime_24h": 67.9,
-    "uptime_7d": 57.5,
-    "checks_7d": 745,
+    "latency_ms": 4960,
+    "latency_median_ms": 5081.5,
+    "uptime_24h": 66.9,
+    "uptime_7d": 59.6,
+    "checks_7d": 802,
     "exit_ip": "196.1.93.16",
     "exit_shared": 1,
     "country": "sn",
@@ -69,6 +69,6 @@
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
     "sources_count": 12,
     "first_seen": "2025-09-10T21:05:10.863Z",
-    "last_checked": "2026-12-13T04:22:12.788Z"
+    "last_checked": "2026-12-14T04:20:19.673Z"
   }
 ]

@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,46.37.59.97,1080,socks5://46.37.59.97:1080,elite,false,3620,1652,29.4,25.7,487,46.37.59.97,1,gb,England,London,Europe/London,51918,Cerberus Networks Ltd,15,2026-11-12T07:35:32.757Z,2026-12-14T04:21:09.227Z
+socks5,144.126.234.231,10000,socks5://144.126.234.231:10000,elite,true,695,580.5,73.7,,38,144.126.234.231,2,gb,England,London,Europe/London,14061,"DigitalOcean, LLC",10,2026-12-13T22:15:01.570Z,2026-12-14T04:26:05.816Z

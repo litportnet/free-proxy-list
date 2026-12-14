@@ -1,5 +1,9 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.209.255.13,3128,http://8.209.255.13:3128,elite,false,666,991.5,99.3,99.9,1008,8.209.255.13,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",20,2025-09-06T12:38:44.906Z,2026-12-13T04:24:50.495Z
-http,133.18.234.13,80,http://133.18.234.13:80,elite,false,623,674.5,99.3,99.3,1004,133.18.234.13,2,jp,Osaka,Osaka,Asia/Tokyo,24282,KAGOYA JAPAN Inc.,9,2025-09-10T19:34:45.894Z,2026-12-13T04:32:03.530Z
-http,139.59.103.183,80,http://139.59.103.183:80,elite,false,937,1024.5,90.9,83.4,961,133.18.234.13,2,jp,Osaka,Osaka,Asia/Tokyo,24282,KAGOYA JAPAN Inc.,14,2025-12-22T22:04:14.546Z,2026-12-13T04:30:19.886Z
-http,140.227.61.201,3128,http://140.227.61.201:3128,anonymous,false,2043,3629,29.4,22.8,465,140.227.61.201,1,jp,Kanagawa,Yokohama,Asia/Tokyo,2514,"NTT PC Communications, Inc.",22,2025-09-04T23:49:55.722Z,2026-12-13T04:25:49.019Z
+http,8.209.255.13,3128,http://8.209.255.13:3128,elite,false,473,594,100,99.7,1004,8.209.255.13,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",1,2026-03-17T17:23:33.386Z,2026-12-14T04:22:29.291Z
+http,133.18.234.13,80,http://133.18.234.13:80,elite,false,638,654,97.2,98.9,1004,133.18.234.13,1,jp,Osaka,Osaka,Asia/Tokyo,24282,KAGOYA JAPAN Inc.,9,2025-09-10T19:34:45.894Z,2026-12-14T04:25:28.155Z
+http,43.167.10.150,8080,http://43.167.10.150:8080,elite,true,1585,1663.5,91.8,91.8,85,43.167.10.150,1,jp,Tokyo,Tokyo,Asia/Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",15,2026-12-13T14:10:46.451Z,2026-12-14T04:27:00.546Z
+http,111.193.226.105,7890,http://111.193.226.105:7890,elite,true,3541,3408,71.4,71.4,77,103.121.208.214,2,jp,Tokyo,Tokyo,Asia/Tokyo,3258,xTom Japan Corporation,12,2026-12-13T15:11:11.440Z,2026-12-14T04:22:30.873Z
+http,160.248.7.177,80,http://160.248.7.177:80,elite,false,3625,3620.5,48.9,46.3,908,160.248.7.177,1,jp,Tokyo,Tokyo,Asia/Tokyo,2514,"NTT PC Communications, Inc.",19,2025-09-10T22:05:25.259Z,2026-12-14T04:19:21.447Z
+http,140.238.32.108,3128,http://140.238.32.108:3128,elite,true,5694,4789.5,53.5,35.7,586,140.238.32.108,1,jp,Tokyo,Tokyo,Asia/Tokyo,31898,Oracle Corporation,22,2026-07-05T22:00:26.420Z,2026-12-14T04:25:01.917Z
+http,140.227.61.201,3128,http://140.227.61.201:3128,anonymous,true,7763,2617.5,29.3,22.2,465,140.227.61.201,1,jp,Kanagawa,Yokohama,Asia/Tokyo,2514,"NTT PC Communications, Inc.",22,2025-09-04T23:49:55.722Z,2026-12-14T04:20:09.192Z
+http,121.227.109.62,7890,http://121.227.109.62:7890,elite,true,1102,1102,50,,2,5.34.220.69,3,jp,Tokyo,Tokyo,Asia/Tokyo,38136,Akari Networks,4,2026-12-14T04:18:14.750Z,2026-12-14T04:27:27.994Z

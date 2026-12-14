@@ -6,11 +6,11 @@
     "url": "socks4://154.18.220.190:5678",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 4284,
-    "latency_median_ms": 2266,
-    "uptime_24h": 74.1,
-    "uptime_7d": 64.9,
-    "checks_7d": 905,
+    "latency_ms": 1267,
+    "latency_median_ms": 2305,
+    "uptime_24h": 64.3,
+    "uptime_7d": 65.2,
+    "checks_7d": 906,
     "exit_ip": "154.18.220.190",
     "exit_shared": 1,
     "country": "mm",
@@ -21,6 +21,6 @@
     "asn_org": "Global Technology",
     "sources_count": 10,
     "first_seen": "2025-11-01T10:33:30.995Z",
-    "last_checked": "2026-12-13T04:28:32.766Z"
+    "last_checked": "2026-12-14T04:20:41.385Z"
   }
 ]

@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,false,787,851,62.5,64.8,230,87.249.133.18,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-13T04:28:19.398Z
-socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,924,3523.5,49.6,48,848,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-13T04:28:39.479Z
-socks4,178.189.56.158,4153,socks4://178.189.56.158:4153,elite,true,7949,799.5,40.7,40.6,660,178.189.56.158,1,at,Styria,Vorstadt,Europe/Vienna,8447,A1 Telekom Austria AG,14,2026-07-06T13:59:25.623Z,2026-12-13T04:30:11.750Z
+socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,true,1272,1058,77.3,69.2,289,87.249.133.18,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-14T04:29:28.136Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,1746,2338,56.2,50.4,871,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-14T04:27:34.247Z

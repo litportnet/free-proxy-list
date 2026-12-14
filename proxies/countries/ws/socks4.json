@@ -6,11 +6,11 @@
     "url": "socks4://202.87.210.20:57833",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1161,
-    "latency_median_ms": 1792.5,
-    "uptime_24h": 35,
-    "uptime_7d": 31.4,
-    "checks_7d": 708,
+    "latency_ms": 4203,
+    "latency_median_ms": 2185.5,
+    "uptime_24h": 37.1,
+    "uptime_7d": 32.1,
+    "checks_7d": 702,
     "exit_ip": "202.87.210.20",
     "exit_shared": 1,
     "country": "ws",
@@ -21,6 +21,6 @@
     "asn_org": "Digicel Samoa Ltd",
     "sources_count": 13,
     "first_seen": "2026-02-23T07:37:28.712Z",
-    "last_checked": "2026-12-13T04:25:20.122Z"
+    "last_checked": "2026-12-14T04:25:57.563Z"
   }
 ]

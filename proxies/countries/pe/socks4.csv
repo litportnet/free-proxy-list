@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.119.41.162,1080,socks4://190.119.41.162:1080,elite,false,744,1707.5,33,39.8,628,190.43.17.82,1,pe,Cajamarca Department,Cajamarca,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-11-20T21:23:49.639Z,2026-12-13T04:24:26.068Z
+socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,false,3759,1872.5,57.9,55.2,956,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2026-12-14T04:19:48.496Z

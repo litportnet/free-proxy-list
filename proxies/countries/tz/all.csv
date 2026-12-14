@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,41.220.131.48,8040,http://41.220.131.48:8040,anonymous,false,2860,5399.5,12.5,18.4,331,41.220.131.48,1,tz,Arusha,Arusha,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,19,2026-10-02T16:02:05.410Z,2026-12-13T04:30:25.077Z
+socks4,165.16.192.86,1080,socks4://165.16.192.86:1080,elite,false,2508,1453,40,48.9,483,165.16.192.86,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,13,2026-12-09T14:20:14.456Z,2026-12-14T04:23:20.049Z
+socks4,165.16.192.6,1080,socks4://165.16.192.6:1080,elite,false,1454,1453.5,33.3,48.4,436,165.16.192.6,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,13,2026-12-09T14:20:14.456Z,2026-12-14T04:24:44.812Z

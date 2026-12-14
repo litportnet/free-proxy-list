@@ -1,16 +1,40 @@
 [
   {
     "protocol": "http",
+    "ip": "141.101.90.106",
+    "port": 80,
+    "url": "http://141.101.90.106:80",
+    "anonymity": "transparent",
+    "https": false,
+    "latency_ms": 561,
+    "latency_median_ms": 511.5,
+    "uptime_24h": 100,
+    "uptime_7d": 100,
+    "checks_7d": 1007,
+    "exit_ip": "162.158.102.137",
+    "exit_shared": 1,
+    "country": "pl",
+    "region": "Mazovia",
+    "city": "Warsaw",
+    "timezone": "Europe/Warsaw",
+    "asn": 13335,
+    "asn_org": "Cloudflare, Inc.",
+    "sources_count": 6,
+    "first_seen": "2025-09-27T18:23:26.219Z",
+    "last_checked": "2026-12-14T04:21:09.742Z"
+  },
+  {
+    "protocol": "http",
     "ip": "83.168.74.163",
     "port": 8080,
     "url": "http://83.168.74.163:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 560,
-    "latency_median_ms": 557.5,
-    "uptime_24h": 99.3,
-    "uptime_7d": 88.4,
-    "checks_7d": 794,
+    "latency_ms": 520,
+    "latency_median_ms": 532.5,
+    "uptime_24h": 100,
+    "uptime_7d": 89.4,
+    "checks_7d": 792,
     "exit_ip": "83.168.74.163",
     "exit_shared": 1,
     "country": "pl",
@@ -21,7 +45,7 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-10T19:34:21.897Z",
-    "last_checked": "2026-12-13T04:31:28.975Z"
+    "last_checked": "2026-12-14T04:27:31.119Z"
   },
   {
     "protocol": "http",
@@ -30,11 +54,11 @@
     "url": "http://79.110.202.131:8081",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 555,
-    "latency_median_ms": 541.5,
+    "latency_ms": 519,
+    "latency_median_ms": 538,
     "uptime_24h": 100,
-    "uptime_7d": 84.8,
-    "checks_7d": 742,
+    "uptime_7d": 86,
+    "checks_7d": 743,
     "exit_ip": "79.110.202.131",
     "exit_shared": 1,
     "country": "pl",
@@ -45,6 +69,6 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-05T23:19:57.295Z",
-    "last_checked": "2026-12-13T04:28:19.913Z"
+    "last_checked": "2026-12-14T04:24:40.675Z"
   }
 ]

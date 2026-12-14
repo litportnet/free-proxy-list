@@ -1,2 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,2529,2332,93,94.7,999,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-13T04:32:12.753Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,6890,3480.5,90.9,93.7,1000,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-14T04:26:25.876Z
+socks4,83.56.15.57,5678,socks4://83.56.15.57:5678,elite,true,1687,1684,44.9,47.4,794,83.56.15.57,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,23,2025-09-04T23:48:54.216Z,2026-12-14T04:24:20.440Z
+socks4,84.236.185.247,61710,socks4://84.236.185.247:61710,elite,false,1686,1637.5,34.8,36.3,767,84.236.185.247,1,es,Madrid,Madrid,Europe/Madrid,29119,AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL,14,2025-09-04T23:02:13.590Z,2026-12-14T04:19:13.373Z
+socks5,85.117.248.36,1080,socks5://85.117.248.36:1080,elite,false,789,1831.5,15.6,14.8,419,85.117.248.36,1,es,Catalonia,Olot,Europe/Madrid,210086,CONNECTA 1876 SLU,21,2026-04-27T13:05:58.882Z,2026-12-14T04:19:51.101Z
+http,91.126.244.112,8080,http://91.126.244.112:8080,anonymous,true,3909,3636,28.6,14.2,310,91.126.244.112,1,es,Cantabria,Arredondo,Europe/Madrid,35699,Adamo Telecom Iberia S.A.,26,2026-07-06T09:10:10.551Z,2026-12-14T04:23:00.208Z
+http,185.202.165.1,53281,http://185.202.165.1:53281,elite,false,9288,4166.5,12.5,4.8,124,185.44.232.30,1,es,Madrid,Alcobendas,Europe/Madrid,200845,"AVATEL TELECOM, SA",26,2025-09-10T21:05:10.064Z,2026-12-14T04:27:55.020Z
