@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.221.142.205,80,http://77.221.142.205:80,elite,false,659,580,100,100,1005,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-14T04:20:48.724Z
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,594,579,100,100,1004,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-15T04:25:38.798Z
+http,185.76.242.207,80,http://185.76.242.207:80,elite,false,1415,850,99.3,99.3,139,185.230.190.76,1,fi,Uusimaa,Helsinki,Europe/Helsinki,212706,LIVI HOSTING LTD,13,2026-12-14T05:18:44.380Z,2026-12-15T04:32:24.139Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,943,928,98.6,98.3,1002,162.158.238.63,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-15T04:25:42.415Z

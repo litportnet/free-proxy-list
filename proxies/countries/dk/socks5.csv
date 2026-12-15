@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,192.71.168.184,1080,socks5://192.71.168.184:1080,elite,false,4526,4526,100,,1,193.234.88.235,1,dk,Capital Region,Copenhagen,Europe/Copenhagen,201061,GITC ApS,1,2026-12-15T04:30:58.242Z,2026-12-15T04:30:58.738Z

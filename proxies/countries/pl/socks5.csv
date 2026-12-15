@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,109.95.175.64,1080,socks5://109.95.175.64:1080,elite,false,1910,1985.5,45.7,36.3,375,109.95.175.64,1,pl,Warmia-Masuria,Lubawa,Europe/Warsaw,43420,Eltronik Sp. z o.o.,16,2026-10-05T12:38:11.693Z,2026-12-14T04:22:35.062Z
+socks5,46.174.121.3,8090,socks5://46.174.121.3:8090,elite,false,1846,1819,31.4,24.4,606,46.174.121.3,1,pl,Lublin,Lubartów,Europe/Warsaw,3255,UARNet-Eksintech,15,2026-11-12T08:36:04.264Z,2026-12-15T04:26:02.488Z

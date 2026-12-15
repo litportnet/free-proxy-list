@@ -1,5 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,113.249.111.67,1080,socks5://113.249.111.67:1080,elite,true,2339,1474,93,96.3,995,113.249.111.67,1,cn,Chongqing,Chongqing,Asia/Shanghai,134420,Chongqing Telecom,21,2026-08-26T20:12:07.501Z,2026-12-14T04:26:56.893Z
-socks5,120.133.82.62,44039,socks5://120.133.82.62:44039,elite,false,6129,7008.5,10,4,76,111.25.66.26,1,cn,Jilin,Changchun,Asia/Shanghai,134810,China Mobile Group JiLin communications corporation,9,2026-04-13T19:09:05.466Z,2026-12-14T04:27:50.298Z
-socks5,221.176.85.238,1080,socks5://221.176.85.238:1080,elite,false,7686,4829,8.7,2.6,78,221.176.85.238,1,cn,Hainan,Xiuying,Asia/Shanghai,9808,"China Mobile Communications Group Co., Ltd.",18,2026-02-27T02:25:53.801Z,2026-12-14T04:25:34.878Z
-socks5,49.74.19.249,8989,socks5://49.74.19.249:8989,elite,true,7324,7130.5,100,,3,49.74.19.249,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,5,2026-04-23T05:15:24.237Z,2026-12-14T04:28:40.707Z
+socks5,113.249.111.67,1080,socks5://113.249.111.67:1080,elite,true,1351,1602,96.5,96.5,994,113.249.111.67,1,cn,Chongqing,Chongqing,Asia/Shanghai,134420,Chongqing Telecom,21,2026-08-26T20:12:07.501Z,2026-12-15T04:29:35.035Z
+socks5,180.125.38.69,8989,socks5://180.125.38.69:8989,elite,true,2467,1789.5,19.4,7.6,92,180.125.38.69,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,13,2026-09-29T01:23:09.783Z,2026-12-15T04:27:34.102Z
+socks5,49.82.52.221,8989,socks5://49.82.52.221:8989,elite,true,2449,2652,25,3.1,64,49.82.52.221,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,9,2026-08-03T20:02:05.090Z,2026-12-15T04:25:25.414Z

@@ -6,11 +6,11 @@
     "url": "socks5://109.100.133.66:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 819,
-    "latency_median_ms": 1395,
-    "uptime_24h": 42.2,
-    "uptime_7d": 42.4,
-    "checks_7d": 853,
+    "latency_ms": 1855,
+    "latency_median_ms": 1949.5,
+    "uptime_24h": 54.3,
+    "uptime_7d": 44.4,
+    "checks_7d": 874,
     "exit_ip": "109.100.133.66",
     "exit_shared": 1,
     "country": "ro",
@@ -21,7 +21,7 @@
     "asn_org": "Orange Romania S.A.",
     "sources_count": 15,
     "first_seen": "2026-12-07T00:47:48.523Z",
-    "last_checked": "2026-12-14T04:24:43.777Z"
+    "last_checked": "2026-12-15T04:24:14.883Z"
   },
   {
     "protocol": "socks5",
@@ -30,11 +30,11 @@
     "url": "socks5://31.14.20.246:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 9225,
-    "latency_median_ms": 3218,
-    "uptime_24h": 28,
-    "uptime_7d": 37.6,
-    "checks_7d": 505,
+    "latency_ms": 4896,
+    "latency_median_ms": 2696.5,
+    "uptime_24h": 42.8,
+    "uptime_7d": 38.7,
+    "checks_7d": 636,
     "exit_ip": "31.14.20.246",
     "exit_shared": 1,
     "country": "ro",
@@ -43,8 +43,8 @@
     "timezone": "Europe/Bucharest",
     "asn": 9050,
     "asn_org": "Orange Romania S.A.",
-    "sources_count": 14,
+    "sources_count": 15,
     "first_seen": "2026-12-10T03:27:09.131Z",
-    "last_checked": "2026-12-14T04:23:51.743Z"
+    "last_checked": "2026-12-15T04:31:27.383Z"
   }
 ]

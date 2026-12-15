@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,188.132.150.252,1080,socks4://188.132.150.252:1080,elite,true,803,802.5,41.8,46.3,577,188.132.150.252,1,sy,Aleppo,Aleppo,Asia/Damascus,216472,High Speed For Internet Services L.L.C,15,2026-11-21T07:29:07.710Z,2026-12-14T04:26:38.320Z
+socks4,82.137.245.41,1080,socks4://82.137.245.41:1080,elite,true,935,942.5,44.2,40.5,560,82.137.245.41,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,12,2025-09-05T00:23:06.925Z,2026-12-15T04:25:10.064Z
+socks4,193.43.159.161,1080,socks4://193.43.159.161:1080,elite,false,792,1833.5,39.6,39.9,842,193.43.159.161,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,11,2026-05-31T07:16:37.570Z,2026-12-15T04:29:49.955Z
+socks4,205.209.66.105,1080,socks4://205.209.66.105:1080,elite,true,846,863.5,35.6,29.5,604,205.209.66.79,1,sy,Al-Hasakah,Al Ḩasakah,Asia/Damascus,214707,RCell LLC,20,2026-07-04T16:35:37.796Z,2026-12-15T04:31:25.269Z
+socks4,178.253.99.48,1080,socks4://178.253.99.48:1080,elite,true,821,828.5,57.1,,13,178.253.99.48,1,sy,Rif-dimashq,Judaydat Yābūs,Asia/Damascus,29256,STE PDN Internal AS,8,2026-12-10T02:26:44.054Z,2026-12-15T04:32:24.137Z

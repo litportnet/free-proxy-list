@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,95.178.108.189,5678,socks4://95.178.108.189:5678,elite,false,540,543.5,56.8,44.5,618,95.178.108.189,1,fr,Auvergne-Rhône-Alpes,Tassin-la-Demi-Lune,Europe/Paris,200780,Eurofiber France SAS,23,2025-09-04T23:02:38.074Z,2026-12-14T04:25:35.393Z
+socks4,45.13.119.236,40000,socks4://45.13.119.236:40000,elite,false,7541,3551.5,36.4,35.5,76,104.28.243.192,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",7,2026-12-13T05:05:54.058Z,2026-12-15T04:21:51.458Z

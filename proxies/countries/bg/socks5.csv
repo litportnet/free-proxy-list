@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,185.215.247.132,8443,socks5://185.215.247.132:8443,elite,true,851,867,87.1,87.1,62,185.215.247.132,2,bg,Sofia-Capital,Sofia,Europe/Sofia,212552,BitCommand LLC,13,2026-12-13T18:12:48.994Z,2026-12-14T04:24:38.088Z
-socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,2008,2243.5,37.5,43.1,534,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,15,2026-12-10T02:26:37.276Z,2026-12-14T04:20:45.615Z
-socks5,77.76.158.243,1080,socks5://77.76.158.243:1080,elite,false,866,1463,37.4,33.6,598,77.76.158.243,1,bg,Vratsa,Kozloduy,Europe/Sofia,31029,M-REAL NET Ltd.,15,2026-12-09T02:13:52.504Z,2026-12-14T04:21:49.563Z
+socks5,31.211.142.115,8192,socks5://31.211.142.115:8192,elite,false,840,1849.5,36.7,29.5,733,31.211.142.115,1,bg,Pleven,Pleven,Europe/Sofia,197897,5KOM OOD,23,2025-09-04T23:48:55.053Z,2026-12-15T04:31:33.676Z

@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,188.132.249.166,1080,socks5://188.132.249.166:1080,elite,true,2052,3252.5,38.2,34.9,714,153.56.246.164,1,tr,Istanbul,Istanbul,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,15,2026-11-19T04:02:06.717Z,2026-12-14T04:22:13.421Z
-socks5,87.76.138.19,1080,socks5://87.76.138.19:1080,elite,false,2482,2241.5,36.5,32.9,514,87.76.138.19,1,tr,Kilis,Kilis,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,13,2026-12-09T04:14:55.849Z,2026-12-14T04:19:36.043Z
+socks5,88.247.171.120,1080,socks5://88.247.171.120:1080,elite,true,1286,4214.5,33.6,39.1,822,88.247.171.120,1,tr,İzmir Province,İzmir,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,14,2026-12-01T01:32:32.622Z,2026-12-15T04:30:28.788Z
+socks5,89.43.133.56,1080,socks5://89.43.133.56:1080,elite,true,4135,3199.5,27.8,25.1,553,79.98.34.53,1,tr,Hatay,Reyhanlı,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,15,2026-11-21T08:29:43.376Z,2026-12-15T04:23:45.671Z

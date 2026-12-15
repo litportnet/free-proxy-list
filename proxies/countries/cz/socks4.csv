@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,91.199.137.21,10000,socks4://91.199.137.21:10000,elite,true,2586,2345.5,54.6,58.3,902,91.184.249.101,1,cz,South Moravian,Veselí nad Moravou,Europe/Prague,62212,SmartApe OU,15,2026-12-04T10:14:51.449Z,2026-12-14T04:23:27.390Z
-socks4,176.62.237.44,1080,socks4://176.62.237.44:1080,elite,false,665,654.5,57.3,54.4,496,176.62.237.44,1,cz,South Bohemian Region,České Budějovice,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-12-09T17:21:51.196Z,2026-12-14T04:23:31.588Z
+socks4,176.62.226.36,1080,socks4://176.62.226.36:1080,elite,true,3692,1658.5,54,51.7,592,176.62.226.36,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-12-09T19:22:54.235Z,2026-12-15T04:28:07.413Z
+socks4,90.178.216.215,4153,socks4://90.178.216.215:4153,elite,true,1752,1738,47.6,38.8,676,90.178.216.215,1,cz,Plzeň Region,Pilsen,Europe/Prague,5610,"O2 Czech Republic, a.s.",21,2026-07-05T05:45:17.885Z,2026-12-15T04:27:52.544Z
+socks4,188.120.198.182,1080,socks4://188.120.198.182:1080,elite,true,1692,3668.5,42.1,23.8,428,188.120.198.182,1,cz,South Bohemian Region,České Budějovice,Europe/Prague,49985,IP4ISP z.s.p.o,12,2026-11-06T22:27:34.981Z,2026-12-15T04:23:57.143Z

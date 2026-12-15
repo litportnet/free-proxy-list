@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,111.125.154.22,1080,socks4://111.125.154.22:1080,elite,true,2043,2155,48.1,44.7,778,111.125.154.22,1,af,Takhar,Chāh Āb,Asia/Kabul,45178,ROSHAN,16,2026-10-01T22:53:09.008Z,2026-12-14T04:23:00.206Z
-socks5,103.96.233.10,1080,socks5://103.96.233.10:1080,elite,false,2695,4352,28.1,24.9,511,103.96.233.10,1,af,Nangarhar,Jalālābād,Asia/Kabul,133894,Easy Connect- ISP,19,2026-06-12T04:50:44.329Z,2026-12-14T04:21:07.106Z
+socks4,111.125.154.22,1080,socks4://111.125.154.22:1080,elite,true,2055,2052.5,52.5,47.4,798,111.125.154.22,1,af,Takhar,Chāh Āb,Asia/Kabul,45178,ROSHAN,16,2026-10-01T22:53:09.008Z,2026-12-15T04:26:29.347Z
+socks5,103.96.233.10,1080,socks5://103.96.233.10:1080,elite,false,3731,4113.5,26.5,25.4,594,103.96.233.10,1,af,Nangarhar,Jalālābād,Asia/Kabul,133894,Easy Connect- ISP,19,2026-06-12T04:50:44.329Z,2026-12-15T04:29:55.161Z

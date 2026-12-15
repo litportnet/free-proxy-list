@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "65.21.252.66",
+    "port": 10807,
+    "url": "socks5://65.21.252.66:10807",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4121,
+    "latency_median_ms": 3791,
+    "uptime_24h": 30.8,
+    "uptime_7d": 23.4,
+    "checks_7d": 389,
+    "exit_ip": "158.173.75.187",
+    "exit_shared": 1,
+    "country": "ee",
+    "region": "Harjumaa",
+    "city": "Tallinn",
+    "timezone": "Europe/Tallinn",
+    "asn": 206804,
+    "asn_org": "EstNOC GLOBAL",
+    "sources_count": 17,
+    "first_seen": "2026-09-21T09:05:03.337Z",
+    "last_checked": "2026-12-15T04:29:10.282Z"
+  }
+]

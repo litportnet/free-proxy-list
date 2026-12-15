@@ -1,6 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,3203,617,99.3,98.7,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-14T04:20:20.190Z
-socks5,46.37.59.97,1080,socks5://46.37.59.97:1080,elite,false,3620,1652,29.4,25.7,487,46.37.59.97,1,gb,England,London,Europe/London,51918,Cerberus Networks Ltd,15,2026-11-12T07:35:32.757Z,2026-12-14T04:21:09.227Z
-socks4,144.126.234.122,10000,socks4://144.126.234.122:10000,elite,true,407,423,56.3,,32,144.126.234.122,1,gb,England,London,Europe/London,14061,"DigitalOcean, LLC",8,2026-12-13T23:15:39.933Z,2026-12-14T04:27:56.056Z
-http,144.126.234.231,10000,http://144.126.234.231:10000,elite,true,467,636,45.2,,31,144.126.234.231,2,gb,England,London,Europe/London,14061,"DigitalOcean, LLC",9,2026-12-13T23:15:32.209Z,2026-12-14T04:24:12.154Z
-socks5,144.126.234.231,10000,socks5://144.126.234.231:10000,elite,true,695,580.5,73.7,,38,144.126.234.231,2,gb,England,London,Europe/London,14061,"DigitalOcean, LLC",10,2026-12-13T22:15:01.570Z,2026-12-14T04:26:05.816Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,2755,745.5,97.9,98.6,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-15T04:24:38.535Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,931,925.5,99.3,98.5,1001,172.70.91.189,1,gb,England,London,Europe/London,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-15T04:24:20.147Z
+http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,412,868.5,48.5,41.8,870,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-15T04:29:52.554Z
+socks5,111.119.162.248,10900,socks5://111.119.162.248:10900,elite,true,3213,6130.5,19.6,14.9,288,8.208.75.96,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-13T05:04:00.764Z,2026-12-15T04:27:52.510Z
+http,111.119.162.248,10949,http://111.119.162.248:10949,elite,false,922,3108.5,13.3,6.5,92,185.176.206.133,1,gb,England,London,Europe/London,63023,GTHost,21,2026-08-15T21:35:50.499Z,2026-12-15T04:26:39.118Z

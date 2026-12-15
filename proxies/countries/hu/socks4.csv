@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,109.61.117.11,1080,socks4://109.61.117.11:1080,elite,true,3251,1922,56.3,46.6,783,109.61.64.9,1,hu,Baranya,Pécs,Europe/Budapest,197248,Dravanet Co Ltd.,16,2026-10-04T17:28:05.859Z,2026-12-14T04:20:23.862Z
-socks4,91.82.46.156,56665,socks4://91.82.46.156:56665,elite,false,8183,5225,48.5,43.2,693,91.82.46.156,1,hu,Pest County,Délegyháza,Europe/Budapest,213455,Alfold.NET Ltd.,16,2026-12-05T23:34:34.318Z,2026-12-14T04:24:49.452Z
-socks4,91.147.235.162,4153,socks4://91.147.235.162:4153,elite,true,3021,2158.5,42.5,39.9,818,91.147.235.162,1,hu,Hajdú-Bihar,Debrecen,Europe/Budapest,5483,Magyar Telekom Plc.,1,2026-03-17T17:23:30.556Z,2026-12-14T04:20:09.201Z
+socks4,46.107.230.122,1080,socks4://46.107.230.122:1080,elite,false,663,660,56.6,49.1,740,46.107.230.122,1,hu,Bács-Kiskun,Lajosmizse,Europe/Budapest,58098,Szatmarnet Bt.,12,2025-09-04T23:49:05.711Z,2026-12-15T04:27:52.522Z
+socks4,178.48.13.177,80,socks4://178.48.13.177:80,elite,true,869,786.5,44.2,43,663,178.48.13.177,1,hu,Veszprém,Herend,Europe/Budapest,21334,2Connect Telecommunications Infrastructure & Network Services Ltd.,13,2026-07-05T01:42:54.951Z,2026-12-15T04:23:24.365Z
+socks4,84.2.239.42,4153,socks4://84.2.239.42:4153,elite,false,737,743.5,49.3,37.6,763,84.2.239.42,1,hu,Hajdú-Bihar,Hajdúnánás,Europe/Budapest,5483,Magyar Telekom Plc.,14,2025-09-04T23:48:59.215Z,2026-12-15T04:30:53.239Z

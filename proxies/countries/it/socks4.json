@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "91.192.25.37",
+    "port": 80,
+    "url": "socks4://91.192.25.37:80",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 817,
+    "latency_median_ms": 795,
+    "uptime_24h": 50,
+    "uptime_7d": 31.4,
+    "checks_7d": 366,
+    "exit_ip": "91.192.25.37",
+    "exit_shared": 1,
+    "country": "it",
+    "region": "Tuscany",
+    "city": "Sesto Fiorentino",
+    "timezone": "Europe/Rome",
+    "asn": 200100,
+    "asn_org": "T&T Tecnologie e Telecomunicazioni Srl",
+    "sources_count": 14,
+    "first_seen": "2026-08-28T21:39:30.441Z",
+    "last_checked": "2026-12-15T04:31:10.380Z"
+  }
+]

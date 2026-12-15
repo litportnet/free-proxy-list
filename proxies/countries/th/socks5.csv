@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,1.1.180.176,1080,socks5://1.1.180.176:1080,elite,false,9049,2944.5,30.6,38.3,201,1.1.180.176,1,th,Surin,Chom Phra,Asia/Bangkok,23969,TOT Public Company Limited,12,2026-12-12T09:55:53.401Z,2026-12-14T04:25:16.830Z
+socks5,1.1.180.176,1080,socks5://1.1.180.176:1080,elite,false,4807,1688.5,36.9,37.8,323,1.1.180.176,1,th,Surin,Chom Phra,Asia/Bangkok,23969,TOT Public Company Limited,13,2026-12-12T09:55:53.401Z,2026-12-15T04:27:45.865Z

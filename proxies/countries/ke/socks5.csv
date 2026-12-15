@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.0.37.90,1080,socks5://102.0.37.90:1080,elite,false,3228,4562.5,34.4,26.1,380,102.0.37.90,1,ke,Kiambu County,Ruiru,Africa/Nairobi,36926,Airtel Networks Kenya Limited,14,2026-12-09T20:23:26.744Z,2026-12-14T04:21:33.170Z
-socks5,102.0.42.136,1080,socks5://102.0.42.136:1080,elite,true,1539,2581,34.7,24.5,523,102.0.42.136,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,13,2026-12-06T06:38:17.224Z,2026-12-14T04:22:34.546Z
+socks5,102.0.42.136,1080,socks5://102.0.42.136:1080,elite,false,4632,3809,24.2,24.4,528,102.0.42.136,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,13,2026-12-06T06:38:17.224Z,2026-12-15T04:31:01.351Z

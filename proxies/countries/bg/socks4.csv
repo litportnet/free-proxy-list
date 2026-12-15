@@ -1,4 +1,10 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,212.5.132.74,5678,socks4://212.5.132.74:5678,elite,false,1792,1775,52.2,58,934,212.5.132.74,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,14,2025-09-04T23:48:55.238Z,2026-12-14T04:29:07.061Z
-socks4,79.110.118.15,1080,socks4://79.110.118.15:1080,elite,false,1064,1900.5,44.2,49.1,833,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,13,2025-09-05T20:06:32.134Z,2026-12-14T04:24:09.541Z
-socks4,213.149.156.87,5678,socks4://213.149.156.87:5678,elite,true,735,801.5,51.3,47.6,429,213.149.156.87,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.811Z,2026-12-14T04:26:06.331Z
+socks4,212.5.132.74,5678,socks4://212.5.132.74:5678,elite,true,2563,1800.5,63.6,60.7,957,212.5.132.74,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,14,2025-09-04T23:48:55.238Z,2026-12-15T04:29:19.067Z
+socks4,77.238.79.111,5678,socks4://77.238.79.111:5678,elite,false,4576,3176,65,57.1,924,77.238.79.111,1,bg,Sofia-Capital,Sofia,Europe/Sofia,39135,Fiber 1 Ltd.,13,2025-09-04T23:48:55.201Z,2026-12-15T04:29:44.285Z
+socks4,213.149.154.213,5678,socks4://213.149.154.213:5678,elite,true,8022,1354.5,65,55.3,915,213.149.154.213,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.147Z,2026-12-15T04:23:21.158Z
+socks4,213.149.156.87,5678,socks4://213.149.156.87:5678,elite,false,851,1776,70.2,54.4,436,213.149.156.87,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.811Z,2026-12-15T04:32:21.031Z
+socks4,212.50.19.150,4153,socks4://212.50.19.150:4153,elite,true,666,679,54.5,50.1,645,212.50.19.150,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,1,2026-03-17T17:23:29.595Z,2026-12-15T04:26:24.196Z
+socks4,217.145.94.124,1080,socks4://217.145.94.124:1080,elite,true,1741,720.5,44,45.6,660,217.145.94.124,1,bg,Varna,Varna,Europe/Sofia,20665,Varna Net Ltd.,15,2026-12-09T13:19:42.385Z,2026-12-15T04:22:13.899Z
+socks4,88.213.214.254,4145,socks4://88.213.214.254:4145,elite,false,749,743.5,48.4,40.7,546,88.213.215.28,1,bg,Shumen,Venets,Europe/Sofia,61071,NETBOX LTD,13,2025-09-04T23:49:06.901Z,2026-12-15T04:28:07.407Z
+socks4,109.160.97.49,4145,socks4://109.160.97.49:4145,elite,true,1834,1818,40.7,39.3,861,109.160.97.49,1,bg,Ruse,Ruse,Europe/Sofia,205352,KABELNET LTD,23,2025-09-04T23:01:46.884Z,2026-12-15T04:32:02.331Z
+socks4,78.128.124.108,5678,socks4://78.128.124.108:5678,elite,true,698,698.5,37.5,36.5,666,78.128.124.108,1,bg,Smolyan,Devin,Europe/Sofia,48584,Sarnica-Net LTD,1,2026-03-17T17:23:29.950Z,2026-12-15T04:31:41.647Z

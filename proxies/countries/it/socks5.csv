@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,true,1839,1841.5,31.9,38.7,354,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,13,2026-12-11T09:43:08.579Z,2026-12-14T04:25:46.721Z
+socks5,178.237.2.123,1080,socks5://178.237.2.123:1080,elite,true,817,1379,29.6,37.6,426,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,15,2026-12-11T09:43:08.579Z,2026-12-15T04:30:54.928Z
+socks5,195.201.246.53,1087,socks5://195.201.246.53:1087,elite,true,868,1002.5,28,25.4,114,82.47.252.60,1,it,Lombardy,Milan,Europe/Rome,9009,M247 Europe SRL,15,2026-11-02T18:34:51.191Z,2026-12-15T04:26:56.056Z
+socks5,111.119.162.248,10958,socks5://111.119.162.248:10958,elite,false,1246,2947,14.3,9.8,133,80.174.118.38,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,15,2026-08-15T15:31:43.493Z,2026-12-15T04:30:24.609Z

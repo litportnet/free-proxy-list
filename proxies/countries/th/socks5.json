@@ -6,11 +6,11 @@
     "url": "socks5://1.1.180.176:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 9049,
-    "latency_median_ms": 2944.5,
-    "uptime_24h": 30.6,
-    "uptime_7d": 38.3,
-    "checks_7d": 201,
+    "latency_ms": 4807,
+    "latency_median_ms": 1688.5,
+    "uptime_24h": 36.9,
+    "uptime_7d": 37.8,
+    "checks_7d": 323,
     "exit_ip": "1.1.180.176",
     "exit_shared": 1,
     "country": "th",
@@ -19,8 +19,8 @@
     "timezone": "Asia/Bangkok",
     "asn": 23969,
     "asn_org": "TOT Public Company Limited",
-    "sources_count": 12,
+    "sources_count": 13,
     "first_seen": "2026-12-12T09:55:53.401Z",
-    "last_checked": "2026-12-14T04:25:16.830Z"
+    "last_checked": "2026-12-15T04:27:45.865Z"
   }
 ]

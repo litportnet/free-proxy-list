@@ -6,11 +6,11 @@
     "url": "socks4://93.93.61.153:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 668,
-    "latency_median_ms": 702,
-    "uptime_24h": 50,
-    "uptime_7d": 51.4,
-    "checks_7d": 796,
+    "latency_ms": 1712,
+    "latency_median_ms": 1709.5,
+    "uptime_24h": 56.9,
+    "uptime_7d": 54.2,
+    "checks_7d": 814,
     "exit_ip": "93.93.61.153",
     "exit_shared": 1,
     "country": "lt",
@@ -21,7 +21,7 @@
     "asn_org": "Ogmios centras AS number",
     "sources_count": 21,
     "first_seen": "2026-07-05T07:46:21.191Z",
-    "last_checked": "2026-12-14T04:19:51.617Z"
+    "last_checked": "2026-12-15T04:22:42.636Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 4145,
     "url": "socks4://81.7.112.174:4145",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 640,
-    "latency_median_ms": 638,
-    "uptime_24h": 43.8,
-    "uptime_7d": 45,
-    "checks_7d": 698,
+    "https": false,
+    "latency_ms": 631,
+    "latency_median_ms": 860,
+    "uptime_24h": 45.2,
+    "uptime_7d": 44.9,
+    "checks_7d": 724,
     "exit_ip": "81.7.112.174",
     "exit_shared": 1,
     "country": "lt",
@@ -45,6 +45,6 @@
     "asn_org": "Private Limited Liability Company \"KRENA\"",
     "sources_count": 16,
     "first_seen": "2026-10-19T14:35:57.010Z",
-    "last_checked": "2026-12-14T04:21:58.504Z"
+    "last_checked": "2026-12-15T04:25:47.072Z"
   }
 ]

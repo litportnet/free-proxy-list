@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "190.181.26.194",
+    "port": 80,
+    "url": "http://190.181.26.194:80",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 768,
+    "latency_median_ms": 1012,
+    "uptime_24h": 26.3,
+    "uptime_7d": 51.4,
+    "checks_7d": 652,
+    "exit_ip": "190.181.26.194",
+    "exit_shared": 1,
+    "country": "bo",
+    "region": "La Paz Department",
+    "city": "La Paz",
+    "timezone": "America/La_Paz",
+    "asn": 26210,
+    "asn_org": "AXS Bolivia S. A.",
+    "sources_count": 2,
+    "first_seen": "2025-10-19T18:06:21.322Z",
+    "last_checked": "2026-12-15T04:32:01.297Z"
+  }
+]

@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,67.206.213.202,55555,socks4://67.206.213.202:55555,elite,true,467,483.5,43.1,43.9,882,67.206.213.202,1,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,13,2025-09-04T23:49:14.427Z,2026-12-14T04:27:06.698Z
+socks4,67.206.213.202,55555,socks4://67.206.213.202:55555,elite,false,1491,1469.5,52.5,45.6,905,67.206.213.202,1,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,13,2025-09-04T23:49:14.427Z,2026-12-15T04:29:03.584Z
+socks4,172.99.187.33,4145,socks4://172.99.187.33:4145,elite,false,3401,1392,28.9,24.7,559,172.99.184.65,1,pr,San Juan,San Juan,America/Puerto_Rico,396899,Natural G.C. Inc.,14,2025-09-04T23:49:03.873Z,2026-12-15T04:32:28.841Z

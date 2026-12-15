@@ -6,11 +6,11 @@
     "url": "http://93.42.151.100:4443",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 605,
-    "latency_median_ms": 1996,
-    "uptime_24h": 43.6,
-    "uptime_7d": 47.6,
-    "checks_7d": 858,
+    "latency_ms": 2612,
+    "latency_median_ms": 3110.5,
+    "uptime_24h": 48,
+    "uptime_7d": 45.9,
+    "checks_7d": 844,
     "exit_ip": "93.42.151.100",
     "exit_shared": 2,
     "country": "it",
@@ -21,7 +21,7 @@
     "asn_org": "Fastweb SpA",
     "sources_count": 10,
     "first_seen": "2026-03-19T05:42:49.593Z",
-    "last_checked": "2026-12-14T04:19:21.440Z"
+    "last_checked": "2026-12-15T04:29:50.986Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://93.42.151.100:8080",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 564,
-    "latency_median_ms": 1123.5,
-    "uptime_24h": 36.5,
+    "latency_ms": 4319,
+    "latency_median_ms": 4011,
+    "uptime_24h": 33.7,
     "uptime_7d": 26.1,
-    "checks_7d": 352,
+    "checks_7d": 360,
     "exit_ip": "93.42.151.100",
     "exit_shared": 2,
     "country": "it",
@@ -43,8 +43,8 @@
     "timezone": "Europe/Rome",
     "asn": 12874,
     "asn_org": "Fastweb SpA",
-    "sources_count": 12,
+    "sources_count": 13,
     "first_seen": "2025-09-05T20:06:31.412Z",
-    "last_checked": "2026-12-14T04:22:37.185Z"
+    "last_checked": "2026-12-15T04:25:26.464Z"
   }
 ]

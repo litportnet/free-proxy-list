@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,66.186.199.33,8080,http://66.186.199.33:8080,anonymous,false,9756,4253,13.3,16.6,422,66.186.199.33,1,al,Vlorë County,Vlorë,Europe/Tirane,21183,Vodafone Albania Sh.A.,26,2026-04-12T11:53:22.452Z,2026-12-14T04:24:25.110Z
-http,79.106.33.26,8079,http://79.106.33.26:8079,anonymous,true,3341,3759.5,17.5,13.9,223,79.106.33.26,1,al,Tirana,Kamëz,Europe/Tirane,42313,ONE ALBANIA SH.A.,20,2025-09-05T00:24:09.730Z,2026-12-14T04:27:10.338Z
+http,79.106.44.66,2095,http://79.106.44.66:2095,anonymous,false,1767,3527.5,20,17.2,349,79.106.44.66,1,al,Tirana,Tirana,Europe/Tirane,42313,ONE ALBANIA SH.A.,23,2026-09-09T08:49:52.257Z,2026-12-15T04:25:23.292Z

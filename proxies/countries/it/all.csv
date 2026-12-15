@@ -1,4 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,605,1996,43.6,47.6,858,93.42.151.100,2,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-14T04:19:21.440Z
-socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,true,1839,1841.5,31.9,38.7,354,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,13,2026-12-11T09:43:08.579Z,2026-12-14T04:25:46.721Z
-http,93.42.151.100,8080,http://93.42.151.100:8080,anonymous,false,564,1123.5,36.5,26.1,352,93.42.151.100,2,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,12,2025-09-05T20:06:31.412Z,2026-12-14T04:22:37.185Z
+http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,2612,3110.5,48,45.9,844,93.42.151.100,2,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-15T04:29:50.986Z
+socks5,178.237.2.123,1080,socks5://178.237.2.123:1080,elite,true,817,1379,29.6,37.6,426,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,15,2026-12-11T09:43:08.579Z,2026-12-15T04:30:54.928Z
+socks4,91.192.25.37,80,socks4://91.192.25.37:80,elite,true,817,795,50,31.4,366,91.192.25.37,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,14,2026-08-28T21:39:30.441Z,2026-12-15T04:31:10.380Z
+http,93.42.151.100,8080,http://93.42.151.100:8080,anonymous,false,4319,4011,33.7,26.1,360,93.42.151.100,2,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,13,2025-09-05T20:06:31.412Z,2026-12-15T04:25:26.464Z
+socks5,195.201.246.53,1087,socks5://195.201.246.53:1087,elite,true,868,1002.5,28,25.4,114,82.47.252.60,1,it,Lombardy,Milan,Europe/Rome,9009,M247 Europe SRL,15,2026-11-02T18:34:51.191Z,2026-12-15T04:26:56.056Z
+socks5,111.119.162.248,10958,socks5://111.119.162.248:10958,elite,false,1246,2947,14.3,9.8,133,80.174.118.38,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,15,2026-08-15T15:31:43.493Z,2026-12-15T04:30:24.609Z

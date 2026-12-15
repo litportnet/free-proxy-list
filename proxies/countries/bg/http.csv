@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.215.247.132,8443,http://185.215.247.132:8443,elite,true,917,667,89.3,89.3,75,185.215.247.132,2,bg,Sofia-Capital,Sofia,Europe/Sofia,212552,BitCommand LLC,14,2026-12-13T16:11:50.443Z,2026-12-14T04:28:08.472Z
-http,213.169.33.12,8001,http://213.169.33.12:8001,anonymous,false,4090,5604,25.9,13.5,171,213.169.33.7,1,bg,Dobrich,Dobrich,Europe/Sofia,8717,A1 Bulgaria EAD,22,2025-09-05T20:06:27.889Z,2026-12-14T04:26:52.196Z
+http,93.123.16.23,80,http://93.123.16.23:80,elite,false,248,256,100,100,73,93.123.16.14,3,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-15T04:29:21.633Z
+http,93.123.16.101,80,http://93.123.16.101:80,elite,false,251,255,100,100,67,93.123.16.14,3,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-15T04:23:05.603Z
+http,93.123.16.38,80,http://93.123.16.38:80,elite,false,312,256,94.7,54.6,132,93.123.16.14,3,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-15T04:23:12.336Z

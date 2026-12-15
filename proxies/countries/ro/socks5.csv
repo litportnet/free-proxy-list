@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,109.100.133.66,1080,socks5://109.100.133.66:1080,elite,false,819,1395,42.2,42.4,853,109.100.133.66,1,ro,Hunedoara County,Hunedoara,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-07T00:47:48.523Z,2026-12-14T04:24:43.777Z
-socks5,31.14.20.246,1080,socks5://31.14.20.246:1080,elite,false,9225,3218,28,37.6,505,31.14.20.246,1,ro,Buzău County,Buzău,Europe/Bucharest,9050,Orange Romania S.A.,14,2026-12-10T03:27:09.131Z,2026-12-14T04:23:51.743Z
+socks5,109.100.133.66,1080,socks5://109.100.133.66:1080,elite,false,1855,1949.5,54.3,44.4,874,109.100.133.66,1,ro,Hunedoara County,Hunedoara,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-07T00:47:48.523Z,2026-12-15T04:24:14.883Z
+socks5,31.14.20.246,1080,socks5://31.14.20.246:1080,elite,false,4896,2696.5,42.8,38.7,636,31.14.20.246,1,ro,Buzău County,Buzău,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-10T03:27:09.131Z,2026-12-15T04:31:27.383Z

@@ -1,5 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,276,275,100,100,1008,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-14T04:26:02.183Z
-http,54.39.158.138,3128,http://54.39.158.138:3128,anonymous,true,156,148,60.3,60,782,54.39.158.138,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,16,2026-12-07T23:59:58.307Z,2026-12-14T04:21:17.171Z
-http,173.181.142.228,80,http://173.181.142.228:80,elite,false,4785,1854,40.4,42.1,560,173.181.142.228,1,ca,Alberta,Calgary,America/Edmonton,852,TELUS Communications Inc.,3,2025-09-10T20:05:19.119Z,2026-12-14T04:28:09.002Z
-http,149.248.18.106,8118,http://149.248.18.106:8118,elite,false,9884,982.5,12.5,13.9,158,23.234.85.247,1,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",23,2026-09-12T17:16:29.342Z,2026-12-14T04:25:58.590Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,285,285.5,100,100,1007,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-15T04:22:48.356Z
+http,172.64.78.50,80,http://172.64.78.50:80,transparent,false,306,154,100,100,1006,104.22.125.11,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:46.847Z,2026-12-15T04:31:56.162Z
+http,54.39.158.138,3128,http://54.39.158.138:3128,anonymous,true,7409,5388,75.2,61.2,896,54.39.158.138,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,17,2026-12-07T23:59:58.307Z,2026-12-15T04:27:39.757Z
+http,148.113.202.99,3128,http://148.113.202.99:3128,anonymous,false,2197,4522.5,53.7,40.5,726,148.113.202.99,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,14,2026-07-06T09:10:05.787Z,2026-12-15T04:32:35.496Z
+http,209.97.204.2,8080,http://209.97.204.2:8080,anonymous,false,3537,3552,20.5,18.1,221,209.97.204.2,1,ca,British Columbia,Kelowna,America/Vancouver,912,Hut 8 Mining Corp.,17,2026-12-09T21:23:58.364Z,2026-12-15T04:22:26.971Z

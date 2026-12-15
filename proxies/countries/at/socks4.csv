@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,true,1272,1058,77.3,69.2,289,87.249.133.18,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-14T04:29:28.136Z
-socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,1746,2338,56.2,50.4,871,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-14T04:27:34.247Z
+socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,false,806,1043,83.8,75.3,417,87.249.133.18,1,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-15T04:31:56.164Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,true,8262,2433,60.7,53.1,882,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-15T04:24:51.655Z
+socks4,185.196.178.238,60606,socks4://185.196.178.238:60606,elite,true,1597,1612.5,65.5,52,777,185.196.178.238,1,at,Tyrol,Längenfeld,Europe/Vienna,206091,Planet Digital Lichtwellenleiternetz Errichtungs- und Betrieb GmbH & Co KG,21,2025-09-05T20:06:33.498Z,2026-12-15T04:28:59.971Z

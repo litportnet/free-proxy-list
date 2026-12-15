@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,104.238.176.200,10808,socks4://104.238.176.200:10808,elite,true,447,447,96.5,96.5,85,104.238.176.200,3,de,Hesse,Frankfurt am Main,Europe/Berlin,20473,"The Constant Company, LLC",10,2026-12-13T14:10:49.229Z,2026-12-14T04:20:53.423Z
+socks4,104.238.176.200,10808,socks4://104.238.176.200:10808,elite,true,423,485,97.9,97.4,229,104.238.176.200,3,de,Hesse,Frankfurt am Main,Europe/Berlin,20473,"The Constant Company, LLC",11,2026-12-13T14:10:49.229Z,2026-12-15T04:32:36.046Z
+socks4,193.158.12.140,4153,socks4://193.158.12.140:4153,elite,true,594,593.5,60,53.1,708,193.158.12.140,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,13,2025-09-05T20:06:32.865Z,2026-12-15T04:23:24.884Z
+socks4,46.232.249.209,40001,socks4://46.232.249.209:40001,elite,false,2477,2295,50.4,43.9,865,104.28.193.118,3,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-20T00:41:14.743Z,2026-12-15T04:26:09.719Z
+socks4,193.158.12.141,4153,socks4://193.158.12.141:4153,elite,true,554,584.5,50.4,42,702,193.158.12.141,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,21,2026-08-09T00:08:37.800Z,2026-12-15T04:23:44.623Z

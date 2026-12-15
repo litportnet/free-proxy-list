@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,43.156.199.142,1080,socks5://43.156.199.142:1080,elite,true,1454,1382.5,99.3,98.8,671,43.156.199.142,1,sg,Singapore,Singapore,Asia/Singapore,132203,"Tencent Building, Kejizhongyi Avenue",15,2026-12-09T11:18:39.225Z,2026-12-14T04:18:46.067Z
-socks5,47.237.0.133,31433,socks5://47.237.0.133:31433,elite,false,8940,4943,56.2,53.9,312,47.237.0.133,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",15,2026-12-11T16:46:49.807Z,2026-12-14T04:20:41.382Z
+socks5,195.201.246.53,1082,socks5://195.201.246.53:1082,elite,true,2721,2770.5,46.3,31.2,141,64.139.3.224,1,sg,Singapore,Singapore,Asia/Singapore,2914,"NTT America, Inc.",15,2026-10-31T02:00:56.448Z,2026-12-15T04:27:39.234Z

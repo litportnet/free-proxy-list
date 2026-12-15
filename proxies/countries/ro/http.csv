@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,80.96.232.14,8085,http://80.96.232.14:8085,anonymous,false,565,573,100,100,50,80.96.232.14,1,ro,Brăila County,Brăila,Europe/Bucharest,12302,Vodafone Romania S.A.,3,2026-02-26T04:14:57.090Z,2026-12-14T04:28:16.250Z
-http,92.81.131.68,8080,http://92.81.131.68:8080,anonymous,false,4756,4314,36.4,36.4,55,92.81.131.68,1,ro,Bucharest,Bucharest,Europe/Bucharest,9050,Orange Romania S.A.,12,2026-12-13T16:11:48.706Z,2026-12-14T04:21:18.771Z
-http,86.125.19.21,8080,http://86.125.19.21:8080,anonymous,true,1986,4065.5,31.8,15.2,250,86.125.19.21,1,ro,Olt,Slatina,Europe/Bucharest,8708,DIGI ROMANIA S.A.,23,2026-08-26T20:13:39.259Z,2026-12-14T04:21:24.095Z
+http,80.96.232.14,8085,http://80.96.232.14:8085,anonymous,false,598,591.5,68.4,83,106,80.96.232.14,1,ro,Brăila County,Brăila,Europe/Bucharest,12302,Vodafone Romania S.A.,3,2026-02-26T04:14:57.090Z,2026-12-15T04:27:29.479Z

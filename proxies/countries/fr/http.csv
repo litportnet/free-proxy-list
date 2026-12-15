@@ -1,7 +1,8 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,109.199.119.160,80,http://109.199.119.160:80,elite,false,219,217.5,91,96.5,1002,109.199.119.160,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2026-07-29T19:59:31.982Z,2026-12-14T04:23:25.807Z
-http,35.241.172.224,80,http://35.241.172.224:80,elite,false,468,465,83.2,78.5,991,172.71.118.218,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",4,2025-09-04T23:49:55.187Z,2026-12-14T04:20:41.396Z
-http,173.212.207.102,1214,http://173.212.207.102:1214,elite,true,1012,2775.5,83.6,74.7,959,173.212.207.102,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,18,2026-11-24T08:07:27.226Z,2026-12-14T04:28:27.178Z
-http,51.75.206.209,80,http://51.75.206.209:80,elite,false,4816,5217.5,70.2,69.3,976,51.75.206.209,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,19,2025-09-10T19:35:12.669Z,2026-12-14T04:28:17.281Z
-http,188.165.199.207,80,http://188.165.199.207:80,elite,false,5106,3732,53.7,60.3,936,188.165.199.207,1,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,1,2026-03-17T17:23:32.315Z,2026-12-14T04:18:27.390Z
-http,207.180.254.198,8080,http://207.180.254.198:8080,elite,false,2136,6703,57.5,60,878,207.180.254.198,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2025-11-06T15:39:17.050Z,2026-12-14T04:21:12.389Z
+http,173.212.207.102,1214,http://173.212.207.102:1214,elite,true,6375,2763.5,87.1,77.2,960,173.212.207.102,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,18,2026-11-24T08:07:27.226Z,2026-12-15T04:26:42.203Z
+http,35.241.172.224,80,http://35.241.172.224:80,elite,false,452,466.5,75.9,76.5,987,172.71.130.239,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",4,2025-09-04T23:49:55.187Z,2026-12-15T04:25:41.902Z
+http,37.187.74.125,80,http://37.187.74.125:80,elite,false,551,636,64.7,72.5,832,37.187.74.125,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,11,2025-09-05T00:24:28.901Z,2026-12-15T04:31:26.306Z
+http,51.159.28.39,80,http://51.159.28.39:80,elite,false,7943,8072.5,43,64.7,930,51.159.28.39,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,11,2025-09-10T19:34:30.596Z,2026-12-15T04:27:54.097Z
+http,207.180.254.198,8080,http://207.180.254.198:8080,elite,false,5200,5786,52.9,59.3,890,207.180.254.198,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2025-11-06T15:39:17.050Z,2026-12-15T04:30:16.328Z
+http,188.165.199.207,80,http://188.165.199.207:80,elite,false,2465,3861,46.6,57.6,955,188.165.199.207,1,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,18,2025-12-06T18:37:17.689Z,2026-12-15T04:29:04.628Z
+http,31.220.78.244,80,http://31.220.78.244:80,elite,false,8103,7729,16.3,43.3,683,31.220.78.244,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2025-09-10T21:05:05.683Z,2026-12-15T04:23:34.231Z

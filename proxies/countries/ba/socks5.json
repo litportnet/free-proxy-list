@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "185.98.2.236",
+    "port": 1080,
+    "url": "socks5://185.98.2.236:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4808,
+    "latency_median_ms": 1389,
+    "uptime_24h": 35.3,
+    "uptime_7d": 34.1,
+    "checks_7d": 393,
+    "exit_ip": "185.98.2.236",
+    "exit_shared": 1,
+    "country": "ba",
+    "region": "Federation of B&H",
+    "city": "Široki Brijeg",
+    "timezone": "Europe/Sarajevo",
+    "asn": 20875,
+    "asn_org": "JP HT d.d. Mostar",
+    "sources_count": 14,
+    "first_seen": "2026-12-11T12:44:43.819Z",
+    "last_checked": "2026-12-15T04:23:12.347Z"
+  }
+]

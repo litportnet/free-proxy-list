@@ -1,7 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,92.62.74.75,1080,socks4://92.62.74.75:1080,elite,true,1012,2024.5,42.2,49.1,613,92.62.74.75,1,kg,Bishkek,Bishkek,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:46.376Z,2026-12-14T04:21:36.321Z
-socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,false,4034,2043.5,36.6,48.4,562,212.112.106.210,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-09T16:21:18.679Z,2026-12-14T04:28:02.248Z
-socks5,92.62.73.8,1080,socks5://92.62.73.8:1080,elite,false,2411,3059,36.8,34.3,73,92.62.73.8,1,kg,Chuy Region,Lebedinovka,Asia/Bishkek,29061,CJSC SAIMA TELECOM,12,2026-12-09T15:20:42.281Z,2026-12-14T04:29:24.449Z
-socks5,212.112.106.79,1080,socks5://212.112.106.79:1080,elite,false,1259,4405.5,32.7,33.2,626,212.112.106.79,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-14T04:24:10.601Z
-socks5,213.109.69.84,1080,socks5://213.109.69.84:1080,elite,false,8709,4085.5,10.5,11.3,238,213.109.69.84,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,13,2026-12-07T02:48:56.709Z,2026-12-14T04:23:52.866Z
-socks5,85.113.24.224,1080,socks5://85.113.24.224:1080,elite,false,4807,3111.5,64,,25,89.237.199.205,1,kg,Osh Region,Osh,Asia/Bishkek,12997,OJSC Kyrgyztelecom,8,2026-12-14T00:16:00.273Z,2026-12-14T04:24:16.812Z
+socks4,92.62.74.75,1080,socks4://92.62.74.75:1080,elite,true,1164,1051,53,49.8,747,92.62.74.75,1,kg,Bishkek,Bishkek,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:46.376Z,2026-12-15T04:25:23.209Z
+socks5,212.112.98.72,1080,socks5://212.112.98.72:1080,elite,true,8155,3877,34.4,30.2,613,212.112.98.72,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-15T04:22:12.855Z
+socks5,212.112.105.250,1080,socks5://212.112.105.250:1080,elite,false,2372,4294,25.2,19,321,212.112.105.250,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-08T02:01:08.737Z,2026-12-15T04:25:01.111Z
+socks5,213.109.69.84,1080,socks5://213.109.69.84:1080,elite,false,1535,4617.5,16.4,11.7,239,213.109.69.84,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,13,2026-12-07T02:48:56.709Z,2026-12-15T04:23:53.492Z

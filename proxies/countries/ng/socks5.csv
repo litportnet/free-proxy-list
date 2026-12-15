@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.207.252.20,1080,socks5://102.207.252.20:1080,elite,false,1265,1514,30.6,32.6,215,102.207.252.20,1,ng,Lagos,Ikeja,Africa/Lagos,329487,Fibernet Broadband Ltd,12,2026-12-12T09:55:48.372Z,2026-12-14T04:28:55.430Z

@@ -1,6 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,34.81.160.132,80,http://34.81.160.132:80,elite,false,7440,5342.5,67.9,68.3,911,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-14T04:19:42.775Z
-http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,798,817,58.9,65.6,955,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-14T04:23:00.198Z
-http,120.41.144.95,7890,http://120.41.144.95:7890,elite,false,1369,1337.5,42,42,81,211.20.157.168,1,tw,Taiwan,Shetou,Asia/Taipei,3462,Data Communication Business Group,13,2026-12-13T14:10:46.942Z,2026-12-14T04:25:17.351Z
-http,220.134.5.4,8080,http://220.134.5.4:8080,anonymous,false,3670,4008.5,13.2,14.3,307,220.134.5.4,1,tw,Taipei,Banqiao,Asia/Taipei,3462,Data Communication Business Group,25,2025-09-13T17:39:50.227Z,2026-12-14T04:18:47.813Z
-http,61.216.156.222,60808,http://61.216.156.222:60808,elite,false,8392,4837,12.5,11.3,150,61.216.156.222,1,tw,Taipei,Banqiao,Asia/Taipei,3462,Data Communication Business Group,25,2025-09-10T19:34:26.853Z,2026-12-14T04:21:30.508Z
+http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,848,817.5,47.8,65.5,951,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-15T04:30:11.761Z
+http,34.81.160.132,80,http://34.81.160.132:80,elite,false,4724,4775.5,62.1,65.1,909,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-15T04:26:33.499Z
+socks4,211.22.151.163,60909,socks4://211.22.151.163:60909,elite,true,984,1970,55.9,44,878,106.104.177.158,1,tw,Taiwan,Taichung,Asia/Taipei,4780,Digital United Inc.,16,2026-11-24T19:13:17.372Z,2026-12-15T04:30:01.909Z

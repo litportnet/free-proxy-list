@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,true,6561,7021.5,42.1,40.7,917,104.193.135.101,2,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-15T04:23:21.181Z
+socks5,149.248.18.106,1080,socks5://149.248.18.106:1080,elite,true,5694,5980.5,33.7,31.7,691,23.234.85.144,2,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",20,2026-09-11T21:05:56.215Z,2026-12-15T04:30:34.960Z
+socks5,38.188.49.124,1080,socks5://38.188.49.124:1080,elite,false,3511,4466,23.7,21.5,65,38.188.49.113,1,ca,Ontario,Toronto,America/Toronto,174,"Cogent Communications, LLC",10,2026-12-09T05:15:28.266Z,2026-12-15T04:28:47.178Z
+socks5,162.254.178.133,1080,socks5://162.254.178.133:1080,elite,true,3582,2439.5,14.3,16.7,341,162.254.178.133,1,ca,Ontario,Ignace,America/Winnipeg,397128,Celerity Telecom,15,2026-10-27T10:14:41.865Z,2026-12-15T04:25:30.610Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.214.45.70,1080,socks5://102.214.45.70:1080,elite,false,2318,2453,27.2,22.9,253,102.214.45.70,1,tz,Zanzibar Urban/West,Zanzibar,Africa/Dar_es_Salaam,328676,Zanzibar Information Communication Technology Infrastructure Agency (ZICTIA),14,2026-11-12T08:36:03.177Z,2026-12-15T04:22:34.368Z

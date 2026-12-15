@@ -1,10 +1,8 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,102.244.78.61,8090,http://102.244.78.61:8090,elite,true,782,794.5,84.7,80.5,999,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-03T20:16:56.994Z,2026-12-14T04:26:59.487Z
-http,102.244.78.61,8084,http://102.244.78.61:8084,elite,true,801,799,88.1,78.9,991,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-06T06:47:45.688Z,2026-12-14T04:28:19.389Z
-http,102.244.78.61,8083,http://102.244.78.61:8083,elite,true,749,795.5,84.1,78.6,999,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-04T14:26:33.928Z,2026-12-14T04:21:29.422Z
-http,102.244.78.61,8082,http://102.244.78.61:8082,elite,true,780,784.5,88.8,78.4,989,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-05T05:34:25.752Z,2026-12-14T04:21:26.758Z
-http,102.244.78.61,8086,http://102.244.78.61:8086,elite,true,795,799,79,78.4,998,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-05T23:44:03.938Z,2026-12-14T04:26:31.558Z
-http,102.244.78.61,8088,http://102.244.78.61:8088,elite,true,793,781,83.2,78.3,990,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-06T04:46:36.379Z,2026-12-14T04:29:08.652Z
-http,102.244.78.61,8087,http://102.244.78.61:8087,elite,true,812,791.5,80.4,77.9,995,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-04T18:28:41.562Z,2026-12-14T04:24:15.253Z
-http,102.244.78.61,8089,http://102.244.78.61:8089,elite,true,975,796.5,82.5,77.6,997,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-05T06:35:00.733Z,2026-12-14T04:22:01.240Z
-http,102.244.78.61,8081,http://102.244.78.61:8081,elite,true,739,782,79.2,76.4,994,102.244.78.57,9,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-06T19:54:38.900Z,2026-12-14T04:23:07.516Z
+http,102.244.78.61,8085,http://102.244.78.61:8085,elite,true,797,785.5,89.6,81,992,102.244.78.57,7,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-04T15:26:57.326Z,2026-12-15T04:28:25.496Z
+http,102.244.78.61,8084,http://102.244.78.61:8084,elite,true,817,779.5,88.2,81,991,102.244.78.57,7,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-06T06:47:45.688Z,2026-12-15T04:32:23.612Z
+http,102.244.78.61,8083,http://102.244.78.61:8083,elite,true,5788,792,91.6,80.9,999,102.244.78.57,7,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-04T14:26:33.928Z,2026-12-15T04:22:22.207Z
+http,102.244.78.61,8090,http://102.244.78.61:8090,elite,true,786,775.5,84,80.8,1001,102.244.78.57,7,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-03T20:16:56.994Z,2026-12-15T04:27:59.750Z
+http,102.244.78.61,8082,http://102.244.78.61:8082,elite,true,747,803.5,89.5,80.5,992,102.244.78.57,7,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-05T05:34:25.752Z,2026-12-15T04:24:14.359Z
+http,102.244.78.61,8080,http://102.244.78.61:8080,elite,true,780,787.5,91,80.4,997,102.244.78.57,7,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-04T00:19:10.603Z,2026-12-15T04:29:57.256Z
+http,102.244.78.61,8086,http://102.244.78.61:8086,elite,false,809,781.5,86.7,79.5,997,102.244.78.57,7,cm,North,Garoua,Africa/Douala,36912,Orange Cameroun SA,20,2026-10-05T23:44:03.938Z,2026-12-15T04:25:55.271Z
