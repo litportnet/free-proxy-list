@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,89.134.180.27,1080,socks5://89.134.180.27:1080,elite,false,4185,4751.5,22,33.6,369,89.134.180.27,1,hu,Bács-Kiskun,Kiskunmajsa,Europe/Budapest,21334,2Connect Telecommunications Infrastructure & Network Services Ltd.,13,2026-12-11T12:44:43.819Z,2026-12-16T04:21:52.522Z

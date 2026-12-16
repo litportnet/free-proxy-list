@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks4",
-    "ip": "91.192.25.37",
-    "port": 80,
-    "url": "socks4://91.192.25.37:80",
+    "ip": "91.192.25.158",
+    "port": 4145,
+    "url": "socks4://91.192.25.158:4145",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 817,
-    "latency_median_ms": 795,
-    "uptime_24h": 50,
-    "uptime_7d": 31.4,
-    "checks_7d": 366,
-    "exit_ip": "91.192.25.37",
+    "latency_ms": 2454,
+    "latency_median_ms": 5038.5,
+    "uptime_24h": 36.4,
+    "uptime_7d": 39,
+    "checks_7d": 815,
+    "exit_ip": "91.192.25.158",
     "exit_shared": 1,
     "country": "it",
     "region": "Tuscany",
@@ -19,8 +19,8 @@
     "timezone": "Europe/Rome",
     "asn": 200100,
     "asn_org": "T&T Tecnologie e Telecomunicazioni Srl",
-    "sources_count": 14,
-    "first_seen": "2026-08-28T21:39:30.441Z",
-    "last_checked": "2026-12-15T04:31:10.380Z"
+    "sources_count": 13,
+    "first_seen": "2025-09-04T23:02:48.083Z",
+    "last_checked": "2026-12-16T04:28:44.504Z"
   }
 ]

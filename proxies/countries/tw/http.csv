@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,848,817.5,47.8,65.5,951,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-15T04:30:11.761Z
-http,34.81.160.132,80,http://34.81.160.132:80,elite,false,4724,4775.5,62.1,65.1,909,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-15T04:26:33.499Z
+http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,805,808,43.7,65.2,956,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-16T04:27:03.491Z

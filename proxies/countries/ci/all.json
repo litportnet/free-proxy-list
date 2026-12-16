@@ -6,11 +6,11 @@
     "url": "socks4://160.155.90.26:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 957,
-    "latency_median_ms": 1929,
-    "uptime_24h": 77.3,
-    "uptime_7d": 55.2,
-    "checks_7d": 861,
+    "latency_ms": 7425,
+    "latency_median_ms": 4000,
+    "uptime_24h": 58.3,
+    "uptime_7d": 55.7,
+    "checks_7d": 881,
     "exit_ip": "160.155.90.26",
     "exit_shared": 1,
     "country": "ci",
@@ -21,6 +21,6 @@
     "asn_org": "Orange Côte d'Ivoire",
     "sources_count": 13,
     "first_seen": "2026-07-05T17:50:49.617Z",
-    "last_checked": "2026-12-15T04:23:21.147Z"
+    "last_checked": "2026-12-16T04:23:56.928Z"
   }
 ]

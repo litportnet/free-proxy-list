@@ -6,11 +6,11 @@
     "url": "http://103.99.175.54:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1051,
-    "latency_median_ms": 1169.5,
-    "uptime_24h": 96.5,
-    "uptime_7d": 91.5,
-    "checks_7d": 1000,
+    "latency_ms": 1166,
+    "latency_median_ms": 2180,
+    "uptime_24h": 95.1,
+    "uptime_7d": 92.2,
+    "checks_7d": 1001,
     "exit_ip": "202.165.193.140",
     "exit_shared": 1,
     "country": "pg",
@@ -21,6 +21,6 @@
     "asn_org": "PNG DATACO LTD",
     "sources_count": 4,
     "first_seen": "2026-09-09T21:22:41.910Z",
-    "last_checked": "2026-12-15T04:24:19.609Z"
+    "last_checked": "2026-12-16T04:26:38.705Z"
   }
 ]

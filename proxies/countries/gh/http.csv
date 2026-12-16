@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,41.218.225.250,3128,http://41.218.225.250:3128,anonymous,false,2999,3280,41,41,61,41.218.225.250,1,gh,Greater Accra,Accra,Africa/Accra,29614,Ghana Telecommunications Company Limited,12,2025-09-11T01:36:36.092Z,2026-12-16T04:20:53.105Z

@@ -1,40 +1,16 @@
 [
   {
     "protocol": "socks4",
-    "ip": "213.6.68.210",
-    "port": 4145,
-    "url": "socks4://213.6.68.210:4145",
-    "anonymity": "elite",
-    "https": false,
-    "latency_ms": 812,
-    "latency_median_ms": 804,
-    "uptime_24h": 56.5,
-    "uptime_7d": 38.1,
-    "checks_7d": 554,
-    "exit_ip": "213.6.68.210",
-    "exit_shared": 1,
-    "country": "ps",
-    "region": "West Bank",
-    "city": "Nablus",
-    "timezone": "Asia/Hebron",
-    "asn": 12975,
-    "asn_org": "PALTEL Autonomous System",
-    "sources_count": 13,
-    "first_seen": "2025-09-04T23:49:05.420Z",
-    "last_checked": "2026-12-15T04:24:01.867Z"
-  },
-  {
-    "protocol": "socks4",
     "ip": "103.231.105.158",
     "port": 4145,
     "url": "socks4://103.231.105.158:4145",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 7936,
-    "latency_median_ms": 2315.5,
-    "uptime_24h": 20.9,
-    "uptime_7d": 23.8,
-    "checks_7d": 282,
+    "latency_ms": 782,
+    "latency_median_ms": 1791.5,
+    "uptime_24h": 43.5,
+    "uptime_7d": 30.5,
+    "checks_7d": 298,
     "exit_ip": "103.231.105.158",
     "exit_shared": 1,
     "country": "ps",
@@ -45,6 +21,6 @@
     "asn_org": "PALTEL Autonomous System",
     "sources_count": 22,
     "first_seen": "2026-07-06T01:59:45.801Z",
-    "last_checked": "2026-12-15T04:22:53.601Z"
+    "last_checked": "2026-12-16T04:20:13.038Z"
   }
 ]

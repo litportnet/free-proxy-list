@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "202.166.205.232",
+    "port": 1080,
+    "url": "socks5://202.166.205.232:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4568,
+    "latency_median_ms": 2652,
+    "uptime_24h": 36.4,
+    "uptime_7d": 39.1,
+    "checks_7d": 174,
+    "exit_ip": "202.166.205.232",
+    "exit_shared": 1,
+    "country": "np",
+    "region": "Bagmati Province",
+    "city": "Kathmandu",
+    "timezone": "Asia/Kathmandu",
+    "asn": 17501,
+    "asn_org": "WorldLink Communications Pvt Ltd",
+    "sources_count": 14,
+    "first_seen": "2026-12-12T12:57:33.124Z",
+    "last_checked": "2026-12-16T04:25:28.885Z"
+  }
+]

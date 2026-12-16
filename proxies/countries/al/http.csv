@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,79.106.44.66,2095,http://79.106.44.66:2095,anonymous,false,1767,3527.5,20,17.2,349,79.106.44.66,1,al,Tirana,Tirana,Europe/Tirane,42313,ONE ALBANIA SH.A.,23,2026-09-09T08:49:52.257Z,2026-12-15T04:25:23.292Z

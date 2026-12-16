@@ -6,8 +6,8 @@
     "url": "http://141.101.90.109:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 615,
-    "latency_median_ms": 541.5,
+    "latency_ms": 576,
+    "latency_median_ms": 558.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
     "checks_7d": 1006,
@@ -21,6 +21,6 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-27T16:47:38.828Z",
-    "last_checked": "2026-12-15T04:31:17.140Z"
+    "last_checked": "2026-12-16T04:27:07.669Z"
   }
 ]

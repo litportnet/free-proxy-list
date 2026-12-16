@@ -1,6 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,2755,745.5,97.9,98.6,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-15T04:24:38.535Z
-http,178.253.55.228,80,http://178.253.55.228:80,elite,false,931,925.5,99.3,98.5,1001,172.70.91.189,1,gb,England,London,Europe/London,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-15T04:24:20.147Z
-http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,412,868.5,48.5,41.8,870,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-15T04:29:52.554Z
-socks5,111.119.162.248,10900,socks5://111.119.162.248:10900,elite,true,3213,6130.5,19.6,14.9,288,8.208.75.96,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-13T05:04:00.764Z,2026-12-15T04:27:52.510Z
-http,111.119.162.248,10949,http://111.119.162.248:10949,elite,false,922,3108.5,13.3,6.5,92,185.176.206.133,1,gb,England,London,Europe/London,63023,GTHost,21,2026-08-15T21:35:50.499Z,2026-12-15T04:26:39.118Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,2669,1005.5,90.9,97.5,1000,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-16T04:28:20.645Z
+http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,2443,1605,46,44,904,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-16T04:23:26.195Z
+socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,735,808.5,54.9,35.2,349,31.58.214.139,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T19:22:14.557Z,2026-12-16T04:26:57.297Z
+socks5,82.163.195.174,1080,socks5://82.163.195.174:1080,elite,true,2328,619,30.8,27.7,170,82.163.195.174,1,gb,England,London,Europe/London,25160,Vorboss Limited,9,2026-12-14T08:20:20.119Z,2026-12-16T04:20:58.854Z

@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,false,716,1688.5,64.3,56.9,959,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2026-12-15T04:25:59.894Z
+socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,true,623,1647.5,60.7,58,959,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2026-12-16T04:25:50.270Z
+socks4,200.62.236.154,1080,socks4://200.62.236.154:1080,elite,false,3727,1721.5,51.5,51,722,200.62.236.154,2,pe,Ancash,Sihuas,America/Lima,12252,America Movil Peru S.A.C.,14,2026-12-10T19:35:39.549Z,2026-12-16T04:23:33.485Z
+socks4,209.45.18.8,1080,socks4://209.45.18.8:1080,elite,false,3656,2909,12.2,13.4,232,200.48.155.42,1,pe,Piura,Negritos,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-07-08T15:26:14.306Z,2026-12-16T04:23:54.327Z
+socks4,190.93.226.235,1080,socks4://190.93.226.235:1080,elite,false,6555,5157,14.3,10.7,225,45.166.72.238,1,pe,Callao,Ventanilla,America/Lima,273976,FICOM TELECOMUNICACIONES S.A.C.,11,2026-11-27T13:48:20.842Z,2026-12-16T04:28:56.442Z

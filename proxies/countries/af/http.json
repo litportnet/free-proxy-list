@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "203.171.115.116",
+    "port": 8080,
+    "url": "http://203.171.115.116:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 4187,
+    "latency_median_ms": 2463,
+    "uptime_24h": 21.8,
+    "uptime_7d": 15.9,
+    "checks_7d": 359,
+    "exit_ip": "203.171.115.116",
+    "exit_shared": 1,
+    "country": "af",
+    "region": "Sar-e Pol Province",
+    "city": "Sōzmah Qal‘ah",
+    "timezone": "Asia/Kabul",
+    "asn": 131284,
+    "asn_org": "Etisalat Afghan",
+    "sources_count": 16,
+    "first_seen": "2026-05-21T20:15:23.503Z",
+    "last_checked": "2026-12-16T04:21:51.475Z"
+  }
+]

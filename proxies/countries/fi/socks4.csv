@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,188.121.120.254,18000,socks4://188.121.120.254:18000,elite,true,1298,2065.5,49.1,49.1,55,95.216.219.249,1,fi,Uusimaa,Helsinki,Europe/Helsinki,24940,Hetzner Online GmbH,4,2026-12-15T15:36:46.778Z,2026-12-16T04:21:15.461Z

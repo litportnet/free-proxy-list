@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,195.201.246.53,1082,socks5://195.201.246.53:1082,elite,true,2721,2770.5,46.3,31.2,141,64.139.3.224,1,sg,Singapore,Singapore,Asia/Singapore,2914,"NTT America, Inc.",15,2026-10-31T02:00:56.448Z,2026-12-15T04:27:39.234Z

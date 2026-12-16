@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,31.211.142.115,8192,socks5://31.211.142.115:8192,elite,false,840,1849.5,36.7,29.5,733,31.211.142.115,1,bg,Pleven,Pleven,Europe/Sofia,197897,5KOM OOD,23,2025-09-04T23:48:55.053Z,2026-12-15T04:31:33.676Z
+socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,2439,2202.5,39.5,42.8,789,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,15,2026-12-10T02:26:37.276Z,2026-12-16T04:21:29.591Z
+socks5,31.211.142.115,8192,socks5://31.211.142.115:8192,elite,false,1847,3880,27.4,29.1,725,31.211.142.115,1,bg,Pleven,Pleven,Europe/Sofia,197897,5KOM OOD,23,2025-09-04T23:48:55.053Z,2026-12-16T04:23:15.760Z
+socks5,195.201.246.53,1098,socks5://195.201.246.53:1098,elite,true,1230,1306.5,25.4,25.4,71,93.152.225.249,1,bg,Sofia-Capital,Sofia,Europe/Sofia,9009,M247 Europe SRL,6,2026-11-27T12:47:44.113Z,2026-12-16T04:21:05.600Z

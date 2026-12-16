@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,154.0.157.196,8080,http://154.0.157.196:8080,anonymous,false,4903,4930,33.3,14.9,229,154.0.157.196,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,16,2026-06-30T11:42:55.370Z,2026-12-15T04:25:03.747Z
+http,41.78.170.119,8080,http://41.78.170.119:8080,anonymous,true,2692,4393,50,20.3,64,41.78.170.119,1,tz,Kilimanjaro,Moshi,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,17,2026-12-03T13:03:46.808Z,2026-12-16T04:21:12.334Z
+http,154.0.153.87,8080,http://154.0.153.87:8080,anonymous,false,4403,5389.5,10,5.1,118,154.0.153.87,1,tz,Mwanza,Mwanza,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,16,2026-05-06T07:01:22.967Z,2026-12-16T04:25:51.335Z

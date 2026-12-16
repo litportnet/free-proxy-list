@@ -6,10 +6,10 @@
     "url": "http://77.38.244.214:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 578,
-    "latency_median_ms": 553,
+    "latency_ms": 573,
+    "latency_median_ms": 565.5,
     "uptime_24h": 86,
-    "uptime_7d": 81.3,
+    "uptime_7d": 81.7,
     "checks_7d": 998,
     "exit_ip": "77.38.244.214",
     "exit_shared": 1,
@@ -21,7 +21,7 @@
     "asn_org": "SIA \"BITE Latvija\"",
     "sources_count": 6,
     "first_seen": "2025-12-09T07:10:03.154Z",
-    "last_checked": "2026-12-15T04:31:02.416Z"
+    "last_checked": "2026-12-16T04:23:49.157Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://87.226.22.225:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 555,
-    "latency_median_ms": 556,
-    "uptime_24h": 52.2,
-    "uptime_7d": 64.6,
-    "checks_7d": 966,
+    "latency_ms": 559,
+    "latency_median_ms": 560.5,
+    "uptime_24h": 44.2,
+    "uptime_7d": 63,
+    "checks_7d": 963,
     "exit_ip": "87.226.22.225",
     "exit_shared": 1,
     "country": "lv",
@@ -45,6 +45,6 @@
     "asn_org": "SIA \"BITE Latvija\"",
     "sources_count": 3,
     "first_seen": "2026-04-14T06:15:14.643Z",
-    "last_checked": "2026-12-15T04:30:26.172Z"
+    "last_checked": "2026-12-16T04:28:10.250Z"
   }
 ]

@@ -1,4 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.123.16.23,80,http://93.123.16.23:80,elite,false,248,256,100,100,73,93.123.16.14,3,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-15T04:29:21.633Z
-http,93.123.16.101,80,http://93.123.16.101:80,elite,false,251,255,100,100,67,93.123.16.14,3,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-15T04:23:05.603Z
-http,93.123.16.38,80,http://93.123.16.38:80,elite,false,312,256,94.7,54.6,132,93.123.16.14,3,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-15T04:23:12.336Z
+http,93.123.16.23,80,http://93.123.16.23:80,elite,false,250,263.5,100,100,217,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-16T04:24:13.151Z
+http,93.123.16.66,80,http://93.123.16.66:80,elite,false,252,252,100,100,65,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T21:18:52.286Z,2026-12-16T04:18:46.491Z
+http,93.123.16.69,80,http://93.123.16.69:80,elite,false,260,256.5,100,100,65,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:31.145Z,2026-12-16T04:28:12.326Z
+http,93.123.16.101,80,http://93.123.16.101:80,elite,false,268,259,100,100,210,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-16T04:21:05.590Z
+http,93.123.16.38,80,http://93.123.16.38:80,elite,false,253,255,100,79.9,269,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-16T04:27:33.981Z

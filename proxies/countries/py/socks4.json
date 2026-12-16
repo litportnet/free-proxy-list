@@ -5,12 +5,12 @@
     "port": 4145,
     "url": "socks4://179.189.219.98:4145",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 744,
-    "latency_median_ms": 1254.5,
-    "uptime_24h": 42.4,
-    "uptime_7d": 37.8,
-    "checks_7d": 846,
+    "https": true,
+    "latency_ms": 1755,
+    "latency_median_ms": 788.5,
+    "uptime_24h": 41.7,
+    "uptime_7d": 38,
+    "checks_7d": 852,
     "exit_ip": "179.189.219.98",
     "exit_shared": 1,
     "country": "py",
@@ -21,6 +21,6 @@
     "asn_org": "TECNOLOGIA EN ELECTRONICA E INFORMATICA SOCIEDAD ANONIMA (T.E.I.S.A)",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:48:58.729Z",
-    "last_checked": "2026-12-15T04:23:49.309Z"
+    "last_checked": "2026-12-16T04:28:43.479Z"
   }
 ]
