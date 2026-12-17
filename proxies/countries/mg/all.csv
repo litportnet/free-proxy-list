@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.17.16.141,1080,socks5://102.17.16.141:1080,elite,false,2838,2735,38.6,38.6,83,102.17.16.141,1,mg,Analamanga,Antananarivo,Indian/Antananarivo,37054,Telecom Malagasy,12,2026-12-16T11:47:24.803Z,2026-12-17T04:31:40.154Z

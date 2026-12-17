@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,213.7.200.177,1080,socks5://213.7.200.177:1080,elite,false,4048,3203.5,51.1,51.7,149,213.7.200.177,1,cy,Nicosia,Nicosia,Asia/Nicosia,6866,Cyprus Telecommunications Authority,14,2026-12-16T02:42:38.877Z,2026-12-17T04:22:49.434Z
+socks5,82.114.56.99,1080,socks5://82.114.56.99:1080,elite,true,4048,1374,17.1,14.4,187,82.114.56.99,1,cy,Pafos,Pólis,Asia/Nicosia,5504,Logosnet Services Limited,13,2026-12-11T13:45:15.476Z,2026-12-17T04:29:54.806Z

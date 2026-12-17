@@ -1,40 +1,16 @@
 [
   {
     "protocol": "socks4",
-    "ip": "93.93.61.153",
-    "port": 1080,
-    "url": "socks4://93.93.61.153:1080",
-    "anonymity": "elite",
-    "https": false,
-    "latency_ms": 722,
-    "latency_median_ms": 2711.5,
-    "uptime_24h": 52.9,
-    "uptime_7d": 54.9,
-    "checks_7d": 831,
-    "exit_ip": "93.93.61.153",
-    "exit_shared": 1,
-    "country": "lt",
-    "region": "Vilnius",
-    "city": "Vilnius",
-    "timezone": "Europe/Vilnius",
-    "asn": 44613,
-    "asn_org": "Ogmios centras AS number",
-    "sources_count": 21,
-    "first_seen": "2026-07-05T07:46:21.191Z",
-    "last_checked": "2026-12-16T04:21:22.272Z"
-  },
-  {
-    "protocol": "socks4",
     "ip": "81.7.112.174",
     "port": 4145,
     "url": "socks4://81.7.112.174:4145",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1665,
-    "latency_median_ms": 1653.5,
-    "uptime_24h": 48.2,
-    "uptime_7d": 47.1,
-    "checks_7d": 801,
+    "latency_ms": 623,
+    "latency_median_ms": 3673.5,
+    "uptime_24h": 34.2,
+    "uptime_7d": 45.9,
+    "checks_7d": 894,
     "exit_ip": "81.7.112.174",
     "exit_shared": 1,
     "country": "lt",
@@ -45,6 +21,6 @@
     "asn_org": "Private Limited Liability Company \"KRENA\"",
     "sources_count": 16,
     "first_seen": "2026-10-19T14:35:57.010Z",
-    "last_checked": "2026-12-16T04:26:09.732Z"
+    "last_checked": "2026-12-17T04:32:03.505Z"
   }
 ]

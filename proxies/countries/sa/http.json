@@ -6,11 +6,11 @@
     "url": "http://172.65.90.46:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 720,
-    "latency_median_ms": 759.5,
+    "latency_ms": 680,
+    "latency_median_ms": 732,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1004,
+    "checks_7d": 1005,
     "exit_ip": "172.70.203.138",
     "exit_shared": 1,
     "country": "sa",
@@ -21,7 +21,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-10-15T04:33:23.028Z",
-    "last_checked": "2026-12-16T04:22:14.377Z"
+    "last_checked": "2026-12-17T04:30:21.211Z"
   },
   {
     "protocol": "http",
@@ -30,21 +30,21 @@
     "url": "http://172.65.90.47:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 758,
-    "latency_median_ms": 768.5,
+    "latency_ms": 762,
+    "latency_median_ms": 737,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1007,
-    "exit_ip": "172.69.124.170",
+    "checks_7d": 1006,
+    "exit_ip": "172.68.97.148",
     "exit_shared": 1,
     "country": "sa",
     "region": "Riyadh Region",
     "city": "Riyadh",
     "timezone": "Asia/Riyadh",
-    "asn": 14789,
+    "asn": 13335,
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-10-14T23:38:12.602Z",
-    "last_checked": "2026-12-16T04:23:32.446Z"
+    "last_checked": "2026-12-17T04:24:43.586Z"
   }
 ]

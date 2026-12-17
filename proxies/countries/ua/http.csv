@@ -1,4 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.101.220.90,8090,http://176.101.220.90:8090,elite,false,633,631.5,100,90.1,720,176.101.220.90,1,ua,Dnipropetrovsk,Dnipro,Europe/Kyiv,49588,SDS-Vostok Ltd.,9,2025-11-22T20:40:28.229Z,2026-12-16T04:19:01.626Z
-http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,false,1709,2442.5,44.4,40.3,868,195.226.213.254,1,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2026-12-16T04:25:04.027Z
-http,178.251.111.25,8080,http://178.251.111.25:8080,anonymous,false,6787,6230.5,14.3,1.6,63,178.251.111.18,1,ua,Poltava,Hrebinka,Europe/Kyiv,35297,Dataline LLC,8,2025-09-08T00:03:15.709Z,2026-12-16T04:27:48.441Z
+http,176.101.220.90,8090,http://176.101.220.90:8090,elite,false,613,619,100,91.5,789,176.101.220.90,1,ua,Dnipropetrovsk,Dnipro,Europe/Kyiv,49588,SDS-Vostok Ltd.,9,2025-11-22T20:40:28.229Z,2026-12-17T04:27:05.579Z
+http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,false,4080,3529,38.4,39.6,874,195.226.213.254,1,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2026-12-17T04:25:26.883Z
+http,185.218.202.182,8080,http://185.218.202.182:8080,anonymous,true,8013,4199,31.7,23.8,428,185.218.202.182,1,ua,Kyiv Oblast,Irpin,Europe/Kyiv,45017,"""DOMINET"" LLC",12,2025-09-07T08:16:51.260Z,2026-12-17T04:32:24.246Z
+http,31.202.49.61,33761,http://31.202.49.61:33761,elite,true,9611,4170.5,29.7,18.1,260,31.202.49.61,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,34700,"MAXNET TELECOM, LTD",25,2026-05-18T15:43:30.574Z,2026-12-17T04:27:02.396Z
+http,188.191.18.66,15212,http://188.191.18.66:15212,anonymous,false,3101,4239,18.3,12.4,234,188.191.18.66,2,ua,Crimea,Yalta,Europe/Simferopol,28761,CrimeaCom South LLC,18,2026-11-08T19:51:27.415Z,2026-12-17T04:28:18.983Z

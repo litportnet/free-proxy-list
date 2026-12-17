@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,81.18.90.43,4153,socks4://81.18.90.43:4153,elite,false,657,690,47.4,45.8,891,81.18.90.43,1,ro,Mureș County,Târgu Mureş,Europe/Bucharest,8708,DIGI ROMANIA S.A.,20,2025-09-05T00:23:08.743Z,2026-12-16T04:18:37.653Z
-socks4,81.12.169.254,4153,socks4://81.12.169.254:4153,elite,false,1742,709.5,45.6,39.1,772,81.12.169.254,1,ro,Bucharest,Bucharest,Europe/Bucharest,12302,Vodafone Romania S.A.,13,2025-09-04T23:48:59.822Z,2026-12-16T04:19:09.462Z
+socks4,81.12.169.254,4153,socks4://81.12.169.254:4153,elite,false,1734,725,54.8,42,843,81.12.169.254,1,ro,Bucharest,Bucharest,Europe/Bucharest,12302,Vodafone Romania S.A.,13,2025-09-04T23:48:59.822Z,2026-12-17T04:25:30.537Z
+socks4,109.166.207.162,3629,socks4://109.166.207.162:3629,elite,true,1722,1753,48.8,41.2,699,109.166.207.162,1,ro,Satu Mare County,Satu Mare,Europe/Bucharest,8953,Orange Romania S.A.,14,2025-09-30T19:01:43.512Z,2026-12-17T04:24:41.486Z
+socks4,92.86.92.126,42740,socks4://92.86.92.126:42740,elite,false,716,1234,42.1,32.4,491,92.86.92.126,1,ro,Giurgiu County,Giurgiu,Europe/Bucharest,9050,Orange Romania S.A.,13,2025-09-04T23:49:05.773Z,2026-12-17T04:29:36.116Z

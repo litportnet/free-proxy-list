@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,805,808,43.7,65.2,956,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-16T04:27:03.491Z
-socks4,220.132.41.160,1088,socks4://220.132.41.160:1088,elite,true,1991,2016,34.2,42.7,897,220.132.41.160,1,tw,Taiwan,Chiayi City,Asia/Taipei,3462,Data Communication Business Group,13,2025-09-04T23:49:14.627Z,2026-12-16T04:28:29.434Z
+http,34.81.160.132,80,http://34.81.160.132:80,elite,false,3665,3844,66.7,67.9,939,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2026-12-17T04:24:54.670Z
+http,122.116.125.115,8888,http://122.116.125.115:8888,elite,false,804,805.5,61.9,67,975,122.116.125.115,1,tw,Taiwan,Taipei,Asia/Taipei,3462,Data Communication Business Group,8,2025-09-10T21:05:11.487Z,2026-12-17T04:24:58.383Z
+socks4,220.132.41.160,1088,socks4://220.132.41.160:1088,elite,false,4015,1526.5,60.2,45.5,902,220.132.41.160,1,tw,Taiwan,Chiayi City,Asia/Taipei,3462,Data Communication Business Group,13,2025-09-04T23:49:14.627Z,2026-12-17T04:25:25.306Z

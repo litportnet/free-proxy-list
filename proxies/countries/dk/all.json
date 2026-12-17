@@ -6,11 +6,11 @@
     "url": "http://194.150.110.134:80",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 2624,
-    "latency_median_ms": 2254.5,
-    "uptime_24h": 74.8,
-    "uptime_7d": 68.9,
-    "checks_7d": 939,
+    "latency_ms": 509,
+    "latency_median_ms": 2490.5,
+    "uptime_24h": 70.3,
+    "uptime_7d": 69.2,
+    "checks_7d": 925,
     "exit_ip": "194.150.110.70",
     "exit_shared": 1,
     "country": "dk",
@@ -21,7 +21,7 @@
     "asn_org": "Rackhosting.com ApS",
     "sources_count": 17,
     "first_seen": "2025-09-06T05:36:00.329Z",
-    "last_checked": "2026-12-16T04:19:51.128Z"
+    "last_checked": "2026-12-17T04:29:28.345Z"
   },
   {
     "protocol": "socks5",
@@ -30,11 +30,11 @@
     "url": "socks5://192.71.168.183:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 4769,
-    "latency_median_ms": 5425,
-    "uptime_24h": 23.5,
-    "uptime_7d": 23.5,
-    "checks_7d": 102,
+    "latency_ms": 6455,
+    "latency_median_ms": 4649.5,
+    "uptime_24h": 27.3,
+    "uptime_7d": 25.5,
+    "checks_7d": 212,
     "exit_ip": "193.234.88.235",
     "exit_shared": 1,
     "country": "dk",
@@ -43,8 +43,8 @@
     "timezone": "Europe/Copenhagen",
     "asn": 201061,
     "asn_org": "GITC ApS",
-    "sources_count": 11,
+    "sources_count": 14,
     "first_seen": "2026-12-15T05:31:28.413Z",
-    "last_checked": "2026-12-16T04:28:46.574Z"
+    "last_checked": "2026-12-17T04:31:56.262Z"
   }
 ]

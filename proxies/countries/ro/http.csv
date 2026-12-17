@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,86.125.19.21,8080,http://86.125.19.21:8080,anonymous,false,636,2780,22.7,17.3,284,86.125.19.21,1,ro,Olt,Slatina,Europe/Bucharest,8708,DIGI ROMANIA S.A.,23,2026-08-26T20:13:39.259Z,2026-12-17T04:31:54.708Z

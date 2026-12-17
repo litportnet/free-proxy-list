@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,115.127.69.169,12332,socks5://115.127.69.169:12332,elite,false,2677,3823,47.6,40.9,836,115.127.69.169,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,24342,BRACNet Limited,16,2026-11-23T15:58:57.159Z,2026-12-16T04:22:48.199Z
-socks5,118.179.93.24,9090,socks5://118.179.93.24:9090,elite,false,1689,2653.5,35,40.4,727,118.179.93.24,1,bd,Dhaka Division,Savar,Asia/Dhaka,23956,AmberIT Limited,20,2026-09-05T19:03:36.518Z,2026-12-16T04:22:45.084Z
+socks5,103.85.159.201,1080,socks5://103.85.159.201:1080,elite,true,2599,3768.5,88.8,90.8,465,103.85.159.201,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,63969,Race Online Limited,5,2026-12-12T11:57:09.779Z,2026-12-17T04:28:51.944Z
+socks5,118.179.93.24,9090,socks5://118.179.93.24:9090,elite,false,1635,3827.5,34.8,38,685,118.179.93.24,1,bd,Dhaka Division,Savar,Asia/Dhaka,23956,AmberIT Limited,20,2026-09-05T19:03:36.518Z,2026-12-17T04:23:06.271Z
+socks5,202.91.41.102,1080,socks5://202.91.41.102:1080,elite,false,8671,3760,19,22.3,564,113.212.108.134,1,bd,Dhaka Division,Tungi,Asia/Dhaka,136224,City Online Ltd.,20,2026-08-02T04:41:40.397Z,2026-12-17T04:29:32.998Z

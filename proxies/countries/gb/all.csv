@@ -1,5 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,2669,1005.5,90.9,97.5,1000,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-16T04:28:20.645Z
-http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,2443,1605,46,44,904,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-16T04:23:26.195Z
-socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,735,808.5,54.9,35.2,349,31.58.214.139,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T19:22:14.557Z,2026-12-16T04:26:57.297Z
-socks5,82.163.195.174,1080,socks5://82.163.195.174:1080,elite,true,2328,619,30.8,27.7,170,82.163.195.174,1,gb,England,London,Europe/London,25160,Vorboss Limited,9,2026-12-14T08:20:20.119Z,2026-12-16T04:20:58.854Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,538,475.5,92.3,96.9,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-17T04:22:28.927Z
+socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,1329,1537.5,40,37.9,420,81.168.83.155,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T19:22:14.557Z,2026-12-17T04:24:16.161Z
+socks5,82.163.195.174,1080,socks5://82.163.195.174:1080,elite,true,911,737,46.8,36.3,309,82.163.195.174,1,gb,England,London,Europe/London,25160,Vorboss Limited,13,2026-12-14T08:20:20.119Z,2026-12-17T04:28:40.537Z
+socks4,57.128.249.250,9052,socks4://57.128.249.250:9052,elite,true,776,909.5,30.2,33.9,702,31.58.214.171,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,21,2026-07-31T20:24:15.555Z,2026-12-17T04:32:28.890Z

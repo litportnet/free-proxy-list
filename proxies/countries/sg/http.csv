@@ -1,6 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,157.245.63.249,80,http://157.245.63.249:80,elite,false,893,909,100,99.6,1004,104.22.224.124,1,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",3,2026-10-07T19:07:00.858Z,2026-12-16T04:25:51.328Z
-http,143.42.66.91,80,http://143.42.66.91:80,elite,false,960,993,100,99.6,1004,202.55.67.194,1,sg,Singapore,Singapore,Asia/Singapore,18106,Viewqwest Pte Ltd,11,2025-09-10T19:34:29.121Z,2026-12-16T04:23:48.106Z
-http,97.74.87.226,80,http://97.74.87.226:80,elite,false,937,918,93.8,93.1,1004,97.74.87.226,1,sg,Singapore,Singapore,Asia/Singapore,26496,"GoDaddy.com, LLC",13,2025-09-10T19:34:34.181Z,2026-12-16T04:27:07.674Z
-http,165.225.113.220,11589,http://165.225.113.220:11589,elite,true,2413,1864.5,58.8,86,408,165.225.113.214,1,sg,Singapore,Singapore,Asia/Singapore,53813,"ZSCALER, INC.",10,2025-09-13T18:47:41.545Z,2026-12-16T04:23:02.240Z
-http,8.219.97.248,80,http://8.219.97.248:80,elite,true,836,2389.5,72,62.8,986,8.219.64.236,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",1,2026-03-17T17:23:33.099Z,2026-12-16T04:23:03.839Z
+http,143.42.66.91,80,http://143.42.66.91:80,elite,false,841,861,100,99.8,1004,202.55.67.194,1,sg,Singapore,Singapore,Asia/Singapore,18106,Viewqwest Pte Ltd,1,2026-03-17T17:23:31.721Z,2026-12-17T04:31:23.728Z
+http,157.245.63.249,80,http://157.245.63.249:80,elite,false,874,891.5,100,99.6,1004,172.71.124.78,1,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",3,2026-10-07T19:07:00.858Z,2026-12-17T04:31:00.448Z
+http,97.74.87.226,80,http://97.74.87.226:80,elite,false,1097,888.5,97.9,93.8,1003,97.74.87.226,1,sg,Singapore,Singapore,Asia/Singapore,26496,"GoDaddy.com, LLC",13,2025-09-10T19:34:34.181Z,2026-12-17T04:28:57.131Z
+http,8.219.97.248,80,http://8.219.97.248:80,elite,true,846,1002.5,61.9,61.5,984,8.219.64.236,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",26,2025-09-05T23:20:58.677Z,2026-12-17T04:27:36.457Z

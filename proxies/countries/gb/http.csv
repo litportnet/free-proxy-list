@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,2669,1005.5,90.9,97.5,1000,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-16T04:28:20.645Z
-http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,2443,1605,46,44,904,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-16T04:23:26.195Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,538,475.5,92.3,96.9,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-17T04:22:28.927Z

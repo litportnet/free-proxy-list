@@ -6,11 +6,11 @@
     "url": "http://203.171.115.116:8080",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 4187,
-    "latency_median_ms": 2463,
-    "uptime_24h": 21.8,
-    "uptime_7d": 15.9,
-    "checks_7d": 359,
+    "latency_ms": 8468,
+    "latency_median_ms": 3203.5,
+    "uptime_24h": 24.1,
+    "uptime_7d": 18.5,
+    "checks_7d": 401,
     "exit_ip": "203.171.115.116",
     "exit_shared": 1,
     "country": "af",
@@ -21,6 +21,6 @@
     "asn_org": "Etisalat Afghan",
     "sources_count": 16,
     "first_seen": "2026-05-21T20:15:23.503Z",
-    "last_checked": "2026-12-16T04:21:51.475Z"
+    "last_checked": "2026-12-17T04:31:05.561Z"
   }
 ]

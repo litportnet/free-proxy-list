@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,95.178.108.189,5678,socks4://95.178.108.189:5678,elite,false,549,1540.5,44.3,45.7,821,95.178.108.189,1,fr,Île-de-France,Paris,Europe/Paris,200780,Eurofiber France SAS,23,2025-09-04T23:02:38.074Z,2026-12-16T04:20:02.081Z
-socks4,92.205.186.129,1080,socks4://92.205.186.129:1080,elite,false,7473,6969.5,31.6,19.2,318,92.205.186.129,1,fr,Grand Est,Strasbourg,Europe/Paris,21499,Host Europe GmbH,12,2026-06-13T08:09:02.541Z,2026-12-16T04:26:52.071Z
+socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,541,546.5,100,88.4,292,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,13,2026-12-04T10:14:51.449Z,2026-12-17T04:28:26.400Z
+socks4,157.90.113.23,9052,socks4://157.90.113.23:9052,elite,true,942,1145.5,38.7,36.5,463,77.207.22.214,1,fr,Hauts-de-France,Dreslincourt,Europe/Paris,15557,Societe Francaise Du Radiotelephone - SFR SA,20,2026-08-01T19:38:38.199Z,2026-12-17T04:30:58.903Z

@@ -1,6 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.221.142.205,80,http://77.221.142.205:80,elite,false,615,584.5,100,100,1006,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-16T04:25:12.760Z
-http,178.253.55.228,80,http://178.253.55.228:80,elite,false,952,962.5,96.5,98,1003,162.158.238.63,2,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-16T04:20:12.515Z
-http,79.137.192.114,80,http://79.137.192.114:80,elite,false,915,998.5,95.1,97.6,1001,162.158.238.63,2,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-16T04:26:52.689Z
-http,185.76.242.207,80,http://185.76.242.207:80,elite,false,1324,783,94.3,96.8,278,185.230.190.76,1,fi,Uusimaa,Helsinki,Europe/Helsinki,212706,LIVI HOSTING LTD,13,2026-12-14T05:18:44.380Z,2026-12-16T04:20:08.853Z
-http,144.31.66.195,8888,http://144.31.66.195:8888,transparent,false,2078,3177.5,12.5,6.5,138,144.31.66.195,1,fi,Uusimaa,Helsinki,Europe/Helsinki,213877,U1 DIGITAL SERVICES LTD,19,2026-11-01T05:15:08.202Z,2026-12-16T04:26:05.005Z
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,615,596,100,100,1005,172.64.223.18,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-17T04:27:28.589Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,1446,940.5,98.6,98.3,1003,172.64.223.214,2,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-17T04:26:48.707Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,901,978,96.5,97.5,1002,172.64.223.214,2,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-17T04:32:28.369Z
+http,185.76.242.207,80,http://185.76.242.207:80,elite,false,795,773,93.7,95.7,421,185.230.190.76,1,fi,Uusimaa,Helsinki,Europe/Helsinki,212706,LIVI HOSTING LTD,13,2026-12-14T05:18:44.380Z,2026-12-17T04:28:15.127Z

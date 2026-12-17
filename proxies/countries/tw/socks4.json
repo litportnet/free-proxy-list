@@ -5,12 +5,12 @@
     "port": 1088,
     "url": "socks4://220.132.41.160:1088",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 1991,
-    "latency_median_ms": 2016,
-    "uptime_24h": 34.2,
-    "uptime_7d": 42.7,
-    "checks_7d": 897,
+    "https": false,
+    "latency_ms": 4015,
+    "latency_median_ms": 1526.5,
+    "uptime_24h": 60.2,
+    "uptime_7d": 45.5,
+    "checks_7d": 902,
     "exit_ip": "220.132.41.160",
     "exit_shared": 1,
     "country": "tw",
@@ -21,6 +21,6 @@
     "asn_org": "Data Communication Business Group",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:49:14.627Z",
-    "last_checked": "2026-12-16T04:28:29.434Z"
+    "last_checked": "2026-12-17T04:25:25.306Z"
   }
 ]

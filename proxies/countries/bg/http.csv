@@ -1,6 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.123.16.23,80,http://93.123.16.23:80,elite,false,250,263.5,100,100,217,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-16T04:24:13.151Z
-http,93.123.16.66,80,http://93.123.16.66:80,elite,false,252,252,100,100,65,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T21:18:52.286Z,2026-12-16T04:18:46.491Z
-http,93.123.16.69,80,http://93.123.16.69:80,elite,false,260,256.5,100,100,65,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:31.145Z,2026-12-16T04:28:12.326Z
-http,93.123.16.101,80,http://93.123.16.101:80,elite,false,268,259,100,100,210,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-16T04:21:05.590Z
-http,93.123.16.38,80,http://93.123.16.38:80,elite,false,253,255,100,79.9,269,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-16T04:27:33.981Z
+http,93.123.16.23,80,http://93.123.16.23:80,elite,false,248,251.5,100,100,361,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-17T04:31:46.935Z
+http,93.123.16.101,80,http://93.123.16.101:80,elite,false,254,253.5,100,100,354,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-17T04:29:40.790Z
+http,93.123.16.66,80,http://93.123.16.66:80,elite,false,258,258.5,100,100,209,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T21:18:52.286Z,2026-12-17T04:23:37.108Z
+http,93.123.16.69,80,http://93.123.16.69:80,elite,false,288,259,100,100,208,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:31.145Z,2026-12-17T04:24:05.579Z
+http,93.123.16.38,80,http://93.123.16.38:80,elite,false,256,254.5,100,90,400,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-17T04:31:58.321Z
+http,82.137.90.192,80,http://82.137.90.192:80,elite,false,1842,7852,31.6,32.9,487,82.137.90.192,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,6,2025-09-09T02:11:19.746Z,2026-12-17T04:31:57.809Z

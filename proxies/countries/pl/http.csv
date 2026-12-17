@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,579,568.5,95.8,94.7,847,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-16T04:26:05.522Z
-http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,575,578.5,97.2,92.2,817,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-16T04:29:09.889Z
-http,88.156.178.59,1122,http://88.156.178.59:1122,elite,false,759,787,24,16.9,201,88.156.178.59,1,pl,Mazovia,Warsaw,Europe/Warsaw,29314,VECTRA S.A.,16,2026-07-04T20:40:09.451Z,2026-12-16T04:23:31.400Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,558,562,95.2,95.6,899,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-17T04:24:14.583Z
+http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,558,557,93,93.8,934,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-17T04:28:09.762Z
+http,146.59.14.197,8118,http://146.59.14.197:8118,elite,false,7571,3165,13.2,6.7,90,146.59.14.197,1,pl,Mazovia,Warsaw,Europe/Warsaw,16276,OVH SAS,19,2026-10-02T06:57:20.633Z,2026-12-17T04:31:16.978Z

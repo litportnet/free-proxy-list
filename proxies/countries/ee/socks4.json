@@ -6,11 +6,11 @@
     "url": "socks4://185.157.111.3:5678",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3815,
-    "latency_median_ms": 3072,
-    "uptime_24h": 72.5,
-    "uptime_7d": 75.3,
-    "checks_7d": 859,
+    "latency_ms": 718,
+    "latency_median_ms": 1747.5,
+    "uptime_24h": 89.5,
+    "uptime_7d": 77.4,
+    "checks_7d": 970,
     "exit_ip": "185.157.111.3",
     "exit_shared": 1,
     "country": "ee",
@@ -21,6 +21,6 @@
     "asn_org": "Elevi AS",
     "sources_count": 22,
     "first_seen": "2026-07-04T17:38:40.433Z",
-    "last_checked": "2026-12-16T04:25:04.024Z"
+    "last_checked": "2026-12-17T04:30:26.387Z"
   }
 ]

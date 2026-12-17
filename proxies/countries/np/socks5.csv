@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,202.166.205.232,1080,socks5://202.166.205.232:1080,elite,false,4568,2652,36.4,39.1,174,202.166.205.232,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,17501,WorldLink Communications Pvt Ltd,14,2026-12-12T12:57:33.124Z,2026-12-16T04:25:28.885Z
+socks5,202.166.206.140,1080,socks5://202.166.206.140:1080,elite,false,1631,1661,27.6,,29,202.166.206.140,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,17501,WorldLink Communications Pvt Ltd,7,2026-12-16T21:52:44.745Z,2026-12-17T04:27:35.417Z

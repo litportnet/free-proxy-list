@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,62.162.197.140,1080,socks5://62.162.197.140:1080,elite,false,911,1428.5,43.9,40.9,864,62.162.197.140,1,mk,Strumica,Strumica,Europe/Skopje,6821,Makedonski Telekom AD-Skopje,15,2026-12-09T18:22:22.775Z,2026-12-17T04:24:55.212Z

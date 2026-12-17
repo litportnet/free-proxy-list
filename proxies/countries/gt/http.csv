@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,45.5.119.17,999,http://45.5.119.17:999,anonymous,true,3426,3658,15.2,15.1,238,45.5.119.17,1,gt,Guatemala,Guatemala City,America/Guatemala,52468,UFINET PANAMA S.A.,26,2026-06-08T13:04:42.504Z,2026-12-16T04:23:20.444Z
-http,45.164.151.150,999,http://45.164.151.150:999,anonymous,true,429,4067.5,14.3,12.2,229,45.164.151.150,1,gt,Sololá,Santa Lucía Utatlán,America/Guatemala,267713,"JORGE MARIO, MENDOZA LUX (PUNTO-NET)",16,2026-06-25T01:32:35.380Z,2026-12-16T04:28:20.128Z

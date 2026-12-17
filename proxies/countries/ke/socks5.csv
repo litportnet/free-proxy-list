@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.0.42.122,1080,socks5://102.0.42.122:1080,elite,true,8703,4642.5,20.4,24.3,453,102.0.42.122,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,14,2026-12-09T04:14:55.849Z,2026-12-16T04:18:29.880Z
-socks5,102.0.15.6,1080,socks5://102.0.15.6:1080,elite,false,8668,4243,19,20.7,319,102.0.15.6,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,13,2026-12-09T13:19:42.385Z,2026-12-16T04:28:45.029Z
+socks5,41.139.241.21,1080,socks5://41.139.241.21:1080,elite,true,1615,3309.5,37.7,32.9,146,41.139.241.21,1,ke,Narok County,Narok,Africa/Nairobi,37061,Safaricom Limited,13,2026-12-15T02:29:54.435Z,2026-12-17T04:25:57.240Z
+socks5,102.211.146.176,1080,socks5://102.211.146.176:1080,elite,false,9025,4833.5,13.3,14.2,346,102.68.79.185,1,ke,Nairobi County,Nairobi,Africa/Nairobi,328490,Unwired Communications Limited,12,2026-12-10T00:25:34.635Z,2026-12-17T04:24:03.483Z
+socks5,102.0.11.6,1080,socks5://102.0.11.6:1080,elite,false,1603,2754.5,80,,10,102.0.11.6,1,ke,Kisii County,Kisii,Africa/Nairobi,36926,Airtel Networks Kenya Limited,4,2026-12-17T02:55:24.523Z,2026-12-17T04:28:18.901Z
+socks5,102.0.10.16,1080,socks5://102.0.10.16:1080,elite,false,8710,4544,70,,10,102.0.10.16,1,ke,Nairobi County,Thika,Africa/Nairobi,36926,Airtel Networks Kenya Limited,6,2026-12-17T02:55:24.523Z,2026-12-17T04:30:23.808Z

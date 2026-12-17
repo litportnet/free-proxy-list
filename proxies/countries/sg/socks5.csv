@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,212.58.132.5,1080,socks5://212.58.132.5:1080,elite,true,1557,1575,99.1,99.1,106,212.58.132.5,1,sg,Singapore,Singapore,Asia/Singapore,8757,"NSFOCUS, Inc.",10,2026-03-20T14:00:05.298Z,2026-12-17T04:28:04.450Z
+socks5,111.119.162.248,10910,socks5://111.119.162.248:10910,elite,true,3699,3180.5,27.9,25.7,467,47.236.210.224,2,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T10:30:42.262Z,2026-12-17T04:24:23.538Z

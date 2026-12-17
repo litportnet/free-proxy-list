@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,41.75.84.86,4153,socks4://41.75.84.86:4153,elite,false,912,2219.5,41.2,42.3,740,41.75.84.86,1,ng,Lagos,Lagos,Africa/Lagos,37282,Main one Cable Company Nigeria Limited,21,2026-07-05T00:42:24.200Z,2026-12-16T04:28:10.769Z
-socks4,154.113.170.145,5678,socks4://154.113.170.145:5678,elite,false,3933,1940.5,8.1,10.5,210,154.113.167.70,1,ng,Lagos,Lagos,Africa/Lagos,37282,Main one Cable Company Nigeria Limited,12,2025-09-07T02:43:09.445Z,2026-12-16T04:19:25.631Z
+socks4,102.36.231.77,1080,socks4://102.36.231.77:1080,elite,true,918,1949.5,47.2,59,875,102.36.231.77,1,ng,Lagos,Lagos,Africa/Lagos,328555,Timeless Network Services Ltd,13,2026-07-08T00:20:44.106Z,2026-12-17T04:30:32.056Z
+http,41.184.92.220,80,http://41.184.92.220:80,anonymous,false,1051,1012.5,77.7,54.4,579,41.184.92.218,1,ng,FCT,Abuja,Africa/Lagos,29091,ipNX Nigeria Limited,11,2026-04-12T22:59:20.773Z,2026-12-17T04:30:51.216Z
+socks4,196.1.182.130,1080,socks4://196.1.182.130:1080,elite,false,4724,2605.5,37.5,52,919,196.1.182.130,1,ng,Lagos,Lagos,Africa/Lagos,37629,eStream Networks,14,2026-07-06T20:02:55.749Z,2026-12-17T04:27:22.779Z
+socks4,154.113.170.145,5678,socks4://154.113.170.145:5678,elite,false,1033,1936.5,11.8,8.9,213,154.113.167.70,1,ng,Lagos,Lagos,Africa/Lagos,37282,Main one Cable Company Nigeria Limited,12,2025-09-07T02:43:09.445Z,2026-12-17T04:28:19.027Z

@@ -1,5 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,284,284.5,100,100,1008,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-16T04:22:39.839Z
-http,54.39.158.138,3128,http://54.39.158.138:3128,anonymous,true,2097,5294,63.6,61.7,901,54.39.158.138,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,17,2026-12-07T23:59:58.307Z,2026-12-16T04:26:56.741Z
-http,173.181.143.245,80,http://173.181.143.245:80,elite,false,3598,4510,42.7,41.2,840,173.181.143.245,1,ca,Alberta,Calgary,America/Edmonton,852,TELUS Communications Inc.,15,2025-09-09T19:49:52.324Z,2026-12-16T04:21:23.848Z
-http,209.97.204.27,8080,http://209.97.204.27:8080,anonymous,false,1948,4104,9.5,18.1,193,209.97.204.2,1,ca,British Columbia,Kelowna,America/Vancouver,912,Hut 8 Mining Corp.,16,2026-12-09T21:23:57.994Z,2026-12-16T04:20:11.996Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,274,259,100,100,1006,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-17T04:29:11.644Z
+http,54.39.158.138,3128,http://54.39.158.138:3128,anonymous,true,5587,3352,70.7,63.1,910,54.39.158.138,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,17,2026-12-07T23:59:58.307Z,2026-12-17T04:24:14.602Z
+http,173.181.142.228,80,http://173.181.142.228:80,elite,false,766,4323,23.8,38.4,729,173.181.142.228,1,ca,Alberta,Calgary,America/Edmonton,852,TELUS Communications Inc.,3,2025-09-10T20:05:19.119Z,2026-12-17T04:27:44.387Z
+http,184.70.113.34,3128,http://184.70.113.34:3128,anonymous,false,4386,2909,36.5,21.3,380,184.70.113.34,1,ca,Alberta,Calgary,America/Edmonton,6327,Shaw Communications,23,2026-08-05T05:21:13.994Z,2026-12-17T04:28:19.116Z

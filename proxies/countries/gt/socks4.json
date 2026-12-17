@@ -6,11 +6,11 @@
     "url": "socks4://181.189.132.74:5678",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 375,
-    "latency_median_ms": 386.5,
-    "uptime_24h": 34.4,
-    "uptime_7d": 39.1,
-    "checks_7d": 791,
+    "latency_ms": 378,
+    "latency_median_ms": 1398.5,
+    "uptime_24h": 46.5,
+    "uptime_7d": 41.4,
+    "checks_7d": 862,
     "exit_ip": "181.189.132.74",
     "exit_shared": 1,
     "country": "gt",
@@ -21,6 +21,6 @@
     "asn_org": "Navega.com S.A.",
     "sources_count": 21,
     "first_seen": "2026-08-08T18:05:33.990Z",
-    "last_checked": "2026-12-16T04:28:21.171Z"
+    "last_checked": "2026-12-17T04:28:23.277Z"
   }
 ]

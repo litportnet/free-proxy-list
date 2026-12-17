@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,160.119.151.50,1080,socks5://160.119.151.50:1080,elite,false,4188,3962,53.6,53.6,56,160.119.151.50,1,ug,Central Region,Kampala,Africa/Kampala,328198,Blue Crane Communications (U) Ltd,11,2026-12-16T18:51:08.233Z,2026-12-17T04:23:46.644Z

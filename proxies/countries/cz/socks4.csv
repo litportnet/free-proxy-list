@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,176.62.226.36,1080,socks4://176.62.226.36:1080,elite,true,659,1725.5,48.1,51,725,176.62.226.36,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-12-09T19:22:54.235Z,2026-12-16T04:28:41.387Z
+socks4,176.62.237.44,1080,socks4://176.62.237.44:1080,elite,false,3662,646.5,56.9,50.6,692,176.62.237.44,1,cz,South Bohemian Region,České Budějovice,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-12-09T17:21:51.196Z,2026-12-17T04:31:40.155Z

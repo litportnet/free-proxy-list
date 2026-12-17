@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,111.88.135.15,1080,socks4://111.88.135.15:1080,elite,true,8782,4565,41.6,41.6,101,111.88.135.15,1,uz,Tashkent,Tashkent,Asia/Tashkent,213479,Cloupard LLC,8,2026-12-15T09:33:36.441Z,2026-12-16T04:26:26.525Z

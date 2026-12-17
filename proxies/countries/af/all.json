@@ -1,40 +1,16 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "111.125.154.22",
-    "port": 1080,
-    "url": "socks4://111.125.154.22:1080",
-    "anonymity": "elite",
-    "https": true,
-    "latency_ms": 1025,
-    "latency_median_ms": 2097,
-    "uptime_24h": 59.3,
-    "uptime_7d": 50.4,
-    "checks_7d": 895,
-    "exit_ip": "111.125.154.22",
-    "exit_shared": 1,
-    "country": "af",
-    "region": "Takhar",
-    "city": "Chāh Āb",
-    "timezone": "Asia/Kabul",
-    "asn": 45178,
-    "asn_org": "ROSHAN",
-    "sources_count": 16,
-    "first_seen": "2026-10-01T22:53:09.008Z",
-    "last_checked": "2026-12-16T04:28:13.889Z"
-  },
-  {
     "protocol": "http",
     "ip": "203.171.115.116",
     "port": 8080,
     "url": "http://203.171.115.116:8080",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 4187,
-    "latency_median_ms": 2463,
-    "uptime_24h": 21.8,
-    "uptime_7d": 15.9,
-    "checks_7d": 359,
+    "latency_ms": 8468,
+    "latency_median_ms": 3203.5,
+    "uptime_24h": 24.1,
+    "uptime_7d": 18.5,
+    "checks_7d": 401,
     "exit_ip": "203.171.115.116",
     "exit_shared": 1,
     "country": "af",
@@ -45,6 +21,6 @@
     "asn_org": "Etisalat Afghan",
     "sources_count": 16,
     "first_seen": "2026-05-21T20:15:23.503Z",
-    "last_checked": "2026-12-16T04:21:51.475Z"
+    "last_checked": "2026-12-17T04:31:05.561Z"
   }
 ]
