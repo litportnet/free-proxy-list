@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.135.69.34,80,http://185.135.69.34:80,elite,false,383,381,95.8,89.5,897,185.135.69.34,1,iq,Baghdad,Baghdad,Asia/Baghdad,205889,Giga Nineveh for internet services Ltd,18,2025-12-06T17:01:45.042Z,2026-12-17T04:23:48.217Z
-http,31.24.252.97,8080,http://31.24.252.97:8080,anonymous,false,4603,4652.5,29.4,26.7,651,93.180.217.21,1,iq,Baghdad,Baghdad,Asia/Baghdad,203217,Horizon Scope Mobile Telecom WLL,21,2026-09-04T20:53:07.282Z,2026-12-17T04:24:29.943Z
+http,185.135.69.34,80,http://185.135.69.34:80,elite,false,371,372,99.3,91.4,913,185.135.69.34,1,iq,Baghdad,Baghdad,Asia/Baghdad,205889,Giga Nineveh for internet services Ltd,18,2025-12-06T17:01:45.042Z,2026-12-18T04:29:38.305Z

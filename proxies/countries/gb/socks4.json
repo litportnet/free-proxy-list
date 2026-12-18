@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks4",
-    "ip": "57.128.249.250",
+    "ip": "5.78.181.0",
     "port": 9052,
-    "url": "socks4://57.128.249.250:9052",
+    "url": "socks4://5.78.181.0:9052",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 776,
-    "latency_median_ms": 909.5,
-    "uptime_24h": 30.2,
-    "uptime_7d": 33.9,
-    "checks_7d": 702,
-    "exit_ip": "31.58.214.171",
+    "https": false,
+    "latency_ms": 2411,
+    "latency_median_ms": 2065.5,
+    "uptime_24h": 48.9,
+    "uptime_7d": 28.4,
+    "checks_7d": 592,
+    "exit_ip": "31.58.214.208",
     "exit_shared": 1,
     "country": "gb",
     "region": "England",
@@ -19,8 +19,8 @@
     "timezone": "Europe/London",
     "asn": 20860,
     "asn_org": "IOMART CLOUD SERVICES LIMITED",
-    "sources_count": 21,
-    "first_seen": "2026-07-31T20:24:15.555Z",
-    "last_checked": "2026-12-17T04:32:28.890Z"
+    "sources_count": 13,
+    "first_seen": "2026-11-11T06:22:09.599Z",
+    "last_checked": "2026-12-18T04:30:47.455Z"
   }
 ]

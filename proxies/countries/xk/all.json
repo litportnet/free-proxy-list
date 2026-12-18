@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "82.114.68.218",
+    "port": 1080,
+    "url": "socks4://82.114.68.218:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 686,
+    "latency_median_ms": 933,
+    "uptime_24h": 69.7,
+    "uptime_7d": 72.5,
+    "checks_7d": 160,
+    "exit_ip": "82.114.68.218",
+    "exit_shared": 1,
+    "country": "xk",
+    "region": "Gjilan",
+    "city": "Vitina",
+    "timezone": "Europe/Belgrade",
+    "asn": 29170,
+    "asn_org": "Kujtesa Net Sh.p.k.",
+    "sources_count": 14,
+    "first_seen": "2026-12-16T23:53:48.050Z",
+    "last_checked": "2026-12-18T04:32:54.561Z"
+  }
+]

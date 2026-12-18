@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,571,548.5,67.8,62,925,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-17T04:28:04.454Z
-http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,5347,6492,56.4,48.8,760,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-17T04:22:40.433Z
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,559,532.5,73.9,64.1,925,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-18T04:30:29.614Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,4591,3108,74.3,49,760,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-18T04:30:32.269Z
+http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,620,2238.5,38.2,40.3,771,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-18T04:24:19.300Z

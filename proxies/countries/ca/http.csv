@@ -1,5 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,274,259,100,100,1006,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-17T04:29:11.644Z
-http,54.39.158.138,3128,http://54.39.158.138:3128,anonymous,true,5587,3352,70.7,63.1,910,54.39.158.138,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,17,2026-12-07T23:59:58.307Z,2026-12-17T04:24:14.602Z
-http,173.181.142.228,80,http://173.181.142.228:80,elite,false,766,4323,23.8,38.4,729,173.181.142.228,1,ca,Alberta,Calgary,America/Edmonton,852,TELUS Communications Inc.,3,2025-09-10T20:05:19.119Z,2026-12-17T04:27:44.387Z
-http,184.70.113.34,3128,http://184.70.113.34:3128,anonymous,false,4386,2909,36.5,21.3,380,184.70.113.34,1,ca,Alberta,Calgary,America/Edmonton,6327,Shaw Communications,23,2026-08-05T05:21:13.994Z,2026-12-17T04:28:19.116Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,276,253,100,100,1005,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-18T04:27:36.948Z
+http,193.202.11.126,20000,http://193.202.11.126:20000,elite,true,3038,1325,82.7,66,94,91.200.212.177,1,ca,Quebec,Montréal,America/Toronto,10753,"Level 3 Parent, LLC",17,2026-11-29T20:17:01.904Z,2026-12-18T04:26:08.874Z
+http,54.39.158.138,3128,http://54.39.158.138:3128,anonymous,true,576,1994,55.3,63.7,898,54.39.158.138,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,17,2026-12-07T23:59:58.307Z,2026-12-18T04:33:21.097Z
+http,148.113.202.99,3128,http://148.113.202.99:3128,anonymous,false,1110,2145,54.7,39.6,723,148.113.202.99,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,14,2026-07-06T09:10:05.787Z,2026-12-18T04:23:59.452Z
+http,51.222.97.87,8080,http://51.222.97.87:8080,elite,true,645,606.5,8.3,,45,51.79.64.240,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,5,2026-06-14T03:17:06.127Z,2026-12-18T04:25:15.131Z

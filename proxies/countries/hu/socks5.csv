@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,80.98.239.126,1080,socks5://80.98.239.126:1080,elite,true,3903,1903,38.1,35.7,524,80.98.239.126,1,hu,Pest County,Monor,Europe/Budapest,21334,2Connect Telecommunications Infrastructure & Network Services Ltd.,15,2026-12-11T22:50:03.720Z,2026-12-17T04:26:44.492Z
+socks5,185.47.162.118,1080,socks5://185.47.162.118:1080,elite,false,4251,1775,51.9,51.9,133,185.47.162.118,1,hu,Bács-Kiskun,Baja,Europe/Budapest,47169,Pro-M Zrt.,14,2026-12-17T04:56:22.033Z,2026-12-18T04:26:55.622Z

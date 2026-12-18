@@ -6,11 +6,11 @@
     "url": "socks4://82.132.19.108:4153",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 676,
-    "latency_median_ms": 673,
-    "uptime_24h": 60.7,
-    "uptime_7d": 52.8,
-    "checks_7d": 901,
+    "latency_ms": 675,
+    "latency_median_ms": 668,
+    "uptime_24h": 65.9,
+    "uptime_7d": 54.2,
+    "checks_7d": 896,
     "exit_ip": "82.132.19.108",
     "exit_shared": 1,
     "country": "hr",
@@ -21,6 +21,6 @@
     "asn_org": "Croatian Academic and Research Network",
     "sources_count": 11,
     "first_seen": "2025-09-04T23:01:27.495Z",
-    "last_checked": "2026-12-17T04:28:31.058Z"
+    "last_checked": "2026-12-18T04:33:35.202Z"
   }
 ]

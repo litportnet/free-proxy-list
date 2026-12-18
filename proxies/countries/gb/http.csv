@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,538,475.5,92.3,96.9,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-17T04:22:28.927Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,1473,415.5,99.3,96.8,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-18T04:30:38.606Z
+http,81.168.119.85,5443,http://81.168.119.85:5443,elite,false,4726,3270.5,40.4,25.4,185,81.168.119.85,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,21,2026-08-15T13:34:39.246Z,2026-12-18T04:29:44.791Z

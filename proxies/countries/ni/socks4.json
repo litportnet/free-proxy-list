@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks4://170.80.16.67:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 1487,
-    "latency_median_ms": 477.5,
-    "uptime_24h": 87.2,
-    "uptime_7d": null,
-    "checks_7d": 39,
+    "https": true,
+    "latency_ms": 452,
+    "latency_median_ms": 466,
+    "uptime_24h": 65.5,
+    "uptime_7d": 70.2,
+    "checks_7d": 181,
     "exit_ip": "170.80.16.67",
     "exit_shared": 1,
     "country": "ni",
@@ -19,8 +19,8 @@
     "timezone": "America/Managua",
     "asn": 52468,
     "asn_org": "UFINET PANAMA S.A.",
-    "sources_count": 12,
+    "sources_count": 15,
     "first_seen": "2026-12-16T21:52:44.307Z",
-    "last_checked": "2026-12-17T04:22:21.516Z"
+    "last_checked": "2026-12-18T04:26:16.411Z"
   }
 ]

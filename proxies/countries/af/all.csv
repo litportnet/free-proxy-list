@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,203.171.115.116,8080,http://203.171.115.116:8080,anonymous,false,8468,3203.5,24.1,18.5,401,203.171.115.116,1,af,Sar-e Pol Province,Sōzmah Qal‘ah,Asia/Kabul,131284,Etisalat Afghan,16,2026-05-21T20:15:23.503Z,2026-12-17T04:31:05.561Z
+socks4,111.125.154.22,1080,socks4://111.125.154.22:1080,elite,false,1049,1101,61.4,51.2,937,111.125.154.22,1,af,Takhar,Chāh Āb,Asia/Kabul,45178,ROSHAN,16,2026-10-01T22:53:09.008Z,2026-12-18T04:25:20.513Z

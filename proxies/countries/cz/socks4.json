@@ -1,16 +1,40 @@
 [
   {
     "protocol": "socks4",
+    "ip": "176.62.237.107",
+    "port": 1080,
+    "url": "socks4://176.62.237.107:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 727,
+    "latency_median_ms": 993,
+    "uptime_24h": 64.1,
+    "uptime_7d": 66.3,
+    "checks_7d": 175,
+    "exit_ip": "176.62.237.107",
+    "exit_shared": 1,
+    "country": "cz",
+    "region": "South Bohemian Region",
+    "city": "České Budějovice",
+    "timezone": "Europe/Prague",
+    "asn": 49985,
+    "asn_org": "IP4ISP z.s.p.o",
+    "sources_count": 15,
+    "first_seen": "2026-12-16T22:53:17.091Z",
+    "last_checked": "2026-12-18T04:26:04.058Z"
+  },
+  {
+    "protocol": "socks4",
     "ip": "176.62.237.44",
     "port": 1080,
     "url": "socks4://176.62.237.44:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 3662,
-    "latency_median_ms": 646.5,
-    "uptime_24h": 56.9,
-    "uptime_7d": 50.6,
-    "checks_7d": 692,
+    "latency_ms": 1016,
+    "latency_median_ms": 1670,
+    "uptime_24h": 56.7,
+    "uptime_7d": 50.5,
+    "checks_7d": 691,
     "exit_ip": "176.62.237.44",
     "exit_shared": 1,
     "country": "cz",
@@ -21,6 +45,6 @@
     "asn_org": "IP4ISP z.s.p.o",
     "sources_count": 15,
     "first_seen": "2026-12-09T17:21:51.196Z",
-    "last_checked": "2026-12-17T04:31:40.155Z"
+    "last_checked": "2026-12-18T04:27:12.376Z"
   }
 ]

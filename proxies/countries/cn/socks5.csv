@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,117.50.223.75,1080,socks5://117.50.223.75:1080,elite,false,3945,3400.5,44.3,33.7,689,117.50.223.75,1,cn,Beijing,Beijing,Asia/Shanghai,23724,"IDC, China Telecommunications Corporation",14,2026-11-18T05:50:21.886Z,2026-12-17T04:30:00.450Z
-socks5,120.133.82.62,44223,socks5://120.133.82.62:44223,elite,false,6587,7277.5,9.1,6,84,117.39.42.101,1,cn,Shaanxi,Xi’an,Asia/Shanghai,4134,CHINANET BACKBONE,8,2026-04-14T01:27:04.370Z,2026-12-17T04:29:42.878Z

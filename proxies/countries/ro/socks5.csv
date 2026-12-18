@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,31.14.20.246,1080,socks5://31.14.20.246:1080,elite,false,4389,4504,27.5,35.2,810,31.14.20.246,1,ro,Buzău County,Buzău,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-10T03:27:09.131Z,2026-12-17T04:24:24.124Z
-socks5,81.196.198.208,1080,socks5://81.196.198.208:1080,elite,false,937,1496.5,34.8,30.7,755,81.196.198.208,1,ro,Galați County,Galaţi,Europe/Bucharest,8708,DIGI ROMANIA S.A.,15,2026-12-06T02:36:09.876Z,2026-12-17T04:31:21.657Z
+socks5,109.100.133.66,1080,socks5://109.100.133.66:1080,elite,false,860,1830,37.2,45.7,906,109.100.133.66,1,ro,Hunedoara County,Hunedoara,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-07T00:47:48.523Z,2026-12-18T04:25:32.272Z
+socks5,31.14.20.246,1080,socks5://31.14.20.246:1080,elite,false,3453,4095.5,24.2,32.6,768,31.14.20.246,1,ro,Buzău County,Buzău,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-10T03:27:09.131Z,2026-12-18T04:24:21.472Z
+socks5,81.196.198.208,1080,socks5://81.196.198.208:1080,elite,false,1011,3957,33,31.6,765,81.196.198.208,1,ro,Galați County,Galaţi,Europe/Bucharest,8708,DIGI ROMANIA S.A.,15,2026-12-06T02:36:09.876Z,2026-12-18T04:23:05.780Z
+socks5,5.78.181.0,9052,socks5://5.78.181.0:9052,elite,true,1240,1477.5,49.6,31.3,648,45.128.116.4,1,ro,Giurgiu County,Giurgiu,Europe/Bucharest,51177,THC PROJECTS SRL,13,2026-11-11T06:22:10.001Z,2026-12-18T04:23:54.096Z
+socks5,57.128.231.218,1008,socks5://57.128.231.218:1008,elite,true,3654,1118.5,100,,3,135.136.63.224,2,ro,Bucharest,Bucharest,Europe/Bucharest,9009,M247 Europe SRL,14,2026-09-22T17:22:01.575Z,2026-12-18T04:30:36.511Z

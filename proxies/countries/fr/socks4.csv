@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,541,546.5,100,88.4,292,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,13,2026-12-04T10:14:51.449Z,2026-12-17T04:28:26.400Z
-socks4,157.90.113.23,9052,socks4://157.90.113.23:9052,elite,true,942,1145.5,38.7,36.5,463,77.207.22.214,1,fr,Hauts-de-France,Dreslincourt,Europe/Paris,15557,Societe Francaise Du Radiotelephone - SFR SA,20,2026-08-01T19:38:38.199Z,2026-12-17T04:30:58.903Z
+socks4,137.74.12.203,1080,socks4://137.74.12.203:1080,elite,true,550,550.5,93.7,86,293,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,13,2026-12-04T10:14:51.449Z,2026-12-18T04:29:46.108Z

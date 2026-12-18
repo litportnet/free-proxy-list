@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,188.164.201.197,666,http://188.164.201.197:666,elite,false,5192,5844.5,20.6,19.5,348,188.164.201.197,1,gr,Central Macedonia,Thérmi,Europe/Athens,50919,INTERWORKS Single Member S.A.,25,2026-09-04T02:42:25.516Z,2026-12-17T04:26:51.347Z
+http,150.140.148.235,80,http://150.140.148.235:80,elite,false,9574,4440,32.5,31.1,700,150.140.148.235,1,gr,West Greece,Pátra,Europe/Athens,5408,National Infrastructures for Research and Technology S.A.,18,2026-07-09T22:46:02.146Z,2026-12-18T04:28:00.549Z

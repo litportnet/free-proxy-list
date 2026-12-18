@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,192.141.165.131,999,http://192.141.165.131:999,anonymous,false,3506,3595,22.7,14.8,263,192.141.165.131,1,hn,Olancho Department,Catacamas,America/Tegucigalpa,265788,Denis Javier Rodríguez Guzmán(BRYMANET),26,2026-09-04T08:46:35.606Z,2026-12-17T04:26:57.691Z
-http,45.190.184.105,8080,http://45.190.184.105:8080,anonymous,false,1582,2503,20,14,286,45.190.184.105,1,hn,Cortés Department,San Pedro Sula,America/Tegucigalpa,52468,UFINET PANAMA S.A.,19,2026-10-14T05:27:53.295Z,2026-12-17T04:23:46.099Z
+http,179.49.113.230,999,http://179.49.113.230:999,anonymous,false,3360,4058.5,26.8,28.9,664,190.61.37.142,1,hn,Francisco Morazán Department,Tegucigalpa,America/Tegucigalpa,52468,UFINET PANAMA S.A.,22,2025-09-05T20:06:10.822Z,2026-12-18T04:26:22.834Z

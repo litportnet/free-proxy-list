@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,77.76.158.243,1080,socks5://77.76.158.243:1080,elite,false,860,1001,35.6,32.5,799,77.76.158.243,1,bg,Vratsa,Kozloduy,Europe/Sofia,31029,M-REAL NET Ltd.,15,2026-12-09T02:13:52.504Z,2026-12-17T04:26:00.932Z
+socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,4001,4000,41.7,40.1,867,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,15,2026-12-10T02:26:37.276Z,2026-12-18T04:28:05.927Z

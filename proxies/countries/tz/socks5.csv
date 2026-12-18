@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,165.16.192.205,1080,socks5://165.16.192.205:1080,elite,false,2803,2781.5,21.7,9.2,109,41.175.45.10,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,30844,Liquid Telecommunications Ltd,20,2026-05-10T13:59:06.786Z,2026-12-17T04:26:15.176Z
+socks5,41.75.211.54,1080,socks5://41.75.211.54:1080,elite,false,1930,2614,5.3,11.6,181,41.75.211.54,1,tz,Mtwara,Mtwara,Africa/Dar_es_Salaam,37133,Airtel Tanzania,15,2026-11-30T01:19:54.481Z,2026-12-18T04:27:59.491Z

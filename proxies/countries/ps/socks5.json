@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks5",
-    "ip": "213.6.193.90",
+    "ip": "213.6.193.82",
     "port": 1080,
-    "url": "socks5://213.6.193.90:1080",
+    "url": "socks5://213.6.193.82:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 980,
-    "latency_median_ms": 1990,
-    "uptime_24h": 36,
-    "uptime_7d": 41.5,
-    "checks_7d": 873,
-    "exit_ip": "213.6.193.90",
+    "https": true,
+    "latency_ms": 2044,
+    "latency_median_ms": 2040,
+    "uptime_24h": 57.5,
+    "uptime_7d": 57.7,
+    "checks_7d": 149,
+    "exit_ip": "213.6.193.82",
     "exit_shared": 1,
     "country": "ps",
     "region": "Gaza Strip",
@@ -19,8 +19,8 @@
     "timezone": "Asia/Gaza",
     "asn": 12975,
     "asn_org": "PALTEL Autonomous System",
-    "sources_count": 15,
-    "first_seen": "2026-12-09T15:20:42.281Z",
-    "last_checked": "2026-12-17T04:21:40.727Z"
+    "sources_count": 14,
+    "first_seen": "2026-12-17T01:54:50.534Z",
+    "last_checked": "2026-12-18T04:27:39.094Z"
   }
 ]

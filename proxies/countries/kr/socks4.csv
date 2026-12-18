@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,885,926.5,88.7,93.2,1000,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-17T04:32:46.476Z
-socks4,121.139.218.165,43295,socks4://121.139.218.165:43295,elite,true,3946,1444,63.2,57.8,895,121.139.218.165,1,kr,Gyeonggi-do,Ansan-si,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:49:05.991Z,2026-12-17T04:27:03.461Z
-socks4,152.70.237.238,3128,socks4://152.70.237.238:3128,elite,true,1143,2110.5,43.3,37.4,784,104.28.217.216,2,kr,Incheon,Incheon,Asia/Seoul,13335,"Cloudflare, Inc.",20,2026-03-18T10:32:34.347Z,2026-12-17T04:25:46.063Z
+socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,1876,918.5,86.8,91.6,1001,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-18T04:31:18.170Z
+socks4,114.108.177.104,60984,socks4://114.108.177.104:60984,elite,false,8119,3928,30.5,49,887,114.108.177.104,1,kr,Seoul,Seoul,Asia/Seoul,3786,LG DACOM Corporation,21,2025-09-04T23:48:54.923Z,2026-12-18T04:28:03.759Z
+socks4,152.70.237.238,3128,socks4://152.70.237.238:3128,elite,false,8738,1595,43.3,39,829,104.28.249.212,1,kr,Incheon,Incheon,Asia/Seoul,13335,"Cloudflare, Inc.",20,2026-03-18T10:32:34.347Z,2026-12-18T04:23:20.721Z

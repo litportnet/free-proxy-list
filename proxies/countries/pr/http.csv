@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,67.206.213.202,3120,http://67.206.213.202:3120,anonymous,false,3339,4021.5,27.5,18.5,362,67.206.213.202,2,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,23,2025-09-05T00:23:48.169Z,2026-12-18T04:32:20.307Z
+http,200.5.26.3,8087,http://200.5.26.3:8087,anonymous,false,4750,2918.5,27.9,16.6,217,200.5.26.1,2,pr,Yauco,Yauco,America/Puerto_Rico,401436,Dimelo Network,16,2026-07-04T13:34:06.174Z,2026-12-18T04:33:16.905Z
+http,72.46.158.193,8087,http://72.46.158.193:8087,anonymous,true,4782,3303.5,17.8,9,133,200.5.26.1,2,pr,Yauco,Yauco,America/Puerto_Rico,401436,Dimelo Network,15,2026-07-04T13:36:29.274Z,2026-12-18T04:26:06.732Z

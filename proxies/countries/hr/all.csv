@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,82.132.19.108,4153,socks4://82.132.19.108:4153,elite,true,676,673,60.7,52.8,901,82.132.19.108,1,hr,Krapina-Zagorje,Oroslavje,Europe/Zagreb,2108,Croatian Academic and Research Network,11,2025-09-04T23:01:27.495Z,2026-12-17T04:28:31.058Z
+socks4,82.132.19.108,4153,socks4://82.132.19.108:4153,elite,true,675,668,65.9,54.2,896,82.132.19.108,1,hr,Krapina-Zagorje,Oroslavje,Europe/Zagreb,2108,Croatian Academic and Research Network,11,2025-09-04T23:01:27.495Z,2026-12-18T04:33:35.202Z
+http,188.129.8.242,81,http://188.129.8.242:81,elite,false,3458,4302,25.4,23.4,544,188.129.8.242,1,hr,Primorje-Gorski Kotar,Rijeka,Europe/Zagreb,29485,A1 Hrvatska d.o.o.,19,2026-06-14T10:16:56.085Z,2026-12-18T04:29:15.846Z
+socks5,91.208.100.71,1080,socks5://91.208.100.71:1080,elite,false,3900,1911,26.1,19,195,91.208.100.71,1,hr,Vukovar-Srijem,Vukovar,Europe/Zagreb,205774,TONET TELEKOM d.o.o.,14,2026-12-07T14:55:18.790Z,2026-12-18T04:24:20.414Z

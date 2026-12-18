@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,212.112.105.250,1080,socks5://212.112.105.250:1080,elite,true,2292,3911.5,39.3,27.9,470,212.112.105.250,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-08T02:01:08.737Z,2026-12-18T04:25:37.193Z

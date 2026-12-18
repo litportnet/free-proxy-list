@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,false,7537,5923,54.8,42.2,885,104.193.135.101,2,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-17T04:32:12.823Z
+socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,false,5473,5634.5,42.9,42.8,879,104.193.135.101,1,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-18T04:33:32.062Z
+socks5,38.188.49.154,1080,socks5://38.188.49.154:1080,elite,false,2166,3650.5,24.1,20.3,246,38.188.49.153,2,ca,Ontario,Toronto,America/Toronto,174,"Cogent Communications, LLC",14,2026-12-02T08:48:49.810Z,2026-12-18T04:25:03.803Z
+socks5,38.188.49.153,1080,socks5://38.188.49.153:1080,elite,false,5586,4793,22.9,15.2,211,38.188.49.153,2,ca,Ontario,Toronto,America/Toronto,174,"Cogent Communications, LLC",14,2026-12-02T12:51:02.630Z,2026-12-18T04:30:21.885Z

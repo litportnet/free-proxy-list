@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "170.80.19.146",
+    "port": 1080,
+    "url": "socks5://170.80.19.146:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1677,
+    "latency_median_ms": 3761,
+    "uptime_24h": 52.2,
+    "uptime_7d": 57.7,
+    "checks_7d": 168,
+    "exit_ip": "170.80.19.146",
+    "exit_shared": 1,
+    "country": "ni",
+    "region": "Managua Department",
+    "city": "Managua",
+    "timezone": "America/Managua",
+    "asn": 52468,
+    "asn_org": "UFINET PANAMA S.A.",
+    "sources_count": 14,
+    "first_seen": "2026-12-16T22:53:15.455Z",
+    "last_checked": "2026-12-18T04:33:24.749Z"
+  }
+]
