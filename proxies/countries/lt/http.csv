@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,7148,7391.5,41.1,40,788,84.55.46.85,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-18T04:27:49.875Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,644,557,59.2,38.7,745,84.55.46.85,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-19T04:29:48.163Z
+http,85.143.71.188,10808,http://85.143.71.188:10808,elite,true,2724,1662.5,41.7,20.6,218,89.124.11.17,2,lt,Vilnius,Vilnius,Europe/Vilnius,215373,Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,16,2026-11-20T07:16:26.371Z,2026-12-19T04:24:44.850Z
+http,88.119.139.237,53281,http://88.119.139.237:53281,anonymous,false,3988,3782.5,28,16.4,195,88.119.139.237,1,lt,Klaipėda County,Klaipėda,Europe/Vilnius,8764,"Telia Lietuva, AB",28,2025-09-10T20:03:31.003Z,2026-12-19T04:25:38.487Z

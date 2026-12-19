@@ -5,12 +5,12 @@
     "port": 1088,
     "url": "socks4://220.132.41.160:1088",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 993,
-    "latency_median_ms": 2029.5,
-    "uptime_24h": 71.2,
-    "uptime_7d": 49.2,
-    "checks_7d": 907,
+    "https": false,
+    "latency_ms": 1049,
+    "latency_median_ms": 3059.5,
+    "uptime_24h": 72.7,
+    "uptime_7d": 53.2,
+    "checks_7d": 918,
     "exit_ip": "220.132.41.160",
     "exit_shared": 1,
     "country": "tw",
@@ -21,7 +21,7 @@
     "asn_org": "Data Communication Business Group",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:49:14.627Z",
-    "last_checked": "2026-12-18T04:26:55.629Z"
+    "last_checked": "2026-12-19T04:26:57.014Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 60909,
     "url": "socks4://211.22.151.163:60909",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 2009,
-    "latency_median_ms": 2011,
-    "uptime_24h": 52.6,
-    "uptime_7d": 44.5,
-    "checks_7d": 845,
+    "https": false,
+    "latency_ms": 939,
+    "latency_median_ms": 1506.5,
+    "uptime_24h": 61.3,
+    "uptime_7d": 48.5,
+    "checks_7d": 872,
     "exit_ip": "106.104.177.158",
     "exit_shared": 1,
     "country": "tw",
@@ -45,6 +45,6 @@
     "asn_org": "Digital United Inc.",
     "sources_count": 16,
     "first_seen": "2026-11-24T19:13:17.372Z",
-    "last_checked": "2026-12-18T04:23:36.266Z"
+    "last_checked": "2026-12-19T04:29:39.023Z"
   }
 ]

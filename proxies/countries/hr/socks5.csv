@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,91.208.100.71,1080,socks5://91.208.100.71:1080,elite,false,3900,1911,26.1,19,195,91.208.100.71,1,hr,Vukovar-Srijem,Vukovar,Europe/Zagreb,205774,TONET TELEKOM d.o.o.,14,2026-12-07T14:55:18.790Z,2026-12-18T04:24:20.414Z

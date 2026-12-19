@@ -6,11 +6,11 @@
     "url": "socks4://41.75.123.101:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 4444,
-    "latency_median_ms": 1935,
-    "uptime_24h": 59.7,
-    "uptime_7d": 59.7,
-    "checks_7d": 67,
+    "latency_ms": 1421,
+    "latency_median_ms": 3454.5,
+    "uptime_24h": 50,
+    "uptime_7d": 53,
+    "checks_7d": 198,
     "exit_ip": "41.75.123.101",
     "exit_shared": 1,
     "country": "mw",
@@ -19,9 +19,9 @@
     "timezone": "Africa/Blantyre",
     "asn": 37187,
     "asn_org": "Inq. Digital Limited",
-    "sources_count": 7,
+    "sources_count": 9,
     "first_seen": "2026-11-11T22:30:52.110Z",
-    "last_checked": "2026-12-18T04:30:05.693Z"
+    "last_checked": "2026-12-19T04:26:25.730Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 60606,
     "url": "socks4://41.190.92.50:60606",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 6441,
-    "latency_median_ms": 5717,
-    "uptime_24h": 38.7,
-    "uptime_7d": 45.6,
-    "checks_7d": 877,
+    "https": true,
+    "latency_ms": 2700,
+    "latency_median_ms": 4301,
+    "uptime_24h": 35.4,
+    "uptime_7d": 45.1,
+    "checks_7d": 834,
     "exit_ip": "41.190.92.50",
     "exit_shared": 1,
     "country": "mw",
@@ -45,6 +45,6 @@
     "asn_org": "Inq. Digital Limited",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:49:14.559Z",
-    "last_checked": "2026-12-18T04:26:30.895Z"
+    "last_checked": "2026-12-19T04:30:44.893Z"
   }
 ]

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,true,581,2608.5,60.4,59.7,952,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2026-12-19T04:23:54.974Z
+socks4,200.62.236.154,1080,socks4://200.62.236.154:1080,elite,false,7942,3699.5,36.1,42.2,861,200.62.236.154,1,pe,Ancash,Sihuas,America/Lima,12252,America Movil Peru S.A.C.,14,2026-12-10T19:35:39.549Z,2026-12-19T04:23:05.224Z
+socks4,190.43.92.37,1080,socks4://190.43.92.37:1080,elite,false,1838,2804,50.6,41.7,449,190.43.92.37,2,pe,Tacna,Tacna,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-12-14T06:19:15.188Z,2026-12-19T04:25:43.356Z

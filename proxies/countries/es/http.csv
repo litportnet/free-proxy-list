@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,459,455.5,98.6,95.6,1000,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2026-12-18T04:31:16.096Z
-http,185.174.80.7,3128,http://185.174.80.7:3128,anonymous,false,3587,2461,36.7,27.8,580,185.174.80.7,1,es,Andalusia,Barbate,Europe/Madrid,206853,NOLU NETWORK S.L.,18,2026-08-20T00:46:23.768Z,2026-12-18T04:24:39.070Z
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,480,475.5,100,100,1005,104.22.180.11,1,es,Catalonia,Barcelona,Europe/Madrid,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-19T04:28:11.449Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,453,452,97.9,96.9,1001,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2026-12-19T04:29:36.318Z
+http,45.13.185.217,3128,http://45.13.185.217:3128,anonymous,true,4756,4133,38.2,19.7,193,45.13.185.217,1,es,Madrid,Madrid,Europe/Madrid,201446,Soluciones web on line s.l.,13,2026-04-12T14:54:58.724Z,2026-12-19T04:29:40.655Z
+http,2.139.41.14,3128,http://2.139.41.14:3128,anonymous,false,5984,4268,23.8,16.1,330,2.139.41.14,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,24,2026-09-19T02:36:24.799Z,2026-12-19T04:30:10.802Z
+http,185.202.165.1,53281,http://185.202.165.1:53281,elite,false,2474,3841,23.3,10.3,156,185.44.232.30,1,es,Madrid,Alcobendas,Europe/Madrid,200845,"AVATEL TELECOM, SA",26,2025-09-10T21:05:10.064Z,2026-12-19T04:21:14.498Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "192.109.219.92",
+    "port": 1080,
+    "url": "socks5://192.109.219.92:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1942,
+    "latency_median_ms": 1926,
+    "uptime_24h": 62.1,
+    "uptime_7d": 61.4,
+    "checks_7d": 189,
+    "exit_ip": "192.109.219.92",
+    "exit_shared": 1,
+    "country": "al",
+    "region": "Lezhë County",
+    "city": "Mamurras",
+    "timezone": "Europe/Tirane",
+    "asn": 207876,
+    "asn_org": "Roland Delia trading as NEWAVE",
+    "sources_count": 15,
+    "first_seen": "2026-12-17T20:04:23.946Z",
+    "last_checked": "2026-12-19T04:22:49.568Z"
+  }
+]

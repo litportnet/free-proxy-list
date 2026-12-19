@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,202.69.63.102,1080,socks5://202.69.63.102:1080,elite,false,2803,5111,40.6,35.4,520,202.69.63.98,1,pk,Islamabad,Alipur,Asia/Karachi,23750,GERRYS INFORMATION TECHNOLOGY PVT LTD.,15,2026-12-12T20:01:12.213Z,2026-12-18T04:31:16.098Z
-socks5,110.38.233.122,1080,socks5://110.38.233.122:1080,elite,false,2539,2820.5,37.6,27.3,657,110.38.233.122,1,pk,Khyber Pakhtunkhwa,Peshawar,Asia/Karachi,38264,National WiMAX/IMS environment,16,2026-10-07T23:08:55.787Z,2026-12-18T04:31:54.893Z
+socks5,110.39.13.162,1080,socks5://110.39.13.162:1080,elite,false,1618,2416.5,49.2,30.3,439,110.39.13.162,1,pk,Punjab,Lahore,Asia/Karachi,38264,National WiMAX/IMS environment,16,2026-10-09T06:25:20.908Z,2026-12-19T04:26:09.156Z
+socks5,103.100.188.21,1080,socks5://103.100.188.21:1080,elite,false,4042,3469,12.5,26.1,471,103.100.188.21,1,pk,Punjab,Lahore,Asia/Karachi,17911,Brain Telecommunication Ltd.,15,2026-12-11T03:39:56.532Z,2026-12-19T04:27:30.256Z
+socks5,149.40.242.118,1080,socks5://149.40.242.118:1080,elite,true,4507,1990,30.1,21.6,468,149.40.242.118,1,pk,Punjab,Lahore,Asia/Karachi,174,"Cogent Communications, LLC",15,2026-10-13T21:23:42.316Z,2026-12-19T04:23:40.025Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "213.6.240.211",
+    "port": 18000,
+    "url": "http://213.6.240.211:18000",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 5487,
+    "latency_median_ms": 3539,
+    "uptime_24h": 15.7,
+    "uptime_7d": 12.3,
+    "checks_7d": 219,
+    "exit_ip": "213.6.240.211",
+    "exit_shared": 1,
+    "country": "ps",
+    "region": "Gaza Strip",
+    "city": "An Nuşayrāt",
+    "timezone": "Asia/Gaza",
+    "asn": 12975,
+    "asn_org": "PALTEL Autonomous System",
+    "sources_count": 23,
+    "first_seen": "2026-08-27T14:23:32.480Z",
+    "last_checked": "2026-12-19T04:25:23.053Z"
+  }
+]

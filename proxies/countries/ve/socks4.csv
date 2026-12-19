@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,200.8.235.10,4145,socks4://200.8.235.10:4145,elite,true,1080,419.5,65.6,55.9,700,200.8.235.10,1,ve,Aragua,Maracay,America/Caracas,21826,Corporación Telemic C.A.,20,2026-07-08T04:22:20.090Z,2026-12-18T04:26:55.105Z
+socks4,200.8.235.10,4145,socks4://200.8.235.10:4145,elite,true,377,399.5,75.7,61.6,749,200.8.235.10,1,ve,Aragua,Maracay,America/Caracas,21826,Corporación Telemic C.A.,20,2026-07-08T04:22:20.090Z,2026-12-19T04:26:10.758Z
+socks4,170.254.173.6,1080,socks4://170.254.173.6:1080,elite,true,573,1537.5,49.2,41.6,853,170.254.173.6,1,ve,Monagas,Maturín,America/Caracas,265641,TELECOMUNICACIONES ROCARLI C.A (CIX BROADBAND),20,2026-07-05T16:48:25.056Z,2026-12-19T04:27:13.094Z
+socks4,190.103.29.245,4145,socks4://190.103.29.245:4145,elite,false,3415,2470,14.6,8.6,140,190.120.248.32,1,ve,Distrito Federal,Caracas,America/Caracas,264628,"CORPORACION FIBEX TELECOM, C.A.",12,2025-09-08T17:35:48.760Z,2026-12-19T04:25:28.390Z

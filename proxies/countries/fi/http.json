@@ -6,12 +6,12 @@
     "url": "http://77.221.142.205:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 673,
-    "latency_median_ms": 654,
-    "uptime_24h": 100,
-    "uptime_7d": 100,
-    "checks_7d": 1005,
-    "exit_ip": "162.158.238.63",
+    "latency_ms": 623,
+    "latency_median_ms": 617,
+    "uptime_24h": 99.3,
+    "uptime_7d": 99.9,
+    "checks_7d": 1007,
+    "exit_ip": "104.22.167.38",
     "exit_shared": 1,
     "country": "fi",
     "region": "Uusimaa",
@@ -21,7 +21,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 3,
     "first_seen": "2026-09-18T15:36:04.858Z",
-    "last_checked": "2026-12-18T04:32:50.404Z"
+    "last_checked": "2026-12-19T04:24:51.200Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://185.76.242.207:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 743,
-    "latency_median_ms": 715,
-    "uptime_24h": 100,
-    "uptime_7d": 96.8,
-    "checks_7d": 564,
+    "latency_ms": 773,
+    "latency_median_ms": 727.5,
+    "uptime_24h": 95.1,
+    "uptime_7d": 96.5,
+    "checks_7d": 707,
     "exit_ip": "185.230.190.76",
     "exit_shared": 1,
     "country": "fi",
@@ -45,6 +45,6 @@
     "asn_org": "LIVI HOSTING LTD",
     "sources_count": 13,
     "first_seen": "2026-12-14T05:18:44.380Z",
-    "last_checked": "2026-12-18T04:25:58.677Z"
+    "last_checked": "2026-12-19T04:27:04.592Z"
   }
 ]

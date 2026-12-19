@@ -5,12 +5,12 @@
     "port": 39593,
     "url": "socks4://205.177.85.130:39593",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 746,
-    "latency_median_ms": 792,
-    "uptime_24h": 55.6,
-    "uptime_7d": 48.6,
-    "checks_7d": 921,
+    "https": true,
+    "latency_ms": 1220,
+    "latency_median_ms": 779,
+    "uptime_24h": 53.2,
+    "uptime_7d": 48.9,
+    "checks_7d": 933,
     "exit_ip": "205.177.85.130",
     "exit_shared": 1,
     "country": "jp",
@@ -21,7 +21,7 @@
     "asn_org": "CDS Global Cloud Co., Ltd",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:48:53.699Z",
-    "last_checked": "2026-12-18T04:30:00.871Z"
+    "last_checked": "2026-12-19T04:30:25.352Z"
   },
   {
     "protocol": "socks4",
@@ -30,11 +30,11 @@
     "url": "socks4://43.163.219.10:20000",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 773,
-    "latency_median_ms": 852,
-    "uptime_24h": 32,
-    "uptime_7d": 31.7,
-    "checks_7d": 692,
+    "latency_ms": 750,
+    "latency_median_ms": 801.5,
+    "uptime_24h": 42.4,
+    "uptime_7d": 33.5,
+    "checks_7d": 719,
     "exit_ip": "43.163.219.10",
     "exit_shared": 1,
     "country": "jp",
@@ -45,6 +45,6 @@
     "asn_org": "Tencent Building, Kejizhongyi Avenue",
     "sources_count": 13,
     "first_seen": "2026-03-19T19:50:21.621Z",
-    "last_checked": "2026-12-18T04:29:45.598Z"
+    "last_checked": "2026-12-19T04:26:24.659Z"
   }
 ]

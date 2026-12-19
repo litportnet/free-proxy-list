@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,170.80.19.146,1080,socks5://170.80.19.146:1080,elite,false,1677,3761,52.2,57.7,168,170.80.19.146,1,ni,Managua Department,Managua,America/Managua,52468,UFINET PANAMA S.A.,14,2026-12-16T22:53:15.455Z,2026-12-18T04:33:24.749Z
+socks5,170.80.19.146,1080,socks5://170.80.19.146:1080,elite,true,1154,1036,53.6,55.7,305,170.80.19.146,1,ni,Managua Department,Managua,America/Managua,52468,UFINET PANAMA S.A.,14,2026-12-16T22:53:15.455Z,2026-12-19T04:26:24.142Z

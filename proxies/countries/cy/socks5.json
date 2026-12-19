@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "213.7.200.177",
+    "port": 1080,
+    "url": "socks5://213.7.200.177:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 4094,
+    "latency_median_ms": 4061,
+    "uptime_24h": 38.7,
+    "uptime_7d": 44,
+    "checks_7d": 402,
+    "exit_ip": "213.7.200.177",
+    "exit_shared": 1,
+    "country": "cy",
+    "region": "Nicosia",
+    "city": "Nicosia",
+    "timezone": "Asia/Nicosia",
+    "asn": 6866,
+    "asn_org": "Cyprus Telecommunications Authority",
+    "sources_count": 14,
+    "first_seen": "2026-12-16T02:42:38.877Z",
+    "last_checked": "2026-12-19T04:30:08.094Z"
+  }
+]

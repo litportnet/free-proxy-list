@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,170.80.16.67,1080,socks4://170.80.16.67:1080,elite,true,452,466,65.5,70.2,181,170.80.16.67,1,ni,Managua Department,Managua,America/Managua,52468,UFINET PANAMA S.A.,15,2026-12-16T21:52:44.307Z,2026-12-18T04:26:16.411Z

@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,137.74.12.203,1080,socks5://137.74.12.203:1080,elite,true,653,750,92.4,81.5,362,137.74.12.203,2,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,14,2026-12-04T10:14:51.782Z,2026-12-18T04:24:45.506Z
-socks5,206.124.111.53,1080,socks5://206.124.111.53:1080,elite,true,7772,3733,50.8,42.6,618,206.124.111.53,1,fr,Auvergne-Rhône-Alpes,Feigères,Europe/Paris,25540,Alphalink SASU,15,2026-12-07T06:51:02.543Z,2026-12-18T04:27:20.407Z

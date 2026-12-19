@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,92.62.74.75,1080,socks4://92.62.74.75:1080,elite,false,2070,2137,42.5,48.4,857,92.62.74.75,1,kg,Bishkek,Bishkek,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:46.376Z,2026-12-18T04:30:23.961Z
-socks5,212.112.105.250,1080,socks5://212.112.105.250:1080,elite,true,2292,3911.5,39.3,27.9,470,212.112.105.250,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-08T02:01:08.737Z,2026-12-18T04:25:37.193Z
+socks4,92.62.74.75,1080,socks4://92.62.74.75:1080,elite,false,2086,2073,54.8,48.9,855,92.62.74.75,1,kg,Bishkek,Bishkek,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:46.376Z,2026-12-19T04:28:19.542Z
+socks5,212.112.115.211,1080,socks5://212.112.115.211:1080,elite,true,2345,2410,50.8,40.9,841,212.112.115.211,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-19T04:25:55.679Z
+socks5,212.112.105.250,1080,socks5://212.112.105.250:1080,elite,true,2500,2479,21.4,27.2,551,212.112.105.250,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-08T02:01:08.737Z,2026-12-19T04:26:46.425Z
+http,31.192.248.55,8080,http://31.192.248.55:8080,elite,true,1982,3962,21,16.9,319,31.192.248.55,1,kg,Bishkek,Bishkek,Asia/Bishkek,8449,"""ElCat"" Ltd.",17,2026-06-07T07:49:32.622Z,2026-12-19T04:27:20.103Z

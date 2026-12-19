@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,57.128.249.250,9052,socks5://57.128.249.250:9052,elite,true,1115,1063.5,49.6,38.6,625,31.58.214.97,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T18:22:54.655Z,2026-12-19T04:21:31.930Z
+socks5,82.163.195.174,1080,socks5://82.163.195.174:1080,elite,true,576,584.5,48.9,38.5,561,82.163.195.174,1,gb,England,London,Europe/London,25160,Vorboss Limited,15,2026-12-14T08:20:20.119Z,2026-12-19T04:25:30.499Z
+socks5,194.180.158.62,1080,socks5://194.180.158.62:1080,elite,false,3878,3598.5,37.7,22.1,421,194.180.158.62,1,gb,England,London,Europe/London,39798,MivoCloud SRL,14,2026-11-24T11:09:01.514Z,2026-12-19T04:29:51.901Z
+socks5,46.37.59.97,1080,socks5://46.37.59.97:1080,elite,false,7779,1339.5,22.2,21.2,368,46.37.59.97,1,gb,England,London,Europe/London,51918,Cerberus Networks Ltd,15,2026-11-12T07:35:32.757Z,2026-12-19T04:21:03.222Z
+socks5,167.99.3.26,6087,socks5://167.99.3.26:6087,elite,false,1270,1154,17.4,,24,109.121.43.249,1,gb,England,London,Europe/London,25369,Hydra Communications Ltd,9,2026-11-20T02:14:03.812Z,2026-12-19T04:24:39.411Z

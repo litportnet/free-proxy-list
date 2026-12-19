@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "143.105.48.163",
+    "port": 1080,
+    "url": "socks5://143.105.48.163:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 3070,
+    "latency_median_ms": 2948,
+    "uptime_24h": 19.6,
+    "uptime_7d": 11.5,
+    "checks_7d": 227,
+    "exit_ip": "143.105.48.163",
+    "exit_shared": 1,
+    "country": "mz",
+    "region": "Maputo City",
+    "city": "Maputo",
+    "timezone": "Africa/Maputo",
+    "asn": 14593,
+    "asn_org": "Space Exploration Technologies Corporation",
+    "sources_count": 14,
+    "first_seen": "2026-09-30T12:41:58.027Z",
+    "last_checked": "2026-12-19T04:29:25.066Z"
+  }
+]

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,143.105.48.163,1080,socks5://143.105.48.163:1080,elite,false,3070,2948,19.6,11.5,227,143.105.48.163,1,mz,Maputo City,Maputo,Africa/Maputo,14593,Space Exploration Technologies Corporation,14,2026-09-30T12:41:58.027Z,2026-12-19T04:29:25.066Z

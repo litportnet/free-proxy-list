@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,82.137.245.41,1080,socks4://82.137.245.41:1080,elite,false,911,916,57.6,48.7,696,82.137.245.41,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,12,2025-09-05T00:23:06.925Z,2026-12-18T04:32:56.117Z
-socks4,205.209.66.105,1080,socks4://205.209.66.105:1080,elite,false,855,856.5,42.9,31.1,675,205.209.66.79,1,sy,Al-Hasakah,Al Ḩasakah,Asia/Damascus,214707,RCell LLC,20,2026-07-04T16:35:37.796Z,2026-12-18T04:32:10.470Z

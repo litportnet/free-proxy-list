@@ -6,11 +6,11 @@
     "url": "http://150.140.148.235:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 9574,
-    "latency_median_ms": 4440,
-    "uptime_24h": 32.5,
-    "uptime_7d": 31.1,
-    "checks_7d": 700,
+    "latency_ms": 9118,
+    "latency_median_ms": 5585,
+    "uptime_24h": 61.8,
+    "uptime_7d": 37,
+    "checks_7d": 782,
     "exit_ip": "150.140.148.235",
     "exit_shared": 1,
     "country": "gr",
@@ -21,6 +21,6 @@
     "asn_org": "National Infrastructures for Research and Technology S.A.",
     "sources_count": 18,
     "first_seen": "2026-07-09T22:46:02.146Z",
-    "last_checked": "2026-12-18T04:28:00.549Z"
+    "last_checked": "2026-12-19T04:26:20.947Z"
   }
 ]

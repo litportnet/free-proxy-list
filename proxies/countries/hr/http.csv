@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,188.129.8.242,81,http://188.129.8.242:81,elite,false,3458,4302,25.4,23.4,544,188.129.8.242,1,hr,Primorje-Gorski Kotar,Rijeka,Europe/Zagreb,29485,A1 Hrvatska d.o.o.,19,2026-06-14T10:16:56.085Z,2026-12-18T04:29:15.846Z
+http,178.254.186.1,6666,http://178.254.186.1:6666,anonymous,false,4946,3406.5,46.1,28.5,464,178.254.186.1,1,hr,Međimurje,Čakovec,Europe/Zagreb,199565,O TELEKOMUNIKACIJE d.o.o.,13,2026-06-25T12:38:32.914Z,2026-12-19T04:29:27.175Z

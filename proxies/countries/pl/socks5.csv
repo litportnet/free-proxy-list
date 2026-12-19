@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,178.183.91.132,1080,socks5://178.183.91.132:1080,elite,true,2751,4408.5,37.2,24.9,366,178.183.91.132,1,pl,Kujawsko-Pomorskie,Lubraniec,Europe/Warsaw,12912,T-Mobile Polska S.A.,15,2026-12-03T02:58:25.989Z,2026-12-18T04:25:05.945Z
-socks5,194.49.106.50,1080,socks5://194.49.106.50:1080,elite,false,8214,4007,23.4,18.2,412,194.49.106.50,1,pl,Pomerania,Krynica Morska,Europe/Warsaw,56373,WAVE FIBER Sp. z.o.o.,13,2026-12-06T19:45:12.607Z,2026-12-18T04:30:31.161Z
+socks5,89.230.243.11,1080,socks5://89.230.243.11:1080,elite,false,968,1567.5,54.2,46.8,237,89.230.243.11,1,pl,Lesser Poland,Trzebinia,Europe/Warsaw,21021,Multimedia Polska Sp. z o.o.,15,2026-12-17T04:56:22.033Z,2026-12-19T04:27:04.607Z

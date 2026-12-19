@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,105.27.180.194,1080,socks4://105.27.180.194:1080,elite,true,2248,2222,63.4,61.7,969,105.27.180.194,1,za,Western Cape,Cape Town,Africa/Johannesburg,37100,SEACOM Limited,13,2026-02-08T01:22:48.172Z,2026-12-18T04:24:36.414Z
-socks4,160.226.138.129,5678,socks4://160.226.138.129:5678,elite,false,2196,1757.5,45.9,36.5,834,160.226.142.254,1,za,Western Cape,Worcester,Africa/Johannesburg,328178,The Computer Hut cc,11,2025-09-04T23:48:58.447Z,2026-12-18T04:32:09.954Z
+socks4,160.226.159.74,1080,socks4://160.226.159.74:1080,elite,true,1388,1387,75.6,75.6,127,160.226.159.74,1,za,KwaZulu-Natal,Durban,Africa/Johannesburg,328366,FIRSTNET TECHNOLOGY SERVICES (PTY) LTD,14,2026-12-18T07:10:15.842Z,2026-12-19T04:23:39.498Z
+socks4,105.27.180.194,1080,socks4://105.27.180.194:1080,elite,true,2225,2211,66.4,62.4,970,105.27.180.194,1,za,Western Cape,Cape Town,Africa/Johannesburg,37100,SEACOM Limited,13,2026-02-08T01:22:48.172Z,2026-12-19T04:29:49.740Z
+socks4,160.226.220.30,1080,socks4://160.226.220.30:1080,elite,true,1219,1229.5,63.1,53.2,790,160.226.220.30,1,za,Free State,Bloemfontein,Africa/Johannesburg,37542,Iclix (PTY) Ltd,12,2026-07-04T15:36:58.878Z,2026-12-19T04:24:01.450Z

@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,130.193.123.34,5678,socks4://130.193.123.34:5678,elite,false,4036,2866,40.3,40.4,876,130.193.123.34,1,am,Yerevan,Yerevan,Asia/Yerevan,49800,GNC-Alfa CJSC,22,2025-09-04T23:02:26.237Z,2026-12-18T04:30:00.828Z
-socks4,185.215.53.241,3629,socks4://185.215.53.241:3629,elite,false,808,1812.5,26.3,21.2,466,185.215.53.146,1,am,Yerevan,Yerevan,Asia/Yerevan,205368,Fnet LLC,12,2025-09-04T23:48:53.889Z,2026-12-18T04:33:16.900Z
+socks4,81.16.9.222,3629,socks4://81.16.9.222:3629,elite,false,2725,1856.5,61.4,53.8,928,81.16.9.222,1,am,Yerevan,Yerevan,Asia/Yerevan,44395,Ucom CJSC,14,2025-09-04T23:49:05.823Z,2026-12-19T04:29:09.407Z
+socks4,37.186.66.36,3629,socks4://37.186.66.36:3629,elite,false,3935,859.5,37.9,30.9,653,37.186.66.36,1,am,Yerevan,Yerevan,Asia/Yerevan,49800,GNC-Alfa CJSC,13,2025-09-04T23:49:02.751Z,2026-12-19T04:30:19.958Z
+socks4,185.215.53.241,3629,socks4://185.215.53.241:3629,elite,false,816,3829.5,27,21.9,476,185.215.53.146,2,am,Yerevan,Yerevan,Asia/Yerevan,205368,Fnet LLC,12,2025-09-04T23:48:53.889Z,2026-12-19T04:21:00.033Z
+socks4,185.215.53.201,3629,socks4://185.215.53.201:3629,elite,false,826,2840.5,20,18.4,337,185.215.53.146,2,am,Yerevan,Yerevan,Asia/Yerevan,205368,Fnet LLC,14,2025-09-04T23:49:03.464Z,2026-12-19T04:20:42.532Z
