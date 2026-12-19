@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "84.55.46.85",
+    "port": 8080,
+    "url": "http://84.55.46.85:8080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 7498,
+    "latency_median_ms": 2991,
+    "uptime_24h": 75.4,
+    "uptime_7d": 43,
+    "checks_7d": 783,
+    "exit_ip": "84.55.46.85",
+    "exit_shared": 1,
+    "country": "lt",
+    "region": "Kaunas",
+    "city": "Kaunas",
+    "timezone": "Europe/Vilnius",
+    "asn": 24877,
+    "asn_org": "UAB INIT",
+    "sources_count": 6,
+    "first_seen": "2025-09-07T11:16:53.444Z",
+    "last_checked": "2026-12-19T18:25:28.718Z"
+  }
+]

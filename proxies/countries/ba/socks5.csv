@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,92.36.202.20,1080,socks5://92.36.202.20:1080,elite,false,4016,4270,49.6,38.8,546,92.36.202.20,1,ba,Federation of B&H,Sarajevo,Europe/Sarajevo,9146,BIHNET Autonomus System,15,2026-12-12T07:54:50.134Z,2026-12-19T18:18:51.223Z
+socks5,185.98.2.220,1080,socks5://185.98.2.220:1080,elite,true,2671,4099.5,38,38.6,140,185.98.2.220,1,ba,Federation of B&H,Široki Brijeg,Europe/Sarajevo,20875,JP HT d.d. Mostar,15,2026-12-18T15:14:32.228Z,2026-12-19T18:26:15.379Z
+socks5,185.98.1.58,1080,socks5://185.98.1.58:1080,elite,true,2015,6493.5,36.6,36.2,130,185.98.1.58,1,ba,Federation of B&H,Stolac,Europe/Sarajevo,20875,JP HT d.d. Mostar,13,2026-12-18T15:14:32.228Z,2026-12-19T18:25:05.563Z

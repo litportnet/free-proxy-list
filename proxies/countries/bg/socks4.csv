@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,217.145.94.124,1080,socks4://217.145.94.124:1080,elite,false,893,750,56.7,49.6,944,217.145.94.124,1,bg,Varna,Varna,Europe/Sofia,20665,Varna Net Ltd.,15,2026-12-09T13:19:42.385Z,2026-12-19T18:25:31.835Z
+socks4,109.160.97.49,4145,socks4://109.160.97.49:4145,elite,false,807,1324.5,54.7,38,793,109.160.97.49,1,bg,Targovishte,Opaka,Europe/Sofia,205352,KABELNET LTD,23,2025-09-04T23:01:46.884Z,2026-12-19T18:17:40.191Z

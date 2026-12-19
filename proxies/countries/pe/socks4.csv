@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,190.93.227.137,1080,socks4://190.93.227.137:1080,elite,false,3429,4990.5,8.7,11,246,45.166.72.238,1,pe,Callao,Ventanilla,America/Lima,273976,FICOM TELECOMUNICACIONES S.A.C.,14,2026-12-10T08:29:49.332Z,2026-12-19T18:17:32.976Z

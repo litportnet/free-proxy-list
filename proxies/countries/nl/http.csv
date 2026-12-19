@@ -1,0 +1,9 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,72.56.73.23,80,http://72.56.73.23:80,elite,false,1448,449,100,99.8,1008,72.56.73.23,1,nl,North Holland,Amsterdam,Europe/Amsterdam,210976,"Timeweb, LLP",10,2026-08-27T12:22:51.054Z,2026-12-19T18:19:18.419Z
+http,109.236.88.82,80,http://109.236.88.82:80,elite,false,9628,8229,79.9,58.3,436,109.236.88.82,1,nl,South Holland,Naaldwijk,Europe/Amsterdam,49981,WorldStream B.V.,10,2025-12-13T22:34:56.028Z,2026-12-19T18:21:19.034Z
+http,116.203.139.209,4145,http://116.203.139.209:4145,unknown,false,223,963.5,58.6,57.4,202,45.66.35.35,3,nl,North Holland,Oude Meer,Europe/Amsterdam,61125,SABOTAGE LLC,9,2025-09-05T20:06:17.291Z,2026-12-19T18:02:06.811Z
+http,116.203.139.209,3128,http://116.203.139.209:3128,unknown,false,418,654.5,62.5,54.8,199,45.66.35.35,3,nl,North Holland,Oude Meer,Europe/Amsterdam,61125,SABOTAGE LLC,8,2025-09-05T20:06:14.439Z,2026-12-19T18:01:58.904Z
+http,116.203.139.209,999,http://116.203.139.209:999,unknown,false,255,643.5,37.5,49.5,186,45.66.35.35,3,nl,North Holland,Oude Meer,Europe/Amsterdam,61125,SABOTAGE LLC,5,2025-09-11T01:41:19.948Z,2026-12-19T18:02:19.838Z
+http,111.119.162.248,10932,http://111.119.162.248:10932,elite,true,5204,3687,34.6,25.8,380,193.29.139.234,2,nl,North Holland,Amsterdam,Europe/Amsterdam,47172,Greenhost BV,22,2026-08-16T15:44:56.213Z,2026-12-19T18:23:22.590Z
+http,79.164.29.51,10808,http://79.164.29.51:10808,elite,false,3774,4462.5,13,24.2,396,84.32.231.60,1,nl,North Holland,Amsterdam,Europe/Amsterdam,59642,"UAB ""Cherry Servers""",17,2026-12-13T03:04:48.778Z,2026-12-19T18:23:55.453Z
+http,111.119.162.248,10962,http://111.119.162.248:10962,elite,false,5968,1493.5,41.3,22.9,323,151.241.19.36,1,nl,North Holland,Amsterdam,Europe/Amsterdam,393406,"DigitalOcean, LLC",18,2026-08-17T22:02:14.657Z,2026-12-19T18:16:46.323Z

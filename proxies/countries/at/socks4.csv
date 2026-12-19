@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,true,510,619,60.9,67.9,529,87.249.133.13,2,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-19T18:18:45.995Z

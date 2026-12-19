@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,185.181.111.160,1080,socks5://185.181.111.160:1080,elite,false,2210,1786.5,57.5,46,728,185.181.111.160,1,iq,Sulaymaniyah,Sulaymaniyah,Asia/Baghdad,48492,I.Q Online for Internet Services and Communications LLC,15,2026-12-06T06:38:17.224Z,2026-12-19T18:17:44.878Z

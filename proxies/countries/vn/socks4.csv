@@ -1,0 +1,9 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,1.52.252.83,1080,socks4://1.52.252.83:1080,elite,true,1082,1147.5,85.2,85.9,149,1.52.252.83,1,vn,Hanoi,Hanoi,Asia/Bangkok,18403,FPT Telecom Company,14,2026-12-18T17:15:35.651Z,2026-12-19T18:17:31.907Z
+socks4,118.69.15.93,1080,socks4://118.69.15.93:1080,elite,false,1527,2180.5,85.2,85.3,143,118.69.15.93,1,vn,Ho Chi Minh City (HCMC),Ho Chi Minh City,Asia/Ho_Chi_Minh,18403,FPT Telecom Company,14,2026-12-18T18:16:06.067Z,2026-12-19T18:18:54.922Z
+socks4,1.53.42.176,1080,socks4://1.53.42.176:1080,elite,false,8453,1251,66.7,66.7,123,115.79.27.18,1,vn,Ho Chi Minh City (HCMC),Ho Chi Minh City,Asia/Ho_Chi_Minh,7552,Viettel Group,13,2026-12-18T21:17:43.095Z,2026-12-19T18:18:32.367Z
+socks4,118.70.211.121,60606,socks4://118.70.211.121:60606,elite,true,4257,4237.5,58.3,48.1,900,118.70.212.110,2,vn,Hanoi,Hanoi,Asia/Bangkok,18403,FPT Telecom Company,21,2025-09-05T20:06:31.477Z,2026-12-19T18:20:58.124Z
+socks4,14.0.20.102,1080,socks4://14.0.20.102:1080,elite,false,4231,4221,54.4,47.6,901,14.0.20.102,1,vn,Hanoi,Hanoi,Asia/Bangkok,24088,Hanoi Telecom Joint Stock Company - HCMC Branch,15,2026-12-09T04:14:56.214Z,2026-12-19T18:18:23.020Z
+socks4,118.70.212.110,60606,socks4://118.70.212.110:60606,elite,false,2217,2202,48.9,45.9,905,118.70.212.110,2,vn,Hanoi,Hanoi,Asia/Bangkok,18403,FPT Telecom Company,13,2025-09-04T23:49:12.851Z,2026-12-19T18:25:42.314Z
+socks4,183.80.130.9,4145,socks4://183.80.130.9:4145,elite,false,4141,1133,47.4,35.9,685,183.80.130.9,1,vn,Hanoi,Hanoi,Asia/Bangkok,18403,FPT Telecom Company,16,2025-09-04T23:49:06.154Z,2026-12-19T18:22:27.256Z
+socks4,130.94.5.153,1080,socks4://130.94.5.153:1080,elite,true,1385,1382,22.2,,27,130.94.5.153,2,vn,Hanoi,Hanoi,Asia/Bangkok,154177,LIGHT NODE LIMITED,5,2026-12-19T13:26:15.399Z,2026-12-19T18:19:11.675Z

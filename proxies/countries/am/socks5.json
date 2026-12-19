@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "178.160.199.30",
+    "port": 1080,
+    "url": "socks5://178.160.199.30:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1148,
+    "latency_median_ms": 3549,
+    "uptime_24h": 43.9,
+    "uptime_7d": 44.6,
+    "checks_7d": 287,
+    "exit_ip": "178.160.199.30",
+    "exit_shared": 1,
+    "country": "am",
+    "region": "Vayots Dzor",
+    "city": "Jermuk",
+    "timezone": "Asia/Yerevan",
+    "asn": 12297,
+    "asn_org": "Telecom Armenia AS",
+    "sources_count": 15,
+    "first_seen": "2026-12-17T13:00:41.183Z",
+    "last_checked": "2026-12-19T18:17:49.601Z"
+  }
+]

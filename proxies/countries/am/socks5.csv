@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,178.160.199.30,1080,socks5://178.160.199.30:1080,elite,false,1148,3549,43.9,44.6,287,178.160.199.30,1,am,Vayots Dzor,Jermuk,Asia/Yerevan,12297,Telecom Armenia AS,15,2026-12-17T13:00:41.183Z,2026-12-19T18:17:49.601Z

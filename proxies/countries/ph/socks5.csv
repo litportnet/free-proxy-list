@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,27.110.158.162,1080,socks5://27.110.158.162:1080,elite,true,9770,2438.5,60.1,55.5,337,27.110.158.162,1,ph,National Capital Region,Quezon City,Asia/Manila,9299,Philippine Long Distance Telephone Company,15,2026-12-17T07:58:03.374Z,2026-12-19T18:21:08.512Z
+socks5,115.147.186.198,1080,socks5://115.147.186.198:1080,elite,false,1439,1390.5,42.9,41.7,804,115.147.186.198,1,ph,National Capital Region,Makati City,Asia/Manila,9299,Philippine Long Distance Telephone Company,15,2026-12-07T11:53:42.601Z,2026-12-19T18:21:08.518Z
+socks5,192.82.55.118,1080,socks5://192.82.55.118:1080,elite,true,1480,2444,51.4,41.3,853,192.82.55.118,1,ph,Calabarzon,Taytay,Asia/Manila,137074,Responsible Internet Sustainability Effort,15,2026-12-06T03:36:41.454Z,2026-12-19T18:22:15.353Z

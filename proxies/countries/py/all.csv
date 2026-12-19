@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,190.104.143.94,4153,socks4://190.104.143.94:4153,elite,false,957,1444,31.5,28.5,565,190.104.143.94,1,py,Asuncion,Asunción,America/Asuncion,27895,Núcleo S.A.,21,2025-09-04T23:49:02.139Z,2026-12-19T18:19:27.826Z
+http,170.245.132.83,999,http://170.245.132.83:999,anonymous,false,2137,3522,31.6,24.1,370,170.245.132.83,1,py,Asuncion,Asunción,America/Asuncion,270096,"MACHADO BAEZ, NERY JAVIER (LOCAL NET PARAGUAY)",18,2026-11-24T10:08:31.558Z,2026-12-19T18:25:37.080Z

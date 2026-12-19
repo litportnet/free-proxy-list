@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "84.247.236.86",
+    "port": 48293,
+    "url": "socks4://84.247.236.86:48293",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1746,
+    "latency_median_ms": 1911,
+    "uptime_24h": 19.3,
+    "uptime_7d": 16.7,
+    "checks_7d": 306,
+    "exit_ip": "84.247.236.86",
+    "exit_shared": 1,
+    "country": "it",
+    "region": "Trentino-Alto Adige",
+    "city": "Canazei",
+    "timezone": "Europe/Rome",
+    "asn": 31263,
+    "asn_org": "MYNET S.R.L.",
+    "sources_count": 13,
+    "first_seen": "2025-09-06T05:36:00.631Z",
+    "last_checked": "2026-12-19T18:22:48.655Z"
+  }
+]

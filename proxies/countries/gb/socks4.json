@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "5.78.181.0",
+    "port": 9052,
+    "url": "socks4://5.78.181.0:9052",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1148,
+    "latency_median_ms": 1925.5,
+    "uptime_24h": 59.9,
+    "uptime_7d": 40.6,
+    "checks_7d": 663,
+    "exit_ip": "31.58.214.208",
+    "exit_shared": 1,
+    "country": "gb",
+    "region": "England",
+    "city": "Maidenhead",
+    "timezone": "Europe/London",
+    "asn": 20860,
+    "asn_org": "IOMART CLOUD SERVICES LIMITED",
+    "sources_count": 13,
+    "first_seen": "2026-11-11T06:22:09.599Z",
+    "last_checked": "2026-12-19T18:19:33.063Z"
+  }
+]

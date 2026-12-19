@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "111.119.162.248",
+    "port": 10966,
+    "url": "socks5://111.119.162.248:10966",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 4320,
+    "latency_median_ms": 3837,
+    "uptime_24h": 17.9,
+    "uptime_7d": 15.9,
+    "checks_7d": 183,
+    "exit_ip": "62.197.156.35",
+    "exit_shared": 2,
+    "country": "sg",
+    "region": "Singapore",
+    "city": "Singapore",
+    "timezone": "Asia/Singapore",
+    "asn": 209854,
+    "asn_org": "Cyberzone S.A.",
+    "sources_count": 15,
+    "first_seen": "2026-09-29T04:24:43.611Z",
+    "last_checked": "2026-12-19T18:23:30.423Z"
+  }
+]

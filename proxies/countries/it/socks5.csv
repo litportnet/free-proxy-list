@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,true,1886,1953,50.4,42.7,882,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-19T18:26:41.611Z
+socks5,111.119.162.248,10951,socks5://111.119.162.248:10951,elite,false,1319,2200,20.3,13.5,163,80.174.118.99,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,17,2026-08-18T05:03:42.260Z,2026-12-19T18:21:52.843Z
+socks5,111.119.162.248,10954,socks5://111.119.162.248:10954,elite,false,2257,2304.5,24.6,13.2,121,80.174.118.68,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,15,2026-09-29T18:32:08.948Z,2026-12-19T18:25:16.085Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "170.245.132.83",
+    "port": 999,
+    "url": "http://170.245.132.83:999",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 2137,
+    "latency_median_ms": 3522,
+    "uptime_24h": 31.6,
+    "uptime_7d": 24.1,
+    "checks_7d": 370,
+    "exit_ip": "170.245.132.83",
+    "exit_shared": 1,
+    "country": "py",
+    "region": "Asuncion",
+    "city": "Asunción",
+    "timezone": "America/Asuncion",
+    "asn": 270096,
+    "asn_org": "MACHADO BAEZ, NERY JAVIER (LOCAL NET PARAGUAY)",
+    "sources_count": 18,
+    "first_seen": "2026-11-24T10:08:31.558Z",
+    "last_checked": "2026-12-19T18:25:37.080Z"
+  }
+]

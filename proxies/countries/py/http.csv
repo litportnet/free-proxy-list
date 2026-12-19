@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,170.245.132.83,999,http://170.245.132.83:999,anonymous,false,2137,3522,31.6,24.1,370,170.245.132.83,1,py,Asuncion,Asunción,America/Asuncion,270096,"MACHADO BAEZ, NERY JAVIER (LOCAL NET PARAGUAY)",18,2026-11-24T10:08:31.558Z,2026-12-19T18:25:37.080Z

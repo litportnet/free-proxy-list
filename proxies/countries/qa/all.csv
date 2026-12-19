@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,176.202.183.113,8080,http://176.202.183.113:8080,anonymous,false,1026,3685,34.4,32.1,318,176.202.183.113,1,qa,Baladiyat ad Dawhah,Doha,Asia/Qatar,8781,Ooredoo Q.S.C.,19,2026-12-13T14:10:46.451Z,2026-12-19T18:21:33.049Z
+http,176.202.16.185,8080,http://176.202.16.185:8080,anonymous,true,4191,4820,29.1,20.2,425,176.202.16.185,1,qa,Baladiyat ad Dawhah,Doha,Asia/Qatar,8781,Ooredoo Q.S.C.,19,2026-12-13T15:11:17.153Z,2026-12-19T18:23:55.975Z

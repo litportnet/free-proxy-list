@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "91.147.235.162",
+    "port": 4153,
+    "url": "socks4://91.147.235.162:4153",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 5275,
+    "latency_median_ms": 3330.5,
+    "uptime_24h": 45.8,
+    "uptime_7d": 42.2,
+    "checks_7d": 740,
+    "exit_ip": "91.147.235.162",
+    "exit_shared": 1,
+    "country": "hu",
+    "region": "Hajdú-Bihar",
+    "city": "Debrecen",
+    "timezone": "Europe/Budapest",
+    "asn": 5483,
+    "asn_org": "Magyar Telekom Plc.",
+    "sources_count": 14,
+    "first_seen": "2025-10-26T21:46:56.038Z",
+    "last_checked": "2026-12-19T18:20:06.524Z"
+  }
+]

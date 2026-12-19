@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,85.105.194.113,4153,socks4://85.105.194.113:4153,elite,true,1957,1179,69.7,62.9,966,85.105.194.113,1,tr,Muğla,Fethiye,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,13,2025-09-05T20:06:33.520Z,2026-12-19T18:21:57.524Z
+socks4,88.247.31.164,4153,socks4://88.247.31.164:4153,elite,false,903,1499.5,57.1,45.7,908,88.247.31.164,1,tr,Ankara,Ankara,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,21,2026-07-04T21:40:45.641Z,2026-12-19T18:24:48.139Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "102.207.252.20",
+    "port": 1080,
+    "url": "socks5://102.207.252.20:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 9147,
+    "latency_median_ms": 2304,
+    "uptime_24h": 26,
+    "uptime_7d": 25.3,
+    "checks_7d": 649,
+    "exit_ip": "102.207.252.20",
+    "exit_shared": 1,
+    "country": "ng",
+    "region": "Lagos",
+    "city": "Ikeja",
+    "timezone": "Africa/Lagos",
+    "asn": 329487,
+    "asn_org": "Fibernet Broadband Ltd",
+    "sources_count": 13,
+    "first_seen": "2026-12-12T09:55:48.372Z",
+    "last_checked": "2026-12-19T18:23:07.955Z"
+  }
+]

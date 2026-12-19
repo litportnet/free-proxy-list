@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "85.187.5.96",
+    "port": 1080,
+    "url": "socks5://85.187.5.96:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4625,
+    "latency_median_ms": 4123,
+    "uptime_24h": 39.7,
+    "uptime_7d": 39.7,
+    "checks_7d": 865,
+    "exit_ip": "85.187.5.96",
+    "exit_shared": 1,
+    "country": "bg",
+    "region": "Silistra",
+    "city": "Sitovo",
+    "timezone": "Europe/Sofia",
+    "asn": 49147,
+    "asn_org": "ET ASNET - Altan Halim",
+    "sources_count": 15,
+    "first_seen": "2026-12-10T02:26:37.276Z",
+    "last_checked": "2026-12-19T18:24:06.255Z"
+  }
+]

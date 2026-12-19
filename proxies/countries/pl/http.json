@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "79.110.202.131",
+    "port": 8081,
+    "url": "http://79.110.202.131:8081",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 538,
+    "latency_median_ms": 550.5,
+    "uptime_24h": 98.6,
+    "uptime_7d": 98,
+    "checks_7d": 1007,
+    "exit_ip": "79.110.202.131",
+    "exit_shared": 1,
+    "country": "pl",
+    "region": "Lower Silesia",
+    "city": "Wrocław",
+    "timezone": "Europe/Warsaw",
+    "asn": 35179,
+    "asn_org": "Korbank S. A.",
+    "sources_count": 8,
+    "first_seen": "2025-09-05T23:19:57.295Z",
+    "last_checked": "2026-12-19T18:24:40.809Z"
+  }
+]

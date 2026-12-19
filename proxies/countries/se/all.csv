@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,547,729,95.1,98.7,997,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-19T18:21:12.221Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,969,968.5,99.3,98.3,1005,104.22.206.50,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-19T18:19:26.239Z

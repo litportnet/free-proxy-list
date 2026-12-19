@@ -1,0 +1,9 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,5790,6860,65,53.3,750,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-19T18:23:05.345Z
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,true,1886,1953,50.4,42.7,882,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-19T18:26:41.611Z
+http,93.42.151.100,8080,http://93.42.151.100:8080,anonymous,false,3653,3606,39,30.7,430,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,13,2025-09-05T20:06:31.412Z,2026-12-19T18:21:13.818Z
+socks4,84.247.236.86,48293,socks4://84.247.236.86:48293,elite,true,1746,1911,19.3,16.7,306,84.247.236.86,1,it,Trentino-Alto Adige,Canazei,Europe/Rome,31263,MYNET S.R.L.,13,2025-09-06T05:36:00.631Z,2026-12-19T18:22:48.655Z
+socks5,111.119.162.248,10951,socks5://111.119.162.248:10951,elite,false,1319,2200,20.3,13.5,163,80.174.118.99,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,17,2026-08-18T05:03:42.260Z,2026-12-19T18:21:52.843Z
+socks5,111.119.162.248,10954,socks5://111.119.162.248:10954,elite,false,2257,2304.5,24.6,13.2,121,80.174.118.68,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,15,2026-09-29T18:32:08.948Z,2026-12-19T18:25:16.085Z
+http,185.191.106.0,8081,http://185.191.106.0:8081,anonymous,true,3107,2937,22.2,8.8,136,185.191.106.0,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,24,2026-04-11T23:47:05.291Z,2026-12-19T18:22:57.514Z
+http,111.119.162.248,10954,http://111.119.162.248:10954,elite,false,969,4140,20,5.1,78,80.174.118.68,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,17,2026-09-29T18:31:58.040Z,2026-12-19T18:23:23.107Z

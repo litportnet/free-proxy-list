@@ -1,0 +1,10 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,8.213.151.128,3128,http://8.213.151.128:3128,elite,false,774,768.5,100,98.9,1001,8.213.151.128,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",21,2025-09-06T14:20:07.319Z,2026-12-19T18:21:46.078Z
+socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,false,1486,1109,91.6,94,999,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2026-12-19T18:26:03.270Z
+socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,936,886.5,88,93,1000,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-19T18:21:02.884Z
+socks5,121.169.46.116,1090,socks5://121.169.46.116:1090,elite,true,1107,1094,76.8,74.6,994,121.169.46.116,1,kr,Gyeonggi-do,Haegok,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:50:06.749Z,2026-12-19T18:17:17.846Z
+socks4,121.139.218.165,43295,socks4://121.139.218.165:43295,elite,true,916,1978,73.6,61.8,959,121.139.218.165,1,kr,Gyeonggi-do,Ansan-si,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:49:05.991Z,2026-12-19T18:19:03.353Z
+http,175.210.254.155,80,http://175.210.254.155:80,elite,false,728,725.5,60.3,52.6,746,175.210.254.155,1,kr,Gyeonggi-do,Bucheon-si,Asia/Seoul,4766,Korea Telecom,7,2026-07-11T02:58:01.319Z,2026-12-19T18:24:09.421Z
+http,112.184.234.229,80,http://112.184.234.229:80,elite,false,1198,981.5,51.5,49.1,934,112.184.234.229,1,kr,Gangwon-do,Kosong,Asia/Seoul,4766,Korea Telecom,1,2025-12-07T12:47:40.543Z,2026-12-19T18:24:50.784Z
+http,220.116.142.217,80,http://220.116.142.217:80,elite,false,748,744,55.8,44.1,883,220.116.142.217,1,kr,Seoul,Seoul,Asia/Seoul,4766,Korea Telecom,8,2025-09-10T21:05:11.622Z,2026-12-19T18:18:49.645Z
+socks5,152.70.237.238,3128,socks5://152.70.237.238:3128,elite,true,2015,2008,50,41.5,878,104.28.217.218,1,kr,Incheon,Incheon,Asia/Seoul,13335,"Cloudflare, Inc.",20,2026-03-18T13:34:09.638Z,2026-12-19T18:21:35.651Z

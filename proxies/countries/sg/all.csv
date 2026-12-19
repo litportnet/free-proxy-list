@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,143.42.66.91,80,http://143.42.66.91:80,elite,false,851,859.5,100,99.9,1006,202.55.67.194,1,sg,Singapore,Singapore,Asia/Singapore,18106,Viewqwest Pte Ltd,1,2026-03-17T17:23:31.721Z,2026-12-19T18:25:51.768Z
+http,157.245.63.249,80,http://157.245.63.249:80,elite,false,1268,912,100,99.9,1005,172.70.208.123,1,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",3,2026-10-07T19:07:00.858Z,2026-12-19T18:21:22.686Z
+http,165.225.113.220,11589,http://165.225.113.220:11589,elite,false,1990,2223.5,100,87.1,443,165.225.113.216,1,sg,Singapore,Singapore,Asia/Singapore,53813,"ZSCALER, INC.",10,2025-09-13T18:47:41.545Z,2026-12-19T18:26:10.656Z
+http,129.226.93.232,80,http://129.226.93.232:80,elite,false,1100,1482,91.9,76.6,884,43.156.46.175,1,sg,Singapore,Singapore,Asia/Singapore,132203,"Tencent Building, Kejizhongyi Avenue",11,2026-04-12T10:52:48.416Z,2026-12-19T18:20:42.966Z
+http,8.219.97.248,80,http://8.219.97.248:80,elite,true,7893,2419,75,69.7,994,8.219.64.236,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",1,2026-03-17T17:23:33.099Z,2026-12-19T18:22:26.212Z
+socks5,111.119.162.248,10966,socks5://111.119.162.248:10966,elite,true,4320,3837,17.9,15.9,183,62.197.156.35,2,sg,Singapore,Singapore,Asia/Singapore,209854,Cyberzone S.A.,15,2026-09-29T04:24:43.611Z,2026-12-19T18:23:30.423Z
+http,111.119.162.248,10966,http://111.119.162.248:10966,elite,true,2557,4345,25,10.9,101,62.197.156.35,2,sg,Singapore,Singapore,Asia/Singapore,209854,Cyberzone S.A.,18,2026-09-29T04:24:31.020Z,2026-12-19T18:24:48.672Z

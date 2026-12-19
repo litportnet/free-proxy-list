@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,41.196.16.233,1976,http://41.196.16.233:1976,anonymous,false,702,685.5,78,75.2,817,41.196.16.233,1,eg,Giza,Giza,Africa/Cairo,24863,Link Egypt (Link.NET),10,2025-10-30T20:11:42.279Z,2026-12-19T18:22:27.777Z
+http,213.131.85.28,1981,http://213.131.85.28:1981,anonymous,false,765,749.5,71,62.5,928,213.131.85.28,1,eg,Beheira,An Nūbārīyah,Africa/Cairo,24863,Link Egypt (Link.NET),13,2025-09-05T20:06:34.611Z,2026-12-19T18:19:02.825Z
+http,197.164.101.14,1976,http://197.164.101.14:1976,anonymous,false,2327,3135,77.5,59.9,806,197.164.101.14,1,eg,Gharbia,Al Maḩallah al Kubrá,Africa/Cairo,24863,Link Egypt (Link.NET),18,2025-11-05T02:49:09.118Z,2026-12-19T18:21:34.085Z
+http,41.65.103.168,8080,http://41.65.103.168:8080,anonymous,false,1716,805.5,63.3,46.2,599,41.65.103.168,1,eg,Cairo,Cairo,Africa/Cairo,36992,ETISALAT MISR,19,2026-10-06T09:49:16.796Z,2026-12-19T18:21:27.286Z
+http,41.33.60.42,8081,http://41.33.60.42:8081,anonymous,false,1787,1275,45.7,43.8,783,41.33.60.42,1,eg,Beni Suweif,Banī Suwayf,Africa/Cairo,8452,TE-AS,22,2026-07-10T04:49:24.702Z,2026-12-19T18:20:35.155Z
+http,196.204.80.108,1981,http://196.204.80.108:1981,anonymous,false,6794,4293.5,28.4,22.3,524,196.204.80.108,1,eg,Giza,Giza,Africa/Cairo,24835,Vodafone Data,20,2026-10-14T21:36:22.875Z,2026-12-19T18:18:05.381Z
+http,41.33.203.238,1975,http://41.33.203.238:1975,anonymous,false,3399,3346,13,15.4,267,41.33.203.228,1,eg,Giza,Giza,Africa/Cairo,8452,TE-AS,25,2025-09-05T00:24:29.602Z,2026-12-19T18:24:06.263Z

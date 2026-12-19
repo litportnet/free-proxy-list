@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,103.167.229.147,8080,http://103.167.229.147:8080,anonymous,false,3264,2263.5,26.9,19,395,103.167.229.147,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,140072,Fiberworld Communication Pvt.ltd,15,2025-09-05T20:06:35.157Z,2026-12-19T18:25:04.481Z
+http,182.50.65.169,8080,http://182.50.65.169:8080,anonymous,false,4612,4623,47.1,12.6,87,103.232.228.138,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,55427,Broadlink Nepal,14,2025-09-06T05:35:42.874Z,2026-12-19T18:15:50.686Z

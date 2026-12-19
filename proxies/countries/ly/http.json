@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "102.68.128.215",
+    "port": 8080,
+    "url": "http://102.68.128.215:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 6414,
+    "latency_median_ms": 5582,
+    "uptime_24h": 33.6,
+    "uptime_7d": 25.2,
+    "checks_7d": 424,
+    "exit_ip": "102.68.128.194",
+    "exit_shared": 1,
+    "country": "ly",
+    "region": "Jabal al Gharbi",
+    "city": "Gharyan",
+    "timezone": "Africa/Tripoli",
+    "asn": 21003,
+    "asn_org": "General Post and Telecommunication Company (GPTC)",
+    "sources_count": 15,
+    "first_seen": "2025-09-05T20:06:36.685Z",
+    "last_checked": "2026-12-19T18:23:35.098Z"
+  }
+]

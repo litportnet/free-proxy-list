@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,109.185.124.55,1080,socks5://109.185.124.55:1080,elite,true,8578,3392.5,65.9,65.9,135,109.185.124.55,1,md,Glodeni,Glodeni,Europe/Chisinau,8926,Moldtelecom SA,14,2026-12-18T19:16:39.533Z,2026-12-19T18:18:29.693Z
+socks5,77.89.198.166,1080,socks5://77.89.198.166:1080,elite,true,1905,3966,46,49,349,77.89.198.166,1,md,Chișinău Municipality,Chisinau,Europe/Chisinau,25454,ORANGE MOLDOVA S.A.,15,2026-12-17T04:56:22.033Z,2026-12-19T18:21:40.335Z
+socks5,89.28.16.242,1080,socks5://89.28.16.242:1080,elite,true,6091,2131.5,41.7,35.7,227,89.28.16.242,1,md,Chișinău Municipality,Chisinau,Europe/Chisinau,31252,StarNet Solutii SRL,15,2026-12-17T04:56:22.033Z,2026-12-19T18:26:33.281Z

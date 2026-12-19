@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,192.109.219.92,1080,socks5://192.109.219.92:1080,elite,false,3909,1401.5,60,61.5,270,192.109.219.92,1,al,Lezhë County,Mamurras,Europe/Tirane,207876,Roland Delia trading as NEWAVE,15,2026-12-17T20:04:23.946Z,2026-12-19T18:17:51.187Z

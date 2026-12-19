@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,185.215.53.217,3629,socks4://185.215.53.217:3629,elite,false,833,1823.5,23.5,22.1,507,185.215.53.146,1,am,Yerevan,Yerevan,Asia/Yerevan,205368,Fnet LLC,11,2025-09-04T23:49:02.803Z,2026-12-19T18:16:42.707Z

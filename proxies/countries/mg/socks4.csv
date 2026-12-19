@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,102.18.56.109,1080,socks4://102.18.56.109:1080,elite,false,4417,2366.5,36.5,36.5,52,102.18.56.109,1,mg,Analamanga,Antananarivo,Indian/Antananarivo,37054,Telecom Malagasy,7,2026-12-19T07:23:02.095Z,2026-12-19T18:20:10.183Z
+socks4,102.17.214.73,1080,socks4://102.17.214.73:1080,elite,false,1399,2655.5,43.5,,23,102.17.214.73,1,mg,Analamanga,Antananarivo,Indian/Antananarivo,37054,Telecom Malagasy,3,2026-12-19T14:26:44.689Z,2026-12-19T18:17:58.022Z
+socks4,102.18.59.225,1080,socks4://102.18.59.225:1080,elite,false,4467,2885,50,,44,102.18.59.225,1,mg,Analamanga,Antananarivo,Indian/Antananarivo,37054,Telecom Malagasy,10,2026-12-19T07:23:02.095Z,2026-12-19T18:21:17.454Z

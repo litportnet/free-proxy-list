@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,45.150.33.190,11143,socks5://45.150.33.190:11143,elite,true,905,1343.5,48.3,47.6,187,88.187.36.254,1,fr,Île-de-France,Paris,Europe/Paris,12322,Free SAS,15,2026-12-18T05:09:14.004Z,2026-12-19T18:17:41.238Z

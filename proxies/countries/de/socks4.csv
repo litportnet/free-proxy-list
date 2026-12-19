@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,159.195.72.64,1080,socks4://159.195.72.64:1080,elite,false,2941,4454.5,57.3,58.6,198,159.195.72.64,2,de,Bavaria,Nuremberg,Europe/Berlin,197540,netcup GmbH,14,2026-12-18T08:10:45.696Z,2026-12-19T18:17:16.270Z
+socks4,193.158.12.141,4153,socks4://193.158.12.141:4153,elite,false,1606,1613.5,62.7,45.2,846,193.158.12.141,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,21,2026-08-09T00:08:37.800Z,2026-12-19T18:19:47.130Z
+socks4,92.5.160.32,1080,socks4://92.5.160.32:1080,elite,false,7715,3595,30.3,21.1,270,92.5.160.32,1,de,Hesse,Frankfurt am Main,Europe/Berlin,31898,Oracle Corporation,13,2026-11-21T11:31:33.229Z,2026-12-19T18:18:36.519Z

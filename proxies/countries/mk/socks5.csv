@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,62.162.215.250,1080,socks5://62.162.215.250:1080,elite,false,889,1360,49.6,48.8,320,62.162.215.250,1,mk,Grad Skopje,Skopje,Europe/Skopje,6821,Makedonski Telekom AD-Skopje,14,2026-12-17T04:56:22.033Z,2026-12-19T18:24:51.310Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,103.23.134.130,8080,http://103.23.134.130:8080,elite,true,2966,3095.5,46.2,49.5,600,103.23.134.130,1,mm,Yangon,Yangon,Asia/Yangon,136255,"Telecom International Myanmar Co., Ltd",9,2026-12-14T09:20:54.250Z,2026-12-19T18:26:34.840Z

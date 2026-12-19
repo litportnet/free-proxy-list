@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,111.119.162.248,10966,socks5://111.119.162.248:10966,elite,true,4320,3837,17.9,15.9,183,62.197.156.35,2,sg,Singapore,Singapore,Asia/Singapore,209854,Cyberzone S.A.,15,2026-09-29T04:24:43.611Z,2026-12-19T18:23:30.423Z

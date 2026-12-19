@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "38.41.225.174",
+    "port": 8888,
+    "url": "socks4://38.41.225.174:8888",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 356,
+    "latency_median_ms": 335,
+    "uptime_24h": 48.6,
+    "uptime_7d": 42.2,
+    "checks_7d": 853,
+    "exit_ip": "38.41.225.174",
+    "exit_shared": 1,
+    "country": "gt",
+    "region": "Guatemala",
+    "city": "Guatemala City",
+    "timezone": "America/Guatemala",
+    "asn": 264764,
+    "asn_org": "Innova Outsourcing S.A",
+    "sources_count": 13,
+    "first_seen": "2026-07-06T07:56:30.881Z",
+    "last_checked": "2026-12-19T18:16:57.871Z"
+  }
+]

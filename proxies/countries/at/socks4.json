@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "176.9.107.170",
+    "port": 1083,
+    "url": "socks4://176.9.107.170:1083",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 510,
+    "latency_median_ms": 619,
+    "uptime_24h": 60.9,
+    "uptime_7d": 67.9,
+    "checks_7d": 529,
+    "exit_ip": "87.249.133.13",
+    "exit_shared": 2,
+    "country": "at",
+    "region": "Vienna",
+    "city": "Vienna",
+    "timezone": "Europe/Vienna",
+    "asn": 212238,
+    "asn_org": "Datacamp Limited",
+    "sources_count": 14,
+    "first_seen": "2026-11-24T10:08:30.616Z",
+    "last_checked": "2026-12-19T18:18:45.995Z"
+  }
+]

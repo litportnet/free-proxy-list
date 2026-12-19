@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,45.150.33.190,11078,socks5://45.150.33.190:11078,elite,true,4078,4310.5,37.5,,34,176.44.157.51,1,sa,'Asir Region,Khamis Mushait,Asia/Riyadh,25019,Saudi Telecom Company JSC,7,2026-12-18T10:11:51.899Z,2026-12-19T18:20:38.283Z

@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,45.137.98.74,1080,socks5://45.137.98.74:1080,elite,true,742,1219.5,91.2,94.7,993,45.137.98.74,1,nl,Limburg,Eygelshoven,Europe/Amsterdam,49581,Ferdinand Zink trading as Tube-Hosting,14,2026-12-11T12:44:43.819Z,2026-12-19T18:18:29.696Z
+socks5,5.255.109.35,1080,socks5://5.255.109.35:1080,elite,true,8507,2368.5,90.1,83.4,993,5.255.109.35,1,nl,North Holland,Amsterdam,Europe/Amsterdam,60404,Liteserver,15,2026-12-10T03:27:10.013Z,2026-12-19T18:17:06.854Z
+socks5,5.255.117.250,1080,socks5://5.255.117.250:1080,elite,true,4273,3454,36.7,45.9,903,5.255.117.250,1,nl,North Holland,Amsterdam,Europe/Amsterdam,60404,Liteserver,1,2026-03-17T17:23:28.563Z,2026-12-19T18:24:19.322Z
+socks5,111.119.162.248,10932,socks5://111.119.162.248:10932,elite,true,2649,3817.5,32,26.6,444,193.29.139.234,2,nl,North Holland,Amsterdam,Europe/Amsterdam,47172,Greenhost BV,19,2026-08-15T23:39:04.478Z,2026-12-19T18:20:03.906Z
+socks5,111.119.162.248,10926,socks5://111.119.162.248:10926,elite,true,5876,2854,33.7,23.4,333,193.29.139.147,1,nl,North Holland,Amsterdam,Europe/Amsterdam,47172,Greenhost BV,20,2026-08-15T21:35:45.064Z,2026-12-19T18:22:53.846Z
+socks5,37.49.224.167,1080,socks5://37.49.224.167:1080,elite,false,1618,1451,40,14,186,37.49.224.19,1,nl,North Holland,Amsterdam,Europe/Amsterdam,61254,ESTOXY OU,20,2026-06-20T22:40:05.596Z,2026-12-19T18:18:24.072Z

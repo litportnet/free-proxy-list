@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,41.139.151.147,80,http://41.139.151.147:80,elite,false,1525,2549,95.9,98.5,465,41.139.151.147,1,ke,Kisumu County,Kisumu,Africa/Nairobi,37061,Safaricom Limited,7,2025-12-07T05:08:28.584Z,2026-12-19T18:17:15.222Z
+http,102.213.248.53,8080,http://102.213.248.53:8080,anonymous,true,2829,2893,49.1,46.2,130,102.213.248.53,1,ke,Nairobi County,Nairobi,Africa/Nairobi,329192,Optinode Group LLP,13,2026-12-13T14:10:46.451Z,2026-12-19T18:21:27.833Z
+http,102.0.27.66,8080,http://102.0.27.66:8080,anonymous,false,4189,2551,33.3,21.5,493,102.0.27.66,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,18,2026-11-19T04:01:59.702Z,2026-12-19T18:26:19.590Z
+http,102.208.166.30,8082,http://102.208.166.30:8082,anonymous,true,1327,2111.5,16.7,17.8,298,102.208.166.248,1,ke,Kericho County,Kericho,Africa/Nairobi,329452,Alwen Networks Co. Limited,16,2026-03-22T11:24:59.857Z,2026-12-19T18:24:45.517Z
+http,102.0.21.148,8080,http://102.0.21.148:8080,anonymous,false,8033,4485.5,25,17,377,102.0.21.148,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,22,2026-04-08T19:06:12.592Z,2026-12-19T18:20:45.080Z

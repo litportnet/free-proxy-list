@@ -1,0 +1,12 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,522,492.5,100,100,1005,172.71.134.165,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-19T18:25:13.936Z
+http,173.212.207.102,1214,http://173.212.207.102:1214,elite,true,4121,3883,89.2,86,972,173.212.207.102,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,18,2026-11-24T08:07:27.226Z,2026-12-19T18:17:07.383Z
+http,35.241.172.224,80,http://35.241.172.224:80,elite,false,812,482,91,85.2,1000,172.71.130.81,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",4,2025-09-04T23:49:55.187Z,2026-12-19T18:20:26.764Z
+http,51.159.110.222,8081,http://51.159.110.222:8081,elite,false,431,587.5,92.4,79.7,895,51.159.110.222,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,12,2026-12-04T17:18:53.464Z,2026-12-19T18:23:12.159Z
+http,51.75.206.209,80,http://51.75.206.209:80,elite,false,2041,4673,90.1,68.3,967,51.75.206.209,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,19,2025-09-10T19:35:12.669Z,2026-12-19T18:23:40.336Z
+http,37.187.109.70,10111,http://37.187.109.70:10111,anonymous,true,3697,3741,64.7,58.6,775,37.187.109.70,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,25,2025-09-10T19:34:44.841Z,2026-12-19T18:22:01.238Z
+http,46.35.9.110,80,http://46.35.9.110:80,elite,false,438,429,58.7,53.4,946,46.35.9.110,1,fr,Normandy,Évreux,Europe/Paris,15557,Societe Francaise Du Radiotelephone - SFR SA,7,2025-09-10T19:35:15.418Z,2026-12-19T18:26:12.245Z
+http,176.191.124.3,80,http://176.191.124.3:80,anonymous,false,4862,4949,58.7,51.1,880,176.191.124.3,1,fr,Auvergne-Rhône-Alpes,Grenoble,Europe/Paris,5410,Bouygues Telecom SA,11,2025-12-06T17:01:43.838Z,2026-12-19T18:26:17.477Z
+socks5,45.150.33.190,11143,socks5://45.150.33.190:11143,elite,true,905,1343.5,48.3,47.6,187,88.187.36.254,1,fr,Île-de-France,Paris,Europe/Paris,12322,Free SAS,15,2026-12-18T05:09:14.004Z,2026-12-19T18:17:41.238Z
+http,161.97.94.168,6001,http://161.97.94.168:6001,elite,false,687,5268,25,19,163,161.97.94.168,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,25,2026-09-17T15:34:47.389Z,2026-12-19T18:22:34.097Z
+http,87.76.211.236,1080,http://87.76.211.236:1080,anonymous,false,7039,1439,18.2,4.6,88,87.76.211.236,1,fr,Île-de-France,Paris,Europe/Paris,210699,WEDEPLOY SAS,9,2026-11-28T00:54:03.613Z,2026-12-19T18:19:53.387Z

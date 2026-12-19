@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,1024,1021.5,99.3,98.3,1002,172.64.192.10,1,gb,England,London,Europe/London,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-19T18:21:22.683Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,653,538,98.6,96.9,1000,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-19T18:21:27.284Z
+http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,400,404,59.9,48.9,940,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-19T18:22:04.457Z
+http,193.33.157.195,8080,http://193.33.157.195:8080,anonymous,false,5033,3098,20.4,11,145,195.5.168.131,1,gb,England,Manchester,Europe/London,,,24,2026-09-07T06:23:42.638Z,2026-12-19T18:25:10.807Z

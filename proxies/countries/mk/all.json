@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "62.162.215.250",
+    "port": 1080,
+    "url": "socks5://62.162.215.250:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 889,
+    "latency_median_ms": 1360,
+    "uptime_24h": 49.6,
+    "uptime_7d": 48.8,
+    "checks_7d": 320,
+    "exit_ip": "62.162.215.250",
+    "exit_shared": 1,
+    "country": "mk",
+    "region": "Grad Skopje",
+    "city": "Skopje",
+    "timezone": "Europe/Skopje",
+    "asn": 6821,
+    "asn_org": "Makedonski Telekom AD-Skopje",
+    "sources_count": 14,
+    "first_seen": "2026-12-17T04:56:22.033Z",
+    "last_checked": "2026-12-19T18:24:51.310Z"
+  }
+]

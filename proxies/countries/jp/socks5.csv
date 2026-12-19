@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,101.36.104.46,10808,socks5://101.36.104.46:10808,elite,true,949,1299,97.9,94.7,994,101.36.104.46,1,jp,Tokyo,Tokyo,Asia/Tokyo,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2026-03-22T05:21:02.311Z,2026-12-19T18:23:56.504Z
+socks5,101.36.104.239,10808,socks5://101.36.104.239:10808,elite,true,1004,1021,88.1,90.1,996,101.36.104.239,1,jp,Tokyo,Tokyo,Asia/Tokyo,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2026-03-21T08:09:48.039Z,2026-12-19T18:24:02.274Z
+socks5,3.112.2.13,10808,socks5://3.112.2.13:10808,elite,true,2532,3467,75.5,79.9,194,3.112.2.13,1,jp,Tokyo,Tokyo,Asia/Tokyo,16509,"Amazon.com, Inc.",14,2026-12-18T09:11:14.743Z,2026-12-19T18:24:29.299Z
+socks5,172.105.192.212,9080,socks5://172.105.192.212:9080,elite,true,995,1062.5,36,25.5,381,172.105.192.212,1,jp,Tokyo,Tokyo,Asia/Tokyo,63949,Akamai Connected Cloud,20,2026-05-03T10:19:58.258Z,2026-12-19T18:18:45.481Z
+socks5,43.163.219.10,20000,socks5://43.163.219.10:20000,elite,false,1078,1087,24,23.4,611,43.163.219.10,2,jp,Tokyo,Tokyo,Asia/Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",21,2026-03-19T09:45:05.338Z,2026-12-19T18:24:27.718Z
+socks5,111.119.162.248,10913,socks5://111.119.162.248:10913,elite,true,3453,2570,23.1,19.8,324,8.216.119.64,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T10:30:42.477Z,2026-12-19T18:22:13.276Z

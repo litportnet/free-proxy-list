@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "192.141.165.131",
+    "port": 999,
+    "url": "http://192.141.165.131:999",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 4251,
+    "latency_median_ms": 4005,
+    "uptime_24h": 27.5,
+    "uptime_7d": 20.7,
+    "checks_7d": 353,
+    "exit_ip": "192.141.165.131",
+    "exit_shared": 1,
+    "country": "hn",
+    "region": "Olancho Department",
+    "city": "Catacamas",
+    "timezone": "America/Tegucigalpa",
+    "asn": 265788,
+    "asn_org": "Denis Javier Rodríguez Guzmán(BRYMANET)",
+    "sources_count": 26,
+    "first_seen": "2026-09-04T08:46:35.606Z",
+    "last_checked": "2026-12-19T18:24:30.855Z"
+  }
+]

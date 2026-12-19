@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "216.250.14.220",
+    "port": 1080,
+    "url": "socks5://216.250.14.220:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 9441,
+    "latency_median_ms": 9365,
+    "uptime_24h": 89.7,
+    "uptime_7d": null,
+    "checks_7d": 29,
+    "exit_ip": "216.250.14.220",
+    "exit_shared": 2,
+    "country": "tm",
+    "region": "Ashgabat",
+    "city": "Ashgabat",
+    "timezone": "Asia/Ashgabat",
+    "asn": 20661,
+    "asn_org": "State Company of Electro Communications Turkmentelecom",
+    "sources_count": 2,
+    "first_seen": "2026-12-08T04:02:07.571Z",
+    "last_checked": "2026-12-19T18:17:44.354Z"
+  }
+]

@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,true,3421,3617,90.9,76.3,975,104.28.239.218,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2026-12-19T18:23:50.165Z
+socks5,37.18.73.60,5566,socks5://37.18.73.60:5566,elite,true,2420,1713,64.8,60.4,970,31.25.11.143,1,de,Hesse,Frankfurt am Main,Europe/Berlin,51202,NUXOA GmbH,18,2025-09-05T23:19:50.210Z,2026-12-19T18:24:20.891Z
+socks5,159.195.72.64,1080,socks5://159.195.72.64:1080,elite,false,4308,3268,57.6,57.3,192,159.195.72.64,2,de,Bavaria,Nuremberg,Europe/Berlin,197540,netcup GmbH,15,2026-12-18T09:11:14.743Z,2026-12-19T18:18:47.565Z
+socks5,46.232.249.209,40001,socks5://46.232.249.209:40001,elite,false,1181,1027.5,55,49.5,802,104.28.225.120,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-19T22:40:13.134Z,2026-12-19T18:25:33.411Z
+socks5,46.167.48.9,1080,socks5://46.167.48.9:1080,elite,true,8105,1887,38.8,34.9,604,46.167.48.9,1,de,Saxony,Marienberg,Europe/Berlin,21413,Envia Tel GmbH,14,2026-12-13T14:10:46.104Z,2026-12-19T18:18:09.543Z

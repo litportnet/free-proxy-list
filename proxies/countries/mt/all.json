@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "213.165.184.135",
+    "port": 1080,
+    "url": "socks5://213.165.184.135:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2020,
+    "latency_median_ms": 2155.5,
+    "uptime_24h": 25.8,
+    "uptime_7d": 29.5,
+    "checks_7d": 193,
+    "exit_ip": "213.165.184.135",
+    "exit_shared": 1,
+    "country": "mt",
+    "region": "Il-Fgura",
+    "city": "Fgura",
+    "timezone": "Europe/Malta",
+    "asn": 12709,
+    "asn_org": "Melita Limited",
+    "sources_count": 13,
+    "first_seen": "2026-12-17T04:56:22.033Z",
+    "last_checked": "2026-12-19T18:18:44.947Z"
+  }
+]

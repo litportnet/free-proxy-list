@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,37.52.13.164,5678,socks4://37.52.13.164:5678,elite,true,3774,1951,85.9,72.6,898,37.52.13.164,1,ua,Kyiv City,Kyiv,Europe/Kyiv,6849,"JSC ""Ukrtelecom""",13,2025-09-05T20:06:12.740Z,2026-12-19T18:19:11.638Z
+socks4,194.44.89.11,1080,socks4://194.44.89.11:1080,elite,false,1637,670,65.2,55.7,248,194.44.89.11,1,ua,Lviv,Lviv,Europe/Kyiv,3255,UARNet-Eksintech,14,2026-12-17T22:05:30.727Z,2026-12-19T18:19:38.254Z
+socks4,195.78.100.162,3629,socks4://195.78.100.162:3629,elite,true,1762,1732,55.1,50.2,888,195.78.100.162,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,50772,"Ukrtranstelecom tc, ltd",1,2026-03-17T17:23:29.879Z,2026-12-19T18:17:56.462Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "45.150.33.190",
+    "port": 11143,
+    "url": "socks5://45.150.33.190:11143",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 905,
+    "latency_median_ms": 1343.5,
+    "uptime_24h": 48.3,
+    "uptime_7d": 47.6,
+    "checks_7d": 187,
+    "exit_ip": "88.187.36.254",
+    "exit_shared": 1,
+    "country": "fr",
+    "region": "Île-de-France",
+    "city": "Paris",
+    "timezone": "Europe/Paris",
+    "asn": 12322,
+    "asn_org": "Free SAS",
+    "sources_count": 15,
+    "first_seen": "2026-12-18T05:09:14.004Z",
+    "last_checked": "2026-12-19T18:17:41.238Z"
+  }
+]

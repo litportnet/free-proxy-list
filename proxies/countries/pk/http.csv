@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,103.79.16.44,50009,http://103.79.16.44:50009,anonymous,false,5655,4895.5,33.7,17.1,234,72.255.37.61,1,pk,Sindh,Karachi,Asia/Karachi,9541,Cyber Internet Services (Pvt) Ltd.,24,2026-07-17T06:20:54.806Z,2026-12-19T18:21:37.228Z
+http,119.159.251.98,8080,http://119.159.251.98:8080,elite,true,5848,4629,22.2,16.4,305,119.159.251.98,1,pk,Khyber Pakhtunkhwa,Abbottabad,Asia/Karachi,17557,Pakistan Telecommunication Company Limited,19,2026-11-14T04:59:18.555Z,2026-12-19T18:24:26.156Z
+http,202.166.175.205,8080,http://202.166.175.205:8080,anonymous,true,3701,4937,21.5,16,238,202.166.175.202,1,pk,Punjab,Lahore,Asia/Karachi,55501,141-143 Maulana Shaukat Ali Road,19,2026-10-05T04:33:51.604Z,2026-12-19T18:25:05.042Z

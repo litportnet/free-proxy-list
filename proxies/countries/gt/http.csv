@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,24.152.53.68,999,http://24.152.53.68:999,anonymous,false,4499,4299,28.6,22.1,285,24.152.53.68,1,gt,Jalapa,Jalapa,America/Guatemala,269964,TV CABLE UNIVERSAL S.A,18,2026-04-02T19:50:00.786Z,2026-12-19T18:21:50.760Z
+http,186.33.0.203,999,http://186.33.0.203:999,anonymous,false,1798,3771,26.1,20.9,307,186.33.0.203,1,gt,Guatemala,Guatemala City,America/Guatemala,52468,UFINET PANAMA S.A.,19,2026-10-07T22:08:36.042Z,2026-12-19T18:23:22.586Z
+http,181.119.111.53,999,http://181.119.111.53:999,anonymous,false,7668,5031,9.7,4.5,89,181.119.111.53,1,gt,Guatemala,Guatemala City,America/Guatemala,52468,UFINET PANAMA S.A.,25,2026-07-27T18:33:12.932Z,2026-12-19T18:17:29.832Z

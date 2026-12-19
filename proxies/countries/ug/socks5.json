@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "160.119.151.50",
+    "port": 1080,
+    "url": "socks5://160.119.151.50:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1933,
+    "latency_median_ms": 2895.5,
+    "uptime_24h": 35.7,
+    "uptime_7d": 39.9,
+    "checks_7d": 391,
+    "exit_ip": "160.119.151.50",
+    "exit_shared": 1,
+    "country": "ug",
+    "region": "Central Region",
+    "city": "Kampala",
+    "timezone": "Africa/Kampala",
+    "asn": 328198,
+    "asn_org": "Blue Crane Communications (U) Ltd",
+    "sources_count": 15,
+    "first_seen": "2026-12-16T18:51:08.233Z",
+    "last_checked": "2026-12-19T18:18:47.570Z"
+  }
+]

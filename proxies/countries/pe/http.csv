@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,200.62.236.154,999,http://200.62.236.154:999,anonymous,false,9326,3827.5,31.4,37.6,681,200.62.236.154,1,pe,Ancash,Sihuas,America/Lima,12252,America Movil Peru S.A.C.,20,2026-10-01T09:52:43.632Z,2026-12-19T18:19:02.836Z
+http,190.237.238.70,999,http://190.237.238.70:999,anonymous,false,3768,4357,33,22.6,452,190.237.238.70,1,pe,La Libertad,Paiján,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,19,2026-12-11T11:44:10.513Z,2026-12-19T18:22:20.563Z
+http,181.176.68.118,8443,http://181.176.68.118:8443,anonymous,false,3718,3954,20.9,13.8,159,181.176.68.118,1,pe,Ayacucho,Huahuapuquio,America/Lima,262210,VIETTEL PERÚ S.A.C.,22,2026-09-22T03:14:33.738Z,2026-12-19T18:19:17.356Z
+http,209.14.108.105,999,http://209.14.108.105:999,anonymous,false,8598,4425,28.6,6.4,94,209.14.108.105,1,pe,Lima Province,Lima,America/Lima,272106,CORPORACION TARAZONA CATV S.A.C.,22,2026-08-19T21:46:12.312Z,2026-12-19T18:24:24.564Z
+http,38.172.130.249,999,http://38.172.130.249:999,anonymous,false,1834,3314.5,10,5.9,118,177.53.155.152,1,pe,Lima region,Villa Poeta José Gálvez Barrenechea,America/Lima,270007,MORENO YANOC NEMIAS BERNARDO,12,2025-09-07T18:02:08.395Z,2026-12-19T18:16:36.407Z
