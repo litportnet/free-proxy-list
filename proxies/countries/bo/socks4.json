@@ -6,11 +6,11 @@
     "url": "socks4://190.104.8.142:14888",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 767,
-    "latency_median_ms": 678,
-    "uptime_24h": 89.5,
-    "uptime_7d": 85.5,
-    "checks_7d": 989,
+    "latency_ms": 643,
+    "latency_median_ms": 875.5,
+    "uptime_24h": 94.4,
+    "uptime_7d": 86.3,
+    "checks_7d": 991,
     "exit_ip": "190.104.8.142",
     "exit_shared": 1,
     "country": "bo",
@@ -21,7 +21,7 @@
     "asn_org": "Telefónica Celular de Bolivia S.A.",
     "sources_count": 9,
     "first_seen": "2025-09-05T23:19:54.278Z",
-    "last_checked": "2026-12-19T04:25:17.032Z"
+    "last_checked": "2026-12-20T04:30:50.432Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 5678,
     "url": "socks4://200.105.192.6:5678",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 708,
-    "latency_median_ms": 1214,
-    "uptime_24h": 64.9,
-    "uptime_7d": 59.1,
-    "checks_7d": 961,
+    "https": false,
+    "latency_ms": 1754,
+    "latency_median_ms": 1761,
+    "uptime_24h": 58.7,
+    "uptime_7d": 59.7,
+    "checks_7d": 965,
     "exit_ip": "200.105.192.6",
     "exit_shared": 1,
     "country": "bo",
@@ -45,6 +45,6 @@
     "asn_org": "AXS Bolivia S. A.",
     "sources_count": 14,
     "first_seen": "2025-09-05T00:23:06.350Z",
-    "last_checked": "2026-12-19T04:21:08.044Z"
+    "last_checked": "2026-12-20T04:30:56.785Z"
   }
 ]

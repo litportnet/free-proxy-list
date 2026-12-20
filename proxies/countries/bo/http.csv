@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,200.58.180.75,999,http://200.58.180.75:999,anonymous,true,677,4081,27.1,24.3,407,190.186.87.156,1,bo,Santa Cruz Department,Santa Cruz de la Sierra,America/La_Paz,25620,COTAS LTDA.,18,2026-10-19T10:33:51.677Z,2026-12-19T04:23:17.007Z
-http,190.181.28.186,999,http://190.181.28.186:999,anonymous,false,1341,3278.5,24.2,18.5,276,190.181.28.186,1,bo,Santa Cruz Department,Santa Cruz de la Sierra,America/La_Paz,26210,AXS Bolivia S. A.,26,2026-07-31T06:15:29.295Z,2026-12-19T04:25:17.679Z
+http,200.58.180.75,999,http://200.58.180.75:999,anonymous,true,4800,4372.5,29.3,25.6,480,190.186.87.156,1,bo,Santa Cruz Department,Santa Cruz de la Sierra,America/La_Paz,25620,COTAS LTDA.,18,2026-10-19T10:33:51.677Z,2026-12-20T04:24:18.855Z

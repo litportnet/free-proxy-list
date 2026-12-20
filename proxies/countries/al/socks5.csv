@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,192.109.219.92,1080,socks5://192.109.219.92:1080,elite,true,1942,1926,62.1,61.4,189,192.109.219.92,1,al,Lezhë County,Mamurras,Europe/Tirane,207876,Roland Delia trading as NEWAVE,15,2026-12-17T20:04:23.946Z,2026-12-19T04:22:49.568Z
+socks5,192.109.219.92,1080,socks5://192.109.219.92:1080,elite,true,1301,1285.5,57.9,59.9,329,192.109.219.92,1,al,Lezhë County,Mamurras,Europe/Tirane,207876,Roland Delia trading as NEWAVE,15,2026-12-17T20:04:23.946Z,2026-12-20T04:32:21.164Z
+socks5,192.109.217.149,1080,socks5://192.109.217.149:1080,elite,false,8137,2985.5,49.6,46.2,301,192.109.217.149,1,al,Vlorë County,Himarë,Europe/Tirane,207876,Roland Delia trading as NEWAVE,14,2026-12-17T19:03:54.787Z,2026-12-20T04:27:34.695Z

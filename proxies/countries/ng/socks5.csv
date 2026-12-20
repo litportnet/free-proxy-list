@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.208.114.108,1080,socks5://102.208.114.108:1080,elite,false,4761,2755,27.3,27.9,129,102.208.114.108,1,ng,Lagos,Lagos,Africa/Lagos,329460,Linkorg Networks LTD,12,2026-12-18T03:08:09.066Z,2026-12-19T04:28:44.199Z
+socks5,102.69.146.59,7080,socks5://102.69.146.59:7080,elite,true,4584,3715,37.5,28.9,622,102.69.146.59,1,ng,Lagos,Ikeja,Africa/Lagos,328451,IP Express Ltd,22,2026-03-05T04:43:40.305Z,2026-12-20T04:25:44.076Z
+socks5,102.207.252.20,1080,socks5://102.207.252.20:1080,elite,false,8453,3370,25.7,24.7,641,102.207.252.20,1,ng,Lagos,Ikeja,Africa/Lagos,329487,Fibernet Broadband Ltd,13,2026-12-12T09:55:48.372Z,2026-12-20T04:28:59.618Z

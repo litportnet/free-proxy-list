@@ -1,9 +1,10 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.123.16.66,80,http://93.123.16.66:80,elite,false,270,259,100,99.8,496,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T21:18:52.286Z,2026-12-19T04:24:44.303Z
-http,93.123.16.23,80,http://93.123.16.23:80,elite,false,275,254,99.3,99.4,648,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-19T04:22:45.174Z
-http,93.123.16.69,80,http://93.123.16.69:80,elite,false,267,253.5,100,99.2,494,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:31.145Z,2026-12-19T04:24:18.594Z
-http,93.123.16.101,80,http://93.123.16.101:80,elite,false,359,259,97.9,99.2,643,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-19T04:26:41.511Z
-http,93.123.16.38,80,http://93.123.16.38:80,elite,false,281,261,100,96.1,672,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-19T04:26:00.510Z
-http,82.137.90.192,80,http://82.137.90.192:80,elite,false,8889,4267,41.5,35.5,490,82.137.90.192,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,6,2025-09-09T02:11:19.746Z,2026-12-19T04:25:17.684Z
-http,213.169.33.3,8001,http://213.169.33.3:8001,anonymous,false,4763,4443,32.3,21.9,479,213.169.33.7,1,bg,Dobrich,Dobrich,Europe/Sofia,8717,A1 Bulgaria EAD,20,2025-09-05T20:06:37.898Z,2026-12-19T04:25:54.611Z
-http,82.137.90.220,80,http://82.137.90.220:80,elite,false,3199,1809,30.6,18.1,227,82.137.90.220,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,7,2025-09-05T20:06:37.783Z,2026-12-19T04:25:36.363Z
+http,93.123.16.66,80,http://93.123.16.66:80,elite,false,261,267,100,99.8,640,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T21:18:52.286Z,2026-12-20T04:31:12.678Z
+http,93.123.16.23,80,http://93.123.16.23:80,elite,false,318,266,100,99.5,792,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T23:19:52.704Z,2026-12-20T04:23:09.553Z
+http,93.123.16.101,80,http://93.123.16.101:80,elite,false,273,265,100,99.4,787,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:33.113Z,2026-12-20T04:23:16.455Z
+http,93.123.16.69,80,http://93.123.16.69:80,elite,false,334,271,100,99.4,638,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,4,2026-09-06T20:18:31.145Z,2026-12-20T04:28:55.313Z
+http,93.123.16.38,80,http://93.123.16.38:80,elite,false,263,265,100,98.6,801,93.123.16.14,5,bg,Sofia-Capital,Sofia,Europe/Sofia,9028,OHOST GROUP LLC,9,2026-07-30T12:07:52.703Z,2026-12-20T04:26:38.112Z
+http,213.169.33.10,8001,http://213.169.33.10:8001,anonymous,false,3188,3137.5,34.6,25.1,495,213.169.33.7,3,bg,Dobrich,Dobrich,Europe/Sofia,8717,A1 Bulgaria EAD,24,2025-09-05T20:06:37.091Z,2026-12-20T04:25:29.830Z
+http,213.169.33.7,8001,http://213.169.33.7:8001,anonymous,false,4585,4485.5,32.7,25.1,503,213.169.33.7,3,bg,Dobrich,Dobrich,Europe/Sofia,8717,A1 Bulgaria EAD,25,2025-09-05T20:06:28.237Z,2026-12-20T04:31:58.880Z
+http,213.169.33.3,8001,http://213.169.33.3:8001,anonymous,false,4182,4950.5,32.4,24,546,213.169.33.7,3,bg,Dobrich,Dobrich,Europe/Sofia,8717,A1 Bulgaria EAD,20,2025-09-05T20:06:37.898Z,2026-12-20T04:22:34.499Z
+http,79.110.118.15,8085,http://79.110.118.15:8085,anonymous,true,4546,1982,16.7,9.8,133,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,15,2026-05-28T19:52:14.036Z,2026-12-20T04:23:31.852Z

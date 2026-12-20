@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,4846,3873.5,44.4,40.2,791,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-19T04:28:48.486Z
-http,78.134.20.48,8080,http://78.134.20.48:8080,anonymous,true,8537,4183,11.8,5.3,95,78.134.20.48,1,it,Tuscany,Pitigliano,Europe/Rome,35612,EOLO S.p.A.,24,2025-09-11T19:14:01.392Z,2026-12-19T04:30:05.909Z
-http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,1048,1666.5,100,,48,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-19T04:21:18.823Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,3744,3739,61.5,56.2,761,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-20T04:23:27.608Z
+http,5.249.145.235,3200,http://5.249.145.235:3200,anonymous,true,4416,4559,31.5,28.9,187,5.249.145.235,1,it,Tuscany,Arezzo,Europe/Rome,31034,Aruba S.p.A.,16,2026-12-14T11:22:05.225Z,2026-12-20T04:22:47.927Z
+http,85.208.200.185,8081,http://85.208.200.185:8081,anonymous,false,3568,3551.5,13,15.3,248,195.36.23.57,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,24,2025-09-05T00:23:14.484Z,2026-12-20T04:27:34.176Z
+http,185.191.106.0,8081,http://185.191.106.0:8081,anonymous,false,4585,3846,19.2,10.3,156,185.191.106.0,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,24,2026-04-11T23:47:05.291Z,2026-12-20T04:29:58.470Z

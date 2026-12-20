@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,31.77.134.91,1080,socks5://31.77.134.91:1080,elite,false,1756,4177.5,9.5,6,117,31.77.134.91,1,fi,Uusimaa,Helsinki,Europe/Helsinki,206134,NEKOBYTE INTERNATIONAL LIMITED,15,2026-12-07T12:54:13.326Z,2026-12-19T04:26:01.074Z
+socks5,31.129.99.122,1080,socks5://31.129.99.122:1080,elite,true,975,982,66.7,31.8,107,89.169.34.197,2,fi,Uusimaa,Helsinki,Europe/Helsinki,210644,AEZA GROUP LLC,12,2026-11-24T09:07:58.111Z,2026-12-20T04:31:11.092Z

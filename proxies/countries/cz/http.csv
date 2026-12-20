@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.240.102.149,800,http://77.240.102.149:800,anonymous,true,2218,2646.5,40.7,25.1,279,77.240.102.149,1,cz,Prague,Prague,Europe/Prague,42189,Druzstvo EUROSIGNAL,25,2026-08-28T00:29:00.430Z,2026-12-19T04:28:21.128Z
+http,95.129.101.73,80,http://95.129.101.73:80,elite,false,8343,6621,60.1,42.2,623,95.129.101.73,1,cz,South Moravian,Brno,Europe/Prague,24641,FASTER CZ spol. s r.o.,19,2025-09-08T03:28:25.725Z,2026-12-20T04:20:57.743Z

@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,109.100.133.66,1080,socks5://109.100.133.66:1080,elite,false,1887,1864,35,43.2,893,109.100.133.66,1,ro,Hunedoara County,Hunedoara,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-07T00:47:48.523Z,2026-12-19T04:21:03.765Z
-socks5,5.78.181.0,9052,socks5://5.78.181.0:9052,elite,true,1323,1543.5,64.2,38.3,679,45.128.116.4,1,ro,Giurgiu County,Giurgiu,Europe/Bucharest,51177,THC PROJECTS SRL,13,2026-11-11T06:22:10.001Z,2026-12-19T04:30:44.889Z
+socks5,188.173.84.36,1080,socks5://188.173.84.36:1080,elite,true,8043,954.5,51.1,48.2,369,188.173.84.36,1,ro,Ialomița County,Slobozia,Europe/Bucharest,48161,NEXTGEN COMMUNICATIONS SRL,14,2026-12-17T04:56:22.033Z,2026-12-20T04:30:08.078Z
+socks5,109.100.133.66,1080,socks5://109.100.133.66:1080,elite,false,2372,1835,57.4,45.4,900,109.100.133.66,1,ro,Hunedoara County,Hunedoara,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-07T00:47:48.523Z,2026-12-20T04:26:05.140Z
+socks5,86.122.55.7,1080,socks5://86.122.55.7:1080,elite,true,1113,2047,50.7,39.7,345,86.122.55.7,1,ro,Constanța County,Constanţa,Europe/Bucharest,8708,DIGI ROMANIA S.A.,15,2026-12-17T04:56:22.033Z,2026-12-20T04:32:12.078Z
+socks5,31.14.20.246,1080,socks5://31.14.20.246:1080,elite,false,2373,3133,32.5,29.3,731,31.14.20.246,1,ro,Buzău County,Buzău,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-10T03:27:09.131Z,2026-12-20T04:26:26.057Z

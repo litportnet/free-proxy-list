@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks5",
-    "ip": "170.80.19.146",
+    "ip": "170.80.16.69",
     "port": 1080,
-    "url": "socks5://170.80.19.146:1080",
+    "url": "socks5://170.80.16.69:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1154,
-    "latency_median_ms": 1036,
-    "uptime_24h": 53.6,
-    "uptime_7d": 55.7,
-    "checks_7d": 305,
-    "exit_ip": "170.80.19.146",
+    "latency_ms": 1007,
+    "latency_median_ms": 1643.5,
+    "uptime_24h": 54.8,
+    "uptime_7d": 40.5,
+    "checks_7d": 701,
+    "exit_ip": "170.80.16.69",
     "exit_shared": 1,
     "country": "ni",
     "region": "Managua Department",
@@ -19,8 +19,8 @@
     "timezone": "America/Managua",
     "asn": 52468,
     "asn_org": "UFINET PANAMA S.A.",
-    "sources_count": 14,
-    "first_seen": "2026-12-16T22:53:15.455Z",
-    "last_checked": "2026-12-19T04:26:24.142Z"
+    "sources_count": 15,
+    "first_seen": "2026-12-09T11:18:39.672Z",
+    "last_checked": "2026-12-20T04:25:36.697Z"
   }
 ]

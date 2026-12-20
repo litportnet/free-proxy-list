@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks4://197.157.194.10:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 1645,
-    "latency_median_ms": 2187,
-    "uptime_24h": 61.5,
-    "uptime_7d": 54.5,
-    "checks_7d": 778,
+    "https": true,
+    "latency_ms": 1637,
+    "latency_median_ms": 2668,
+    "uptime_24h": 66.4,
+    "uptime_7d": 57.1,
+    "checks_7d": 798,
     "exit_ip": "197.157.194.10",
     "exit_shared": 1,
     "country": "bi",
@@ -21,6 +21,6 @@
     "asn_org": "SPIDERNET SPRL BURUNDI",
     "sources_count": 20,
     "first_seen": "2026-09-20T02:49:09.966Z",
-    "last_checked": "2026-12-19T04:26:41.508Z"
+    "last_checked": "2026-12-20T04:24:55.464Z"
   }
 ]

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,89.230.243.11,1080,socks5://89.230.243.11:1080,elite,false,968,1567.5,54.2,46.8,237,89.230.243.11,1,pl,Lesser Poland,Trzebinia,Europe/Warsaw,21021,Multimedia Polska Sp. z o.o.,15,2026-12-17T04:56:22.033Z,2026-12-19T04:27:04.607Z
+socks5,89.230.243.11,1080,socks5://89.230.243.11:1080,elite,true,3946,2492,58.6,51.1,376,89.230.243.11,1,pl,Lesser Poland,Trzebinia,Europe/Warsaw,21021,Multimedia Polska Sp. z o.o.,15,2026-12-17T04:56:22.033Z,2026-12-20T04:26:37.585Z

@@ -1,4 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,2675,542,100,97,1000,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-19T04:21:37.266Z
-http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,422,408,56,48,940,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-19T04:30:19.962Z
-http,51.68.199.41,8118,http://51.68.199.41:8118,elite,true,1961,1655.5,27.3,11.9,143,187.40.252.92,1,gb,England,London,Europe/London,136787,PacketHub S.A.,18,2026-08-11T04:35:07.749Z,2026-12-19T04:25:41.725Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,948,907.5,100,98.5,1004,104.22.233.39,2,gb,England,London,Europe/London,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-20T04:31:54.036Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,939,924.5,100,98.3,1003,104.22.233.39,2,gb,England,London,Europe/London,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-20T04:29:25.381Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,640,475.5,98.6,96.9,1000,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-20T04:26:19.869Z
+http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,395,400,61.3,50.6,940,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-20T04:27:52.517Z
+http,81.168.119.85,5443,http://81.168.119.85:5443,elite,false,3928,1572.5,23.3,25.8,333,81.168.119.85,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,21,2026-08-15T13:34:39.246Z,2026-12-20T04:24:28.367Z

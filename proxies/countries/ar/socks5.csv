@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,192.141.22.14,1080,socks5://192.141.22.14:1080,elite,true,9014,4289,43.4,47.5,240,192.141.23.14,1,ar,Entre Rios,Paraná,America/Argentina/Cordoba,272150,TELECOMUNICACIONES S.A.,13,2026-12-17T04:56:22.033Z,2026-12-19T04:25:27.313Z
-socks5,190.104.35.30,51080,socks5://190.104.35.30:51080,elite,false,2044,2127.5,32.6,33.8,231,190.104.35.30,2,ar,Buenos Aires F.D.,Buenos Aires,America/Argentina/Buenos_Aires,52363,Jumpnet Soluciones de Internet S.R.L.,14,2026-12-16T10:46:52.631Z,2026-12-19T04:26:26.788Z
+socks5,192.141.22.14,1080,socks5://192.141.22.14:1080,elite,true,2397,4306.5,47.5,47.5,377,192.141.23.14,1,ar,Entre Rios,Paraná,America/Argentina/Cordoba,272150,TELECOMUNICACIONES S.A.,15,2026-12-17T04:56:22.033Z,2026-12-20T04:31:52.469Z

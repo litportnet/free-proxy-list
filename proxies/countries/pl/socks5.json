@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks5://89.230.243.11:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 968,
-    "latency_median_ms": 1567.5,
-    "uptime_24h": 54.2,
-    "uptime_7d": 46.8,
-    "checks_7d": 237,
+    "https": true,
+    "latency_ms": 3946,
+    "latency_median_ms": 2492,
+    "uptime_24h": 58.6,
+    "uptime_7d": 51.1,
+    "checks_7d": 376,
     "exit_ip": "89.230.243.11",
     "exit_shared": 1,
     "country": "pl",
@@ -21,6 +21,6 @@
     "asn_org": "Multimedia Polska Sp. z o.o.",
     "sources_count": 15,
     "first_seen": "2026-12-17T04:56:22.033Z",
-    "last_checked": "2026-12-19T04:27:04.607Z"
+    "last_checked": "2026-12-20T04:26:37.585Z"
   }
 ]

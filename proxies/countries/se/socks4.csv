@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,188.150.229.60,5678,socks4://188.150.229.60:5678,elite,true,650,577.5,77.6,66.1,843,188.150.229.60,1,se,Stockholm,Kista,Europe/Stockholm,1257,Tele2 Sverige AB,10,2026-03-19T00:40:14.786Z,2026-12-19T04:21:51.141Z
-socks4,81.228.44.187,65530,socks4://81.228.44.187:65530,elite,false,1316,2659,44.5,37.6,743,81.228.44.187,1,se,Skåne,Malmö,Europe/Stockholm,3301,Telia Company AB,10,2025-09-04T23:49:15.216Z,2026-12-19T04:27:46.806Z
+socks4,188.150.229.60,5678,socks4://188.150.229.60:5678,elite,false,1920,749.5,77.3,69.7,885,188.150.229.60,1,se,Stockholm,Kista,Europe/Stockholm,1257,Tele2 Sverige AB,10,2026-03-19T00:40:14.786Z,2026-12-20T04:31:04.194Z

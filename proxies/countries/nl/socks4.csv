@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,128.199.37.92,1080,socks4://128.199.37.92:1080,elite,false,4651,3332.5,46.3,37.9,823,128.199.37.92,2,nl,North Holland,Amsterdam,Europe/Amsterdam,14061,"DigitalOcean, LLC",1,2026-03-17T17:23:30.289Z,2026-12-19T04:25:41.709Z
-socks4,194.87.79.243,2333,socks4://194.87.79.243:2333,elite,false,2761,2753.5,18.6,12.1,249,194.87.79.243,1,nl,North Holland,Amsterdam,Europe/Amsterdam,48207,GLB Bulut Teknolojisi Limited Sirketi,21,2026-07-04T15:36:58.680Z,2026-12-19T04:26:04.280Z
+socks4,158.101.8.92,1080,socks4://158.101.8.92:1080,elite,false,6350,4077.5,31.9,36.6,784,192.42.116.47,2,nl,North Holland,Amsterdam,Europe/Amsterdam,215125,Church of Cyberology,12,2026-03-20T06:56:22.155Z,2026-12-20T04:26:55.955Z

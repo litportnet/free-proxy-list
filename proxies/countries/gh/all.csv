@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,196.29.231.1,4145,socks4://196.29.231.1:4145,elite,true,991,1985.5,72.3,60,926,196.29.231.1,1,gh,Greater Accra,Accra,Africa/Accra,33786,K-Net,14,2025-09-04T23:49:04.507Z,2026-12-19T04:23:35.739Z
+http,41.189.171.186,8080,http://41.189.171.186:8080,anonymous,false,3771,5386.5,22.2,12.4,137,41.189.171.186,1,gh,Upper West,Jirapa,Africa/Accra,30986,Scancom Limited,16,2025-10-06T08:54:46.380Z,2026-12-20T04:23:41.285Z

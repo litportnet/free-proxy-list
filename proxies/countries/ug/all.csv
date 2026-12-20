@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,196.0.111.186,46048,socks4://196.0.111.186:46048,elite,false,2537,3141.5,58.1,56,954,196.0.111.186,1,ug,Central Region,Kampala,Africa/Kampala,21491,Uganda Telecom,13,2025-09-04T23:49:04.470Z,2026-12-19T04:22:29.494Z
-socks4,196.0.113.10,31651,socks4://196.0.113.10:31651,elite,false,2379,6366.5,38.3,39.5,674,196.0.113.10,1,ug,Central Region,Kampala,Africa/Kampala,21491,Uganda Telecom,14,2025-09-04T23:48:58.150Z,2026-12-19T04:28:15.186Z
-socks4,196.0.111.194,48009,socks4://196.0.111.194:48009,elite,false,5442,4220.5,29.6,26,612,196.0.111.194,1,ug,Northern Region,Kitgum,Africa/Kampala,21491,Uganda Telecom,14,2025-09-04T23:49:13.039Z,2026-12-19T04:22:47.908Z
+socks4,196.0.111.186,46048,socks4://196.0.111.186:46048,elite,false,3433,4071.5,55.1,55.9,958,196.0.111.186,1,ug,Central Region,Kampala,Africa/Kampala,21491,Uganda Telecom,13,2025-09-04T23:49:04.470Z,2026-12-20T04:24:29.968Z

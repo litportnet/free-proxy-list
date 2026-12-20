@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,890,936.5,43.5,40.9,866,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-19T04:27:39.290Z
-socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,false,809,1310.5,33.9,34.1,831,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-19T04:22:17.051Z
+socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,false,7995,1788.5,46.3,35.2,839,178.237.2.123,3,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-20T04:31:36.018Z
+socks5,178.237.2.123,1080,socks5://178.237.2.123:1080,elite,false,1811,1814,33.9,34.4,727,178.237.2.123,3,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,15,2026-12-11T09:43:08.579Z,2026-12-20T04:32:16.390Z
+socks5,178.237.3.29,1080,socks5://178.237.3.29:1080,elite,false,1857,3826.5,39.5,31.4,755,178.237.2.123,3,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,13,2026-12-11T11:44:11.961Z,2026-12-20T04:27:09.044Z

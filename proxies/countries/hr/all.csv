@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,178.254.186.1,6666,http://178.254.186.1:6666,anonymous,false,4946,3406.5,46.1,28.5,464,178.254.186.1,1,hr,Međimurje,Čakovec,Europe/Zagreb,199565,O TELEKOMUNIKACIJE d.o.o.,13,2026-06-25T12:38:32.914Z,2026-12-19T04:29:27.175Z

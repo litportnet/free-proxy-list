@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,201.182.226.190,1080,socks5://201.182.226.190:1080,elite,true,2246,1751,52.4,58,262,201.182.226.190,1,cr,Guanacaste Province,Tempate,America/Costa_Rica,52468,UFINET PANAMA S.A.,15,2026-12-17T04:56:22.033Z,2026-12-19T04:21:57.548Z
-http,38.210.160.159,8080,http://38.210.160.159:8080,anonymous,false,2282,2052.5,39.4,16.3,251,38.210.160.159,1,cr,San José,San Rafael,America/Costa_Rica,266853,"Comunicaciones Metropolitanas METROCOM, S.A.",19,2026-10-16T22:01:50.670Z,2026-12-19T04:30:07.559Z
+http,186.15.187.158,999,http://186.15.187.158:999,anonymous,false,3692,3297,24.2,19.4,263,186.15.187.158,1,cr,Puntarenas Province,San Juan Grande,America/Costa_Rica,262202,"Telefonica de Costa Rica TC, SA",19,2026-09-29T10:28:00.376Z,2026-12-20T04:25:46.191Z

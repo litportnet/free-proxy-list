@@ -1,16 +1,40 @@
 [
   {
     "protocol": "socks4",
+    "ip": "196.1.182.130",
+    "port": 1080,
+    "url": "socks4://196.1.182.130:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2694,
+    "latency_median_ms": 2395,
+    "uptime_24h": 57.6,
+    "uptime_7d": 54.2,
+    "checks_7d": 888,
+    "exit_ip": "196.1.182.130",
+    "exit_shared": 1,
+    "country": "ng",
+    "region": "Lagos",
+    "city": "Lagos",
+    "timezone": "Africa/Lagos",
+    "asn": 37629,
+    "asn_org": "eStream Networks",
+    "sources_count": 14,
+    "first_seen": "2026-07-06T20:02:55.749Z",
+    "last_checked": "2026-12-20T04:25:16.106Z"
+  },
+  {
+    "protocol": "socks4",
     "ip": "41.75.84.86",
     "port": 4153,
     "url": "socks4://41.75.84.86:4153",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3966,
-    "latency_median_ms": 3293,
-    "uptime_24h": 55,
-    "uptime_7d": 47.9,
-    "checks_7d": 810,
+    "latency_ms": 916,
+    "latency_median_ms": 927,
+    "uptime_24h": 56.8,
+    "uptime_7d": 50.8,
+    "checks_7d": 874,
     "exit_ip": "41.75.84.86",
     "exit_shared": 1,
     "country": "ng",
@@ -21,6 +45,6 @@
     "asn_org": "Main one Cable Company Nigeria Limited",
     "sources_count": 21,
     "first_seen": "2026-07-05T00:42:24.200Z",
-    "last_checked": "2026-12-19T04:23:15.404Z"
+    "last_checked": "2026-12-20T04:26:56.986Z"
   }
 ]

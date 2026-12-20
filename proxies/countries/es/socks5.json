@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "85.117.248.36",
+    "port": 1080,
+    "url": "socks5://85.117.248.36:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 2910,
+    "latency_median_ms": 2193,
+    "uptime_24h": 37.8,
+    "uptime_7d": 22.2,
+    "checks_7d": 347,
+    "exit_ip": "85.117.248.36",
+    "exit_shared": 1,
+    "country": "es",
+    "region": "Catalonia",
+    "city": "Olot",
+    "timezone": "Europe/Madrid",
+    "asn": 210086,
+    "asn_org": "CONNECTA 1876 SLU",
+    "sources_count": 21,
+    "first_seen": "2026-04-27T13:05:58.882Z",
+    "last_checked": "2026-12-20T04:31:39.194Z"
+  }
+]
