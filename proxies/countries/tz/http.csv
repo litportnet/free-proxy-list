@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,41.220.131.48,8040,http://41.220.131.48:8040,anonymous,false,2517,4125.5,24.7,23.2,469,41.220.131.48,1,tz,Arusha,Arusha,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,19,2026-10-02T16:02:05.410Z,2026-12-20T04:25:07.164Z
-http,154.0.155.133,8080,http://154.0.155.133:8080,anonymous,false,2801,4871.5,29.1,21.9,430,154.0.155.133,1,tz,Mwanza,Mwanza,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,17,2026-08-31T04:10:01.273Z,2026-12-20T04:30:35.603Z
-http,41.78.170.178,8040,http://41.78.170.178:8040,anonymous,false,2872,4682.5,24.4,21.7,391,41.78.170.178,1,tz,Kilimanjaro,Moshi,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,21,2026-09-02T14:40:55.994Z,2026-12-20T04:30:29.737Z
+http,41.78.170.104,8080,http://41.78.170.104:8080,anonymous,true,8694,5296,46,28.3,187,41.78.170.104,1,tz,Kilimanjaro,Moshi,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,13,2026-09-09T21:22:34.264Z,2026-12-21T04:26:50.845Z

@@ -1,7 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.101.220.90,8090,http://176.101.220.90:8090,elite,false,635,630.5,100,97.3,847,176.101.220.90,1,ua,Dnipropetrovsk,Dnipro,Europe/Kyiv,49588,SDS-Vostok Ltd.,9,2025-11-22T20:40:28.229Z,2026-12-20T04:26:08.799Z
-http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,true,6096,4827.5,65.9,50.8,928,195.226.213.254,1,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2026-12-20T04:24:09.334Z
-http,31.148.207.153,80,http://31.148.207.153:80,elite,false,579,578,52.3,43,854,31.148.207.153,1,ua,Khmelnytskyi,Khmelnytskyi,Europe/Kyiv,43301,MAGICOM Ltd,8,2025-09-10T19:34:41.041Z,2026-12-20T04:27:02.194Z
-http,95.67.121.206,45554,http://95.67.121.206:45554,anonymous,false,3452,4046,39.8,28.7,491,95.67.121.206,1,ua,Kyiv City,Kyiv,Europe/Kyiv,34867,Cosmonova LLC,11,2025-09-10T08:57:11.759Z,2026-12-20T04:31:45.038Z
-http,31.202.84.127,38777,http://31.202.84.127:38777,anonymous,false,8374,4389,27.8,28.5,502,31.202.84.127,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,34700,"MAXNET TELECOM, LTD",17,2026-05-18T16:46:14.226Z,2026-12-20T04:23:30.266Z
-http,78.26.146.16,443,http://78.26.146.16:443,elite,true,3740,4014,16.4,15.6,231,78.26.146.16,1,ua,Odesa,Odesa,Europe/Kyiv,34187,LLC Renome-Service,15,2025-09-06T10:19:30.623Z,2026-12-20T04:28:03.002Z
+http,176.101.220.90,8090,http://176.101.220.90:8090,elite,false,616,629.5,100,99.7,970,176.101.220.90,1,ua,Dnipropetrovsk,Dnipro,Europe/Kyiv,49588,SDS-Vostok Ltd.,9,2025-11-22T20:40:28.229Z,2026-12-21T04:25:45.152Z
+http,95.67.121.206,45554,http://95.67.121.206:45554,anonymous,true,3585,4614.5,28.9,29.8,490,95.67.121.206,1,ua,Kyiv City,Kyiv,Europe/Kyiv,34867,Cosmonova LLC,11,2025-09-10T08:57:11.759Z,2026-12-21T04:21:03.886Z
+http,193.24.30.50,37777,http://193.24.30.50:37777,anonymous,true,3571,4643.5,27.7,22.1,421,193.24.30.50,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,31187,Ukrtechstroy Ltd,14,2025-09-05T20:06:28.189Z,2026-12-21T04:22:06.828Z
+http,188.191.18.66,15212,http://188.191.18.66:15212,anonymous,true,8277,3101.5,29,22,413,188.191.18.66,1,ua,Crimea,Yalta,Europe/Simferopol,28761,CrimeaCom South LLC,18,2026-11-08T19:51:27.415Z,2026-12-21T04:21:00.184Z

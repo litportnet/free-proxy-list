@@ -1,5 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,510,541,100,100,1003,172.68.50.85,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-20T04:23:54.572Z
-socks5,176.9.107.170,1083,socks5://176.9.107.170:1083,elite,true,631,649,91.2,72.2,551,89.187.168.42,2,at,Vienna,Vienna,Europe/Vienna,60068,Datacamp Limited,15,2026-11-24T09:07:59.441Z,2026-12-20T04:22:34.496Z
-socks4,176.9.107.170,1083,socks4://176.9.107.170:1083,elite,true,513,539,90.1,71.2,555,89.187.168.42,2,at,Vienna,Vienna,Europe/Vienna,60068,Datacamp Limited,14,2026-11-24T10:08:30.616Z,2026-12-20T04:25:58.834Z
-socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,649,5011.5,41.1,50.5,891,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-20T04:30:57.849Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,513,516,100,100,1004,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-21T04:23:26.346Z
+socks4,185.196.178.238,60606,socks4://185.196.178.238:60606,elite,false,3659,3615.5,54.8,54.9,920,185.196.178.238,1,at,Tyrol,Längenfeld,Europe/Vienna,206091,Planet Digital Lichtwellenleiternetz Errichtungs- und Betrieb GmbH & Co KG,21,2025-09-05T20:06:33.498Z,2026-12-21T04:24:21.075Z
+socks4,158.101.8.92,1080,socks4://158.101.8.92:1080,elite,true,8720,3602.5,49.3,39,792,109.70.100.3,1,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,12,2026-03-20T06:56:22.155Z,2026-12-21T04:23:46.588Z

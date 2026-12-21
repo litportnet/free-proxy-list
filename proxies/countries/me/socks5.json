@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks5://195.66.181.58:1080",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 3773,
-    "latency_median_ms": 3319.5,
-    "uptime_24h": 47.8,
-    "uptime_7d": 40.9,
-    "checks_7d": 357,
+    "https": false,
+    "latency_ms": 4754,
+    "latency_median_ms": 3586.5,
+    "uptime_24h": 59.7,
+    "uptime_7d": 46.1,
+    "checks_7d": 495,
     "exit_ip": "195.66.181.58",
     "exit_shared": 1,
     "country": "me",
@@ -21,6 +21,6 @@
     "asn_org": "Crnogorski Telekom a.d.Podgorica",
     "sources_count": 15,
     "first_seen": "2026-12-17T04:56:22.033Z",
-    "last_checked": "2026-12-20T04:22:30.803Z"
+    "last_checked": "2026-12-21T04:20:19.489Z"
   }
 ]

@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.23.134.130,8080,http://103.23.134.130:8080,elite,false,3512,3171,44,48.9,653,103.23.134.130,1,mm,Yangon,Yangon,Asia/Yangon,136255,"Telecom International Myanmar Co., Ltd",9,2026-12-14T09:20:54.250Z,2026-12-20T04:30:10.719Z
-http,103.204.178.120,8080,http://103.204.178.120:8080,elite,true,4042,3025.5,36.8,34.4,462,103.204.178.122,1,mm,Mandalay Region,Mandalay,Asia/Yangon,151341,The Next Success,15,2026-12-13T15:11:18.798Z,2026-12-20T04:26:26.619Z
-http,103.153.202.0,8181,http://103.153.202.0:8181,anonymous,false,9854,5890.5,25,18,255,103.148.104.10,1,mm,Shan State,Tachilek,Asia/Yangon,140091,SHWE MAHAR MAE KHONG INDUSTRIAL COMPANY LIMITED,10,2026-04-13T18:14:23.688Z,2026-12-20T04:29:24.297Z

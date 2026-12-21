@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "77.89.198.166",
+    "port": 1080,
+    "url": "socks5://77.89.198.166:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1892,
+    "latency_median_ms": 1978,
+    "uptime_24h": 34.7,
+    "uptime_7d": 46.8,
+    "checks_7d": 530,
+    "exit_ip": "77.89.198.166",
+    "exit_shared": 1,
+    "country": "md",
+    "region": "Chișinău Municipality",
+    "city": "Chisinau",
+    "timezone": "Europe/Chisinau",
+    "asn": 25454,
+    "asn_org": "ORANGE MOLDOVA S.A.",
+    "sources_count": 15,
+    "first_seen": "2026-12-17T04:56:22.033Z",
+    "last_checked": "2026-12-21T04:20:36.676Z"
+  }
+]

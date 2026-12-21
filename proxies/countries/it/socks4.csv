@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,true,964,3620.5,45.7,39.9,789,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2026-12-20T04:24:49.586Z
+socks4,111.119.162.248,10957,socks4://111.119.162.248:10957,elite,false,2278,2396.5,20,12.9,178,80.174.118.58,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,6,2026-08-15T10:30:42.288Z,2026-12-21T04:20:30.912Z

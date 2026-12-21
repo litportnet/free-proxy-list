@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "197.211.192.146",
+    "port": 1080,
+    "url": "socks5://197.211.192.146:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1759,
+    "latency_median_ms": 2754,
+    "uptime_24h": 31.6,
+    "uptime_7d": 29.7,
+    "checks_7d": 606,
+    "exit_ip": "197.211.192.146",
+    "exit_shared": 1,
+    "country": "zw",
+    "region": "Harare",
+    "city": "Harare",
+    "timezone": "Africa/Harare",
+    "asn": 37332,
+    "asn_org": "Zimbabwe Online",
+    "sources_count": 14,
+    "first_seen": "2026-12-12T06:54:16.706Z",
+    "last_checked": "2026-12-21T04:20:38.768Z"
+  }
+]

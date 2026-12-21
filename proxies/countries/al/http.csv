@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,188.164.218.209,8080,http://188.164.218.209:8080,anonymous,false,3567,3423.5,26.7,20.6,355,188.164.218.209,1,al,Tirana,Tirana,Europe/Tirane,21183,Vodafone Albania Sh.A.,22,2026-05-22T22:29:25.800Z,2026-12-20T04:25:50.959Z

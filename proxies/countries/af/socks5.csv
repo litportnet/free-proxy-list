@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,125.213.206.74,1080,socks5://125.213.206.74:1080,anonymous,false,9239,4837,49.1,45.9,218,125.213.220.166,1,af,Kabul,Kabul,Asia/Kabul,17411,Io Global Services Pvt. Limited,13,2026-12-18T07:10:14.283Z,2026-12-20T04:29:24.278Z

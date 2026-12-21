@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "172.99.187.33",
+    "port": 4145,
+    "url": "socks4://172.99.187.33:4145",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1374,
+    "latency_median_ms": 2385.5,
+    "uptime_24h": 29.7,
+    "uptime_7d": 25.8,
+    "checks_7d": 643,
+    "exit_ip": "172.99.184.65",
+    "exit_shared": 1,
+    "country": "pr",
+    "region": "San Juan",
+    "city": "San Juan",
+    "timezone": "America/Puerto_Rico",
+    "asn": 396899,
+    "asn_org": "Natural G.C. Inc.",
+    "sources_count": 14,
+    "first_seen": "2025-09-04T23:49:03.873Z",
+    "last_checked": "2026-12-21T04:26:39.880Z"
+  }
+]

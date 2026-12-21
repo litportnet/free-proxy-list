@@ -1,5 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,841,1609,58.5,44.1,506,31.58.214.171,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T19:22:14.557Z,2026-12-20T04:22:22.890Z
-socks5,82.163.195.174,1080,socks5://82.163.195.174:1080,elite,false,630,1118,51.4,41.1,701,82.163.195.174,1,gb,England,London,Europe/London,25160,Vorboss Limited,15,2026-12-14T08:20:20.119Z,2026-12-20T04:28:43.314Z
-socks5,46.37.59.97,1080,socks5://46.37.59.97:1080,elite,false,4121,1631,42,27.4,430,46.37.59.97,1,gb,England,London,Europe/London,51918,Cerberus Networks Ltd,15,2026-11-12T07:35:32.757Z,2026-12-20T04:29:52.662Z
-socks5,132.145.50.180,80,socks5://132.145.50.180:80,elite,true,4246,4420.5,25,14.9,168,132.145.50.180,1,gb,England,London,Europe/London,31898,Oracle Corporation,14,2026-12-02T11:50:31.259Z,2026-12-20T04:24:57.575Z
+socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,1359,1215,46.2,45.8,592,31.58.214.137,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T19:22:14.557Z,2026-12-21T04:26:36.239Z

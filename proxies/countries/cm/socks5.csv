@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,143.105.153.7,1080,socks5://143.105.153.7:1080,elite,false,2777,3614,42,29.5,441,143.105.153.7,1,cm,Centre,Yaoundé,Africa/Douala,14593,Space Exploration Technologies Corporation,16,2026-09-18T23:35:10.820Z,2026-12-20T04:24:21.490Z
+socks5,143.105.153.7,1080,socks5://143.105.153.7:1080,elite,false,4494,2711,24.4,30.2,441,143.105.153.7,1,cm,Centre,Yaoundé,Africa/Douala,14593,Space Exploration Technologies Corporation,16,2026-09-18T23:35:10.820Z,2026-12-21T04:27:58.494Z

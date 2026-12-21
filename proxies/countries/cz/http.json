@@ -6,11 +6,11 @@
     "url": "http://95.129.101.73:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 8343,
-    "latency_median_ms": 6621,
-    "uptime_24h": 60.1,
-    "uptime_7d": 42.2,
-    "checks_7d": 623,
+    "latency_ms": 5151,
+    "latency_median_ms": 5975,
+    "uptime_24h": 54.7,
+    "uptime_7d": 46.9,
+    "checks_7d": 657,
     "exit_ip": "95.129.101.73",
     "exit_shared": 1,
     "country": "cz",
@@ -21,6 +21,6 @@
     "asn_org": "FASTER CZ spol. s r.o.",
     "sources_count": 19,
     "first_seen": "2025-09-08T03:28:25.725Z",
-    "last_checked": "2026-12-20T04:20:57.743Z"
+    "last_checked": "2026-12-21T04:28:46.735Z"
   }
 ]

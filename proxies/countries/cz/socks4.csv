@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,176.62.237.107,1080,socks4://176.62.237.107:1080,elite,false,3685,956.5,50.5,57.4,488,176.62.237.107,1,cz,South Bohemian Region,České Budějovice,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-12-16T22:53:17.091Z,2026-12-21T04:22:12.639Z
+socks4,91.237.237.201,1080,socks4://91.237.237.201:1080,elite,true,653,1658,61.4,52.1,244,91.237.237.201,1,cz,Hradec Králové Region,Nové Město nad Metují,Europe/Prague,56624,Rtyne.net s.r.o.,15,2026-12-18T14:13:59.793Z,2026-12-21T04:23:03.889Z
+socks4,90.178.216.215,4153,socks4://90.178.216.215:4153,elite,true,1704,3287,37.8,41.7,626,90.178.216.215,1,cz,Plzeň Region,Pilsen,Europe/Prague,5610,"O2 Czech Republic, a.s.",21,2026-07-05T05:45:17.885Z,2026-12-21T04:23:20.086Z

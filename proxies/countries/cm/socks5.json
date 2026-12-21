@@ -6,10 +6,10 @@
     "url": "socks5://143.105.153.7:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 2777,
-    "latency_median_ms": 3614,
-    "uptime_24h": 42,
-    "uptime_7d": 29.5,
+    "latency_ms": 4494,
+    "latency_median_ms": 2711,
+    "uptime_24h": 24.4,
+    "uptime_7d": 30.2,
     "checks_7d": 441,
     "exit_ip": "143.105.153.7",
     "exit_shared": 1,
@@ -21,6 +21,6 @@
     "asn_org": "Space Exploration Technologies Corporation",
     "sources_count": 16,
     "first_seen": "2026-09-18T23:35:10.820Z",
-    "last_checked": "2026-12-20T04:24:21.490Z"
+    "last_checked": "2026-12-21T04:27:58.494Z"
   }
 ]

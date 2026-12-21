@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,58.19.233.15,1080,socks5://58.19.233.15:1080,elite,false,8704,2439,64,61.9,210,58.19.233.15,1,cn,Hubei,Wuhan,Asia/Shanghai,4837,CHINA UNICOM China169 Backbone,15,2026-04-17T15:06:44.202Z,2026-12-20T04:30:11.777Z
+socks5,116.196.111.171,64020,socks5://116.196.111.171:64020,elite,true,2853,2971,12.9,6.9,159,113.234.102.24,1,cn,Liaoning,Shenyang,Asia/Shanghai,4837,CHINA UNICOM China169 Backbone,2,2026-09-09T21:22:33.316Z,2026-12-21T04:29:10.454Z

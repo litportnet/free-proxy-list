@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,8083,6835,64.7,44.8,831,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-20T04:25:46.706Z
-http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,6665,6141,65.4,43.3,785,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-20T04:22:15.954Z
-http,85.143.71.188,10809,http://85.143.71.188:10809,elite,true,2062,2624.5,21.1,18,150,89.124.11.17,1,lt,Vilnius,Vilnius,Europe/Vilnius,215373,Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,16,2026-11-23T04:53:07.225Z,2026-12-20T04:27:53.574Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,5531,6017.5,50.4,44.6,790,84.55.46.85,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-21T04:21:03.892Z
+http,88.222.65.45,3128,http://88.222.65.45:3128,anonymous,true,5308,7983.5,26.7,16.2,241,88.222.65.45,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,16,2026-10-30T22:59:24.996Z,2026-12-21T04:25:53.058Z

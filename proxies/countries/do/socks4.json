@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "190.110.35.60",
+    "port": 1080,
+    "url": "socks4://190.110.35.60:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1389,
+    "latency_median_ms": 1403,
+    "uptime_24h": 47.3,
+    "uptime_7d": 41.3,
+    "checks_7d": 872,
+    "exit_ip": "200.125.170.16",
+    "exit_shared": 2,
+    "country": "do",
+    "region": "Santiago Province",
+    "city": "Villa Bisonó",
+    "timezone": "America/Santo_Domingo",
+    "asn": 269931,
+    "asn_org": "WIRELESS MULTI SERVICE VARGAS CABRERA, S. R. L",
+    "sources_count": 15,
+    "first_seen": "2026-12-09T12:19:10.966Z",
+    "last_checked": "2026-12-21T04:22:28.898Z"
+  }
+]

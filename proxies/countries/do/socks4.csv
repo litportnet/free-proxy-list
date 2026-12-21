@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,190.110.35.60,1080,socks4://190.110.35.60:1080,elite,false,1389,1403,47.3,41.3,872,200.125.170.16,2,do,Santiago Province,Villa Bisonó,America/Santo_Domingo,269931,"WIRELESS MULTI SERVICE VARGAS CABRERA, S. R. L",15,2026-12-09T12:19:10.966Z,2026-12-21T04:22:28.898Z

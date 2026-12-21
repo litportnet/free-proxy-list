@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,41.223.234.116,37259,socks4://41.223.234.116:37259,elite,false,1087,2041,75.4,66.1,975,41.223.234.116,1,bf,Centre,Ouagadougou,Africa/Ouagadougou,37008,Sancfis Faso SA,13,2025-09-04T23:48:59.587Z,2026-12-20T04:29:46.332Z
+socks4,41.223.234.116,37259,socks4://41.223.234.116:37259,elite,true,2041,2045.5,49.6,64.5,962,41.223.234.116,1,bf,Centre,Ouagadougou,Africa/Ouagadougou,37008,Sancfis Faso SA,13,2025-09-04T23:48:59.587Z,2026-12-21T04:28:49.364Z

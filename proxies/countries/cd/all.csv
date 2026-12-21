@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,41.79.233.182,8080,http://41.79.233.182:8080,anonymous,false,4826,3706,32.8,26.6,368,41.79.233.182,1,cd,Kinshasa,Kinshasa,Africa/Kinshasa,37677,Societe Congolaise des Postes et Telecommunications (SCPT),14,2026-05-21T19:28:42.984Z,2026-12-20T04:24:26.242Z
-http,102.222.231.1,2333,http://102.222.231.1:2333,anonymous,true,2152,4745,17.3,15.2,269,102.222.229.17,1,cd,Kinshasa,Kinshasa,Africa/Kinshasa,37638,Orioncom SPRL,15,2025-09-05T20:06:35.483Z,2026-12-20T04:28:07.171Z
+http,41.79.233.182,8080,http://41.79.233.182:8080,anonymous,true,3696,4893,35.6,28.9,460,41.79.233.182,1,cd,Kinshasa,Kinshasa,Africa/Kinshasa,37677,Societe Congolaise des Postes et Telecommunications (SCPT),14,2026-05-21T19:28:42.984Z,2026-12-21T04:21:25.468Z

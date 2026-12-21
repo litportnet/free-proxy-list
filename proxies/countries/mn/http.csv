@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,202.179.2.250,8080,http://202.179.2.250:8080,anonymous,true,4333,4559.5,25.4,17.6,245,202.179.2.250,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,9934,Mongolia Telecom,15,2025-09-05T20:06:32.203Z,2026-12-20T04:31:22.780Z
-http,202.21.101.37,8088,http://202.21.101.37:8088,elite,true,8164,4816,22.2,16.1,211,202.21.101.37,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,9484,Mobinet LLC. AS Mobinet Internet Service Provider,20,2026-10-02T16:02:05.410Z,2026-12-20T04:30:10.179Z
+http,103.11.193.67,8080,http://103.11.193.67:8080,anonymous,true,8232,2863,23.5,23.2,440,103.11.193.67,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,17882,Univision LLC,13,2026-03-31T19:24:11.217Z,2026-12-21T04:23:11.701Z
