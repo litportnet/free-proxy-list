@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "130.94.43.234",
+    "port": 1080,
+    "url": "socks5://130.94.43.234:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 4693,
+    "latency_median_ms": 4620.5,
+    "uptime_24h": 61.9,
+    "uptime_7d": 57.4,
+    "checks_7d": 223,
+    "exit_ip": "210.61.116.91",
+    "exit_shared": 1,
+    "country": "tw",
+    "region": "Taiwan",
+    "city": "Taichung",
+    "timezone": "Asia/Taipei",
+    "asn": 3462,
+    "asn_org": "Data Communication Business Group",
+    "sources_count": 15,
+    "first_seen": "2026-12-19T07:23:02.571Z",
+    "last_checked": "2026-12-22T04:31:10.861Z"
+  }
+]

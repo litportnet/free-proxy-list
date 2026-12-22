@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.124.97.12,8080,http://103.124.97.12:8080,anonymous,false,5143,3264.5,25.3,22.8,303,103.124.97.12,1,np,Gandaki Pradesh,Pokhara,Asia/Kathmandu,138388,Pokhara Internet Pvt. Ltd.,15,2025-09-06T05:35:00.724Z,2026-12-21T04:23:23.740Z
+http,36.253.25.11,8181,http://36.253.25.11:8181,anonymous,false,4968,4614,14.3,6.6,106,36.253.25.10,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,38565,Ncell Pvt. Ltd.,21,2026-07-27T06:26:40.056Z,2026-12-22T04:29:43.514Z

@@ -6,11 +6,11 @@
     "url": "http://172.65.90.3:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 660,
-    "latency_median_ms": 824,
+    "latency_ms": 615,
+    "latency_median_ms": 874.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1005,
+    "checks_7d": 1007,
     "exit_ip": "104.22.127.45",
     "exit_shared": 2,
     "country": "au",
@@ -21,7 +21,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-04T23:50:05.059Z",
-    "last_checked": "2026-12-21T04:25:17.413Z"
+    "last_checked": "2026-12-22T04:27:02.204Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://172.65.90.0:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 813,
-    "latency_median_ms": 853,
+    "latency_ms": 853,
+    "latency_median_ms": 848.5,
     "uptime_24h": 100,
     "uptime_7d": 99.9,
-    "checks_7d": 1006,
+    "checks_7d": 1005,
     "exit_ip": "104.22.127.45",
     "exit_shared": 2,
     "country": "au",
@@ -45,7 +45,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-04T23:50:05.119Z",
-    "last_checked": "2026-12-21T04:25:04.386Z"
+    "last_checked": "2026-12-22T04:26:29.922Z"
   },
   {
     "protocol": "http",
@@ -54,21 +54,21 @@
     "url": "http://172.65.90.2:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 876,
-    "latency_median_ms": 876.5,
+    "latency_ms": 831,
+    "latency_median_ms": 865,
     "uptime_24h": 100,
     "uptime_7d": 99.7,
-    "checks_7d": 1006,
-    "exit_ip": "162.158.2.122",
+    "checks_7d": 1005,
+    "exit_ip": "172.68.210.152",
     "exit_shared": 1,
     "country": "au",
-    "region": "Victoria",
-    "city": "Melbourne",
-    "timezone": "Australia/Melbourne",
+    "region": "New South Wales",
+    "city": "Sydney",
+    "timezone": "Australia/Sydney",
     "asn": 13335,
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-04T23:50:07.571Z",
-    "last_checked": "2026-12-21T04:29:48.496Z"
+    "last_checked": "2026-12-22T04:23:50.285Z"
   }
 ]

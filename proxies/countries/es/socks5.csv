@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,65.21.252.66,10802,socks5://65.21.252.66:10802,elite,true,1347,2268,38,31.5,550,212.30.33.177,1,es,Madrid,Madrid,Europe/Madrid,212238,Datacamp Limited,18,2026-09-17T05:31:54.290Z,2026-12-21T04:29:31.606Z
+socks5,85.86.236.141,1080,socks5://85.86.236.141:1080,elite,false,4034,4034.5,40.2,40.2,112,85.86.236.141,1,es,Canary Islands,San Bartolomé de Tirajana,Atlantic/Canary,15704,XFERA Moviles S.A.,14,2026-12-21T04:46:56.302Z,2026-12-22T04:30:47.282Z

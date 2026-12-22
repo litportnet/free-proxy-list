@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,60.217.64.237,35292,socks4://60.217.64.237:35292,elite,true,4386,3332,77.7,69.7,888,60.217.64.237,1,cn,Shandong,Qingdao,Asia/Shanghai,4837,CHINA UNICOM China169 Backbone,13,2025-09-04T23:48:55.004Z,2026-12-21T04:26:48.726Z
-socks4,183.6.57.161,5678,socks4://183.6.57.161:5678,elite,true,2080,1639,65.5,64.6,970,183.6.57.161,1,cn,Guangdong,Guangzhou,Asia/Shanghai,4134,CHINANET BACKBONE,12,2025-09-04T23:49:05.298Z,2026-12-21T04:28:30.427Z
-socks4,124.221.234.100,1080,socks4://124.221.234.100:1080,elite,false,2210,1856.5,15.3,23.3,292,113.248.172.45,1,cn,Chongqing,Chongqing,Asia/Shanghai,141739,China Telecom,14,2026-12-13T16:11:52.846Z,2026-12-21T04:26:02.571Z
+socks4,60.217.64.237,35292,socks4://60.217.64.237:35292,elite,false,1519,2272.5,76.4,70.2,888,60.217.64.237,1,cn,Shandong,Qingdao,Asia/Shanghai,4837,CHINA UNICOM China169 Backbone,13,2025-09-04T23:48:55.004Z,2026-12-22T04:31:41.550Z
+socks4,183.6.57.161,5678,socks4://183.6.57.161:5678,elite,true,4089,1914.5,68.2,65.2,962,183.6.57.161,1,cn,Guangdong,Guangzhou,Asia/Shanghai,4134,CHINANET BACKBONE,12,2025-09-04T23:49:05.298Z,2026-12-22T04:23:19.864Z
+socks4,27.115.33.94,4153,socks4://27.115.33.94:4153,elite,true,4601,2273.5,63,60.1,799,27.115.33.94,1,cn,Shanghai,Shanghai,Asia/Shanghai,17621,China Unicom Shanghai network,12,2025-09-04T23:49:04.845Z,2026-12-22T04:26:23.037Z
+socks4,221.226.188.218,10800,socks4://221.226.188.218:10800,elite,true,1304,2123,50,36.5,628,221.226.188.218,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,12,2025-09-04T23:49:05.326Z,2026-12-22T04:24:20.279Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,185.89.156.2,44224,http://185.89.156.2:44224,elite,false,985,3573.5,12,17,282,185.89.156.2,1,al,Elbasan County,Cërrik,Europe/Tirane,198279,Albanian Telecommunications Union SH. P.K.,22,2025-09-05T20:06:33.506Z,2026-12-22T04:22:24.566Z

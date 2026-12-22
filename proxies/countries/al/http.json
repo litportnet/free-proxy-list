@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "185.89.156.2",
+    "port": 44224,
+    "url": "http://185.89.156.2:44224",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 985,
+    "latency_median_ms": 3573.5,
+    "uptime_24h": 12,
+    "uptime_7d": 17,
+    "checks_7d": 282,
+    "exit_ip": "185.89.156.2",
+    "exit_shared": 1,
+    "country": "al",
+    "region": "Elbasan County",
+    "city": "Cërrik",
+    "timezone": "Europe/Tirane",
+    "asn": 198279,
+    "asn_org": "Albanian Telecommunications Union SH. P.K.",
+    "sources_count": 22,
+    "first_seen": "2025-09-05T20:06:33.506Z",
+    "last_checked": "2026-12-22T04:22:24.566Z"
+  }
+]

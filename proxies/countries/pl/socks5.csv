@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,89.230.243.11,1080,socks5://89.230.243.11:1080,elite,true,3979,1937.5,47.1,49.9,511,89.230.243.11,1,pl,Lesser Poland,Trzebinia,Europe/Warsaw,21021,Multimedia Polska Sp. z o.o.,15,2026-12-17T04:56:22.033Z,2026-12-21T04:23:18.522Z
-socks5,178.183.91.132,1080,socks5://178.183.91.132:1080,elite,false,2282,2799,32.3,31,506,178.183.91.132,1,pl,Kujawsko-Pomorskie,Lubraniec,Europe/Warsaw,12912,T-Mobile Polska S.A.,15,2026-12-03T02:58:25.989Z,2026-12-21T04:29:36.323Z
-socks5,109.95.175.64,1080,socks5://109.95.175.64:1080,elite,false,844,2817.5,18.8,27.9,549,109.95.175.64,1,pl,Warmia-Masuria,Lubawa,Europe/Warsaw,43420,Eltronik Sp. z o.o.,16,2026-10-05T12:38:11.693Z,2026-12-21T04:21:35.908Z
+socks5,178.183.91.132,1080,socks5://178.183.91.132:1080,elite,true,4638,3181,24.8,30.8,555,178.183.91.132,1,pl,Kujawsko-Pomorskie,Lubraniec,Europe/Warsaw,12912,T-Mobile Polska S.A.,15,2026-12-03T02:58:25.989Z,2026-12-22T04:23:17.784Z

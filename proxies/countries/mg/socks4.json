@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "102.18.12.102",
+    "port": 1080,
+    "url": "socks4://102.18.12.102:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1451,
+    "latency_median_ms": 1499,
+    "uptime_24h": 62.7,
+    "uptime_7d": 52.1,
+    "checks_7d": 234,
+    "exit_ip": "102.18.12.102",
+    "exit_shared": 1,
+    "country": "mg",
+    "region": "Analamanga",
+    "city": "Antananarivo",
+    "timezone": "Indian/Antananarivo",
+    "asn": 37054,
+    "asn_org": "Telecom Malagasy",
+    "sources_count": 13,
+    "first_seen": "2026-12-19T02:20:23.735Z",
+    "last_checked": "2026-12-22T04:26:33.077Z"
+  }
+]

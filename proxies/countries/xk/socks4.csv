@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,82.114.68.218,1080,socks4://82.114.68.218:1080,elite,true,701,700,69.8,68.4,507,82.114.68.218,1,xk,Gjilan,Vitina,Europe/Belgrade,29170,Kujtesa Net Sh.p.k.,14,2026-12-16T23:53:48.050Z,2026-12-21T04:22:37.775Z

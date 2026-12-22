@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,188.150.229.60,5678,socks4://188.150.229.60:5678,elite,true,7766,793,72,70.9,982,188.150.229.60,1,se,Stockholm,Kista,Europe/Stockholm,1257,Tele2 Sverige AB,10,2026-03-19T00:40:14.786Z,2026-12-21T04:24:50.298Z
-socks4,81.228.44.187,65530,socks4://81.228.44.187:65530,elite,true,1671,1829.5,37.7,38.6,770,81.228.44.187,1,se,Skåne,Malmö,Europe/Stockholm,3301,Telia Company AB,10,2025-09-04T23:49:15.216Z,2026-12-21T04:25:33.585Z
+socks4,188.150.229.60,5678,socks4://188.150.229.60:5678,elite,true,609,576.5,79.3,72.1,980,188.150.229.60,1,se,Stockholm,Kista,Europe/Stockholm,1257,Tele2 Sverige AB,10,2026-03-19T00:40:14.786Z,2026-12-22T04:27:27.619Z
+socks4,81.228.44.187,65530,socks4://81.228.44.187:65530,elite,false,3105,4603.5,43.8,40,797,81.228.44.187,1,se,Skåne,Malmö,Europe/Stockholm,3301,Telia Company AB,10,2025-09-04T23:49:15.216Z,2026-12-22T04:29:20.847Z
+socks4,95.84.154.164,1080,socks4://95.84.154.164:1080,elite,true,1273,1918,87.5,,16,149.50.216.181,3,se,Stockholm,Stockholm,Europe/Stockholm,212238,Datacamp Limited,7,2026-12-22T01:58:06.488Z,2026-12-22T04:29:22.412Z

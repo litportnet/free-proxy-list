@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,94.183.150.152,1080,socks5://94.183.150.152:1080,elite,true,1272,1287.5,83.8,80.7,601,94.183.150.152,1,ir,Tehran,Tehran,Asia/Tehran,214957,"Nahor Hadish Design and Architecture Co., Ltd",13,2026-11-03T10:43:25.250Z,2026-12-21T04:26:52.438Z
-socks5,93.118.165.134,1080,socks5://93.118.165.134:1080,elite,false,1567,1206,34.2,33.9,366,93.118.165.134,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,12,2026-12-17T23:06:02.774Z,2026-12-21T04:28:39.323Z
+socks5,5.200.77.186,1080,socks5://5.200.77.186:1080,elite,false,2252,2252.5,42.9,44.6,569,5.200.77.186,1,ir,Tehran,Tehran,Asia/Tehran,24631,Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS,13,2026-12-17T02:55:22.574Z,2026-12-22T04:26:07.784Z
+socks5,93.118.160.1,1080,socks5://93.118.160.1:1080,elite,false,4249,4305,28.4,41.5,523,93.118.160.1,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,9,2026-12-17T21:04:59.025Z,2026-12-22T04:27:24.964Z
+socks5,93.118.106.103,1080,socks5://93.118.106.103:1080,elite,false,1184,1200.5,41.8,39.9,476,93.118.106.103,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,9,2026-12-18T04:08:36.605Z,2026-12-22T04:26:14.600Z

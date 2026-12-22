@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,176.9.107.170,1081,socks5://176.9.107.170:1081,elite,true,723,718.5,68.1,60.4,333,217.9.244.86,2,hr,Zagreb,Zagreb,Europe/Zagreb,209854,Cyberzone S.A.,22,2026-06-25T09:36:53.359Z,2026-12-21T04:21:24.406Z
-socks5,161.53.92.253,1080,socks5://161.53.92.253:1080,elite,false,2066,1350.5,65,,40,161.53.92.253,1,hr,Zagreb,Zagreb,Europe/Zagreb,2108,Croatian Academic and Research Network,11,2026-12-20T21:43:13.284Z,2026-12-21T04:25:51.990Z

@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,111.119.162.248,10913,socks4://111.119.162.248:10913,elite,true,2468,2418,29.9,23.6,250,8.216.119.64,5,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",16,2026-08-15T10:30:42.213Z,2026-12-21T04:20:25.189Z
-socks4,111.119.162.248,10914,socks4://111.119.162.248:10914,elite,false,6914,4753,31.3,22.4,277,8.216.119.64,5,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T15:31:47.066Z,2026-12-21T04:28:39.319Z
-socks4,111.119.162.248,10928,socks4://111.119.162.248:10928,elite,true,2589,2551.5,35.6,21.6,213,8.216.119.64,5,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",19,2026-08-15T21:35:48.217Z,2026-12-21T04:26:18.907Z
+socks4,111.119.162.248,10928,socks4://111.119.162.248:10928,elite,true,7197,3342,32.7,25.2,310,8.216.119.64,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",19,2026-08-15T21:35:48.217Z,2026-12-22T04:24:36.012Z

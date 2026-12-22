@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,81.12.70.99,8080,http://81.12.70.99:8080,anonymous,true,2391,4156.5,31.8,22.8,246,81.12.70.99,1,ir,Tehran,Tehran,Asia/Tehran,42337,Respina Networks & Beyond PJSC,12,2025-12-24T23:56:22.681Z,2026-12-21T04:21:17.590Z
-http,79.127.53.170,8080,http://79.127.53.170:8080,anonymous,true,4491,4778,25,16.6,302,79.127.53.170,1,ir,Tehran,Tehran,Asia/Tehran,43754,Asiatech Data Transmission company,11,2026-08-16T10:43:17.840Z,2026-12-21T04:29:32.142Z
+http,80.75.10.26,8080,http://80.75.10.26:8080,anonymous,true,2438,2586.5,36.6,39.2,278,80.75.10.26,1,ir,Tehran,Tehran,Asia/Tehran,25184,Afranet,10,2026-06-25T03:35:56.052Z,2026-12-22T04:30:13.444Z
+http,5.160.126.125,3128,http://5.160.126.125:3128,elite,true,723,735,33,36.4,143,5.160.126.122,1,ir,Tehran,Tehran,Asia/Tehran,42337,Respina Networks & Beyond PJSC,11,2026-12-20T22:43:42.649Z,2026-12-22T04:23:31.886Z
+http,5.200.72.61,3128,http://5.200.72.61:3128,elite,true,803,807.5,33.3,33.1,734,81.12.37.18,1,ir,Tehran,Tehran,Asia/Tehran,42337,Respina Networks & Beyond PJSC,23,2026-08-22T00:11:51.829Z,2026-12-22T04:23:35.535Z
+http,194.150.68.101,6010,http://194.150.68.101:6010,anonymous,false,2672,2814,25,27.6,457,194.150.68.101,1,ir,Tehran,Tehran,Asia/Tehran,206495,Gostaresh Ertebat Azin Kia Company PJSC,19,2026-10-10T22:46:27.972Z,2026-12-22T04:27:20.196Z
+http,188.136.208.253,8080,http://188.136.208.253:8080,anonymous,false,2631,2664.5,29.2,20.9,287,188.136.208.242,1,ir,Tehran,Tehran,Asia/Tehran,206065,Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS,21,2025-09-10T22:05:25.240Z,2026-12-22T04:26:45.224Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,45.143.108.114,8080,http://45.143.108.114:8080,anonymous,false,7317,4492.5,19.1,11.2,196,45.143.108.114,1,ge,Imereti,Zestaponi,Asia/Tbilisi,208320,AIRMAX LLC,23,2025-09-06T05:35:04.634Z,2026-12-21T04:24:10.027Z

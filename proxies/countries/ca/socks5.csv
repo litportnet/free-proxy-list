@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,true,3308,6355,36.5,43.7,882,104.193.135.101,2,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-21T04:27:37.648Z
+socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,false,8400,8264.5,35,42.8,853,104.193.135.101,1,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-22T04:29:09.182Z
+socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,true,238,254,36.6,41.2,736,104.28.246.50,1,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2026-12-22T04:31:21.382Z
+socks5,149.248.18.106,1080,socks5://149.248.18.106:1080,elite,false,8421,7385.5,31,31.2,626,23.234.85.19,1,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",20,2026-09-11T21:05:56.215Z,2026-12-22T04:23:27.700Z

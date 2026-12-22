@@ -6,11 +6,11 @@
     "url": "socks4://111.119.162.248:10905",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 7561,
-    "latency_median_ms": 4344.5,
-    "uptime_24h": 31.5,
-    "uptime_7d": 22.9,
-    "checks_7d": 354,
+    "latency_ms": 3002,
+    "latency_median_ms": 3026.5,
+    "uptime_24h": 45.6,
+    "uptime_7d": 30.3,
+    "checks_7d": 469,
     "exit_ip": "47.91.110.1",
     "exit_shared": 3,
     "country": "ae",
@@ -21,6 +21,6 @@
     "asn_org": "Alibaba (US) Technology Co., Ltd.",
     "sources_count": 19,
     "first_seen": "2026-08-15T21:37:08.758Z",
-    "last_checked": "2026-12-21T04:20:44.461Z"
+    "last_checked": "2026-12-22T04:28:11.495Z"
   }
 ]

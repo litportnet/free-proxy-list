@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,201.182.226.190,1080,socks5://201.182.226.190:1080,elite,true,644,1851.5,64.3,60.7,532,201.182.226.190,1,cr,Guanacaste Province,Tempate,America/Costa_Rica,52468,UFINET PANAMA S.A.,15,2026-12-17T04:56:22.033Z,2026-12-21T04:20:33.517Z
-socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,true,430,580,48.5,46.6,905,200.192.236.242,1,cr,San José,San José,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,1,2026-03-17T17:23:29.573Z,2026-12-21T04:22:28.888Z
+socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,true,3509,1435.5,57.4,48.8,908,200.192.236.242,1,cr,San José,San José,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,1,2026-03-17T17:23:29.573Z,2026-12-22T04:26:52.608Z

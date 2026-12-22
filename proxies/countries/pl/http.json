@@ -6,10 +6,10 @@
     "url": "http://79.110.202.131:8081",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 558,
-    "latency_median_ms": 556,
+    "latency_ms": 547,
+    "latency_median_ms": 567.5,
     "uptime_24h": 100,
-    "uptime_7d": 97.8,
+    "uptime_7d": 98.2,
     "checks_7d": 1005,
     "exit_ip": "79.110.202.131",
     "exit_shared": 1,
@@ -21,7 +21,7 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-05T23:19:57.295Z",
-    "last_checked": "2026-12-21T04:24:39.319Z"
+    "last_checked": "2026-12-22T04:28:19.917Z"
   },
   {
     "protocol": "http",
@@ -30,10 +30,10 @@
     "url": "http://83.168.74.163:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 536,
-    "latency_median_ms": 547.5,
-    "uptime_24h": 100,
-    "uptime_7d": 96.7,
+    "latency_ms": 535,
+    "latency_median_ms": 560,
+    "uptime_24h": 97.9,
+    "uptime_7d": 96.6,
     "checks_7d": 950,
     "exit_ip": "83.168.74.163",
     "exit_shared": 1,
@@ -45,6 +45,6 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-10T19:34:21.897Z",
-    "last_checked": "2026-12-21T04:23:20.083Z"
+    "last_checked": "2026-12-22T04:28:07.798Z"
   }
 ]

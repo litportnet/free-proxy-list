@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,95.84.154.164,1080,socks5://95.84.154.164:1080,elite,true,2256,3307,93.8,,16,149.50.216.181,3,se,Stockholm,Stockholm,Europe/Stockholm,212238,Datacamp Limited,8,2026-12-22T01:58:07.750Z,2026-12-22T04:32:00.600Z

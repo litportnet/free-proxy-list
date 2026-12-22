@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,49.0.156.20,32000,socks4://49.0.156.20:32000,elite,false,2748,2630.5,51.6,62.5,843,49.0.156.20,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,38818,YOKOZUNANET LLC,13,2025-09-05T20:06:27.356Z,2026-12-21T04:21:03.895Z
-http,103.11.193.67,8080,http://103.11.193.67:8080,anonymous,true,8232,2863,23.5,23.2,440,103.11.193.67,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,17882,Univision LLC,13,2026-03-31T19:24:11.217Z,2026-12-21T04:23:11.701Z
-socks5,43.231.114.52,1080,socks5://43.231.114.52:1080,elite,true,2411,2641.5,75,,28,43.231.114.52,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,63962,iTools JSC,10,2026-12-20T23:44:18.739Z,2026-12-21T04:24:43.503Z
+socks5,43.231.114.52,1080,socks5://43.231.114.52:1080,elite,true,5315,6371.5,55.6,59,161,43.231.114.52,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,63962,iTools JSC,13,2026-12-20T23:44:18.739Z,2026-12-22T04:25:22.413Z
+socks4,180.149.95.214,4153,socks4://180.149.95.214:4153,elite,false,4135,3089.5,33.9,27.7,582,180.149.95.214,2,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,45204,GEMNET LLC,16,2026-11-24T21:14:26.260Z,2026-12-22T04:27:41.932Z
+socks4,203.174.26.137,4153,socks4://203.174.26.137:4153,elite,false,2082,2106.5,28.6,24.5,493,180.149.95.214,2,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,45204,GEMNET LLC,14,2025-09-04T23:49:08.113Z,2026-12-22T04:31:52.107Z

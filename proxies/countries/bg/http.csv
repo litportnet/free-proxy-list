@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,82.137.90.192,80,http://82.137.90.192:80,elite,false,5020,3810,65.9,40.3,581,82.137.90.192,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,6,2025-09-09T02:11:19.746Z,2026-12-21T04:26:00.449Z
+http,82.137.90.192,80,http://82.137.90.192:80,elite,false,5671,5740,58.1,43.9,699,82.137.90.192,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,6,2025-09-09T02:11:19.746Z,2026-12-22T04:32:03.244Z
+http,213.169.52.101,8185,http://213.169.52.101:8185,anonymous,false,9587,5251,18,24.7,449,213.169.52.101,1,bg,Shumen,Shumen,Europe/Sofia,42086,RO&NI EOOD,15,2026-06-05T02:25:33.384Z,2026-12-22T04:26:18.829Z
