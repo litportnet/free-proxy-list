@@ -1,5 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,212.233.229.133,1080,socks5://212.233.229.133:1080,elite,false,2016,1943.5,46.5,49.9,421,212.233.229.133,1,bg,Pleven,Pleven,Europe/Sofia,29582,Optisprint OOD,14,2026-12-18T23:18:46.399Z,2026-12-22T04:31:20.340Z
-socks5,45.150.33.190,10001,socks5://45.150.33.190:10001,elite,true,5058,3621,49.2,47.8,632,87.118.169.175,1,bg,Plovdiv,Plovdiv,Europe/Sofia,9070,Cooolbox AD,15,2026-12-13T06:06:30.431Z,2026-12-22T04:24:39.759Z
-socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,8172,4015.5,38.3,38.6,863,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,15,2026-12-10T02:26:37.276Z,2026-12-22T04:26:27.292Z
-socks5,31.211.142.115,8192,socks5://31.211.142.115:8192,elite,false,1851,1848.5,42,35,802,31.211.142.115,1,bg,Pleven,Pleven,Europe/Sofia,197897,5KOM OOD,23,2025-09-04T23:48:55.053Z,2026-12-22T04:30:02.484Z
+socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,1228,1570.5,45.1,39.4,873,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,15,2026-12-10T02:26:37.276Z,2026-12-23T04:20:47.724Z

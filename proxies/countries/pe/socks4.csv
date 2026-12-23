@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,false,7884,1214.5,51.6,55.6,829,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2026-12-22T04:27:20.718Z
-socks4,200.62.236.154,1080,socks4://200.62.236.154:1080,elite,false,7885,687.5,57.1,40.1,765,200.62.236.154,1,pe,Ancash,Sihuas,America/Lima,12252,America Movil Peru S.A.C.,14,2026-12-10T19:35:39.549Z,2026-12-22T04:29:13.411Z
+socks4,190.119.41.162,1080,socks4://190.119.41.162:1080,elite,false,3660,1660,47.6,41.6,745,190.43.17.63,2,pe,Cajamarca Department,Cajamarca,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-11-20T21:23:49.639Z,2026-12-23T04:20:15.239Z
+socks4,190.93.226.53,1080,socks4://190.93.226.53:1080,elite,false,1715,7141,12.5,8.5,130,45.166.72.238,1,pe,Callao,Ventanilla,America/Lima,273976,FICOM TELECOMUNICACIONES S.A.C.,8,2026-12-11T01:38:53.122Z,2026-12-23T04:27:20.026Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,38.242.213.159,1080,socks5://38.242.213.159:1080,elite,true,1944,1613.5,95.6,95.6,91,38.242.213.159,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,13,2026-12-22T13:04:00.412Z,2026-12-23T04:22:06.827Z

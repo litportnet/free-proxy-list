@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "200.89.132.250",
+    "port": 1080,
+    "url": "socks5://200.89.132.250:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1498,
+    "latency_median_ms": 3595,
+    "uptime_24h": 29,
+    "uptime_7d": 27.8,
+    "checks_7d": 507,
+    "exit_ip": "200.89.132.250",
+    "exit_shared": 1,
+    "country": "ar",
+    "region": "Buenos Aires F.D.",
+    "city": "Buenos Aires",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "asn": 7303,
+    "asn_org": "Telecom Argentina S.A.",
+    "sources_count": 15,
+    "first_seen": "2026-12-17T04:56:22.033Z",
+    "last_checked": "2026-12-23T04:22:47.498Z"
+  }
+]

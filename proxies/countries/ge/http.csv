@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,178.134.100.66,8080,http://178.134.100.66:8080,anonymous,true,4227,3651.5,50,36.8,125,178.134.100.66,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",19,2026-11-04T05:53:33.978Z,2026-12-23T04:23:17.360Z

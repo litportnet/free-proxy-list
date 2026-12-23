@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,186.33.0.203,999,http://186.33.0.203:999,anonymous,false,5102,4070.5,22.6,22.3,431,186.33.0.203,1,gt,Guatemala,Guatemala City,America/Guatemala,52468,UFINET PANAMA S.A.,19,2026-10-07T22:08:36.042Z,2026-12-22T04:25:29.239Z
-http,45.228.233.78,999,http://45.228.233.78:999,anonymous,false,6605,4315.5,22.7,20.9,282,45.228.233.78,1,gt,Quetzaltenango,Colomba,America/Guatemala,52468,UFINET PANAMA S.A.,16,2025-12-09T22:18:25.098Z,2026-12-22T04:24:31.800Z
+http,181.119.109.10,999,http://181.119.109.10:999,anonymous,false,7550,2286,20,14.6,226,181.119.109.13,1,gt,Guatemala,Guatemala City,America/Guatemala,52468,UFINET PANAMA S.A.,25,2026-09-04T13:49:34.439Z,2026-12-23T04:22:41.131Z

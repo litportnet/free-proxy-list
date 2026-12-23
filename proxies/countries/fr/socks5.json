@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "38.242.213.159",
+    "port": 1080,
+    "url": "socks5://38.242.213.159:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1944,
+    "latency_median_ms": 1613.5,
+    "uptime_24h": 95.6,
+    "uptime_7d": 95.6,
+    "checks_7d": 91,
+    "exit_ip": "38.242.213.159",
+    "exit_shared": 1,
+    "country": "fr",
+    "region": "Grand Est",
+    "city": "Lauterbourg",
+    "timezone": "Europe/Paris",
+    "asn": 51167,
+    "asn_org": "Contabo GmbH",
+    "sources_count": 13,
+    "first_seen": "2026-12-22T13:04:00.412Z",
+    "last_checked": "2026-12-23T04:22:06.827Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "161.97.107.63",
+    "port": 9050,
+    "url": "socks5://161.97.107.63:9050",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 8616,
+    "latency_median_ms": 5492.5,
+    "uptime_24h": 12.5,
+    "uptime_7d": 5.7,
+    "checks_7d": 88,
+    "exit_ip": "109.70.100.14",
+    "exit_shared": 1,
+    "country": "at",
+    "region": "Vienna",
+    "city": "Vienna",
+    "timezone": "Europe/Vienna",
+    "asn": 208323,
+    "asn_org": "Foundation for Applied Privacy",
+    "sources_count": 19,
+    "first_seen": "2026-06-10T03:22:00.321Z",
+    "last_checked": "2026-12-23T04:29:25.914Z"
+  }
+]

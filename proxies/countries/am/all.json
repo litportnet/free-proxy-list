@@ -6,11 +6,11 @@
     "url": "socks4://81.16.9.222:3629",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1839,
-    "latency_median_ms": 1427,
-    "uptime_24h": 62.1,
-    "uptime_7d": 53.1,
-    "checks_7d": 884,
+    "latency_ms": 3942,
+    "latency_median_ms": 1031.5,
+    "uptime_24h": 70.2,
+    "uptime_7d": 56,
+    "checks_7d": 891,
     "exit_ip": "81.16.9.222",
     "exit_shared": 1,
     "country": "am",
@@ -21,6 +21,6 @@
     "asn_org": "Ucom CJSC",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:49:05.823Z",
-    "last_checked": "2026-12-22T04:24:59.701Z"
+    "last_checked": "2026-12-23T04:24:11.105Z"
   }
 ]

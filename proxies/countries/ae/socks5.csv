@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,111.119.162.248,10905,socks5://111.119.162.248:10905,elite,true,3238,2909.5,32.1,26.4,564,47.91.110.1,3,ae,Dubai,Dubai,Asia/Dubai,45102,"Alibaba (US) Technology Co., Ltd.",18,2026-08-15T10:30:42.315Z,2026-12-22T04:28:02.020Z

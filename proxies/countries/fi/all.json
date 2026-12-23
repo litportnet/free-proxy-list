@@ -7,9 +7,9 @@
     "anonymity": "elite",
     "https": false,
     "latency_ms": 563,
-    "latency_median_ms": 594,
-    "uptime_24h": 100,
-    "uptime_7d": 99.9,
+    "latency_median_ms": 603,
+    "uptime_24h": 99.3,
+    "uptime_7d": 99.8,
     "checks_7d": 1007,
     "exit_ip": "104.22.167.38",
     "exit_shared": 1,
@@ -21,7 +21,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 3,
     "first_seen": "2026-09-18T15:36:04.858Z",
-    "last_checked": "2026-12-22T04:24:07.147Z"
+    "last_checked": "2026-12-23T04:22:54.925Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://185.76.242.207:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 725,
-    "latency_median_ms": 751,
-    "uptime_24h": 92.4,
-    "uptime_7d": 95.4,
-    "checks_7d": 996,
+    "latency_ms": 706,
+    "latency_median_ms": 732.5,
+    "uptime_24h": 98.6,
+    "uptime_7d": 96,
+    "checks_7d": 999,
     "exit_ip": "185.230.190.76",
     "exit_shared": 1,
     "country": "fi",
@@ -45,6 +45,6 @@
     "asn_org": "LIVI HOSTING LTD",
     "sources_count": 13,
     "first_seen": "2026-12-14T05:18:44.380Z",
-    "last_checked": "2026-12-22T04:25:02.329Z"
+    "last_checked": "2026-12-23T04:21:56.732Z"
   }
 ]

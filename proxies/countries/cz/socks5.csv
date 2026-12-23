@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,176.62.237.51,1080,socks5://176.62.237.51:1080,elite,true,859,3901,50,35.7,805,176.62.237.51,1,cz,South Bohemian Region,Vlachovo Březí,Europe/Prague,49985,IP4ISP z.s.p.o,15,2026-11-06T06:18:58.776Z,2026-12-22T04:30:29.287Z
+socks5,213.29.3.173,1080,socks5://213.29.3.173:1080,elite,true,4007,2890.5,44.6,43.3,910,213.29.3.173,1,cz,Hradec Králové Region,Trutnov,Europe/Prague,13036,T-Mobile Czech Republic a.s.,15,2026-12-11T01:38:53.372Z,2026-12-23T04:20:26.319Z

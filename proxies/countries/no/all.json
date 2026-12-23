@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "158.101.8.92",
+    "port": 1080,
+    "url": "socks4://158.101.8.92:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1647,
+    "latency_median_ms": 2983,
+    "uptime_24h": 43.2,
+    "uptime_7d": 41.8,
+    "checks_7d": 830,
+    "exit_ip": "185.243.218.231",
+    "exit_shared": 1,
+    "country": "no",
+    "region": "Vestfold",
+    "city": "Sandefjord",
+    "timezone": "Europe/Oslo",
+    "asn": 56655,
+    "asn_org": "Gigahost AS",
+    "sources_count": 12,
+    "first_seen": "2026-03-20T06:56:22.155Z",
+    "last_checked": "2026-12-23T04:22:45.367Z"
+  }
+]

@@ -6,11 +6,11 @@
     "url": "http://34.81.160.132:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 2900,
-    "latency_median_ms": 2593.5,
-    "uptime_24h": 85.9,
-    "uptime_7d": 76.8,
-    "checks_7d": 944,
+    "latency_ms": 4305,
+    "latency_median_ms": 4833,
+    "uptime_24h": 81.3,
+    "uptime_7d": 78.5,
+    "checks_7d": 953,
     "exit_ip": "34.81.160.132",
     "exit_shared": 1,
     "country": "tw",
@@ -21,7 +21,7 @@
     "asn_org": "Google LLC",
     "sources_count": 18,
     "first_seen": "2025-09-10T19:35:10.419Z",
-    "last_checked": "2026-12-22T04:32:15.909Z"
+    "last_checked": "2026-12-23T04:24:14.274Z"
   },
   {
     "protocol": "http",
@@ -30,11 +30,11 @@
     "url": "http://182.155.254.159:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 657,
-    "latency_median_ms": 663.5,
-    "uptime_24h": 42,
-    "uptime_7d": 48.1,
-    "checks_7d": 909,
+    "latency_ms": 671,
+    "latency_median_ms": 671,
+    "uptime_24h": 51.2,
+    "uptime_7d": 47.9,
+    "checks_7d": 906,
     "exit_ip": "182.155.254.159",
     "exit_shared": 1,
     "country": "tw",
@@ -45,6 +45,6 @@
     "asn_org": "VEE TIME CORP.",
     "sources_count": 9,
     "first_seen": "2025-09-10T23:05:32.482Z",
-    "last_checked": "2026-12-22T04:27:05.372Z"
+    "last_checked": "2026-12-23T04:23:53.420Z"
   }
 ]

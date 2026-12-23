@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "217.171.85.178",
+    "port": 1080,
+    "url": "socks5://217.171.85.178:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4715,
+    "latency_median_ms": 5321,
+    "uptime_24h": 22.6,
+    "uptime_7d": 17.4,
+    "checks_7d": 368,
+    "exit_ip": "217.171.85.178",
+    "exit_shared": 1,
+    "country": "cd",
+    "region": "Haut-Katanga",
+    "city": "Lubumbashi",
+    "timezone": "Africa/Lubumbashi",
+    "asn": 43076,
+    "asn_org": "Global Broadband Solution Inc",
+    "sources_count": 17,
+    "first_seen": "2026-06-16T18:50:14.092Z",
+    "last_checked": "2026-12-23T04:21:13.488Z"
+  }
+]

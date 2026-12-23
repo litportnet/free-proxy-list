@@ -5,11 +5,11 @@
     "port": 1080,
     "url": "socks4://102.132.17.30:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 1014,
-    "latency_median_ms": 1036.5,
-    "uptime_24h": 65.5,
-    "uptime_7d": 62.2,
+    "https": true,
+    "latency_ms": 4058,
+    "latency_median_ms": 1039.5,
+    "uptime_24h": 73.8,
+    "uptime_7d": 63.9,
     "checks_7d": 893,
     "exit_ip": "102.132.17.30",
     "exit_shared": 1,
@@ -21,6 +21,6 @@
     "asn_org": "SWECOM PLC",
     "sources_count": 14,
     "first_seen": "2026-07-04T16:35:29.162Z",
-    "last_checked": "2026-12-22T04:28:33.148Z"
+    "last_checked": "2026-12-23T04:22:51.233Z"
   }
 ]

@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,3520,1370,80.4,71,880,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-22T04:27:58.325Z
-http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,536,536.5,74.2,66.9,905,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-22T04:24:02.929Z
-http,111.119.162.248,10944,http://111.119.162.248:10944,elite,false,3382,1962.5,15,7.7,117,185.162.118.8,1,it,Lombardy,Milan,Europe/Rome,212238,Datacamp Limited,21,2026-09-01T23:31:30.311Z,2026-12-22T04:27:28.161Z

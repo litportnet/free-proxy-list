@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,178.183.91.132,1080,socks5://178.183.91.132:1080,elite,true,4638,3181,24.8,30.8,555,178.183.91.132,1,pl,Kujawsko-Pomorskie,Lubraniec,Europe/Warsaw,12912,T-Mobile Polska S.A.,15,2026-12-03T02:58:25.989Z,2026-12-22T04:23:17.784Z
+socks5,89.230.243.11,1080,socks5://89.230.243.11:1080,elite,true,931,1896.5,43.3,48.9,773,89.230.243.11,1,pl,Lesser Poland,Trzebinia,Europe/Warsaw,21021,Multimedia Polska Sp. z o.o.,15,2026-12-17T04:56:22.033Z,2026-12-23T04:28:16.848Z
+socks5,95.215.234.228,1080,socks5://95.215.234.228:1080,elite,false,896,3040,15.2,24.7,401,95.215.234.228,1,pl,Łódź Voivodeship,Ostrówek,Europe/Warsaw,199846,Comnet Multimedia sp. z o.o.,14,2026-12-19T01:19:51.581Z,2026-12-23T04:20:49.796Z
+socks5,178.183.72.25,1080,socks5://178.183.72.25:1080,elite,true,2097,1838,100,,2,178.183.72.25,1,pl,Lubusz,Wilkowo,Europe/Warsaw,12912,T-Mobile Polska S.A.,2,2026-12-23T04:12:01.640Z,2026-12-23T04:21:23.539Z

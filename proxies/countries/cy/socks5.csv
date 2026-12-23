@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,87.228.195.70,1080,socks5://87.228.195.70:1080,elite,true,4054,2268,49.6,50.5,307,87.228.195.70,1,cy,Ammochostos,Ayia Napa,Asia/Famagusta,6866,Cyprus Telecommunications Authority,14,2026-12-19T20:29:56.697Z,2026-12-22T04:26:03.564Z
+socks5,213.7.200.177,1080,socks5://213.7.200.177:1080,elite,false,2072,1914.5,41.5,38.1,812,213.7.200.177,1,cy,Nicosia,Nicosia,Asia/Nicosia,6866,Cyprus Telecommunications Authority,15,2026-12-16T02:42:38.877Z,2026-12-23T04:28:31.644Z

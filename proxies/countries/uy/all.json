@@ -5,12 +5,12 @@
     "port": 5678,
     "url": "socks4://200.125.40.38:5678",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 1912,
-    "latency_median_ms": 914.5,
-    "uptime_24h": 66.2,
-    "uptime_7d": 58.1,
-    "checks_7d": 913,
+    "https": true,
+    "latency_ms": 1945,
+    "latency_median_ms": 1925,
+    "uptime_24h": 64,
+    "uptime_7d": 59.6,
+    "checks_7d": 920,
     "exit_ip": "200.125.40.38",
     "exit_shared": 1,
     "country": "uy",
@@ -21,6 +21,6 @@
     "asn_org": "Administracion Nacional de Telecomunicaciones",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:49:00.001Z",
-    "last_checked": "2026-12-22T04:28:05.188Z"
+    "last_checked": "2026-12-23T04:29:12.763Z"
   }
 ]

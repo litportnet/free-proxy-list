@@ -6,11 +6,11 @@
     "url": "http://41.184.92.220:80",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 999,
-    "latency_median_ms": 1012.5,
-    "uptime_24h": 93.7,
-    "uptime_7d": 79.8,
-    "checks_7d": 946,
+    "latency_ms": 2031,
+    "latency_median_ms": 1033.5,
+    "uptime_24h": 95.8,
+    "uptime_7d": 83.6,
+    "checks_7d": 953,
     "exit_ip": "41.73.242.219",
     "exit_shared": 1,
     "country": "ng",
@@ -21,6 +21,6 @@
     "asn_org": "Inq. Digital Nigeria",
     "sources_count": 11,
     "first_seen": "2026-04-12T22:59:20.773Z",
-    "last_checked": "2026-12-22T04:22:42.024Z"
+    "last_checked": "2026-12-23T04:25:21.461Z"
   }
 ]

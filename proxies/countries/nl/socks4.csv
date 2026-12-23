@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,37.18.73.60,5566,socks4://37.18.73.60:5566,elite,true,850,927.5,59.9,60.3,940,192.42.116.61,1,nl,North Holland,Amsterdam,Europe/Amsterdam,215125,Church of Cyberology,12,2025-09-10T19:33:55.836Z,2026-12-22T04:30:36.740Z
-socks4,111.119.162.248,10926,socks4://111.119.162.248:10926,elite,true,4450,3029,46.3,32.6,558,193.29.139.147,3,nl,North Holland,Amsterdam,Europe/Amsterdam,47172,Greenhost BV,20,2026-08-15T15:31:44.467Z,2026-12-22T04:32:19.077Z
-socks4,111.119.162.248,10927,socks4://111.119.162.248:10927,elite,true,2259,3320.5,35.7,30.5,521,193.29.139.152,2,nl,North Holland,Amsterdam,Europe/Amsterdam,47172,Greenhost BV,20,2026-08-12T06:49:56.516Z,2026-12-22T04:26:43.633Z
+socks4,57.128.231.218,1006,socks4://57.128.231.218:1006,elite,true,659,663.5,100,71.8,124,136.176.239.96,2,nl,North Holland,Amsterdam,Europe/Amsterdam,197854,Eisenia AB,13,2026-09-23T03:08:25.457Z,2026-12-23T04:23:39.585Z
+socks4,128.199.37.92,1080,socks4://128.199.37.92:1080,elite,false,4626,5125,55.1,47.7,805,128.199.37.92,1,nl,North Holland,Amsterdam,Europe/Amsterdam,14061,"DigitalOcean, LLC",20,2025-09-10T19:34:11.853Z,2026-12-23T04:21:11.384Z
+socks4,77.91.114.108,1080,socks4://77.91.114.108:1080,elite,false,3498,3303,57.1,,17,82.24.195.184,1,nl,North Holland,Amsterdam,Europe/Amsterdam,57043,HOSTKEY B.V.,6,2026-12-18T16:15:05.639Z,2026-12-23T04:26:07.407Z

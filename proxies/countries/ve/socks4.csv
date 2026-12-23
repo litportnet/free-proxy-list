@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,200.8.235.10,4145,socks4://200.8.235.10:4145,elite,true,390,394.5,72.9,62.6,815,200.8.235.10,1,ve,Aragua,Maracay,America/Caracas,21826,Corporación Telemic C.A.,20,2026-07-08T04:22:20.090Z,2026-12-22T04:31:19.290Z
-socks4,190.97.250.118,1080,socks4://190.97.250.118:1080,elite,false,1420,1420,27.7,41.4,377,190.97.250.118,1,ve,Distrito Federal,Caracas,America/Caracas,263703,VIGINET C.A,15,2026-12-18T23:18:47.515Z,2026-12-22T04:28:09.414Z

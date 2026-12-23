@@ -6,11 +6,11 @@
     "url": "socks4://220.132.41.160:1088",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 4208,
-    "latency_median_ms": 2060.5,
-    "uptime_24h": 65.7,
-    "uptime_7d": 58.4,
-    "checks_7d": 934,
+    "latency_ms": 1011,
+    "latency_median_ms": 3026.5,
+    "uptime_24h": 73.8,
+    "uptime_7d": 63.5,
+    "checks_7d": 957,
     "exit_ip": "220.132.41.160",
     "exit_shared": 1,
     "country": "tw",
@@ -21,6 +21,6 @@
     "asn_org": "Data Communication Business Group",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:49:14.627Z",
-    "last_checked": "2026-12-22T04:31:19.819Z"
+    "last_checked": "2026-12-23T04:29:01.112Z"
   }
 ]

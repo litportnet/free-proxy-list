@@ -1,7 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,193.135.146.129,1080,socks5://193.135.146.129:1080,elite,false,1751,2758.5,49.6,44.8,297,185.202.122.5,1,it,Aosta Valley,Quart,Europe/Rome,51300,Telecomunicazioni digitali Fastalp S.R.L.,15,2026-12-19T20:29:56.697Z,2026-12-22T04:29:09.188Z
-socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,7947,3130.5,43.9,43.2,905,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-22T04:28:24.164Z
-socks5,79.98.46.212,1080,socks5://79.98.46.212:1080,elite,false,2178,2025,30.7,30.7,257,79.98.46.212,1,it,Lazio,Pomezia,Europe/Rome,43989,Ehinet Srl,14,2026-12-16T22:53:17.555Z,2026-12-22T04:25:33.522Z
-socks5,111.119.162.248,10957,socks5://111.119.162.248:10957,elite,true,1825,2037.5,30,17.7,136,80.174.118.58,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,19,2026-08-15T15:31:42.338Z,2026-12-22T04:23:08.893Z
-socks5,149.12.110.111,1080,socks5://149.12.110.111:1080,elite,false,4997,3206,17.7,17.4,374,149.12.110.111,1,it,Campania,Stella Cilento,Europe/Rome,213338,Evacom S.R.L.S.,12,2026-12-14T13:22:54.591Z,2026-12-22T04:28:16.243Z
-socks5,111.119.162.248,10947,socks5://111.119.162.248:10947,elite,true,2847,2560.5,15.4,5.6,72,80.174.118.151,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,13,2026-10-11T04:49:41.086Z,2026-12-22T04:27:08.580Z
+socks5,80.68.183.166,1080,socks5://80.68.183.166:1080,elite,false,732,1779,51.8,42.7,885,80.68.183.166,1,it,Trentino-Alto Adige,Andalo,Europe/Rome,31263,MYNET S.R.L.,15,2026-12-14T05:18:45.354Z,2026-12-23T04:25:52.878Z
+socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,false,1842,1788,51.6,36.9,765,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-23T04:26:02.606Z
+socks5,178.237.3.29,1080,socks5://178.237.3.29:1080,elite,true,2017,1800.5,39.2,34.6,787,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T11:44:11.961Z,2026-12-23T04:26:19.234Z
