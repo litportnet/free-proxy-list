@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,85.207.11.133,3128,http://85.207.11.133:3128,elite,true,1775,3118.5,25.6,23.3,373,85.207.11.134,1,cz,Moravian-Silesian Region,Opava,Europe/Prague,25248,RADIOKOMUNIKACE a.s.,24,2026-08-26T20:13:39.037Z,2026-12-23T04:27:27.399Z
-http,217.75.208.181,8080,http://217.75.208.181:8080,anonymous,false,4797,4337.5,12.8,11.1,216,217.75.208.178,1,cz,Hradec Králové Region,Nové Město,Europe/Prague,210712,ISP Alliance a.s.,24,2026-09-03T21:41:17.247Z,2026-12-23T04:21:41.462Z

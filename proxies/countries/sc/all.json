@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "197.234.13.10",
+    "port": 4145,
+    "url": "socks4://197.234.13.10:4145",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 4194,
+    "latency_median_ms": 2226.5,
+    "uptime_24h": 18.2,
+    "uptime_7d": 3,
+    "checks_7d": 67,
+    "exit_ip": "197.234.14.2",
+    "exit_shared": 1,
+    "country": "sc",
+    "region": "Glacis",
+    "city": "Glacis",
+    "timezone": "Indian/Mahe",
+    "asn": 36902,
+    "asn_org": "Intelvision Ltd",
+    "sources_count": 6,
+    "first_seen": "2025-09-04T23:48:55.403Z",
+    "last_checked": "2026-12-24T04:30:05.409Z"
+  }
+]

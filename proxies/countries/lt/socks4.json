@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks4://93.93.61.153:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 683,
-    "latency_median_ms": 1697,
-    "uptime_24h": 44.8,
-    "uptime_7d": 58.6,
-    "checks_7d": 883,
+    "https": true,
+    "latency_ms": 1745,
+    "latency_median_ms": 1232.5,
+    "uptime_24h": 59.6,
+    "uptime_7d": 57.5,
+    "checks_7d": 879,
     "exit_ip": "93.93.61.153",
     "exit_shared": 1,
     "country": "lt",
@@ -21,6 +21,6 @@
     "asn_org": "Ogmios centras AS number",
     "sources_count": 21,
     "first_seen": "2026-07-05T07:46:21.191Z",
-    "last_checked": "2026-12-23T04:23:21.735Z"
+    "last_checked": "2026-12-24T04:31:46.547Z"
   }
 ]

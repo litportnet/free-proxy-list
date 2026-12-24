@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "65.21.252.66",
+    "port": 10805,
+    "url": "socks5://65.21.252.66:10805",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 5796,
+    "latency_median_ms": 4947.5,
+    "uptime_24h": 74,
+    "uptime_7d": 67.6,
+    "checks_7d": 843,
+    "exit_ip": "146.70.134.149",
+    "exit_shared": 1,
+    "country": "ch",
+    "region": "Zurich",
+    "city": "Zürich",
+    "timezone": "Europe/Zurich",
+    "asn": 9009,
+    "asn_org": "M247 Europe SRL",
+    "sources_count": 19,
+    "first_seen": "2026-09-21T21:11:29.587Z",
+    "last_checked": "2026-12-24T04:27:59.210Z"
+  }
+]

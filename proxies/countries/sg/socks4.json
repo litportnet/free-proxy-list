@@ -6,11 +6,11 @@
     "url": "socks4://43.160.245.155:8080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3270,
-    "latency_median_ms": 4508,
-    "uptime_24h": 75.9,
-    "uptime_7d": 54.6,
-    "checks_7d": 833,
+    "latency_ms": 1209,
+    "latency_median_ms": 5273,
+    "uptime_24h": 80.7,
+    "uptime_7d": 60.9,
+    "checks_7d": 849,
     "exit_ip": "43.160.245.155",
     "exit_shared": 1,
     "country": "sg",
@@ -21,6 +21,6 @@
     "asn_org": "Tencent Building, Kejizhongyi Avenue",
     "sources_count": 21,
     "first_seen": "2026-08-12T12:53:42.463Z",
-    "last_checked": "2026-12-23T04:26:11.711Z"
+    "last_checked": "2026-12-24T04:22:30.432Z"
   }
 ]

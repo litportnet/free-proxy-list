@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,212.92.204.54,1080,socks4://212.92.204.54:1080,elite,false,1647,1138,80,80,90,212.92.204.54,1,hr,Zagreb,Zagreb,Europe/Zagreb,35549,A1 Hrvatska d.o.o.,14,2026-12-23T13:16:42.891Z,2026-12-24T04:24:19.389Z

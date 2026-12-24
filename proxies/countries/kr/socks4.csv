@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,1135,950,89.6,90.5,1001,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-23T04:22:06.291Z
-socks4,114.108.177.104,60984,socks4://114.108.177.104:60984,elite,false,1972,2979.5,75.9,57.3,861,114.108.177.104,1,kr,Seoul,Seoul,Asia/Seoul,3786,LG DACOM Corporation,21,2025-09-04T23:48:54.923Z,2026-12-23T04:24:07.888Z
-socks4,168.107.53.135,40000,socks4://168.107.53.135:40000,elite,true,971,935,100,,14,168.107.53.135,2,kr,Gangwon-do,Chuncheon,Asia/Seoul,31898,Oracle Corporation,3,2026-12-23T02:10:48.048Z,2026-12-23T04:22:39.553Z
+socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,1011,1279.5,95.8,91.5,1001,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-24T04:26:37.187Z
+socks4,121.139.218.165,43295,socks4://121.139.218.165:43295,elite,true,3964,2028.5,71.7,62.6,916,121.139.218.165,1,kr,Gyeonggi-do,Ansan-si,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:49:05.991Z,2026-12-24T04:31:59.749Z
+socks4,43.155.215.149,20000,socks4://43.155.215.149:20000,elite,true,928,1067.5,31.2,25.8,569,43.155.215.149,1,kr,Seoul,Seoul,Asia/Seoul,132203,"Tencent Building, Kejizhongyi Avenue",13,2026-07-17T05:21:19.618Z,2026-12-24T04:31:28.528Z

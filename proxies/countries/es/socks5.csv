@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.150.33.190,10001,socks5://45.150.33.190:10001,elite,false,959,1252.5,42.6,47.4,732,79.112.4.8,1,es,Catalonia,Barcelona,Europe/Madrid,57269,DIGI SPAIN TELECOM S.A,15,2026-12-13T06:06:30.431Z,2026-12-23T04:19:41.098Z
+socks5,45.150.33.190,10001,socks5://45.150.33.190:10001,elite,true,861,2735,54.7,49,856,79.112.4.8,1,es,Catalonia,Barcelona,Europe/Madrid,57269,DIGI SPAIN TELECOM S.A,15,2026-12-13T06:06:30.431Z,2026-12-24T04:26:25.807Z

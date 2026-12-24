@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,196.1.97.198,80,http://196.1.97.198:80,elite,false,8949,2216,77.9,83.7,990,196.1.97.198,1,sn,Dakar,Dakar,Africa/Dakar,329407,Universite Cheikh Anta DIOP de DAKAR,19,2025-12-06T18:03:11.613Z,2026-12-23T04:25:08.165Z
-http,154.65.39.8,80,http://154.65.39.8:80,elite,false,1945,1995.5,87.5,82.3,977,154.65.39.8,1,sn,Dakar,Dakar,Africa/Dakar,37649,SAGA AFRICA HOLDINGS LIMITED,20,2025-09-10T19:34:33.119Z,2026-12-23T04:23:33.165Z
+http,154.65.39.8,80,http://154.65.39.8:80,elite,false,6351,2317,90.1,85,986,154.65.39.8,1,sn,Dakar,Dakar,Africa/Dakar,37649,SAGA AFRICA HOLDINGS LIMITED,20,2025-09-10T19:34:33.119Z,2026-12-24T04:23:45.489Z
+http,196.1.97.198,80,http://196.1.97.198:80,elite,false,8939,1216.5,79.6,82.7,990,196.1.97.198,1,sn,Dakar,Dakar,Africa/Dakar,329407,Universite Cheikh Anta DIOP de DAKAR,19,2025-12-06T18:03:11.613Z,2026-12-24T04:31:02.093Z
+http,196.1.93.10,80,http://196.1.93.10:80,elite,false,2343,1649,79,78.2,990,196.1.93.10,1,sn,Dakar,Dakar,Africa/Dakar,329407,Universite Cheikh Anta DIOP de DAKAR,11,2025-09-04T23:49:29.089Z,2026-12-24T04:23:25.897Z
+http,196.1.93.16,80,http://196.1.93.16:80,elite,false,1833,676.5,76.6,76.8,951,196.1.93.16,1,sn,Dakar,Dakar,Africa/Dakar,329407,Universite Cheikh Anta DIOP de DAKAR,12,2025-09-10T21:05:10.863Z,2026-12-24T04:23:08.968Z

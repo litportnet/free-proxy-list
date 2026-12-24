@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.119.41.162,1080,socks4://190.119.41.162:1080,elite,false,3660,1660,47.6,41.6,745,190.43.17.63,2,pe,Cajamarca Department,Cajamarca,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-11-20T21:23:49.639Z,2026-12-23T04:20:15.239Z
-socks4,190.93.226.53,1080,socks4://190.93.226.53:1080,elite,false,1715,7141,12.5,8.5,130,45.166.72.238,1,pe,Callao,Ventanilla,America/Lima,273976,FICOM TELECOMUNICACIONES S.A.C.,8,2026-12-11T01:38:53.122Z,2026-12-23T04:27:20.026Z
+socks4,200.62.236.155,1080,socks4://200.62.236.155:1080,elite,false,1699,1689.5,74.6,74.6,126,200.62.236.155,1,pe,Ancash,Chinchobamba,America/Lima,12252,America Movil Peru S.A.C.,14,2026-12-23T07:13:33.688Z,2026-12-24T04:23:32.824Z
+socks4,209.45.18.8,1080,socks4://209.45.18.8:1080,elite,false,1719,1706,24.4,20.1,348,200.48.155.42,1,pe,Piura,Negritos,America/Lima,6147,INTEGRATEL PERÚ S.A.A.,15,2026-07-08T15:26:14.306Z,2026-12-24T04:28:02.965Z

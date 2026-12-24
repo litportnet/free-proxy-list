@@ -6,11 +6,11 @@
     "url": "socks5://200.89.132.250:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1498,
-    "latency_median_ms": 3595,
-    "uptime_24h": 29,
-    "uptime_7d": 27.8,
-    "checks_7d": 507,
+    "latency_ms": 4284,
+    "latency_median_ms": 2264.5,
+    "uptime_24h": 35.9,
+    "uptime_7d": 29.1,
+    "checks_7d": 612,
     "exit_ip": "200.89.132.250",
     "exit_shared": 1,
     "country": "ar",
@@ -21,6 +21,6 @@
     "asn_org": "Telecom Argentina S.A.",
     "sources_count": 15,
     "first_seen": "2026-12-17T04:56:22.033Z",
-    "last_checked": "2026-12-23T04:22:47.498Z"
+    "last_checked": "2026-12-24T04:22:21.433Z"
   }
 ]

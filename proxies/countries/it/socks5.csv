@@ -1,4 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,80.68.183.166,1080,socks5://80.68.183.166:1080,elite,false,732,1779,51.8,42.7,885,80.68.183.166,1,it,Trentino-Alto Adige,Andalo,Europe/Rome,31263,MYNET S.R.L.,15,2026-12-14T05:18:45.354Z,2026-12-23T04:25:52.878Z
-socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,false,1842,1788,51.6,36.9,765,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-23T04:26:02.606Z
-socks5,178.237.3.29,1080,socks5://178.237.3.29:1080,elite,true,2017,1800.5,39.2,34.6,787,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T11:44:11.961Z,2026-12-23T04:26:19.234Z
+socks5,195.36.19.23,1080,socks5://195.36.19.23:1080,elite,true,2821,1083.5,61.5,61.5,117,195.36.19.23,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,12,2026-12-23T08:14:04.397Z,2026-12-24T04:25:58.378Z
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,true,3938,1533.5,45.4,42.8,896,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-24T04:27:31.988Z
+socks5,79.98.46.212,1080,socks5://79.98.46.212:1080,elite,false,808,1819,57.3,42.6,486,79.98.46.212,1,it,Lazio,Pomezia,Europe/Rome,43989,Ehinet Srl,15,2026-12-16T22:53:17.555Z,2026-12-24T04:24:06.207Z
+socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,true,851,1820,43.4,38.4,794,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-24T04:24:42.192Z
+socks5,5.172.72.52,1080,socks5://5.172.72.52:1080,elite,true,3952,1826,46,38.3,358,5.172.72.52,1,it,Lombardy,Brescia,Europe/Rome,31115,INTRED S.p.A.,14,2026-12-20T05:34:42.462Z,2026-12-24T04:27:01.696Z
+socks5,111.119.162.248,10958,socks5://111.119.162.248:10958,elite,true,2242,2581,100,5.2,77,80.174.118.38,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,15,2026-08-15T15:31:43.493Z,2026-12-24T04:25:51.939Z

@@ -1,6 +1,13 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,false,585,600,58.9,50.9,707,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-23T04:21:20.873Z
-socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,true,3686,2675,59.9,49.4,785,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-23T04:24:33.466Z
-socks5,80.68.183.166,1080,socks5://80.68.183.166:1080,elite,false,732,1779,51.8,42.7,885,80.68.183.166,1,it,Trentino-Alto Adige,Andalo,Europe/Rome,31263,MYNET S.R.L.,15,2026-12-14T05:18:45.354Z,2026-12-23T04:25:52.878Z
-socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,false,1842,1788,51.6,36.9,765,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-23T04:26:02.606Z
-socks5,178.237.3.29,1080,socks5://178.237.3.29:1080,elite,true,2017,1800.5,39.2,34.6,787,178.237.2.123,2,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T11:44:11.961Z,2026-12-23T04:26:19.234Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,5556,4860.5,57.9,73.4,950,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-24T04:26:05.555Z
+http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,559,530.5,80,68.6,821,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-24T04:32:18.324Z
+socks5,195.36.19.23,1080,socks5://195.36.19.23:1080,elite,true,2821,1083.5,61.5,61.5,117,195.36.19.23,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,12,2026-12-23T08:14:04.397Z,2026-12-24T04:25:58.378Z
+socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,588,590,59.9,53.8,742,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-24T04:26:47.240Z
+http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,630,608.5,40.5,43.9,651,93.42.151.100,2,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-24T04:23:11.085Z
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,true,3938,1533.5,45.4,42.8,896,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-24T04:27:31.988Z
+socks5,79.98.46.212,1080,socks5://79.98.46.212:1080,elite,false,808,1819,57.3,42.6,486,79.98.46.212,1,it,Lazio,Pomezia,Europe/Rome,43989,Ehinet Srl,15,2026-12-16T22:53:17.555Z,2026-12-24T04:24:06.207Z
+socks5,178.237.2.126,1080,socks5://178.237.2.126:1080,elite,true,851,1820,43.4,38.4,794,178.237.2.123,1,it,Tuscany,Florence,Europe/Rome,13284,Playnet S.R.L.,14,2026-12-11T09:43:08.579Z,2026-12-24T04:24:42.192Z
+socks5,5.172.72.52,1080,socks5://5.172.72.52:1080,elite,true,3952,1826,46,38.3,358,5.172.72.52,1,it,Lombardy,Brescia,Europe/Rome,31115,INTRED S.p.A.,14,2026-12-20T05:34:42.462Z,2026-12-24T04:27:01.696Z
+http,93.42.151.100,8080,http://93.42.151.100:8080,anonymous,false,603,609.5,50,28.5,424,93.42.151.100,2,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,13,2025-09-05T20:06:31.412Z,2026-12-24T04:28:38.857Z
+http,149.86.203.217,8080,http://149.86.203.217:8080,anonymous,false,7062,2789,17.7,10.7,131,149.86.206.27,1,it,Tuscany,Quarrata,Europe/Rome,60501,Sirius Technology SRL,25,2025-09-04T23:49:18.050Z,2026-12-24T04:29:52.106Z
+socks5,111.119.162.248,10958,socks5://111.119.162.248:10958,elite,true,2242,2581,100,5.2,77,80.174.118.38,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,15,2026-08-15T15:31:43.493Z,2026-12-24T04:25:51.939Z

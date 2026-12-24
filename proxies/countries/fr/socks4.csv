@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,95.178.108.189,5678,socks4://95.178.108.189:5678,elite,false,3574,1585,55.2,48.8,707,95.178.108.189,1,fr,Île-de-France,Paris,Europe/Paris,200780,Eurofiber France SAS,23,2025-09-04T23:02:38.074Z,2026-12-24T04:27:37.894Z
+socks4,92.205.186.129,1080,socks4://92.205.186.129:1080,elite,true,1047,1784,26.2,30.8,399,92.205.186.129,2,fr,Grand Est,Strasbourg,Europe/Paris,21499,Host Europe GmbH,12,2026-06-13T08:09:02.541Z,2026-12-24T04:30:49.845Z

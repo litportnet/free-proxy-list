@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "103.137.91.250",
+    "port": 8080,
+    "url": "http://103.137.91.250:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 4864,
+    "latency_median_ms": 4560.5,
+    "uptime_24h": 22.5,
+    "uptime_7d": 12.4,
+    "checks_7d": 234,
+    "exit_ip": "103.137.91.250",
+    "exit_shared": 1,
+    "country": "la",
+    "region": "Vientiane Prefecture",
+    "city": "Vientiane",
+    "timezone": "Asia/Vientiane",
+    "asn": 138934,
+    "asn_org": "SLT Network Co.,LTD",
+    "sources_count": 16,
+    "first_seen": "2025-09-04T23:49:31.904Z",
+    "last_checked": "2026-12-24T04:23:28.032Z"
+  }
+]

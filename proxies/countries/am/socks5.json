@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "217.113.25.191",
+    "port": 1080,
+    "url": "socks5://217.113.25.191:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1297,
+    "latency_median_ms": 1602,
+    "uptime_24h": 44.4,
+    "uptime_7d": 47.2,
+    "checks_7d": 163,
+    "exit_ip": "217.113.25.191",
+    "exit_shared": 1,
+    "country": "am",
+    "region": "Yerevan",
+    "city": "Yerevan",
+    "timezone": "Asia/Yerevan",
+    "asn": 198265,
+    "asn_org": "I-NET LLC",
+    "sources_count": 15,
+    "first_seen": "2026-12-22T22:08:47.189Z",
+    "last_checked": "2026-12-24T04:31:13.188Z"
+  }
+]

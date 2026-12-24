@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,216.250.14.220,1080,socks5://216.250.14.220:1080,elite,false,9313,9282.5,98.6,98,506,216.250.14.220,2,tm,Ashgabat,Ashgabat,Asia/Ashgabat,20661,State Company of Electro Communications Turkmentelecom,2,2026-12-08T04:02:07.571Z,2026-12-23T04:28:51.098Z
+socks5,216.250.14.220,1080,socks5://216.250.14.220:1080,elite,false,9172,9211.5,94.3,97.2,645,216.250.14.220,2,tm,Ashgabat,Ashgabat,Asia/Ashgabat,20661,State Company of Electro Communications Turkmentelecom,2,2026-12-08T04:02:07.571Z,2026-12-24T04:26:54.247Z

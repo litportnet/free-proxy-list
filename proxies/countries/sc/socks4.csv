@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,197.234.13.10,4145,socks4://197.234.13.10:4145,elite,true,4194,2226.5,18.2,3,67,197.234.14.2,1,sc,Glacis,Glacis,Indian/Mahe,36902,Intelvision Ltd,6,2025-09-04T23:48:55.403Z,2026-12-24T04:30:05.409Z

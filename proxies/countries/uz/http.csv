@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,31.135.214.17,8026,http://31.135.214.17:8026,anonymous,true,2589,3200.5,40,23.3,386,31.135.214.17,1,uz,Tashkent,Tashkent,Asia/Tashkent,57016,Inform-Service TV Ltd.,25,2026-05-18T15:43:14.336Z,2026-12-24T04:29:58.015Z
+http,87.192.231.122,3128,http://87.192.231.122:3128,elite,true,2399,3716.5,32.8,22.1,290,87.192.231.122,1,uz,Tashkent,Tashkent,Asia/Tashkent,8193,"""Uzbektelekom"" Joint Stock Company",25,2026-08-26T20:14:02.326Z,2026-12-24T04:25:39.036Z
+http,87.192.243.177,8080,http://87.192.243.177:8080,anonymous,false,9514,4467,20.8,21.6,357,87.192.243.177,1,uz,Tashkent,Tashkent,Asia/Tashkent,8193,"""Uzbektelekom"" Joint Stock Company",18,2026-11-18T08:52:01.084Z,2026-12-24T04:22:41.499Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.55.3.113,1080,socks4://46.55.3.113:1080,elite,true,1754,787.5,81.8,63.7,816,46.55.3.113,1,md,Chișinău Municipality,Chisinau,Europe/Chisinau,8926,Moldtelecom SA,15,2026-12-05T21:33:30.748Z,2026-12-23T04:26:40.880Z

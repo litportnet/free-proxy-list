@@ -5,12 +5,12 @@
     "port": 10001,
     "url": "socks5://45.150.33.190:10001",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 959,
-    "latency_median_ms": 1252.5,
-    "uptime_24h": 42.6,
-    "uptime_7d": 47.4,
-    "checks_7d": 732,
+    "https": true,
+    "latency_ms": 861,
+    "latency_median_ms": 2735,
+    "uptime_24h": 54.7,
+    "uptime_7d": 49,
+    "checks_7d": 856,
     "exit_ip": "79.112.4.8",
     "exit_shared": 1,
     "country": "es",
@@ -21,6 +21,6 @@
     "asn_org": "DIGI SPAIN TELECOM S.A",
     "sources_count": 15,
     "first_seen": "2026-12-13T06:06:30.431Z",
-    "last_checked": "2026-12-23T04:19:41.098Z"
+    "last_checked": "2026-12-24T04:26:25.807Z"
   }
 ]

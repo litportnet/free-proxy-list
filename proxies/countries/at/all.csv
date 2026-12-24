@@ -1,4 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,522,520,100,100,1007,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-23T04:28:33.771Z
-socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,670,725.5,34.2,46.7,854,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,1,2026-03-17T17:23:29.086Z,2026-12-23T04:28:04.352Z
-socks5,161.97.107.63,9050,socks5://161.97.107.63:9050,elite,false,8616,5492.5,12.5,5.7,88,109.70.100.14,1,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,19,2026-06-10T03:22:00.321Z,2026-12-23T04:29:25.914Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,549,519.5,100,100,1008,172.68.50.84,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-24T04:24:53.811Z
+http,178.115.242.199,8080,http://178.115.242.199:8080,anonymous,false,635,664.5,88.2,82.3,226,178.115.242.199,1,at,Lower Austria,Hainburg an der Donau,Europe/Vienna,25255,==> TELE2 AUSTRIA <==,8,2026-02-18T10:36:17.426Z,2026-12-24T04:28:27.530Z
+socks4,178.189.56.158,4153,socks4://178.189.56.158:4153,elite,false,679,1174.5,56.6,58.6,880,178.189.56.158,1,at,Styria,Vorstadt,Europe/Vienna,8447,A1 Telekom Austria AG,14,2026-07-06T13:59:25.623Z,2026-12-24T04:25:00.275Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,7983,1744,59,52.1,829,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-24T04:27:47.490Z
+socks4,43.153.84.220,9050,socks4://43.153.84.220:9050,elite,true,3234,3073.5,18.8,18.2,336,109.70.100.3,1,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,21,2026-05-01T10:58:46.598Z,2026-12-24T04:32:24.146Z
+socks5,185.199.81.66,1080,socks5://185.199.81.66:1080,elite,true,1999,767,69.2,,13,185.199.81.66,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,7,2026-12-24T02:23:38.675Z,2026-12-24T04:27:21.304Z

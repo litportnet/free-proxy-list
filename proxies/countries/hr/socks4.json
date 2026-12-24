@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "212.92.204.54",
+    "port": 1080,
+    "url": "socks4://212.92.204.54:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1647,
+    "latency_median_ms": 1138,
+    "uptime_24h": 80,
+    "uptime_7d": 80,
+    "checks_7d": 90,
+    "exit_ip": "212.92.204.54",
+    "exit_shared": 1,
+    "country": "hr",
+    "region": "Zagreb",
+    "city": "Zagreb",
+    "timezone": "Europe/Zagreb",
+    "asn": 35549,
+    "asn_org": "A1 Hrvatska d.o.o.",
+    "sources_count": 14,
+    "first_seen": "2026-12-23T13:16:42.891Z",
+    "last_checked": "2026-12-24T04:24:19.389Z"
+  }
+]

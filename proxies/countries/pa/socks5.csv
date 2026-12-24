@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,186.188.185.202,1080,socks5://186.188.185.202:1080,elite,false,3873,3213,31.2,31.8,711,186.188.185.202,1,pa,Panamá,Panama City,America/Panama,18809,Cable Onda,15,2026-12-09T17:21:50.243Z,2026-12-23T04:24:38.857Z
+socks5,186.188.185.202,1080,socks5://186.188.185.202:1080,elite,true,8078,2470.5,35.5,33.5,786,186.188.185.202,1,pa,Panamá,Panama City,America/Panama,18809,Cable Onda,15,2026-12-09T17:21:50.243Z,2026-12-24T04:29:07.672Z

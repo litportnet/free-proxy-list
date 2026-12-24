@@ -5,11 +5,11 @@
     "port": 5678,
     "url": "socks4://202.144.134.150:5678",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 1375,
-    "latency_median_ms": 1399.5,
-    "uptime_24h": 57.6,
-    "uptime_7d": 51.7,
+    "https": false,
+    "latency_ms": 8620,
+    "latency_median_ms": 4423,
+    "uptime_24h": 58.2,
+    "uptime_7d": 53.7,
     "checks_7d": 938,
     "exit_ip": "202.144.134.150",
     "exit_shared": 1,
@@ -21,6 +21,6 @@
     "asn_org": "Bhutan Telecom Ltd",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:48:55.730Z",
-    "last_checked": "2026-12-23T04:21:05.051Z"
+    "last_checked": "2026-12-24T04:22:48.356Z"
   }
 ]

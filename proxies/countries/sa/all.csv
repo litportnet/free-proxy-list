@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,172.65.90.47,80,http://172.65.90.47:80,transparent,false,795,764.5,100,100,1006,172.70.158.132,2,sa,Eastern Province,Dammam,Asia/Riyadh,14789,"Cloudflare, Inc.",6,2025-10-14T23:38:12.602Z,2026-12-23T04:19:48.968Z
-http,172.65.90.46,80,http://172.65.90.46:80,transparent,false,757,758,100,99.9,1009,172.70.158.132,2,sa,Eastern Province,Dammam,Asia/Riyadh,14789,"Cloudflare, Inc.",6,2025-10-15T04:33:23.028Z,2026-12-23T04:27:41.063Z
+http,172.65.90.47,80,http://172.65.90.47:80,transparent,false,685,750.5,100,100,1007,172.70.203.138,1,sa,Mecca Region,Jeddah,Asia/Riyadh,13335,"Cloudflare, Inc.",6,2025-10-14T23:38:12.602Z,2026-12-24T04:24:18.344Z
+http,172.65.90.46,80,http://172.65.90.46:80,transparent,false,774,752,100,99.9,1008,172.68.97.148,1,sa,Riyadh Region,Riyadh,Asia/Riyadh,13335,"Cloudflare, Inc.",6,2025-10-15T04:33:23.028Z,2026-12-24T04:28:50.019Z

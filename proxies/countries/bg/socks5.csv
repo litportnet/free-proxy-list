@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,85.187.5.96,1080,socks5://85.187.5.96:1080,elite,false,1228,1570.5,45.1,39.4,873,85.187.5.96,1,bg,Silistra,Sitovo,Europe/Sofia,49147,ET ASNET - Altan Halim,15,2026-12-10T02:26:37.276Z,2026-12-23T04:20:47.724Z
+socks5,176.241.182.72,1080,socks5://176.241.182.72:1080,elite,true,2266,879.5,51.2,51.2,123,176.241.182.72,1,bg,Pazardzhik,Sarnitsa,Europe/Sofia,48584,Sarnica-Net LTD,12,2026-12-23T07:13:27.186Z,2026-12-24T04:26:47.760Z
+socks5,212.233.229.133,1080,socks5://212.233.229.133:1080,elite,true,3959,1361,34.5,46.6,670,212.233.229.133,1,bg,Pleven,Pleven,Europe/Sofia,29582,Optisprint OOD,14,2026-12-18T23:18:46.399Z,2026-12-24T04:24:07.259Z
+socks5,176.241.182.64,1080,socks5://176.241.182.64:1080,elite,true,1888,1862,44.6,44.6,112,176.241.182.64,1,bg,Pazardzhik,Sarnitsa,Europe/Sofia,48584,Sarnica-Net LTD,13,2026-12-23T07:13:27.186Z,2026-12-24T04:24:44.320Z

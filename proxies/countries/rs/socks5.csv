@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,147.91.83.83,1080,socks5://147.91.83.83:1080,elite,true,4150,1447.5,54.7,58.1,186,147.91.83.83,1,rs,Central Serbia,Zvezdara,Europe/Belgrade,13092,Akademska mreza Republike Srbije - AMRES,13,2026-12-22T20:07:40.683Z,2026-12-24T04:27:52.812Z

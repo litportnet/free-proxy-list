@@ -6,11 +6,11 @@
     "url": "socks5://190.94.212.255:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 620,
-    "latency_median_ms": 1599,
-    "uptime_24h": 35.6,
+    "latency_ms": 1581,
+    "latency_median_ms": 1615,
+    "uptime_24h": 32.8,
     "uptime_7d": 31.4,
-    "checks_7d": 701,
+    "checks_7d": 706,
     "exit_ip": "190.94.212.255",
     "exit_shared": 1,
     "country": "ve",
@@ -21,6 +21,6 @@
     "asn_org": "IFX Networks Venezuela C.A.",
     "sources_count": 15,
     "first_seen": "2026-12-06T09:39:49.186Z",
-    "last_checked": "2026-12-23T04:27:56.909Z"
+    "last_checked": "2026-12-24T04:26:50.998Z"
   }
 ]

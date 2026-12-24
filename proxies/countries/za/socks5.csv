@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.36.127.249,1080,socks5://102.36.127.249:1080,elite,false,2469,3482,28.8,22.4,531,102.36.127.7,1,za,Mpumalanga,Mbombela,Africa/Johannesburg,327794,Clear Access (Pty) Ltd,20,2026-08-19T21:44:21.763Z,2026-12-23T04:19:45.844Z
-socks5,154.126.213.152,1080,socks5://154.126.213.152:1080,elite,false,2553,2626.5,14.8,10.8,195,154.126.213.152,1,za,Mpumalanga,Emalahleni,Africa/Johannesburg,327750,JENNY INTERNET (PTY) LTD,13,2026-11-17T15:42:58.055Z,2026-12-23T04:25:53.415Z
+socks5,102.177.115.206,1080,socks5://102.177.115.206:1080,elite,true,4649,3991,55.6,55.6,126,102.177.115.206,1,za,Mpumalanga,Emalahleni,Africa/Johannesburg,25818,CMC NETWORK (PTY) LTD,14,2026-12-23T06:13:00.271Z,2026-12-24T04:32:09.281Z

@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,194.67.111.16,80,http://194.67.111.16:80,elite,false,622,606,100,99.9,1008,172.69.188.158,1,lt,Vilnius,Vilnius,Europe/Vilnius,13335,"Cloudflare, Inc.",3,2026-10-30T06:51:01.438Z,2026-12-23T04:28:04.342Z
-http,88.222.65.45,3128,http://88.222.65.45:3128,anonymous,false,9664,7587,37,22.5,298,88.222.65.45,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,16,2026-10-30T22:59:24.996Z,2026-12-23T04:22:07.881Z
+http,194.67.111.16,80,http://194.67.111.16:80,elite,false,613,607.5,100,100,1007,172.69.188.140,1,lt,Vilnius,Vilnius,Europe/Vilnius,13335,"Cloudflare, Inc.",3,2026-10-30T06:51:01.438Z,2026-12-24T04:30:03.820Z
+http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,7820,5585.5,60.6,53.8,901,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-24T04:27:12.830Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,5302,6083,57.9,52.9,903,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-24T04:27:03.289Z

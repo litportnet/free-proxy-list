@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,167.99.3.26,6671,socks5://167.99.3.26:6671,elite,false,1914,862.5,50,4.7,85,47.82.173.87,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",13,2026-11-01T00:12:47.966Z,2026-12-23T04:23:52.359Z
-socks5,51.79.193.37,1080,socks5://51.79.193.37:1080,elite,true,4360,4496,100,,39,51.79.193.37,2,sg,Singapore,Singapore,Asia/Singapore,16276,OVH SAS,11,2026-12-22T22:08:45.330Z,2026-12-23T04:29:16.990Z
+socks5,43.134.48.140,443,socks5://43.134.48.140:443,elite,false,1579,4689.5,74.6,74.6,55,104.28.222.47,2,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",10,2026-12-23T19:19:49.622Z,2026-12-24T04:32:18.855Z
+socks5,43.134.39.221,10000,socks5://43.134.39.221:10000,elite,true,1325,1329,84.9,57.7,175,43.134.39.221,2,sg,Singapore,Singapore,Asia/Singapore,132203,"Tencent Building, Kejizhongyi Avenue",17,2026-09-25T05:34:50.810Z,2026-12-24T04:31:53.965Z
+socks5,203.126.132.154,1080,socks5://203.126.132.154:1080,elite,false,3174,4357.5,25.3,36.3,413,203.126.132.154,1,sg,Singapore,Singapore,Asia/Singapore,3758,SingNet,14,2026-12-19T21:30:28.360Z,2026-12-24T04:22:17.214Z

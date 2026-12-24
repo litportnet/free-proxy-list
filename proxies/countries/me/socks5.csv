@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,195.66.181.58,1080,socks5://195.66.181.58:1080,elite,false,914,1317.5,41.4,44.8,850,195.66.181.58,1,me,Podgorica,Podgorica,Europe/Podgorica,8585,Crnogorski Telekom a.d.Podgorica,15,2026-12-17T04:56:22.033Z,2026-12-24T04:23:27.502Z

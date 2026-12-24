@@ -1,4 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,31.146.32.94,1080,socks4://31.146.32.94:1080,elite,true,923,923,74.7,65.3,697,31.146.32.94,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",15,2026-12-17T15:01:45.934Z,2026-12-23T04:24:42.072Z
-socks4,185.143.176.180,1080,socks4://185.143.176.180:1080,elite,true,3936,1400,62.1,48.4,622,185.143.176.180,1,ge,Samegrelo and Zemo Svaneti,Zugdidi,Asia/Tbilisi,203136,LLC Ordunet,14,2026-12-09T17:21:51.196Z,2026-12-23T04:24:31.383Z
-http,178.134.100.66,8080,http://178.134.100.66:8080,anonymous,true,4227,3651.5,50,36.8,125,178.134.100.66,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",19,2026-11-04T05:53:33.978Z,2026-12-23T04:23:17.360Z
+socks4,31.146.32.94,1080,socks4://31.146.32.94:1080,elite,true,897,1912,70.3,66,808,31.146.32.94,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",15,2026-12-17T15:01:45.934Z,2026-12-24T04:29:30.688Z
+socks4,149.3.104.46,1080,socks4://149.3.104.46:1080,elite,false,2661,3278.5,64.1,60.2,822,149.3.104.46,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",15,2026-12-17T06:57:30.839Z,2026-12-24T04:25:19.256Z
+http,178.134.100.66,8080,http://178.134.100.66:8080,anonymous,true,4984,2861,47,45.8,214,178.134.100.66,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",19,2026-11-04T05:53:33.978Z,2026-12-24T04:22:16.686Z
+http,85.117.61.120,8080,http://85.117.61.120:8080,anonymous,false,3181,3820,38.3,28.7,418,85.117.61.120,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,18,2026-11-18T17:56:40.750Z,2026-12-24T04:27:35.749Z
+http,85.117.61.74,8080,http://85.117.61.74:8080,anonymous,false,4553,3503,22.7,21.3,456,85.117.61.74,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,15,2025-09-05T20:06:33.424Z,2026-12-24T04:22:13.504Z
+http,85.117.56.28,8080,http://85.117.56.28:8080,anonymous,true,3700,3706.5,35.1,19.9,357,85.117.56.30,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,19,2026-10-13T22:24:10.591Z,2026-12-24T04:29:30.144Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,77.89.198.166,1080,socks5://77.89.198.166:1080,elite,true,1932,1488.5,43.4,46.5,767,77.89.198.166,1,md,Chișinău Municipality,Chisinau,Europe/Chisinau,25454,ORANGE MOLDOVA S.A.,15,2026-12-17T04:56:22.033Z,2026-12-23T04:26:52.033Z
+socks5,81.181.194.200,1080,socks5://81.181.194.200:1080,elite,true,2166,4200,45.2,41.2,442,81.181.194.200,1,md,Chișinău Municipality,Chisinau,Europe/Chisinau,201148,Lookin-link SRL,14,2026-12-20T10:37:22.040Z,2026-12-24T04:29:50.488Z

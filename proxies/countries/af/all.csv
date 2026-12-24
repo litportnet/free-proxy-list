@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,111.125.154.22,1080,socks4://111.125.154.22:1080,elite,true,1038,3048.5,59.2,56.2,905,111.125.154.22,1,af,Takhar,Chāh Āb,Asia/Kabul,45178,ROSHAN,16,2026-10-01T22:53:09.008Z,2026-12-23T04:22:18.876Z
+socks4,111.125.154.22,1080,socks4://111.125.154.22:1080,elite,false,1009,3064.5,51.5,56.1,917,111.125.154.22,1,af,Takhar,Chāh Āb,Asia/Kabul,45178,ROSHAN,16,2026-10-01T22:53:09.008Z,2026-12-24T04:22:56.305Z
+http,203.171.115.116,8080,http://203.171.115.116:8080,anonymous,false,1165,2588.5,20,19,400,203.171.115.116,1,af,Sar-e Pol Province,Sōzmah Qal‘ah,Asia/Kabul,131284,Etisalat Afghan,16,2026-05-21T20:15:23.503Z,2026-12-24T04:29:19.945Z
+socks4,103.212.160.142,1080,socks4://103.212.160.142:1080,elite,true,8408,2113.5,64.3,,46,103.212.160.142,1,af,Herat,Herāt,Asia/Kabul,149173,Hindukush Bridge ICT Services Company,14,2026-12-20T20:42:41.248Z,2026-12-24T04:30:23.479Z

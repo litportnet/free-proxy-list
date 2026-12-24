@@ -1,17 +1,17 @@
 [
   {
-    "protocol": "socks4",
-    "ip": "150.228.196.238",
+    "protocol": "socks5",
+    "ip": "150.228.196.104",
     "port": 1080,
-    "url": "socks4://150.228.196.238:1080",
+    "url": "socks5://150.228.196.104:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 2157,
-    "latency_median_ms": 3743,
-    "uptime_24h": 33,
-    "uptime_7d": 38.7,
-    "checks_7d": 803,
-    "exit_ip": "150.228.196.238",
+    "latency_ms": 2762,
+    "latency_median_ms": 2711,
+    "uptime_24h": 31.1,
+    "uptime_7d": 24.1,
+    "checks_7d": 526,
+    "exit_ip": "150.228.196.104",
     "exit_shared": 1,
     "country": "sb",
     "region": "Honiara",
@@ -20,7 +20,7 @@
     "asn": 14593,
     "asn_org": "Space Exploration Technologies Corporation",
     "sources_count": 15,
-    "first_seen": "2026-11-16T06:25:27.525Z",
-    "last_checked": "2026-12-23T04:24:03.081Z"
+    "first_seen": "2026-12-09T19:22:54.341Z",
+    "last_checked": "2026-12-24T04:28:13.599Z"
   }
 ]
