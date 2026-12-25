@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,180.105.87.52,8989,socks5://180.105.87.52:8989,elite,true,3029,3333.5,16.7,6,100,180.105.87.52,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,16,2026-08-29T01:42:22.491Z,2026-12-24T04:30:20.277Z
-socks5,49.87.220.122,8989,socks5://49.87.220.122:8989,elite,true,2171,2171,42.9,,7,49.87.220.122,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,7,2026-11-12T21:43:04.695Z,2026-12-24T04:30:10.204Z
-socks5,49.87.198.238,8989,socks5://49.87.198.238:8989,elite,true,7911,5348,100,,34,49.87.198.238,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,7,2026-10-09T14:29:35.693Z,2026-12-24T04:25:35.608Z

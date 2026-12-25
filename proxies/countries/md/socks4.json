@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "46.55.3.113",
+    "port": 1080,
+    "url": "socks4://46.55.3.113:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1752,
+    "latency_median_ms": 1755,
+    "uptime_24h": 80.4,
+    "uptime_7d": 70.1,
+    "checks_7d": 845,
+    "exit_ip": "46.55.3.113",
+    "exit_shared": 1,
+    "country": "md",
+    "region": "Chișinău Municipality",
+    "city": "Chisinau",
+    "timezone": "Europe/Chisinau",
+    "asn": 8926,
+    "asn_org": "Moldtelecom SA",
+    "sources_count": 15,
+    "first_seen": "2026-12-05T21:33:30.748Z",
+    "last_checked": "2026-12-25T04:31:00.068Z"
+  }
+]

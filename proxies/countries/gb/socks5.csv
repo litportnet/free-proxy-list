@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,82.163.195.174,1080,socks5://82.163.195.174:1080,elite,true,1903,1051,30,39.1,816,82.163.195.174,1,gb,England,London,Europe/London,25160,Vorboss Limited,15,2026-12-14T08:20:20.119Z,2026-12-24T04:32:09.317Z
-socks5,111.119.162.248,10900,socks5://111.119.162.248:10900,elite,false,6977,6528.5,35.9,32,438,8.208.75.96,3,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-13T05:04:00.764Z,2026-12-24T04:27:16.540Z
-socks5,111.119.162.248,10916,socks5://111.119.162.248:10916,elite,false,3605,5301.5,58.3,19.7,137,8.208.75.96,3,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T10:30:42.519Z,2026-12-24T04:27:19.195Z
+socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,2162,1721.5,59.7,53.4,803,31.58.214.208,1,gb,England,Maidenhead,Europe/London,20860,IOMART CLOUD SERVICES LIMITED,20,2026-07-31T19:22:14.557Z,2026-12-25T04:24:08.870Z

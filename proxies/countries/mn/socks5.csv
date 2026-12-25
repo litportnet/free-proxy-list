@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,43.231.114.52,1080,socks5://43.231.114.52:1080,elite,true,6318,2988,75.7,62.4,431,43.231.114.52,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,63962,iTools JSC,14,2026-12-20T23:44:18.739Z,2026-12-24T04:27:28.788Z
+socks5,43.231.114.52,1080,socks5://43.231.114.52:1080,elite,true,5574,4747.5,57.3,61.1,568,43.231.114.52,1,mn,Ulaanbaatar,Ulan Bator,Asia/Ulaanbaatar,63962,iTools JSC,14,2026-12-20T23:44:18.739Z,2026-12-25T04:26:24.835Z

@@ -1,16 +1,40 @@
 [
   {
     "protocol": "socks4",
+    "ip": "197.157.194.10",
+    "port": 1080,
+    "url": "socks4://197.157.194.10:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1714,
+    "latency_median_ms": 1714,
+    "uptime_24h": 59.8,
+    "uptime_7d": 61.5,
+    "checks_7d": 782,
+    "exit_ip": "197.157.194.10",
+    "exit_shared": 1,
+    "country": "bi",
+    "region": "Bujumbura Mairie",
+    "city": "Bujumbura",
+    "timezone": "Africa/Bujumbura",
+    "asn": 37429,
+    "asn_org": "SPIDERNET SPRL BURUNDI",
+    "sources_count": 20,
+    "first_seen": "2026-09-20T02:49:09.966Z",
+    "last_checked": "2026-12-25T04:32:01.994Z"
+  },
+  {
+    "protocol": "socks4",
     "ip": "197.157.192.168",
     "port": 1080,
     "url": "socks4://197.157.192.168:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 4773,
-    "latency_median_ms": 2190,
-    "uptime_24h": 66.7,
+    "latency_ms": 8887,
+    "latency_median_ms": 2575.5,
+    "uptime_24h": 54.7,
     "uptime_7d": 60.6,
-    "checks_7d": 936,
+    "checks_7d": 948,
     "exit_ip": "197.157.192.168",
     "exit_shared": 1,
     "country": "bi",
@@ -21,7 +45,7 @@
     "asn_org": "SPIDERNET SPRL BURUNDI",
     "sources_count": 13,
     "first_seen": "2026-08-15T04:28:13.653Z",
-    "last_checked": "2026-12-24T04:25:35.587Z"
+    "last_checked": "2026-12-25T04:27:41.773Z"
   },
   {
     "protocol": "socks4",
@@ -30,11 +54,11 @@
     "url": "socks4://197.157.195.154:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 2660,
-    "latency_median_ms": 2080,
-    "uptime_24h": 67.6,
-    "uptime_7d": 57.5,
-    "checks_7d": 861,
+    "latency_ms": 4715,
+    "latency_median_ms": 2664.5,
+    "uptime_24h": 64.5,
+    "uptime_7d": 57.6,
+    "checks_7d": 866,
     "exit_ip": "197.157.195.154",
     "exit_shared": 1,
     "country": "bi",
@@ -45,6 +69,6 @@
     "asn_org": "SPIDERNET SPRL BURUNDI",
     "sources_count": 14,
     "first_seen": "2026-08-08T13:03:28.732Z",
-    "last_checked": "2026-12-24T04:27:02.239Z"
+    "last_checked": "2026-12-25T04:25:44.213Z"
   }
 ]

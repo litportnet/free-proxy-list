@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,41.203.76.166,8080,http://41.203.76.166:8080,anonymous,true,4636,5202,21.3,20.6,131,41.203.76.166,1,ng,Lagos,Lagos,Africa/Lagos,37148,Globacom Limited,23,2025-09-06T05:35:18.158Z,2026-12-24T04:28:18.962Z
+http,129.222.204.27,10000,http://129.222.204.27:10000,anonymous,false,7807,4986,32,21.8,432,129.222.204.27,1,ng,Lagos,Lagos,Africa/Lagos,14593,Space Exploration Technologies Corporation,26,2026-06-05T03:24:43.724Z,2026-12-25T04:29:07.500Z

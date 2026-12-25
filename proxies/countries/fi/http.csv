@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.221.142.205,80,http://77.221.142.205:80,elite,false,651,590,100,99.8,1009,162.158.238.63,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",3,2026-09-18T15:36:04.858Z,2026-12-24T04:30:35.010Z
-http,185.76.242.207,80,http://185.76.242.207:80,elite,false,736,744,100,96.9,1001,185.230.190.76,1,fi,Uusimaa,Helsinki,Europe/Helsinki,212706,LIVI HOSTING LTD,13,2026-12-14T05:18:44.380Z,2026-12-24T04:29:15.154Z
-http,147.45.72.17,3128,http://147.45.72.17:3128,elite,true,1510,1914.5,45.2,38.8,778,104.28.222.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",17,2026-12-11T01:38:53.548Z,2026-12-24T04:25:10.630Z
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,622,591.5,100,99.8,1008,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2026-12-25T04:31:55.148Z
+http,65.109.189.103,443,http://65.109.189.103:443,elite,true,568,545.5,91.7,91.7,96,65.109.189.103,1,fi,Uusimaa,Helsinki,Europe/Helsinki,24940,Hetzner Online GmbH,14,2026-12-24T12:28:57.753Z,2026-12-25T04:23:54.488Z
+http,157.228.143.68,8080,http://157.228.143.68:8080,elite,true,7678,3590.5,53.7,53.7,95,157.228.143.68,1,fi,Uusimaa,Helsinki,Europe/Helsinki,207569,IHOR HOSTING LTD,15,2026-12-24T11:28:25.717Z,2026-12-25T04:27:34.400Z
+http,147.45.72.17,3128,http://147.45.72.17:3128,elite,true,746,837.5,56.6,42.7,787,104.28.222.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",17,2026-12-11T01:38:53.548Z,2026-12-25T04:28:41.771Z

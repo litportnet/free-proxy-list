@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "45.150.33.190",
+    "port": 11163,
+    "url": "socks5://45.150.33.190:11163",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 4537,
+    "latency_median_ms": 3248,
+    "uptime_24h": 43.7,
+    "uptime_7d": 44.1,
+    "checks_7d": 213,
+    "exit_ip": "51.36.232.243",
+    "exit_shared": 1,
+    "country": "sa",
+    "region": "Mecca Region",
+    "city": "Jeddah",
+    "timezone": "Asia/Riyadh",
+    "asn": 43766,
+    "asn_org": "Mobile Telecommunication Company Saudi Arabia Joint-Stock company",
+    "sources_count": 15,
+    "first_seen": "2026-12-23T12:16:10.749Z",
+    "last_checked": "2026-12-25T04:31:14.224Z"
+  }
+]

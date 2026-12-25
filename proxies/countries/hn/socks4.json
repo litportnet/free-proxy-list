@@ -6,11 +6,11 @@
     "url": "socks4://45.190.13.12:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 443,
-    "latency_median_ms": 1447,
-    "uptime_24h": 58.3,
-    "uptime_7d": 48.4,
-    "checks_7d": 798,
+    "latency_ms": 3460,
+    "latency_median_ms": 1451,
+    "uptime_24h": 51.5,
+    "uptime_7d": 50.9,
+    "checks_7d": 804,
     "exit_ip": "45.190.13.194",
     "exit_shared": 1,
     "country": "hn",
@@ -21,7 +21,7 @@
     "asn_org": "AIR NETWORK S. DE R. L. DE C.V.",
     "sources_count": 14,
     "first_seen": "2026-11-17T15:42:58.923Z",
-    "last_checked": "2026-12-24T04:27:50.167Z"
+    "last_checked": "2026-12-25T04:28:54.395Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 5678,
     "url": "socks4://181.115.75.102:5678",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 1433,
-    "latency_median_ms": 949.5,
-    "uptime_24h": 50.8,
-    "uptime_7d": 46.4,
-    "checks_7d": 798,
+    "https": true,
+    "latency_ms": 3438,
+    "latency_median_ms": 950.5,
+    "uptime_24h": 50.4,
+    "uptime_7d": 48.5,
+    "checks_7d": 868,
     "exit_ip": "181.115.75.102",
     "exit_shared": 1,
     "country": "hn",
@@ -45,6 +45,6 @@
     "asn_org": "TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",
     "sources_count": 23,
     "first_seen": "2025-09-04T23:01:57.983Z",
-    "last_checked": "2026-12-24T04:32:20.449Z"
+    "last_checked": "2026-12-25T04:31:49.346Z"
   }
 ]

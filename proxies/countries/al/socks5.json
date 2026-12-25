@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "192.109.217.149",
+    "port": 1080,
+    "url": "socks5://192.109.217.149:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 943,
+    "latency_median_ms": 2061.5,
+    "uptime_24h": 53,
+    "uptime_7d": 47.1,
+    "checks_7d": 923,
+    "exit_ip": "192.109.217.149",
+    "exit_shared": 1,
+    "country": "al",
+    "region": "Vlorë County",
+    "city": "Himarë",
+    "timezone": "Europe/Tirane",
+    "asn": 207876,
+    "asn_org": "Roland Delia trading as NEWAVE",
+    "sources_count": 14,
+    "first_seen": "2026-12-17T19:03:54.787Z",
+    "last_checked": "2026-12-25T04:26:05.823Z"
+  }
+]

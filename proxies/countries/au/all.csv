@@ -1,5 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,844,847,100,100,1006,104.22.127.45,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-24T04:23:31.748Z
-http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,851,845.5,100,99.9,1007,108.162.249.88,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-24T04:31:18.993Z
-http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,895,853,100,99.7,1004,162.158.2.122,1,au,Victoria,Melbourne,Australia/Melbourne,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-24T04:32:32.629Z
-http,159.196.182.72,8080,http://159.196.182.72:8080,anonymous,false,3853,4006.5,20.8,15.1,284,159.196.182.72,1,au,Victoria,Melbourne,Australia/Melbourne,4764,Aussie Fibre Pty Ltd,24,2026-05-20T21:13:51.533Z,2026-12-24T04:28:02.979Z
+http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,853,860,100,100,1008,172.68.210.152,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-25T04:24:56.013Z
+http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,886,870.5,100,100,1005,162.158.164.148,1,au,Queensland,Brisbane,Australia/Brisbane,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-25T04:25:55.262Z
+http,210.8.69.106,808,http://210.8.69.106:808,elite,true,1389,1961.5,100,100,55,210.8.69.106,1,au,South Australia,Adelaide,Australia/Adelaide,7600,Escape.net,14,2026-12-24T19:32:38.426Z,2026-12-25T04:31:08.346Z
+http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,876,845,100,99.9,1002,162.158.168.158,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-25T04:24:40.165Z
+http,38.9.2.64,8080,http://38.9.2.64:8080,anonymous,false,886,3837.5,72,72,82,38.9.2.64,1,au,Victoria,Melbourne,Australia/Melbourne,56087,URL Networks,5,2026-12-24T14:29:59.717Z,2026-12-25T04:29:57.874Z
+http,51.161.131.235,8080,http://51.161.131.235:8080,elite,false,986,989.5,28.8,25.9,406,51.161.131.235,1,au,New South Wales,Sydney,Australia/Sydney,16276,OVH SAS,7,2025-11-09T09:42:56.998Z,2026-12-25T04:29:16.473Z

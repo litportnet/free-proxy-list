@@ -6,11 +6,11 @@
     "url": "socks5://46.99.181.38:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 4044,
-    "latency_median_ms": 3064.5,
-    "uptime_24h": 29.6,
-    "uptime_7d": 26,
-    "checks_7d": 632,
+    "latency_ms": 7452,
+    "latency_median_ms": 4044.5,
+    "uptime_24h": 25.8,
+    "uptime_7d": 26.1,
+    "checks_7d": 637,
     "exit_ip": "46.99.181.38",
     "exit_shared": 1,
     "country": "xk",
@@ -19,8 +19,8 @@
     "timezone": "Europe/Belgrade",
     "asn": 21246,
     "asn_org": "IPKO Telecommunications LLC",
-    "sources_count": 14,
+    "sources_count": 15,
     "first_seen": "2026-12-04T02:10:40.559Z",
-    "last_checked": "2026-12-24T04:29:22.652Z"
+    "last_checked": "2026-12-25T04:24:53.889Z"
   }
 ]

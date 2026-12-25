@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,176.204.41.157,1080,socks5://176.204.41.157:1080,elite,false,4697,4697,42.9,,9,176.204.41.157,1,ae,Dubai,Dubai,Asia/Dubai,5384,Emirates Internet,7,2026-12-23T03:11:35.912Z,2026-12-24T04:28:58.077Z

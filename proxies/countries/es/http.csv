@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,3138,459,100,98.9,1002,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-24T04:29:52.636Z
-http,185.174.80.7,3128,http://185.174.80.7:3128,anonymous,false,529,2776.5,47.7,34.1,619,185.174.80.7,1,es,Andalusia,Barbate,Europe/Madrid,206853,NOLU NETWORK S.L.,18,2026-08-20T00:46:23.768Z,2026-12-24T04:22:42.541Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,447,448.5,95.1,98,1003,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2026-12-25T04:32:23.753Z
+http,194.224.186.253,8000,http://194.224.186.253:8000,anonymous,true,818,828,80.9,69.7,241,194.224.186.252,1,es,Catalonia,Barcelona,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,18,2026-12-23T10:15:05.977Z,2026-12-25T04:28:32.778Z
+http,185.44.232.30,53281,http://185.44.232.30:53281,elite,true,1681,4210.5,26.2,20,255,185.44.232.30,1,es,Madrid,Alcobendas,Europe/Madrid,200845,"AVATEL TELECOM, SA",23,2025-09-05T20:06:32.296Z,2026-12-25T04:26:15.362Z

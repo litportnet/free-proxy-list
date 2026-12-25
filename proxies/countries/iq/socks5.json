@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "185.181.111.160",
+    "port": 1080,
+    "url": "socks5://185.181.111.160:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1584,
+    "latency_median_ms": 1834.5,
+    "uptime_24h": 44.7,
+    "uptime_7d": 47,
+    "checks_7d": 898,
+    "exit_ip": "185.181.111.160",
+    "exit_shared": 1,
+    "country": "iq",
+    "region": "Sulaymaniyah",
+    "city": "Sulaymaniyah",
+    "timezone": "Asia/Baghdad",
+    "asn": 48492,
+    "asn_org": "I.Q Online for Internet Services and Communications LLC",
+    "sources_count": 15,
+    "first_seen": "2026-12-06T06:38:17.224Z",
+    "last_checked": "2026-12-25T04:29:08.023Z"
+  }
+]

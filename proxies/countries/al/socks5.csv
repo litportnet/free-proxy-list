@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,192.109.217.149,1080,socks5://192.109.217.149:1080,elite,false,943,2061.5,53,47.1,923,192.109.217.149,1,al,Vlorë County,Himarë,Europe/Tirane,207876,Roland Delia trading as NEWAVE,14,2026-12-17T19:03:54.787Z,2026-12-25T04:26:05.823Z

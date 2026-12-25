@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,170.168.4.66,10808,socks5://170.168.4.66:10808,elite,false,984,1302,30.4,,23,170.168.4.66,1,fi,Uusimaa,Porvoo,Europe/Helsinki,218354,BIG HOSTING LTD,6,2026-12-24T23:34:46.290Z,2026-12-25T04:26:21.180Z

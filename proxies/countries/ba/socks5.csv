@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,45.131.118.43,1080,socks5://45.131.118.43:1080,elite,false,1695,2107.5,53.2,45.6,696,45.131.118.43,1,ba,Srpska,Modriča,Europe/Sarajevo,25144,"""Telekomunikacije Republike Srpske"" akcionarsko drustvo Banja Luka",15,2026-12-17T15:01:46.337Z,2026-12-24T04:23:10.040Z
-socks5,185.98.2.220,1080,socks5://185.98.2.220:1080,elite,true,4127,2375,46.5,42.5,704,185.98.2.220,1,ba,Federation of B&H,Široki Brijeg,Europe/Sarajevo,20875,JP HT d.d. Mostar,15,2026-12-18T15:14:32.228Z,2026-12-24T04:27:24.535Z

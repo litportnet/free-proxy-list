@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "89.135.59.65",
+    "port": 8090,
+    "url": "http://89.135.59.65:8090",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 3676,
+    "latency_median_ms": 3756.5,
+    "uptime_24h": 22.7,
+    "uptime_7d": 16,
+    "checks_7d": 188,
+    "exit_ip": "89.135.59.71",
+    "exit_shared": 1,
+    "country": "hu",
+    "region": "Budapest",
+    "city": "Budapest",
+    "timezone": "Europe/Budapest",
+    "asn": 21334,
+    "asn_org": "2Connect Telecommunications Infrastructure & Network Services Ltd.",
+    "sources_count": 16,
+    "first_seen": "2025-09-05T00:23:15.763Z",
+    "last_checked": "2026-12-25T04:31:51.455Z"
+  }
+]

@@ -6,11 +6,11 @@
     "url": "socks4://212.92.204.54:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1647,
-    "latency_median_ms": 1138,
-    "uptime_24h": 80,
-    "uptime_7d": 80,
-    "checks_7d": 90,
+    "latency_ms": 616,
+    "latency_median_ms": 628.5,
+    "uptime_24h": 68.6,
+    "uptime_7d": 73,
+    "checks_7d": 230,
     "exit_ip": "212.92.204.54",
     "exit_shared": 1,
     "country": "hr",
@@ -19,8 +19,8 @@
     "timezone": "Europe/Zagreb",
     "asn": 35549,
     "asn_org": "A1 Hrvatska d.o.o.",
-    "sources_count": 14,
+    "sources_count": 15,
     "first_seen": "2026-12-23T13:16:42.891Z",
-    "last_checked": "2026-12-24T04:24:19.389Z"
+    "last_checked": "2026-12-25T04:25:13.561Z"
   }
 ]

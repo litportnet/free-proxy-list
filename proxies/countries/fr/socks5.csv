@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,217.145.72.77,1080,socks5://217.145.72.77:1080,elite,false,6246,7235,23.1,9.6,52,141.11.103.145,1,fr,Île-de-France,Vélizy-Villacoublay,Europe/Paris,199415,YORKHOST SAS,14,2026-12-17T20:04:33.823Z,2026-12-24T04:23:47.064Z
+socks5,130.93.44.160,1080,socks5://130.93.44.160:1080,elite,true,4358,1682,60.9,62.1,264,130.93.44.160,1,fr,New Aquitaine,Pau,Europe/Paris,25540,Alphalink SASU,14,2026-12-23T06:13:00.271Z,2026-12-25T04:30:05.789Z

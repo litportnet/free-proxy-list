@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,185.114.89.74,1080,socks4://185.114.89.74:1080,elite,true,8060,2777.5,75.8,61.7,750,185.114.89.74,1,lb,North Lebanon,Tripoli,Asia/Beirut,50500,BITAR NET SARL,14,2025-12-18T07:04:07.164Z,2026-12-24T04:30:42.955Z
-http,185.82.99.101,92,http://185.82.99.101:92,anonymous,false,1141,2927,20.8,16.7,234,185.82.99.101,1,lb,North Lebanon,Tripoli,Asia/Beirut,42183,NET 360 S.A.R.L,21,2025-09-05T20:06:29.659Z,2026-12-24T04:30:44.585Z

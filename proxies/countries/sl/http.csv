@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,102.223.154.177,8080,http://102.223.154.177:8080,anonymous,true,3416,4054.5,34.2,30.2,619,102.223.154.177,1,sl,Western Area,Freetown,Africa/Freetown,329109,Zoodlabs(SL) Limited,22,2025-09-09T13:49:02.959Z,2026-12-24T04:27:58.161Z
+http,102.223.154.177,8080,http://102.223.154.177:8080,anonymous,true,1361,4034.5,42.4,33.9,684,102.223.154.177,1,sl,Western Area,Freetown,Africa/Freetown,329109,Zoodlabs(SL) Limited,22,2025-09-09T13:49:02.959Z,2026-12-25T04:27:29.623Z

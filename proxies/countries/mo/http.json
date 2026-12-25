@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "27.109.207.84",
+    "port": 80,
+    "url": "http://27.109.207.84:80",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 802,
+    "latency_median_ms": 916.5,
+    "uptime_24h": 25,
+    "uptime_7d": 22.6,
+    "checks_7d": 416,
+    "exit_ip": "27.109.207.84",
+    "exit_shared": 1,
+    "country": "mo",
+    "region": "Macao",
+    "city": "Macau",
+    "timezone": "Asia/Macau",
+    "asn": 4609,
+    "asn_org": "Companhia de Telecomunicacoes de Macau SARL",
+    "sources_count": 6,
+    "first_seen": "2026-07-19T02:40:11.103Z",
+    "last_checked": "2026-12-25T04:25:19.350Z"
+  }
+]
