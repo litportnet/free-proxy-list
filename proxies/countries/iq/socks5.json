@@ -6,11 +6,11 @@
     "url": "socks5://185.181.111.160:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1584,
-    "latency_median_ms": 1834.5,
-    "uptime_24h": 44.7,
-    "uptime_7d": 47,
-    "checks_7d": 898,
+    "latency_ms": 8331,
+    "latency_median_ms": 3130,
+    "uptime_24h": 57.7,
+    "uptime_7d": 48.8,
+    "checks_7d": 933,
     "exit_ip": "185.181.111.160",
     "exit_shared": 1,
     "country": "iq",
@@ -21,6 +21,6 @@
     "asn_org": "I.Q Online for Internet Services and Communications LLC",
     "sources_count": 15,
     "first_seen": "2026-12-06T06:38:17.224Z",
-    "last_checked": "2026-12-25T04:29:08.023Z"
+    "last_checked": "2026-12-26T04:28:42.175Z"
   }
 ]

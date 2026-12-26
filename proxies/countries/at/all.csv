@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,565,543,100,100,1008,108.162.221.69,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-25T04:24:17.347Z
-http,178.115.242.199,8080,http://178.115.242.199:8080,anonymous,false,686,2863,78.7,81,352,178.115.242.199,1,at,Lower Austria,Hainburg an der Donau,Europe/Vienna,25255,==> TELE2 AUSTRIA <==,8,2026-02-18T10:36:17.426Z,2026-12-25T04:23:55.030Z
-socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,true,953,1805.5,53.8,53.8,840,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-25T04:28:01.170Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,503,513.5,100,100,1007,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-26T04:22:08.685Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,true,3757,3774,66.4,54.8,843,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-26T04:29:11.876Z
+socks4,89.163.206.215,9050,socks4://89.163.206.215:9050,elite,false,6400,6602,10.3,8.9,158,109.70.100.12,1,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,19,2026-05-07T04:07:53.202Z,2026-12-26T04:27:04.819Z

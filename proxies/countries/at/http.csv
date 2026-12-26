@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,565,543,100,100,1008,108.162.221.69,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-25T04:24:17.347Z
-http,178.115.242.199,8080,http://178.115.242.199:8080,anonymous,false,686,2863,78.7,81,352,178.115.242.199,1,at,Lower Austria,Hainburg an der Donau,Europe/Vienna,25255,==> TELE2 AUSTRIA <==,8,2026-02-18T10:36:17.426Z,2026-12-25T04:23:55.030Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,503,513.5,100,100,1007,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-26T04:22:08.685Z

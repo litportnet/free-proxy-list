@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.223.120.77,1080,socks5://102.223.120.77:1080,elite,false,4878,3908.5,42.6,39.3,840,102.223.120.77,1,km,Anjouan,Moutsamoudou,Indian/Comoro,328061,TELECOM COMORES S.A (TELCO S.A),13,2026-12-17T16:02:17.619Z,2026-12-25T04:23:11.160Z
-socks5,102.223.120.93,1080,socks5://102.223.120.93:1080,elite,false,5652,5911.5,33.9,33.9,790,102.223.120.93,1,km,Anjouan,Moutsamoudou,Indian/Comoro,328061,TELECOM COMORES S.A (TELCO S.A),13,2026-12-10T05:28:14.451Z,2026-12-25T04:30:10.539Z
-socks5,102.223.123.27,1080,socks5://102.223.123.27:1080,elite,false,4724,3754,29.8,32.4,701,102.223.123.27,1,km,Grande Comore,Moroni,Indian/Comoro,328061,TELECOM COMORES S.A (TELCO S.A),13,2026-12-10T04:27:42.213Z,2026-12-25T04:32:25.330Z

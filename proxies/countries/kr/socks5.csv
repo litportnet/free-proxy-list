@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,2440,1752.5,100,93.5,1000,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2026-12-25T04:23:42.320Z
-socks5,121.169.46.116,1090,socks5://121.169.46.116:1090,elite,true,2093,1110,97.2,86.4,910,121.169.46.116,1,kr,Gyeonggi-do,Haegok,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:50:06.749Z,2026-12-25T04:27:29.626Z
+socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,1082,1136,97.9,94.5,1002,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2026-12-26T04:24:36.432Z
+socks5,121.169.46.116,1090,socks5://121.169.46.116:1090,elite,true,1096,1092,99.3,90.2,911,121.169.46.116,1,kr,Gyeonggi-do,Haegok,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:50:06.749Z,2026-12-26T04:28:51.712Z
+socks5,152.70.237.238,3128,socks5://152.70.237.238:3128,elite,true,1001,1582.5,42.3,44.6,891,104.28.249.218,1,kr,Incheon,Incheon,Asia/Seoul,13335,"Cloudflare, Inc.",20,2026-03-18T13:34:09.638Z,2026-12-26T04:28:46.412Z
+socks5,111.92.189.158,1080,socks5://111.92.189.158:1080,elite,true,1058,1060,44.2,42.7,89,111.92.189.158,1,kr,Seoul,Seoul,Asia/Seoul,4766,Korea Telecom,13,2026-12-23T09:14:34.106Z,2026-12-26T04:28:32.051Z
+socks5,111.119.162.248,10915,socks5://111.119.162.248:10915,elite,true,3543,4083.5,34.6,35.6,668,8.213.141.130,3,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T21:37:08.542Z,2026-12-26T04:29:20.383Z

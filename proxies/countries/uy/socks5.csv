@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,200.125.44.242,1080,socks5://200.125.44.242:1080,elite,false,4251,4265.5,28.9,26.1,705,200.125.44.242,1,uy,Montevideo Department,Montevideo,America/Montevideo,6057,Administracion Nacional de Telecomunicaciones,15,2026-12-17T04:56:22.033Z,2026-12-26T04:23:25.984Z

@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,5.172.72.52,1080,socks5://5.172.72.52:1080,elite,true,1768,1786,41.4,38.9,473,5.172.72.52,1,it,Lombardy,Brescia,Europe/Rome,31115,INTRED S.p.A.,15,2026-12-20T05:34:42.462Z,2026-12-25T04:24:41.744Z
-socks5,111.119.162.248,10949,socks5://111.119.162.248:10949,elite,false,5551,2327,20,10.9,110,80.174.118.99,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,18,2026-08-15T10:30:42.656Z,2026-12-25T04:23:39.676Z
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,928,1927.5,45.7,44.3,897,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-26T04:25:39.622Z
+socks5,79.98.46.212,1080,socks5://79.98.46.212:1080,elite,false,1826,3806.5,30.8,41,624,79.98.46.212,1,it,Lazio,Pomezia,Europe/Rome,43989,Ehinet Srl,15,2026-12-16T22:53:17.555Z,2026-12-26T04:21:53.917Z
+socks5,111.119.162.248,10953,socks5://111.119.162.248:10953,elite,false,2449,2018,26.7,13.9,195,80.174.118.78,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,16,2026-08-15T10:30:42.815Z,2026-12-26T04:22:04.467Z
+socks5,92.4.161.181,1088,socks5://92.4.161.181:1088,elite,false,738,1334,100,,5,92.4.161.178,1,it,Lombardy,Siziano,Europe/Rome,31898,Oracle Corporation,7,2026-11-16T15:30:13.921Z,2026-12-26T04:29:59.726Z

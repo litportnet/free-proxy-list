@@ -1,8 +1,13 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,471,484.5,59.2,71.4,930,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-25T04:30:55.352Z
-http,84.8.248.36,8686,http://84.8.248.36:8686,elite,false,531,553,58.1,66,803,104.28.207.155,1,it,Piedmont,Turin,Europe/Rome,13335,"Cloudflare, Inc.",14,2026-09-22T02:17:06.569Z,2026-12-25T04:27:24.393Z
-socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,619,609,47.8,52.2,740,46.21.186.252,1,it,Lombardy,Milan,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-25T04:33:14.914Z
-socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,1647,2666,53.6,51.1,802,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-25T04:26:44.905Z
-socks5,5.172.72.52,1080,socks5://5.172.72.52:1080,elite,true,1768,1786,41.4,38.9,473,5.172.72.52,1,it,Lombardy,Brescia,Europe/Rome,31115,INTRED S.p.A.,15,2026-12-20T05:34:42.462Z,2026-12-25T04:24:41.744Z
-http,111.119.162.248,10954,http://111.119.162.248:10954,elite,false,4647,3632,31,18.4,207,80.174.118.58,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,18,2026-09-29T18:31:58.040Z,2026-12-25T04:27:43.354Z
-socks5,111.119.162.248,10949,socks5://111.119.162.248:10949,elite,false,5551,2327,20,10.9,110,80.174.118.99,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,18,2026-08-15T10:30:42.656Z,2026-12-25T04:23:39.676Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,471,478,62.6,68.3,905,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-26T04:29:37.387Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,639,1671,47.8,51.8,817,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-26T04:26:38.853Z
+http,45.87.184.75,8080,http://45.87.184.75:8080,anonymous,false,4517,4052,45.6,45.6,90,45.87.184.75,1,it,Lombardy,Milan,Europe/Rome,57043,HOSTKEY B.V.,17,2026-12-25T10:40:30.297Z,2026-12-26T04:27:30.651Z
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,928,1927.5,45.7,44.3,897,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-26T04:25:39.622Z
+socks5,79.98.46.212,1080,socks5://79.98.46.212:1080,elite,false,1826,3806.5,30.8,41,624,79.98.46.212,1,it,Lazio,Pomezia,Europe/Rome,43989,Ehinet Srl,15,2026-12-16T22:53:17.555Z,2026-12-26T04:21:53.917Z
+http,45.142.134.5,8080,http://45.142.134.5:8080,anonymous,false,4361,2496.5,40.8,25.6,445,91.204.250.40,1,it,Abruzzo,Trasacco,Europe/Rome,203540,Witel Srl,18,2026-10-21T18:02:59.697Z,2026-12-26T04:30:33.808Z
+http,185.8.148.81,8085,http://185.8.148.81:8085,anonymous,false,6697,3723.5,27.5,19.7,294,217.112.96.34,1,it,Tuscany,Siena,Europe/Rome,49605,Digital Telecommunication Services S.r.l.,19,2026-10-12T20:10:22.760Z,2026-12-26T04:24:32.203Z
+http,93.55.126.184,8080,http://93.55.126.184:8080,anonymous,false,3410,4502.5,30.8,14.3,182,93.55.126.184,1,it,Sicily,Marsala,Europe/Rome,12874,Fastweb SpA,23,2026-07-10T19:57:15.202Z,2026-12-26T04:29:17.707Z
+socks5,111.119.162.248,10953,socks5://111.119.162.248:10953,elite,false,2449,2018,26.7,13.9,195,80.174.118.78,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,16,2026-08-15T10:30:42.815Z,2026-12-26T04:22:04.467Z
+socks4,111.119.162.248,10955,socks4://111.119.162.248:10955,elite,false,4013,4012,17.2,11.6,138,80.174.118.38,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,7,2026-08-16T09:41:32.425Z,2026-12-26T04:29:09.764Z
+http,111.119.162.248,10953,http://111.119.162.248:10953,elite,false,2147,2494,20,8.8,102,80.174.118.78,2,it,Lombardy,Milan,Europe/Rome,30088,GTHost,13,2026-08-17T22:02:15.115Z,2026-12-26T04:23:27.048Z
+socks5,92.4.161.181,1088,socks5://92.4.161.181:1088,elite,false,738,1334,100,,5,92.4.161.178,1,it,Lombardy,Siziano,Europe/Rome,31898,Oracle Corporation,7,2026-11-16T15:30:13.921Z,2026-12-26T04:29:59.726Z

@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,149.3.104.46,1080,socks4://149.3.104.46:1080,elite,true,878,1587.5,62.2,59.9,840,149.3.104.46,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",15,2026-12-17T06:57:30.839Z,2026-12-25T04:28:12.310Z
-http,85.117.61.120,8080,http://85.117.61.120:8080,anonymous,false,6916,4808.5,34.8,30.5,511,85.117.61.120,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,18,2026-11-18T17:56:40.750Z,2026-12-25T04:26:44.384Z
+socks4,31.146.32.94,1080,socks4://31.146.32.94:1080,elite,false,3927,1940.5,76.1,65.9,856,31.146.32.94,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",15,2026-12-17T15:01:45.934Z,2026-12-26T04:28:17.147Z
+socks4,85.117.32.166,4153,socks4://85.117.32.166:4153,elite,false,807,1321,57.7,48.5,658,85.117.32.166,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-07-04T18:38:41.976Z,2026-12-26T04:26:08.695Z
+http,85.117.62.70,8080,http://85.117.62.70:8080,anonymous,false,2854,4249,20.9,20.8,433,85.117.62.70,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,25,2025-11-28T16:18:53.886Z,2026-12-26T04:28:41.115Z
+http,85.117.56.85,8080,http://85.117.56.85:8080,anonymous,false,3851,3668,12.5,14.6,349,85.117.56.38,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,17,2026-04-17T21:09:46.427Z,2026-12-26T04:28:14.991Z
+http,85.117.56.114,8080,http://85.117.56.114:8080,anonymous,false,6927,6844.5,10.4,11.6,268,85.117.56.114,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,19,2026-10-19T03:30:01.445Z,2026-12-26T04:24:33.789Z

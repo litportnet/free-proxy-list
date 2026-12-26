@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,120.133.82.62,44117,socks5://120.133.82.62:44117,elite,false,9453,7354,16.1,6.5,92,182.136.92.87,1,cn,Sichuan,Chengdu,Asia/Shanghai,4134,CHINANET BACKBONE,13,2026-04-13T21:20:09.005Z,2026-12-26T04:29:45.942Z

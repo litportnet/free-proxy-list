@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks5",
-    "ip": "200.114.66.176",
+    "ip": "200.114.67.57",
     "port": 1080,
-    "url": "socks5://200.114.66.176:1080",
+    "url": "socks5://200.114.67.57:1080",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 8009,
-    "latency_median_ms": 4359,
-    "uptime_24h": 55.9,
-    "uptime_7d": 42.4,
-    "checks_7d": 680,
-    "exit_ip": "200.114.66.176",
+    "https": false,
+    "latency_ms": 926,
+    "latency_median_ms": 1816,
+    "uptime_24h": 37.6,
+    "uptime_7d": 42.6,
+    "checks_7d": 795,
+    "exit_ip": "200.114.67.57",
     "exit_shared": 1,
     "country": "cl",
     "region": "Coquimbo Region",
@@ -20,7 +20,7 @@
     "asn": 270065,
     "asn_org": "CHILE TV CABLE S.A.",
     "sources_count": 15,
-    "first_seen": "2026-12-19T12:25:34.755Z",
-    "last_checked": "2026-12-25T04:23:30.216Z"
+    "first_seen": "2026-12-19T09:24:05.629Z",
+    "last_checked": "2026-12-26T04:22:49.509Z"
   }
 ]

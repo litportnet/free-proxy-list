@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,79.106.165.246,8989,http://79.106.165.246:8989,anonymous,false,4657,2468.5,30,22,345,79.106.165.246,1,al,Durrës County,Durrës,Europe/Tirane,42313,ONE ALBANIA SH.A.,25,2025-09-05T20:06:35.092Z,2026-12-25T04:30:32.598Z
+http,79.106.229.208,8989,http://79.106.229.208:8989,anonymous,false,3496,3362.5,41.5,29.9,603,79.106.229.208,1,al,Berat County,Berat,Europe/Tirane,42313,ONE ALBANIA SH.A.,19,2026-10-14T19:35:19.748Z,2026-12-26T04:25:41.738Z
+http,217.24.245.58,8079,http://217.24.245.58:8079,anonymous,false,9757,5426.5,33,25.8,431,217.24.245.58,1,al,Tirana,Tirana,Europe/Tirane,42313,ONE ALBANIA SH.A.,24,2025-09-11T01:36:36.072Z,2026-12-26T04:28:03.397Z
+http,79.106.108.156,8079,http://79.106.108.156:8079,anonymous,false,1749,3956.5,23.9,17.5,252,79.106.108.146,1,al,Gjirokastër County,Tepelenë,Europe/Tirane,42313,ONE ALBANIA SH.A.,23,2025-09-06T05:35:59.479Z,2026-12-26T04:26:33.569Z

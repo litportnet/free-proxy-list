@@ -6,11 +6,11 @@
     "url": "socks4://212.39.114.139:5678",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 662,
-    "latency_median_ms": 3692,
-    "uptime_24h": 66.2,
-    "uptime_7d": 58.3,
-    "checks_7d": 751,
+    "latency_ms": 645,
+    "latency_median_ms": 1675,
+    "uptime_24h": 76.4,
+    "uptime_7d": 64,
+    "checks_7d": 762,
     "exit_ip": "212.39.114.139",
     "exit_shared": 1,
     "country": "ba",
@@ -21,6 +21,6 @@
     "asn_org": "JP HT d.d. Mostar",
     "sources_count": 22,
     "first_seen": "2025-09-04T23:48:53.450Z",
-    "last_checked": "2026-12-25T04:27:23.870Z"
+    "last_checked": "2026-12-26T04:29:34.722Z"
   }
 ]

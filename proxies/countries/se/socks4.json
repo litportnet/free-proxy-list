@@ -5,12 +5,12 @@
     "port": 5678,
     "url": "socks4://188.150.229.60:5678",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 584,
-    "latency_median_ms": 576.5,
-    "uptime_24h": 61,
-    "uptime_7d": 69.6,
-    "checks_7d": 959,
+    "https": true,
+    "latency_ms": 1585,
+    "latency_median_ms": 1581.5,
+    "uptime_24h": 80.1,
+    "uptime_7d": 69.9,
+    "checks_7d": 957,
     "exit_ip": "188.150.229.60",
     "exit_shared": 1,
     "country": "se",
@@ -21,7 +21,7 @@
     "asn_org": "Tele2 Sverige AB",
     "sources_count": 10,
     "first_seen": "2026-03-19T00:40:14.786Z",
-    "last_checked": "2026-12-25T04:31:11.041Z"
+    "last_checked": "2026-12-26T04:27:15.390Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 65530,
     "url": "socks4://81.228.44.187:65530",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 624,
-    "latency_median_ms": 2946.5,
-    "uptime_24h": 47.4,
-    "uptime_7d": 41,
-    "checks_7d": 775,
+    "https": true,
+    "latency_ms": 3623,
+    "latency_median_ms": 2247.5,
+    "uptime_24h": 48.6,
+    "uptime_7d": 41.6,
+    "checks_7d": 753,
     "exit_ip": "81.228.44.187",
     "exit_shared": 1,
     "country": "se",
@@ -45,6 +45,6 @@
     "asn_org": "Telia Company AB",
     "sources_count": 10,
     "first_seen": "2025-09-04T23:49:15.216Z",
-    "last_checked": "2026-12-25T04:25:43.682Z"
+    "last_checked": "2026-12-26T04:23:29.682Z"
   }
 ]

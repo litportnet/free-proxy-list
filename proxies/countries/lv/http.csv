@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.38.244.214,80,http://77.38.244.214:80,elite,false,570,559.5,68.2,81.4,972,77.38.244.214,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",6,2025-12-09T07:10:03.154Z,2026-12-25T04:27:07.513Z
-http,195.13.182.211,20612,http://195.13.182.211:20612,transparent,true,3153,2201,32.3,37.4,441,195.13.182.211,3,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,16,2026-12-21T09:49:38.341Z,2026-12-25T04:32:08.312Z
-http,195.13.182.210,20612,http://195.13.182.210:20612,elite,true,688,4633.5,23.4,17.3,243,195.13.182.210,1,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,17,2026-10-12T12:06:08.078Z,2026-12-25T04:29:24.874Z
+http,77.38.244.214,80,http://77.38.244.214:80,elite,false,558,557,74.4,78.9,963,77.38.244.214,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",6,2025-12-09T07:10:03.154Z,2026-12-26T04:28:45.328Z
+http,87.226.22.225,80,http://87.226.22.225:80,elite,false,559,560,52.7,48.2,932,87.226.22.225,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",3,2026-04-14T06:15:14.643Z,2026-12-26T04:29:08.161Z
+http,195.13.182.211,20612,http://195.13.182.211:20612,transparent,false,9052,2655,40.5,38,566,195.13.182.211,2,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,16,2026-12-21T09:49:38.341Z,2026-12-26T04:29:10.292Z

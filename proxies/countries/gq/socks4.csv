@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,102.164.251.242,4153,socks4://102.164.251.242:4153,elite,true,8442,3439.5,31.4,46.1,892,102.164.251.242,1,gq,Bioko Norte,Malabo,Africa/Malabo,37529,Gestora de Infraestructuras de Telecomunicaciones de Guinea Ecuatorial,13,2026-08-08T19:05:16.404Z,2026-12-25T04:28:18.075Z
+socks4,196.251.240.122,1080,socks4://196.251.240.122:1080,elite,true,999,4014.5,65.7,66.3,160,196.251.240.122,1,gq,Bioko Norte,Malabo,Africa/Malabo,328207,OFFICE TECH,14,2026-12-25T00:35:19.440Z,2026-12-26T04:24:48.633Z

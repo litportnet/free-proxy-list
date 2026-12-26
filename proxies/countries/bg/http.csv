@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,82.137.90.192,80,http://82.137.90.192:80,elite,false,5837,5815,70.3,55.9,760,82.137.90.192,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,6,2025-09-09T02:11:19.746Z,2026-12-25T04:28:55.440Z
+http,82.137.90.192,80,http://82.137.90.192:80,elite,false,896,3298,69.2,60.3,774,82.137.90.192,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,6,2025-09-09T02:11:19.746Z,2026-12-26T04:27:11.145Z
+http,85.187.224.21,8080,http://85.187.224.21:8080,anonymous,true,1581,3801,23.9,27.5,375,85.187.224.21,1,bg,Kardzhali,Kardzhali,Europe/Sofia,199173,TechnoLux Ltd.,23,2025-09-05T20:05:36.749Z,2026-12-26T04:25:32.684Z
+http,151.237.84.9,8080,http://151.237.84.9:8080,anonymous,true,5608,4343.5,30,20.3,390,151.237.84.9,1,bg,Kardzhali,Kardzhali,Europe/Sofia,48233,Netroniks EOOD,26,2026-04-18T12:25:36.946Z,2026-12-26T04:24:54.999Z

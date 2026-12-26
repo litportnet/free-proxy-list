@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,196.223.144.241,1080,socks5://196.223.144.241:1080,elite,true,2384,2317,60.7,,28,196.223.147.232,1,gm,Western,Yundum,Africa/Banjul,328140,INSIST NET Limited,11,2026-12-24T23:34:47.472Z,2026-12-25T04:27:49.560Z
+socks5,196.223.144.241,1080,socks5://196.223.144.241:1080,elite,false,3808,2262,53.3,54.3,162,196.223.147.232,1,gm,Western,Yundum,Africa/Banjul,328140,INSIST NET Limited,14,2026-12-24T23:34:47.472Z,2026-12-26T04:26:40.988Z

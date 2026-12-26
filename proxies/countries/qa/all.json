@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "150.228.81.157",
+    "port": 8080,
+    "url": "http://150.228.81.157:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 8932,
+    "latency_median_ms": 4487,
+    "uptime_24h": 39.4,
+    "uptime_7d": 45.6,
+    "checks_7d": 261,
+    "exit_ip": "150.228.81.157",
+    "exit_shared": 1,
+    "country": "qa",
+    "region": "Baladiyat ad Dawhah",
+    "city": "Doha",
+    "timezone": "Asia/Qatar",
+    "asn": 14593,
+    "asn_org": "Space Exploration Technologies Corporation",
+    "sources_count": 18,
+    "first_seen": "2026-12-24T05:25:15.911Z",
+    "last_checked": "2026-12-26T04:24:30.105Z"
+  }
+]

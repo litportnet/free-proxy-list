@@ -1,5 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,194.67.111.16,80,http://194.67.111.16:80,elite,false,591,616,100,100,1007,172.69.188.140,1,lt,Vilnius,Vilnius,Europe/Vilnius,13335,"Cloudflare, Inc.",3,2026-10-30T06:51:01.438Z,2026-12-25T04:25:30.980Z
-http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,9437,7219.5,48.5,54.6,925,84.55.46.85,1,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-25T04:23:09.004Z
-socks5,85.143.71.188,10808,socks5://85.143.71.188:10808,elite,true,1447,2756.5,57.4,32.3,229,89.124.11.17,2,lt,Vilnius,Vilnius,Europe/Vilnius,215373,Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,14,2026-11-19T10:05:17.539Z,2026-12-25T04:31:02.701Z
-http,85.143.71.188,10808,http://85.143.71.188:10808,elite,true,2378,2073,62.1,30.8,292,89.124.11.17,2,lt,Vilnius,Vilnius,Europe/Vilnius,215373,Sabiedriba ar ierobezotu atbildibu DELSKA Latvia,16,2026-11-20T07:16:26.371Z,2026-12-25T04:32:27.447Z
+http,194.67.111.16,80,http://194.67.111.16:80,elite,false,623,615,100,100,1008,172.69.188.140,1,lt,Vilnius,Vilnius,Europe/Vilnius,13335,"Cloudflare, Inc.",3,2026-10-30T06:51:01.438Z,2026-12-26T04:23:27.576Z
+socks4,81.7.112.174,4145,socks4://81.7.112.174:4145,elite,true,665,672.5,82.7,61.8,740,81.7.112.174,1,lt,Vilnius,Elektrėnai,Europe/Vilnius,49602,"Private Limited Liability Company ""KRENA""",16,2026-10-19T14:35:57.010Z,2026-12-26T04:23:57.280Z
+socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,true,1694,925.5,76.9,59,875,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-26T04:22:09.760Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,544,555,58.4,54.9,904,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-26T04:25:39.084Z
+http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,570,562,53.8,54.6,917,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-26T04:23:49.818Z

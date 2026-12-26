@@ -6,11 +6,11 @@
     "url": "socks4://190.104.8.142:14888",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 7955,
-    "latency_median_ms": 2690,
-    "uptime_24h": 88,
-    "uptime_7d": 91.8,
-    "checks_7d": 998,
+    "latency_ms": 3706,
+    "latency_median_ms": 699,
+    "uptime_24h": 90.1,
+    "uptime_7d": 91.9,
+    "checks_7d": 997,
     "exit_ip": "190.104.8.142",
     "exit_shared": 1,
     "country": "bo",
@@ -21,7 +21,7 @@
     "asn_org": "Telefónica Celular de Bolivia S.A.",
     "sources_count": 9,
     "first_seen": "2025-09-05T23:19:54.278Z",
-    "last_checked": "2026-12-25T04:23:42.854Z"
+    "last_checked": "2026-12-26T04:30:43.970Z"
   },
   {
     "protocol": "socks4",
@@ -30,11 +30,11 @@
     "url": "socks4://200.105.192.6:5678",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 720,
-    "latency_median_ms": 1708.5,
-    "uptime_24h": 53.1,
-    "uptime_7d": 60.8,
-    "checks_7d": 951,
+    "latency_ms": 1733,
+    "latency_median_ms": 1719.5,
+    "uptime_24h": 67.6,
+    "uptime_7d": 61.1,
+    "checks_7d": 956,
     "exit_ip": "200.105.192.6",
     "exit_shared": 1,
     "country": "bo",
@@ -45,7 +45,7 @@
     "asn_org": "AXS Bolivia S. A.",
     "sources_count": 14,
     "first_seen": "2025-09-05T00:23:06.350Z",
-    "last_checked": "2026-12-25T04:31:46.212Z"
+    "last_checked": "2026-12-26T04:30:37.535Z"
   },
   {
     "protocol": "socks4",
@@ -53,12 +53,12 @@
     "port": 33638,
     "url": "socks4://190.104.26.227:33638",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 622,
-    "latency_median_ms": 1666,
-    "uptime_24h": 63,
-    "uptime_7d": 53.1,
-    "checks_7d": 835,
+    "https": false,
+    "latency_ms": 3668,
+    "latency_median_ms": 1647.5,
+    "uptime_24h": 60.1,
+    "uptime_7d": 53.6,
+    "checks_7d": 910,
     "exit_ip": "190.104.26.227",
     "exit_shared": 1,
     "country": "bo",
@@ -69,6 +69,6 @@
     "asn_org": "Telefónica Celular de Bolivia S.A.",
     "sources_count": 22,
     "first_seen": "2025-09-04T23:49:14.390Z",
-    "last_checked": "2026-12-25T04:25:32.563Z"
+    "last_checked": "2026-12-26T04:28:17.144Z"
   }
 ]

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,41.174.111.123,8080,socks4://41.174.111.123:8080,elite,true,1373,2369.5,25.7,16.4,385,41.174.111.123,1,zw,Harare,Harare,Africa/Harare,30844,Liquid Telecommunications Ltd,13,2025-09-05T20:06:31.850Z,2026-12-26T04:26:10.801Z

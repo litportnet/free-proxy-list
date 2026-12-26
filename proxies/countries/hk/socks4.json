@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "156.238.237.121",
+    "port": 1080,
+    "url": "socks4://156.238.237.121:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2279,
+    "latency_median_ms": 2314,
+    "uptime_24h": 20.7,
+    "uptime_7d": 18.9,
+    "checks_7d": 454,
+    "exit_ip": "156.238.237.121",
+    "exit_shared": 1,
+    "country": "hk",
+    "region": "Hong Kong",
+    "city": "Hong Kong",
+    "timezone": "Asia/Hong_Kong",
+    "asn": 401696,
+    "asn_org": "cognetcloud INC",
+    "sources_count": 18,
+    "first_seen": "2026-08-13T07:03:43.270Z",
+    "last_checked": "2026-12-26T04:22:16.639Z"
+  }
+]

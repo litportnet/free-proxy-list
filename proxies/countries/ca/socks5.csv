@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,216.144.231.167,10808,socks5://216.144.231.167:10808,elite,true,140,185.5,80.6,80.6,72,216.144.231.167,2,ca,Ontario,Toronto,America/Toronto,36352,HostPapa,12,2026-12-24T16:31:02.515Z,2026-12-25T04:32:15.242Z
-socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,true,4376,3805,62.1,45.8,688,104.28.246.50,3,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2026-12-25T04:25:26.718Z
-socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,true,4385,6545,58.5,44.1,891,104.193.135.101,2,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-25T04:27:54.826Z
+socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,true,212,205,70.4,49.9,743,104.28.246.50,1,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2026-12-26T04:30:51.361Z
+socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,false,3456,7434,63.5,47.5,902,104.193.135.101,2,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-11T22:06:41.545Z,2026-12-26T04:20:51.729Z

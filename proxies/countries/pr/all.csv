@@ -1,3 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,23.138.88.96,999,http://23.138.88.96:999,anonymous,true,1715,4355,36.4,25.5,486,23.138.88.97,1,pr,Adjuntas,Adjuntas,America/Puerto_Rico,400354,ALPHANET CORP,21,2025-09-05T20:06:26.778Z,2026-12-25T04:22:19.836Z
-http,192.203.0.118,999,http://192.203.0.118:999,anonymous,false,4300,4145,26.5,23.3,494,192.203.0.118,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,26,2025-09-06T13:38:12.247Z,2026-12-25T04:27:30.715Z
+socks4,67.206.213.202,55555,socks4://67.206.213.202:55555,elite,true,321,362,61.6,55.5,786,67.206.213.202,1,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,13,2025-09-04T23:49:14.427Z,2026-12-26T04:24:52.901Z
+socks4,172.99.187.33,4145,socks4://172.99.187.33:4145,elite,false,3406,881.5,49.6,32.4,717,172.99.184.65,1,pr,San Juan,San Juan,America/Puerto_Rico,396899,Natural G.C. Inc.,14,2025-09-04T23:49:03.873Z,2026-12-26T04:25:45.415Z
+http,154.64.211.145,999,http://154.64.211.145:999,anonymous,false,9063,3988.5,38.5,31.7,650,198.52.241.102,1,pr,Humacao,Humacao,America/Puerto_Rico,21559,OSNET,15,2025-09-05T20:06:35.987Z,2026-12-26T04:29:35.267Z
+http,192.92.193.18,999,http://192.92.193.18:999,anonymous,true,3099,2901,31,31.1,575,192.92.193.18,1,pr,Fajardo,Fajardo,America/Puerto_Rico,63393,BOOM NET,17,2026-08-27T12:22:09.816Z,2026-12-26T04:25:24.734Z
+http,192.203.0.210,999,http://192.203.0.210:999,anonymous,true,348,2540.5,33.7,27,616,192.203.0.210,1,pr,San Juan,San Juan,America/Puerto_Rico,63393,BOOM NET,15,2025-09-06T10:21:42.213Z,2026-12-26T04:21:42.801Z

@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,43.134.48.140,443,socks5://43.134.48.140:443,elite,false,2026,1740.5,57.6,62.2,193,104.28.222.46,3,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",14,2026-12-23T19:19:49.622Z,2026-12-25T04:30:08.925Z
-socks5,203.126.132.126,1080,socks5://203.126.132.126:1080,elite,false,2447,2364.5,38.8,41.3,625,203.126.132.126,1,sg,Singapore,Singapore,Asia/Singapore,3758,SingNet,15,2026-12-19T20:29:56.697Z,2026-12-25T04:24:54.937Z
-socks5,111.119.162.248,10910,socks5://111.119.162.248:10910,elite,true,7491,3804.5,40.4,32.5,542,47.236.210.224,1,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T10:30:42.262Z,2026-12-25T04:27:50.620Z
+socks5,111.119.162.248,10904,socks5://111.119.162.248:10904,elite,true,1326,2165.5,44.9,34.9,338,47.237.48.66,3,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",21,2026-08-15T15:31:42.663Z,2026-12-26T04:27:32.746Z
+socks5,111.119.162.248,10910,socks5://111.119.162.248:10910,elite,true,7725,3975,37.1,33.7,572,47.236.210.224,3,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T10:30:42.262Z,2026-12-26T04:19:53.188Z

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,87.228.195.70,1080,socks5://87.228.195.70:1080,elite,false,4046,2093,33.1,43.3,642,87.228.195.70,1,cy,Ammochostos,Ayia Napa,Asia/Famagusta,6866,Cyprus Telecommunications Authority,15,2026-12-19T20:29:56.697Z,2026-12-25T04:26:54.363Z

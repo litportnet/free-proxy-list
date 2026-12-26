@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "79.136.112.244",
+    "port": 1080,
+    "url": "socks5://79.136.112.244:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 3716,
+    "latency_median_ms": 1728,
+    "uptime_24h": 47.3,
+    "uptime_7d": 47,
+    "checks_7d": 910,
+    "exit_ip": "79.136.112.244",
+    "exit_shared": 1,
+    "country": "se",
+    "region": "Västra Götaland",
+    "city": "Gothenburg",
+    "timezone": "Europe/Stockholm",
+    "asn": 8473,
+    "asn_org": "Bahnhof AB",
+    "sources_count": 15,
+    "first_seen": "2026-12-17T04:56:22.033Z",
+    "last_checked": "2026-12-26T04:20:50.137Z"
+  }
+]
