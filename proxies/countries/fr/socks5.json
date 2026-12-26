@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "130.93.44.160",
+    "port": 1080,
+    "url": "socks5://130.93.44.160:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1834,
+    "latency_median_ms": 1696.5,
+    "uptime_24h": 48.9,
+    "uptime_7d": 58.5,
+    "checks_7d": 438,
+    "exit_ip": "130.93.44.160",
+    "exit_shared": 1,
+    "country": "fr",
+    "region": "New Aquitaine",
+    "city": "Pau",
+    "timezone": "Europe/Paris",
+    "asn": 25540,
+    "asn_org": "Alphalink SASU",
+    "sources_count": 14,
+    "first_seen": "2026-12-23T06:13:00.271Z",
+    "last_checked": "2026-12-26T11:34:03.719Z"
+  }
+]

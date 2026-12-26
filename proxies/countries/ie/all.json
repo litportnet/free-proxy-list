@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "63.32.199.205",
+    "port": 3128,
+    "url": "http://63.32.199.205:3128",
+    "anonymity": "anonymous",
+    "https": true,
+    "latency_ms": 1878,
+    "latency_median_ms": 4838.5,
+    "uptime_24h": 85.7,
+    "uptime_7d": null,
+    "checks_7d": 35,
+    "exit_ip": "63.32.199.205",
+    "exit_shared": 1,
+    "country": "ie",
+    "region": "Leinster",
+    "city": "Dublin",
+    "timezone": "Europe/Dublin",
+    "asn": 16509,
+    "asn_org": "Amazon.com, Inc.",
+    "sources_count": 12,
+    "first_seen": "2026-12-26T05:50:45.298Z",
+    "last_checked": "2026-12-26T11:37:38.927Z"
+  }
+]

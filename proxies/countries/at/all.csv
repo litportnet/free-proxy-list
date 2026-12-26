@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,509,513,100,100,1007,172.68.50.85,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-26T11:35:55.654Z
+socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,false,5022,1726,52.1,55.2,860,45.91.94.59,1,at,Vienna,Vienna,Europe/Vienna,63473,"HostHatch, LLC",20,2026-07-31T19:22:14.557Z,2026-12-26T11:34:33.868Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,true,8686,6433.5,67.4,55.2,843,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-26T11:43:44.279Z
+http,89.26.83.25,8080,http://89.26.83.25:8080,anonymous,true,4332,4835,47.2,35,526,89.26.83.25,1,at,Salzburg,Rauris,Europe/Vienna,8445,"SALZBURG AG fur Energie, Verkehr und Telekommunikation",10,2025-09-06T05:33:34.927Z,2026-12-26T11:43:29.741Z

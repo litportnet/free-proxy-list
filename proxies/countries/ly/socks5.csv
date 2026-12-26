@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.38.29.36,1080,socks5://102.38.29.36:1080,elite,false,870,1973,38.4,40.2,818,102.38.29.36,1,ly,An Nuqat al Khams,Sīdī Bin Zīnah,Africa/Tripoli,328539,Giga for Telecommunication and Technology Limited,14,2026-12-07T14:55:19.467Z,2026-12-26T11:34:33.326Z

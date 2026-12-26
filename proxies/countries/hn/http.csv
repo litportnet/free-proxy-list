@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,179.49.113.230,999,http://179.49.113.230:999,anonymous,true,3273,2990,36.3,41.2,842,190.61.37.142,1,hn,Francisco Morazán Department,Tegucigalpa,America/Tegucigalpa,52468,UFINET PANAMA S.A.,22,2025-09-05T20:06:10.822Z,2026-12-26T11:39:18.297Z
+http,200.107.239.218,999,http://200.107.239.218:999,anonymous,false,4642,4407,36.8,30,711,200.107.239.218,1,hn,Copán Department,Copán Ruinas,America/Tegucigalpa,27932,Redes y Telecomunicaciones,24,2026-07-19T19:49:08.748Z,2026-12-26T11:41:07.768Z
+http,45.190.184.105,8080,http://45.190.184.105:8080,anonymous,false,2093,3610.5,35.4,28.4,626,45.190.184.105,1,hn,Cortés Department,San Pedro Sula,America/Tegucigalpa,52468,UFINET PANAMA S.A.,19,2026-10-14T05:27:53.295Z,2026-12-26T11:39:05.512Z

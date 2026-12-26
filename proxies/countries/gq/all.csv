@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,196.251.240.122,1080,socks4://196.251.240.122:1080,elite,true,1990,1991.5,59.1,61.5,192,196.251.240.122,1,gq,Bioko Norte,Malabo,Africa/Malabo,328207,OFFICE TECH,14,2026-12-25T00:35:19.440Z,2026-12-26T11:44:12.412Z

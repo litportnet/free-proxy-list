@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "5.144.133.195",
+    "port": 9050,
+    "url": "socks4://5.144.133.195:9050",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2664,
+    "latency_median_ms": 5765,
+    "uptime_24h": 14.8,
+    "uptime_7d": 4.9,
+    "checks_7d": 81,
+    "exit_ip": "203.55.81.1",
+    "exit_shared": 1,
+    "country": "fr",
+    "region": "Île-de-France",
+    "city": "Nanterre",
+    "timezone": "Europe/Paris",
+    "asn": 213873,
+    "asn_org": "OUIDO Hosting",
+    "sources_count": 12,
+    "first_seen": "2026-08-17T20:01:06.970Z",
+    "last_checked": "2026-12-26T11:38:07.617Z"
+  }
+]

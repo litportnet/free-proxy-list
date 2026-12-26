@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,123.253.0.66,1080,socks5://123.253.0.66:1080,elite,true,1783,2606.5,47,47.3,874,123.253.3.19,1,bd,Dhaka Division,Gazipur,Asia/Dhaka,9288,DB Technologies,15,2026-12-18T19:16:52.943Z,2026-12-26T11:41:27.916Z
+socks5,61.247.178.146,1080,socks5://61.247.178.146:1080,elite,false,2581,4654,40.2,43.2,902,61.247.178.145,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,38031,OptiMax Communication Ltd.,15,2026-10-26T19:06:49.722Z,2026-12-26T11:35:38.245Z
+socks5,123.0.24.154,9090,socks5://123.0.24.154:9090,elite,false,2640,3635.5,41.6,40.2,807,123.0.24.149,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,56054,Icon Infotech Limited,21,2026-07-04T13:36:21.251Z,2026-12-26T11:34:19.112Z
+socks5,103.166.153.38,1080,socks5://103.166.153.38:1080,elite,true,2689,3797,31.6,38.9,311,103.166.153.33,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,142122,Netzone Computers,14,2026-12-23T20:20:26.686Z,2026-12-26T11:40:54.841Z
+socks5,118.179.93.24,9090,socks5://118.179.93.24:9090,elite,true,1622,3117,37.1,38.6,853,118.179.93.24,1,bd,Dhaka Division,Savar,Asia/Dhaka,23956,AmberIT Limited,20,2026-09-05T19:03:36.518Z,2026-12-26T11:42:43.279Z
+socks5,202.91.41.102,1080,socks5://202.91.41.102:1080,elite,true,2304,2654,28.1,35.1,793,113.212.108.134,1,bd,Dhaka Division,Tungi,Asia/Dhaka,136224,City Online Ltd.,20,2026-08-02T04:41:40.397Z,2026-12-26T11:42:21.429Z
+socks5,103.138.145.202,1999,socks5://103.138.145.202:1999,elite,true,2739,4856.5,32.4,24.6,549,103.138.145.202,1,bd,Dhaka Division,Kishorganj,Asia/Dhaka,139008,NEEF IT LIMITED,17,2026-05-16T19:10:40.785Z,2026-12-26T11:42:21.949Z

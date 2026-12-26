@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "165.16.192.6",
+    "port": 1080,
+    "url": "socks4://165.16.192.6:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2482,
+    "latency_median_ms": 1491,
+    "uptime_24h": 58.1,
+    "uptime_7d": 49.8,
+    "checks_7d": 705,
+    "exit_ip": "165.16.192.6",
+    "exit_shared": 1,
+    "country": "tz",
+    "region": "Dar es Salaam Region",
+    "city": "Dar es Salaam",
+    "timezone": "Africa/Dar_es_Salaam",
+    "asn": 327792,
+    "asn_org": "Computer Sales & Services",
+    "sources_count": 14,
+    "first_seen": "2026-12-09T14:20:14.456Z",
+    "last_checked": "2026-12-26T11:35:07.140Z"
+  }
+]

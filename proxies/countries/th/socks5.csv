@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,161.97.78.86,1080,socks5://161.97.78.86:1080,elite,false,4984,7560,65.4,66.4,223,66.212.22.143,2,th,Bangkok,Bangkok,Asia/Bangkok,138156,"CSNE Co., Ltd.",14,2026-12-24T20:33:11.682Z,2026-12-26T11:38:41.084Z
+socks5,118.174.196.205,1080,socks5://118.174.196.205:1080,elite,false,2676,3649.5,48.1,50.1,936,118.174.196.205,1,th,Phuket,Kathu,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-17T15:01:40.576Z,2026-12-26T11:35:13.512Z
+socks5,1.10.186.131,1080,socks5://1.10.186.131:1080,elite,false,2503,2461,49.6,48.6,869,1.10.186.131,1,th,Ubon Ratchathani,Warin Chamrap,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-17T04:56:22.033Z,2026-12-26T11:43:22.456Z
+socks5,124.120.108.240,1080,socks5://124.120.108.240:1080,elite,false,4620,2522.5,37.6,46.4,755,124.120.108.240,1,th,Bangkok,Bangkok,Asia/Bangkok,17552,True Online,15,2026-12-20T07:35:45.558Z,2026-12-26T11:44:04.587Z
+socks5,171.103.248.147,1080,socks5://171.103.248.147:1080,elite,false,4739,2840,44.4,45.3,906,171.103.248.147,1,th,Bangkok,Bangkok,Asia/Bangkok,7470,"TRUE INTERNET Co.,Ltd.",15,2026-12-17T04:56:22.033Z,2026-12-26T11:33:50.386Z
+socks5,123.253.63.80,1141,socks5://123.253.63.80:1141,elite,false,7059,6687,11.1,3,67,123.253.63.65,1,th,Bangkok,Bangkok,Asia/Bangkok,136523,"COLODEE DIGITAL NETWORK CO.,LTD.",13,2026-12-17T00:54:20.510Z,2026-12-26T11:41:41.348Z
+socks5,123.253.63.238,1167,socks5://123.253.63.238:1167,elite,false,6350,6572,12.5,,30,123.253.63.91,1,th,Bangkok,Bangkok,Asia/Bangkok,136523,"COLODEE DIGITAL NETWORK CO.,LTD.",5,2026-12-19T02:20:24.269Z,2026-12-26T11:43:45.338Z

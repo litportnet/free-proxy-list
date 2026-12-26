@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.223.123.27,1080,socks5://102.223.123.27:1080,elite,false,3016,3122.5,33,31.8,674,102.223.123.27,1,km,Grande Comore,Moroni,Indian/Comoro,328061,TELECOM COMORES S.A (TELCO S.A),13,2026-12-10T04:27:42.213Z,2026-12-26T11:43:06.802Z

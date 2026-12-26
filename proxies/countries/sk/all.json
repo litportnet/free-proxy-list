@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "185.110.142.164",
+    "port": 1080,
+    "url": "socks4://185.110.142.164:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 608,
+    "latency_median_ms": 636,
+    "uptime_24h": 61.7,
+    "uptime_7d": 70.6,
+    "checks_7d": 218,
+    "exit_ip": "185.110.142.164",
+    "exit_shared": 1,
+    "country": "sk",
+    "region": "Košice Region",
+    "city": "Košice",
+    "timezone": "Europe/Bratislava",
+    "asn": 34820,
+    "asn_org": "DELTA ONLINE spol. s r.o.",
+    "sources_count": 15,
+    "first_seen": "2026-12-24T22:34:14.412Z",
+    "last_checked": "2026-12-26T11:42:16.715Z"
+  }
+]

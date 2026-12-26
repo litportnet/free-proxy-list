@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,154.12.90.47,1080,socks5://154.12.90.47:1080,elite,false,2607,3008.5,96.2,96.2,53,154.12.90.47,1,hk,Sham Shui Po District,Sham Shui Po,Asia/Hong_Kong,401696,cognetcloud INC,11,2026-12-26T02:49:09.883Z,2026-12-26T11:35:05.035Z
+socks5,70.39.200.115,1080,socks5://70.39.200.115:1080,elite,false,6138,4874,95.7,96.1,154,38.175.194.4,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,979,NetLab Global,15,2026-12-25T09:40:07.641Z,2026-12-26T11:40:14.815Z
+socks5,149.88.72.174,5555,socks5://149.88.72.174:5555,elite,false,8904,6113,67.9,61.9,963,149.88.72.174,1,hk,Kwai Tsing District,Kwai Chung,Asia/Hong_Kong,401696,cognetcloud INC,15,2026-11-25T04:18:02.550Z,2026-12-26T11:38:24.620Z
+socks5,183.173.161.157,15732,socks5://183.173.161.157:15732,elite,true,4277,3582.5,40,48.4,62,103.85.75.131,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,152320,"GOALNOW NETWORK TECHNOLOGY CO., LIMITED",13,2026-12-25T06:38:25.671Z,2026-12-26T11:38:20.934Z

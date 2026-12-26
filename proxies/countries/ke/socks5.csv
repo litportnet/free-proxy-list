@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,41.220.236.162,1080,socks5://41.220.236.162:1080,elite,false,9884,3903,44.9,44.9,118,41.220.236.162,1,ke,Nairobi County,Nairobi,Africa/Nairobi,30844,Liquid Telecommunications Ltd,11,2026-12-25T14:42:44.741Z,2026-12-26T11:40:34.002Z
+socks5,102.0.37.16,1080,socks5://102.0.37.16:1080,elite,false,4656,2613.5,24.1,26.8,619,102.0.37.16,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,14,2026-12-09T07:16:31.682Z,2026-12-26T11:40:28.709Z
+socks5,102.0.42.122,1080,socks5://102.0.42.122:1080,elite,false,2502,3655,13.2,25.4,559,102.0.42.122,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,14,2026-12-09T04:14:55.849Z,2026-12-26T11:40:57.517Z
+socks5,102.0.15.6,1080,socks5://102.0.15.6:1080,elite,false,1493,3573,18.8,24.8,513,102.0.15.6,1,ke,Nairobi County,Nairobi,Africa/Nairobi,36926,Airtel Networks Kenya Limited,14,2026-12-09T13:19:42.385Z,2026-12-26T11:43:06.793Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,178.134.100.66,8080,http://178.134.100.66:8080,anonymous,false,9234,7461.5,42.8,41.9,492,178.134.100.66,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",19,2026-11-04T05:53:33.978Z,2026-12-26T11:41:59.215Z
+http,85.117.61.120,8080,http://85.117.61.120:8080,anonymous,true,3481,4125.5,36.9,33.2,588,85.117.61.120,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,18,2026-11-18T17:56:40.750Z,2026-12-26T11:39:23.662Z
+http,85.117.56.29,8080,http://85.117.56.29:8080,anonymous,true,716,3652,21.9,22.7,537,85.117.56.29,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,19,2026-10-08T03:11:00.556Z,2026-12-26T11:41:30.096Z

@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,93.118.135.176,1080,socks4://93.118.135.176:1080,elite,true,924,1430.5,76.6,70.2,970,93.118.135.176,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,13,2025-11-07T14:11:06.011Z,2026-12-26T11:43:34.436Z
+socks4,185.187.48.202,1080,socks4://185.187.48.202:1080,elite,true,2241,2305.5,67.4,65.2,943,185.187.48.202,1,ir,Tehran,Tehran,Asia/Tehran,204393,Faranet Kavoshgaran Aftab,10,2026-12-18T05:09:13.544Z,2026-12-26T11:39:34.790Z
+socks4,81.91.157.133,5678,socks4://81.91.157.133:5678,elite,true,900,1060.5,69.8,59.2,791,81.91.157.133,1,ir,Tehran,Tehran,Asia/Tehran,206065,Tose'h Fanavari Ertebabat Pasargad Arian Co. PJS,12,2026-08-15T07:27:55.360Z,2026-12-26T11:43:42.723Z
+socks4,46.100.44.35,1086,socks4://46.100.44.35:1086,elite,true,1934,1944.5,62.3,48.6,790,46.100.44.35,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,15,2026-11-26T12:35:02.107Z,2026-12-26T11:35:11.895Z
+socks4,78.38.67.211,3636,socks4://78.38.67.211:3636,elite,true,2002,1609,51.6,44.8,737,78.38.67.210,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,14,2026-12-20T03:33:41.083Z,2026-12-26T11:38:50.600Z
+socks4,46.167.154.198,1080,socks4://46.167.154.198:1080,elite,true,1249,3856,36.1,44.3,677,46.167.154.198,1,ir,Tehran,Tehran,Asia/Tehran,16322,Parsan Lin Co. PJS,13,2026-12-20T20:42:57.186Z,2026-12-26T11:37:46.320Z
+socks4,84.241.2.96,1080,socks4://84.241.2.96:1080,elite,false,2008,1995.5,27.3,20.1,313,84.241.2.96,1,ir,Tehran,Tehran,Asia/Tehran,31549,Aria Shatel PJSC,12,2026-12-17T22:05:30.727Z,2026-12-26T11:39:18.290Z

@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,443,468.5,98.6,98.1,1003,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-26T11:44:27.010Z
+http,194.224.186.253,8000,http://194.224.186.253:8000,anonymous,true,821,868.5,85,75.6,422,194.224.186.252,1,es,Catalonia,Barcelona,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,18,2026-12-23T10:15:05.977Z,2026-12-26T11:37:27.819Z
+socks4,83.56.15.57,5678,socks4://83.56.15.57:5678,elite,false,675,2687.5,73.8,64.3,954,83.56.15.57,1,es,Madrid,Madrid,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,1,2026-03-17T17:23:30.560Z,2026-12-26T11:42:50.576Z
+http,80.78.128.94,8080,http://80.78.128.94:8080,anonymous,false,4745,3795.5,33.6,26.8,534,80.78.128.94,1,es,Valencia,Benidorm,Europe/Madrid,202913,"CLOUDWIFI, SL",17,2025-09-05T20:06:21.937Z,2026-12-26T11:42:14.523Z
+http,81.34.115.5,3128,http://81.34.115.5:3128,elite,false,5963,4308,26.7,24.9,353,81.34.115.5,1,es,Castille-La Mancha,Tarancón,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,18,2026-11-24T14:10:36.828Z,2026-12-26T11:41:07.771Z

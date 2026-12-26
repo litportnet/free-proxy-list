@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,8.213.151.128,3128,http://8.213.151.128:3128,elite,false,763,773.5,100,99.9,1006,8.213.151.128,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",1,2026-03-17T17:23:32.087Z,2026-12-26T11:41:14.723Z
+http,119.194.72.67,80,http://119.194.72.67:80,elite,false,768,728.5,53.2,54.7,954,119.194.72.67,1,kr,Gyeonggi-do,Pyeongtaek,Asia/Seoul,4766,Korea Telecom,7,2025-12-07T02:42:24.845Z,2026-12-26T11:36:07.827Z
+http,220.116.142.217,80,http://220.116.142.217:80,elite,false,711,4813,48,50.1,910,220.116.142.217,1,kr,Seoul,Seoul,Asia/Seoul,4766,Korea Telecom,8,2025-09-10T21:05:11.622Z,2026-12-26T11:41:59.038Z
+http,220.81.123.23,48678,http://220.81.123.23:48678,anonymous,false,8190,6560.5,32.7,15.9,176,220.81.123.23,1,kr,Daegu,Daegu,Asia/Seoul,4766,Korea Telecom,24,2025-09-05T23:20:17.028Z,2026-12-26T11:40:55.921Z

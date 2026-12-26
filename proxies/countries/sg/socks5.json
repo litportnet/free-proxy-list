@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "203.126.132.154",
+    "port": 1080,
+    "url": "socks5://203.126.132.154:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 8558,
+    "latency_median_ms": 2980,
+    "uptime_24h": 33,
+    "uptime_7d": 35.7,
+    "checks_7d": 662,
+    "exit_ip": "203.126.132.154",
+    "exit_shared": 1,
+    "country": "sg",
+    "region": "Singapore",
+    "city": "Singapore",
+    "timezone": "Asia/Singapore",
+    "asn": 3758,
+    "asn_org": "SingNet",
+    "sources_count": 14,
+    "first_seen": "2026-12-19T21:30:28.360Z",
+    "last_checked": "2026-12-26T11:38:41.616Z"
+  }
+]

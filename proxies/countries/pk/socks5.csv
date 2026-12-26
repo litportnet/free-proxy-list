@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,154.57.220.106,1080,socks5://154.57.220.106:1080,elite,true,4727,3060.5,35,44.3,422,154.57.220.106,1,pk,Sindh,Karachi,Asia/Karachi,135407,Trans World Enterprise Services (Private) Limited,14,2026-12-22T23:09:18.455Z,2026-12-26T11:44:09.798Z
+socks5,154.208.58.97,1081,socks5://154.208.58.97:1081,elite,false,2421,3423.5,33.6,39.3,852,154.208.58.97,2,pk,Punjab,Lahore,Asia/Karachi,150750,IN CABLE INTERNET (PRIVATE) LIMITED,15,2026-12-13T21:14:30.332Z,2026-12-26T11:38:18.315Z
+socks5,149.40.242.118,1080,socks5://149.40.242.118:1080,elite,false,4682,2374,27.8,32.4,711,149.40.242.118,1,pk,Punjab,Lahore,Asia/Karachi,174,"Cogent Communications, LLC",15,2026-10-13T21:23:42.316Z,2026-12-26T11:39:22.041Z
+socks5,203.99.63.97,1080,socks5://203.99.63.97:1080,elite,false,4559,3199.5,36.7,31.5,717,203.99.54.238,2,pk,Islamabad,Islamabad,Asia/Karachi,23674,Nayatel (Pvt) Ltd,16,2026-09-27T14:04:31.987Z,2026-12-26T11:37:47.378Z
+socks5,203.99.54.238,1080,socks5://203.99.54.238:1080,elite,false,4657,3698.5,29.8,28,685,203.99.54.238,2,pk,Islamabad,Islamabad,Asia/Karachi,23674,Nayatel (Pvt) Ltd,16,2026-09-27T13:04:02.524Z,2026-12-26T11:41:59.122Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,124.41.252.82,1080,socks5://124.41.252.82:1080,elite,true,9097,2654.5,54.2,46.5,880,124.41.252.82,1,np,Koshi,Biratnagar,Asia/Kathmandu,17501,WorldLink Communications Pvt Ltd,15,2026-12-17T20:04:25.780Z,2026-12-26T11:40:47.846Z
+socks5,124.41.224.36,1080,socks5://124.41.224.36:1080,elite,false,1617,2590.5,53,45.3,866,124.41.224.36,1,np,Madhesh,Janakpur,Asia/Kathmandu,17501,WorldLink Communications Pvt Ltd,15,2026-12-13T03:04:50.973Z,2026-12-26T11:40:43.068Z
+socks5,110.34.3.158,1080,socks5://110.34.3.158:1080,elite,false,4642,3031.5,44.3,45.2,776,110.34.3.158,1,np,Bagmati Province,Kathmandu,Asia/Kathmandu,4007,"Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",15,2026-12-17T04:56:22.033Z,2026-12-26T11:39:55.017Z

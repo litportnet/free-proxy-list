@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "196.251.240.122",
+    "port": 1080,
+    "url": "socks4://196.251.240.122:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1990,
+    "latency_median_ms": 1991.5,
+    "uptime_24h": 59.1,
+    "uptime_7d": 61.5,
+    "checks_7d": 192,
+    "exit_ip": "196.251.240.122",
+    "exit_shared": 1,
+    "country": "gq",
+    "region": "Bioko Norte",
+    "city": "Malabo",
+    "timezone": "Africa/Malabo",
+    "asn": 328207,
+    "asn_org": "OFFICE TECH",
+    "sources_count": 14,
+    "first_seen": "2026-12-25T00:35:19.440Z",
+    "last_checked": "2026-12-26T11:44:12.412Z"
+  }
+]

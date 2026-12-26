@@ -1,0 +1,10 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,478,494.5,66.1,68.8,913,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-26T11:36:20.445Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,true,8286,1108.5,51.8,51.8,821,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-26T11:43:37.539Z
+socks5,195.36.19.23,1080,socks5://195.36.19.23:1080,elite,true,4992,2895.5,40,45.2,394,195.36.19.23,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,15,2026-12-23T08:14:04.397Z,2026-12-26T11:44:06.153Z
+socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,true,3941,2961.5,48.1,44.4,895,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-26T11:40:43.077Z
+http,85.143.71.188,10809,http://85.143.71.188:10809,elite,true,1095,1751,53.5,34.6,257,205.237.110.244,2,it,Lombardy,Milan,Europe/Rome,25198,ZetServers,16,2026-11-23T04:53:07.225Z,2026-12-26T11:41:09.913Z
+http,45.142.134.5,8080,http://45.142.134.5:8080,anonymous,false,9816,4114,40.2,26.1,452,91.204.250.40,1,it,Abruzzo,Trasacco,Europe/Rome,203540,Witel Srl,18,2026-10-21T18:02:59.697Z,2026-12-26T11:41:29.039Z
+socks4,85.143.71.188,10808,socks4://85.143.71.188:10808,elite,true,1252,1456,37.3,21.7,198,205.237.110.244,2,it,Lombardy,Milan,Europe/Rome,25198,ZetServers,14,2026-11-19T13:06:53.010Z,2026-12-26T11:39:51.302Z
+http,185.8.148.81,8085,http://185.8.148.81:8085,anonymous,false,3675,3694,25.3,19.9,297,217.112.96.34,1,it,Tuscany,Siena,Europe/Rome,49605,Digital Telecommunication Services S.r.l.,19,2026-10-12T20:10:22.760Z,2026-12-26T11:37:40.515Z
+http,93.55.126.162,8080,http://93.55.126.162:8080,anonymous,true,8306,3877.5,28.5,18.7,273,93.55.126.162,1,it,Sicily,Marsala,Europe/Rome,12874,Fastweb SpA,18,2026-10-08T00:09:25.013Z,2026-12-26T11:34:31.217Z

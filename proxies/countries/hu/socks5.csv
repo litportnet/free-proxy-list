@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,185.174.17.62,1080,socks5://185.174.17.62:1080,elite,false,3927,3441.5,40.2,37.8,804,185.174.17.62,1,hu,Zala County,Vonyarcvashegy,Europe/Budapest,57389,ZNET Telekom Zrt,15,2026-12-17T04:56:22.033Z,2026-12-26T11:37:24.650Z
+socks5,89.134.180.27,1080,socks5://89.134.180.27:1080,elite,true,2019,2829,32.7,32.8,676,89.134.180.27,1,hu,Bács-Kiskun,Kiskunmajsa,Europe/Budapest,21334,2Connect Telecommunications Infrastructure & Network Services Ltd.,14,2026-12-11T12:44:43.819Z,2026-12-26T11:40:35.069Z

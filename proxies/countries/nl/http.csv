@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,72.56.73.23,80,http://72.56.73.23:80,elite,false,429,426,100,100,1006,72.56.73.23,1,nl,North Holland,Amsterdam,Europe/Amsterdam,210976,"Timeweb, LLP",10,2026-08-27T12:22:51.054Z,2026-12-26T11:38:38.366Z
+http,85.137.90.190,80,http://85.137.90.190:80,elite,false,397,409,95.9,93.1,1005,85.137.90.190,1,nl,North Holland,Amsterdam,Europe/Amsterdam,216154,CLODO CLOUD SERVICE CO. L.L.C,13,2026-12-02T08:48:46.454Z,2026-12-26T11:40:02.517Z
+http,109.236.88.82,80,http://109.236.88.82:80,elite,false,1694,975.5,100,78,522,109.236.88.82,1,nl,South Holland,Naaldwijk,Europe/Amsterdam,49981,WorldStream B.V.,10,2025-12-13T22:34:56.028Z,2026-12-26T11:44:29.613Z
+http,109.172.80.158,443,http://109.172.80.158:443,elite,true,1411,1003.5,67.7,65.2,887,104.28.251.181,1,nl,South Holland,Rotterdam,Europe/Amsterdam,13335,"Cloudflare, Inc.",19,2026-12-11T05:41:09.592Z,2026-12-26T11:36:13.582Z
+http,212.34.138.245,3128,http://212.34.138.245:3128,elite,false,4918,6143.5,57.4,57.4,115,212.34.138.245,1,nl,North Holland,Amsterdam,Europe/Amsterdam,216071,SERVERS TECH FZCO,14,2026-12-25T15:43:20.638Z,2026-12-26T11:39:44.900Z
+http,62.84.245.79,80,http://62.84.245.79:80,elite,false,3860,3567.5,60.8,44.1,802,62.84.245.79,1,nl,North Holland,Amsterdam,Europe/Amsterdam,48635,Your Hosting B.V.,9,2025-09-10T19:34:57.308Z,2026-12-26T11:42:47.450Z
+http,176.117.107.110,7777,http://176.117.107.110:7777,elite,true,451,463.5,100,,12,176.117.107.110,2,nl,Limburg,Eygelshoven,Europe/Amsterdam,58232,Parsun Network Solutions PTY LTD,5,2026-12-26T09:52:43.282Z,2026-12-26T11:43:23.491Z

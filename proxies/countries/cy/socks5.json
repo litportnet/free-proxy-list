@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "87.228.195.70",
+    "port": 1080,
+    "url": "socks5://87.228.195.70:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 8219,
+    "latency_median_ms": 4039.5,
+    "uptime_24h": 29.4,
+    "uptime_7d": 40.5,
+    "checks_7d": 773,
+    "exit_ip": "87.228.195.70",
+    "exit_shared": 1,
+    "country": "cy",
+    "region": "Ammochostos",
+    "city": "Ayia Napa",
+    "timezone": "Asia/Famagusta",
+    "asn": 6866,
+    "asn_org": "Cyprus Telecommunications Authority",
+    "sources_count": 15,
+    "first_seen": "2026-12-19T20:29:56.697Z",
+    "last_checked": "2026-12-26T11:43:25.074Z"
+  }
+]

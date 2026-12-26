@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,195.226.213.254,8888,http://195.226.213.254:8888,anonymous,false,5906,2973,48.5,56.2,945,195.226.213.254,1,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,25,2026-08-07T02:43:06.398Z,2026-12-26T11:37:52.179Z
+http,185.218.202.182,8080,http://185.218.202.182:8080,anonymous,true,4027,4832,66.9,48.4,628,185.218.202.182,1,ua,Kyiv Oblast,Irpin,Europe/Kyiv,45017,"""DOMINET"" LLC",12,2025-09-07T08:16:51.260Z,2026-12-26T11:34:16.985Z
+http,95.67.121.206,45554,http://95.67.121.206:45554,anonymous,true,2659,2934,41.1,35.5,569,95.67.121.206,1,ua,Kyiv City,Kyiv,Europe/Kyiv,34867,Cosmonova LLC,11,2025-09-10T08:57:11.759Z,2026-12-26T11:41:13.131Z
+http,5.58.7.214,8080,http://5.58.7.214:8080,anonymous,false,3765,3284.5,40,34.7,686,5.58.7.214,1,ua,Ternopil,Ternopil,Europe/Kyiv,16223,"MAXNET TELECOM, LTD",13,2025-11-25T12:54:20.042Z,2026-12-26T11:38:30.401Z
+http,5.58.97.89,8080,http://5.58.97.89:8080,anonymous,false,5322,3521.5,36.5,31.4,525,5.58.97.89,1,ua,Ternopil,Ternopil,Europe/Kyiv,16223,"MAXNET TELECOM, LTD",20,2025-09-10T19:35:06.705Z,2026-12-26T11:39:40.138Z
+http,94.179.153.218,8081,http://94.179.153.218:8081,anonymous,false,2778,3985,37.6,26.4,511,94.179.153.218,1,ua,Kirovohrad,Bobrynets,Europe/Kyiv,6849,"JSC ""Ukrtelecom""",25,2026-07-04T23:41:48.300Z,2026-12-26T11:39:39.073Z

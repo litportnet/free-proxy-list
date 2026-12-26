@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,103.124.97.12,8080,http://103.124.97.12:8080,anonymous,false,6880,4754,46,35.2,673,103.124.97.12,1,np,Gandaki Pradesh,Pokhara,Asia/Kathmandu,138388,Pokhara Internet Pvt. Ltd.,15,2025-09-06T05:35:00.724Z,2026-12-26T11:43:42.203Z
+http,110.34.13.4,8080,http://110.34.13.4:8080,anonymous,true,3029,3688,30.4,25.6,418,110.34.13.4,2,np,Lumbini Province,Butwāl,Asia/Kathmandu,4007,"Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",14,2025-09-08T12:19:31.672Z,2026-12-26T11:35:24.009Z
+http,110.34.8.110,8080,http://110.34.8.110:8080,anonymous,false,4443,3841,23.2,20.2,526,110.34.13.4,2,np,Lumbini Province,Butwāl,Asia/Kathmandu,4007,"Subisu Cablenet (Pvt) Ltd, Baluwatar, Kathmandu, Nepal",21,2025-09-05T20:06:38.031Z,2026-12-26T11:35:08.724Z

@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,196.249.64.230,8090,http://196.249.64.230:8090,anonymous,false,2120,3584.5,63.9,63.9,130,196.249.64.230,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327885,Viettel Tanzania PLC,14,2026-12-25T12:41:41.028Z,2026-12-26T11:34:18.589Z
+socks4,165.16.192.6,1080,socks4://165.16.192.6:1080,elite,false,2482,1491,58.1,49.8,705,165.16.192.6,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,14,2026-12-09T14:20:14.456Z,2026-12-26T11:35:07.140Z
+http,41.220.131.48,8040,http://41.220.131.48:8040,anonymous,true,7325,4747,36.3,28,657,41.220.131.48,1,tz,Arusha,Arusha,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,19,2026-10-02T16:02:05.410Z,2026-12-26T11:42:07.372Z
+http,41.220.135.11,8080,http://41.220.135.11:8080,anonymous,false,8099,5234.5,29.5,23.4,427,41.220.135.11,1,tz,Arusha,Arusha,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,19,2026-12-13T15:11:18.798Z,2026-12-26T11:40:39.886Z

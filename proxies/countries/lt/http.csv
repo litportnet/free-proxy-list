@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,194.67.111.16,80,http://194.67.111.16:80,elite,false,649,622.5,100,100,1007,172.69.188.140,1,lt,Vilnius,Vilnius,Europe/Vilnius,13335,"Cloudflare, Inc.",3,2026-10-30T06:51:01.438Z,2026-12-26T11:36:54.888Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,536,560,66.9,54.8,906,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-26T11:43:58.293Z
+http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,671,567.5,59.8,54.4,920,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-26T11:36:56.473Z
+http,88.119.139.237,53281,http://88.119.139.237:53281,anonymous,false,2344,3824,28.2,24.6,411,88.119.139.237,1,lt,Klaipėda County,Klaipėda,Europe/Vilnius,8764,"Telia Lietuva, AB",28,2025-09-10T20:03:31.003Z,2026-12-26T11:37:16.181Z

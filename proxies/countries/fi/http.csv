@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,596,602,100,99.9,1007,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2026-12-26T11:43:12.018Z
+http,65.109.189.103,443,http://65.109.189.103:443,elite,true,496,583,78,83.9,280,65.109.189.103,2,fi,Uusimaa,Helsinki,Europe/Helsinki,24940,Hetzner Online GmbH,17,2026-12-24T12:28:57.753Z,2026-12-26T11:42:35.015Z
+http,147.45.72.17,3128,http://147.45.72.17:3128,elite,true,1388,1367.5,58.4,45.8,808,104.28.222.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",17,2026-12-11T01:38:53.548Z,2026-12-26T11:41:49.850Z
+http,65.109.182.241,8080,http://65.109.182.241:8080,elite,true,4205,2178.5,91.7,,12,65.109.182.241,1,fi,Uusimaa,Helsinki,Europe/Helsinki,24940,Hetzner Online GmbH,2,2026-12-26T09:52:50.628Z,2026-12-26T11:43:15.143Z

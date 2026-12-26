@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "154.72.202.230",
+    "port": 1080,
+    "url": "socks5://154.72.202.230:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 5357,
+    "latency_median_ms": 4999,
+    "uptime_24h": 45.4,
+    "uptime_7d": 37.7,
+    "checks_7d": 631,
+    "exit_ip": "154.72.202.230",
+    "exit_shared": 1,
+    "country": "ug",
+    "region": "Western Region",
+    "city": "Kabale",
+    "timezone": "Africa/Kampala",
+    "asn": 327724,
+    "asn_org": "National Information Technology Authority Uganda",
+    "sources_count": 15,
+    "first_seen": "2026-12-06T17:44:23.331Z",
+    "last_checked": "2026-12-26T11:42:24.028Z"
+  }
+]

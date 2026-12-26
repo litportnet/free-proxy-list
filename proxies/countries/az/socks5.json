@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "85.132.42.228",
+    "port": 1080,
+    "url": "socks5://85.132.42.228:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2173,
+    "latency_median_ms": 3195,
+    "uptime_24h": 42.4,
+    "uptime_7d": 50.1,
+    "checks_7d": 936,
+    "exit_ip": "85.132.42.228",
+    "exit_shared": 1,
+    "country": "az",
+    "region": "Baki",
+    "city": "Baku",
+    "timezone": "Asia/Baku",
+    "asn": 207251,
+    "asn_org": "CASPEL LLC",
+    "sources_count": 15,
+    "first_seen": "2026-12-10T17:34:34.893Z",
+    "last_checked": "2026-12-26T11:35:35.616Z"
+  }
+]

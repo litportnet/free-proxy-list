@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "102.223.123.27",
+    "port": 1080,
+    "url": "socks5://102.223.123.27:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 3016,
+    "latency_median_ms": 3122.5,
+    "uptime_24h": 33,
+    "uptime_7d": 31.8,
+    "checks_7d": 674,
+    "exit_ip": "102.223.123.27",
+    "exit_shared": 1,
+    "country": "km",
+    "region": "Grande Comore",
+    "city": "Moroni",
+    "timezone": "Indian/Comoro",
+    "asn": 328061,
+    "asn_org": "TELECOM COMORES S.A (TELCO S.A)",
+    "sources_count": 13,
+    "first_seen": "2026-12-10T04:27:42.213Z",
+    "last_checked": "2026-12-26T11:43:06.802Z"
+  }
+]

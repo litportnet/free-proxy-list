@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,607,624,100,99.7,1003,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-26T11:35:45.098Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,919,936.5,100,99.4,1000,104.22.206.50,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-26T11:35:41.397Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,911,929,98.6,99.2,1001,104.23.223.20,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-26T11:42:51.616Z
+http,194.14.207.87,8001,http://194.14.207.87:8001,elite,false,3596,2855,36.2,37.5,809,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-07-08T17:29:52.111Z,2026-12-26T11:34:03.184Z
+socks5,217.211.110.50,1080,socks5://217.211.110.50:1080,elite,true,980,917,20,1.6,61,217.211.110.50,1,se,Östergötland,Linköping,Europe/Stockholm,3301,Telia Company AB,12,2026-11-29T02:07:27.446Z,2026-12-26T11:36:54.891Z

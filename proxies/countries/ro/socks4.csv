@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,57.128.231.218,1008,socks4://57.128.231.218:1008,elite,true,852,874.5,100,96.3,455,135.136.63.212,2,ro,Bucharest,Bucharest,Europe/Bucharest,9009,M247 Europe SRL,13,2026-09-22T19:04:08.072Z,2026-12-26T11:36:18.324Z
+socks4,82.152.132.48,40000,socks4://82.152.132.48:40000,elite,true,531,1456.5,59.7,62.9,603,104.28.193.130,1,ro,Bucharest,Bucharest,Europe/Bucharest,13335,"Cloudflare, Inc.",14,2026-12-22T02:58:33.452Z,2026-12-26T11:44:22.318Z
+socks4,81.12.169.254,4153,socks4://81.12.169.254:4153,elite,true,1713,717.5,66.7,44.2,590,81.12.169.254,1,ro,Bucharest,Bucharest,Europe/Bucharest,12302,Vodafone Romania S.A.,13,2025-09-04T23:48:59.822Z,2026-12-26T11:42:47.455Z
+socks4,194.50.50.100,1080,socks4://194.50.50.100:1080,elite,true,3718,1696,53,42.6,829,194.50.50.100,1,ro,Covasna County,Sfântu Gheorghe,Europe/Bucharest,39531,Alter-NET SRL,15,2026-10-30T09:52:45.759Z,2026-12-26T11:38:12.439Z

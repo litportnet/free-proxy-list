@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,103.81.86.170,8888,http://103.81.86.170:8888,elite,true,1652,1111.5,97.5,97.5,120,103.81.86.170,1,vn,Hanoi,Hanoi,Asia/Bangkok,140825,Thien Quang Digital technology joint stock company,16,2026-11-15T20:20:07.278Z,2026-12-26T11:36:24.673Z
+http,171.253.94.71,2053,http://171.253.94.71:2053,elite,true,1641,3228.5,92.2,93.7,190,171.253.94.71,1,vn,Thanh Hóa Province,Thanh Hóa,Asia/Bangkok,7552,Viettel Group,13,2026-12-25T03:36:55.950Z,2026-12-26T11:35:22.949Z
+http,103.28.37.131,3128,http://103.28.37.131:3128,anonymous,true,869,923,58.8,60.8,642,103.28.37.131,1,vn,Hanoi,Hanoi,Asia/Bangkok,131353,NhanHoa Software company,17,2026-06-05T04:25:58.456Z,2026-12-26T11:43:59.332Z
+http,103.82.20.76,8080,http://103.82.20.76:8080,elite,false,6630,1652,70.1,46.7,822,42.116.203.128,1,vn,Hanoi,Hanoi,Asia/Bangkok,18403,FPT Telecom Company,25,2026-07-03T00:15:40.783Z,2026-12-26T11:38:15.083Z
+http,123.58.199.232,8168,http://123.58.199.232:8168,elite,false,1034,1024.5,35.1,25.6,445,123.58.199.232,1,vn,Ho Chi Minh City (HCMC),Ho Chi Minh City,Asia/Ho_Chi_Minh,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2025-09-10T20:15:51.630Z,2026-12-26T11:42:40.709Z

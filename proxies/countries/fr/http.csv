@@ -1,0 +1,11 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,37.187.74.125,80,http://37.187.74.125:80,elite,false,574,573.5,99.3,95.5,1000,37.187.74.125,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,11,2025-09-05T00:24:28.901Z,2026-12-26T11:44:17.634Z
+http,35.241.172.224,80,http://35.241.172.224:80,elite,false,448,460.5,82.5,88.1,1000,104.23.227.33,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",4,2025-09-04T23:49:55.187Z,2026-12-26T11:39:40.669Z
+http,51.159.110.222,8081,http://51.159.110.222:8081,elite,false,546,803,74.1,84.2,965,51.159.110.222,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,12,2026-12-04T17:18:53.464Z,2026-12-26T11:34:38.069Z
+http,51.159.28.39,80,http://51.159.28.39:80,elite,false,448,445.5,80.3,73.3,940,51.159.28.39,1,fr,Île-de-France,Paris,Europe/Paris,12876,Scaleway SAS,11,2025-09-10T19:34:30.596Z,2026-12-26T11:36:14.117Z
+http,188.165.199.207,80,http://188.165.199.207:80,elite,false,1719,1015,68.3,70,910,188.165.199.207,1,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,18,2025-12-06T18:37:17.689Z,2026-12-26T11:43:20.887Z
+http,37.187.109.70,10111,http://37.187.109.70:10111,anonymous,true,6516,5450.5,82.3,65.9,754,37.187.109.70,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,25,2025-09-10T19:34:44.841Z,2026-12-26T11:36:15.184Z
+http,51.75.206.209,80,http://51.75.206.209:80,elite,false,597,1510,80.7,62.5,942,51.75.206.209,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,19,2025-09-10T19:35:12.669Z,2026-12-26T11:44:15.033Z
+http,31.220.78.244,80,http://31.220.78.244:80,elite,false,3579,4214.5,64.1,54,912,31.220.78.244,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2025-09-10T21:05:05.683Z,2026-12-26T11:40:53.756Z
+http,46.35.9.110,80,http://46.35.9.110:80,elite,false,417,434,42.2,49.8,900,46.35.9.110,1,fr,Normandy,Évreux,Europe/Paris,15557,Societe Francaise Du Radiotelephone - SFR SA,7,2025-09-10T19:35:15.418Z,2026-12-26T11:42:46.412Z
+http,161.97.94.168,6001,http://161.97.94.168:6001,elite,false,1309,804.5,68.4,42.3,523,161.97.94.168,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,25,2026-09-17T15:34:47.389Z,2026-12-26T11:43:47.419Z

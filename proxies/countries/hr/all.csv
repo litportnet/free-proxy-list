@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,212.92.204.54,1080,socks4://212.92.204.54:1080,elite,false,628,639.5,60.7,67.5,412,212.92.204.54,1,hr,Zagreb,Zagreb,Europe/Zagreb,35549,A1 Hrvatska d.o.o.,15,2026-12-23T13:16:42.891Z,2026-12-26T11:43:38.571Z
+socks4,82.132.19.108,4153,socks4://82.132.19.108:4153,elite,true,3757,1172,80.9,66.7,819,82.132.19.108,1,hr,Krapina-Zagorje,Oroslavje,Europe/Zagreb,2108,Croatian Academic and Research Network,11,2025-09-04T23:01:27.495Z,2026-12-26T11:41:13.653Z
+http,188.129.8.242,81,http://188.129.8.242:81,elite,false,1787,2108.5,56.4,36.2,743,188.129.8.242,1,hr,Primorje-Gorski Kotar,Rijeka,Europe/Zagreb,29485,A1 Hrvatska d.o.o.,19,2026-06-14T10:16:56.085Z,2026-12-26T11:42:27.636Z

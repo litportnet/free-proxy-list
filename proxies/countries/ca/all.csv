@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,284,283,100,100,1007,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-26T11:38:34.677Z
+http,70.38.101.182,40000,http://70.38.101.182:40000,elite,false,225,161.5,69.5,53,734,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",11,2026-11-20T22:24:26.050Z,2026-12-26T11:43:37.022Z
+socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,false,191,173.5,75.7,52.9,783,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2026-12-26T11:38:44.801Z
+http,209.97.204.27,8080,http://209.97.204.27:8080,anonymous,false,2336,4585,25.8,21.7,323,209.97.204.2,1,ca,British Columbia,Kelowna,America/Vancouver,912,Hut 8 Mining Corp.,19,2026-12-09T21:23:57.994Z,2026-12-26T11:33:54.105Z

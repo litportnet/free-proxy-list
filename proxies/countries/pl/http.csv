@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,548,537,98.6,96.4,952,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-26T11:36:15.699Z
+http,78.9.234.55,8080,http://78.9.234.55:8080,anonymous,true,5491,5721,18.2,13.9,244,78.9.234.55,1,pl,Łódź Voivodeship,Łódź,Europe/Warsaw,12741,Netia SA,25,2025-09-05T20:06:36.697Z,2026-12-26T11:39:25.253Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "46.99.132.148",
+    "port": 1080,
+    "url": "socks5://46.99.132.148:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 947,
+    "latency_median_ms": 6093.5,
+    "uptime_24h": 53.3,
+    "uptime_7d": 52.2,
+    "checks_7d": 433,
+    "exit_ip": "46.99.132.148",
+    "exit_shared": 1,
+    "country": "xk",
+    "region": "Pristina",
+    "city": "Pristina",
+    "timezone": "Europe/Belgrade",
+    "asn": 21246,
+    "asn_org": "IPKO Telecommunications LLC",
+    "sources_count": 15,
+    "first_seen": "2026-12-23T07:13:27.186Z",
+    "last_checked": "2026-12-26T11:38:14.019Z"
+  }
+]

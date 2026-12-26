@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,193.158.12.140,4153,socks4://193.158.12.140:4153,elite,false,569,584.5,60,60.3,727,193.158.12.140,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,13,2025-09-05T20:06:32.865Z,2026-12-26T11:34:41.227Z
+socks4,172.238.103.219,1080,socks4://172.238.103.219:1080,elite,false,2063,2295.5,55.6,56,141,172.238.103.219,1,de,Hesse,Frankfurt am Main,Europe/Berlin,63949,Akamai Connected Cloud,1,2026-12-25T10:40:33.244Z,2026-12-26T11:41:59.232Z
+socks4,213.202.216.219,1080,socks4://213.202.216.219:1080,elite,true,516,545.5,100,,18,213.202.216.219,2,de,North Rhine-Westphalia,Düsseldorf,Europe/Berlin,24961,WIIT AG,6,2026-12-26T08:52:18.536Z,2026-12-26T11:43:25.591Z

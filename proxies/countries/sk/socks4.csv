@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,185.110.142.164,1080,socks4://185.110.142.164:1080,elite,true,608,636,61.7,70.6,218,185.110.142.164,1,sk,Košice Region,Košice,Europe/Bratislava,34820,DELTA ONLINE spol. s r.o.,15,2026-12-24T22:34:14.412Z,2026-12-26T11:42:16.715Z

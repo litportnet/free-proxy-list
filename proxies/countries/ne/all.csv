@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,129.222.104.137,1080,socks5://129.222.104.137:1080,elite,true,3451,3022.5,35.8,47.3,895,129.222.104.137,1,ne,Niamey,Niamey,Africa/Niamey,14593,Space Exploration Technologies Corporation,15,2026-12-16T06:44:49.872Z,2026-12-26T11:43:43.754Z
+socks5,129.222.104.28,1080,socks5://129.222.104.28:1080,elite,true,9571,2797.5,34.3,32.8,676,129.222.104.28,1,ne,Niamey,Niamey,Africa/Niamey,14593,Space Exploration Technologies Corporation,14,2026-12-19T06:22:29.931Z,2026-12-26T11:36:21.513Z

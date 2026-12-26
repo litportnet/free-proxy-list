@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "157.90.113.23",
+    "port": 9052,
+    "url": "socks5://157.90.113.23:9052",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 5022,
+    "latency_median_ms": 1726,
+    "uptime_24h": 52.1,
+    "uptime_7d": 55.2,
+    "checks_7d": 860,
+    "exit_ip": "45.91.94.59",
+    "exit_shared": 1,
+    "country": "at",
+    "region": "Vienna",
+    "city": "Vienna",
+    "timezone": "Europe/Vienna",
+    "asn": 63473,
+    "asn_org": "HostHatch, LLC",
+    "sources_count": 20,
+    "first_seen": "2026-07-31T19:22:14.557Z",
+    "last_checked": "2026-12-26T11:34:33.868Z"
+  }
+]

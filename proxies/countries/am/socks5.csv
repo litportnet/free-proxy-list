@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,217.113.25.191,1080,socks5://217.113.25.191:1080,elite,false,8368,3207,42.2,46.6,416,217.113.25.191,1,am,Yerevan,Yerevan,Asia/Yerevan,198265,I-NET LLC,15,2026-12-22T22:08:47.189Z,2026-12-26T11:40:46.247Z

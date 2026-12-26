@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "216.234.216.76",
+    "port": 1080,
+    "url": "socks5://216.234.216.76:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1883,
+    "latency_median_ms": 2824,
+    "uptime_24h": 20.3,
+    "uptime_7d": 18.7,
+    "checks_7d": 343,
+    "exit_ip": "216.234.216.76",
+    "exit_shared": 1,
+    "country": "mw",
+    "region": "Central Region",
+    "city": "Lilongwe",
+    "timezone": "Africa/Blantyre",
+    "asn": 14593,
+    "asn_org": "Space Exploration Technologies Corporation",
+    "sources_count": 15,
+    "first_seen": "2026-11-21T02:26:33.608Z",
+    "last_checked": "2026-12-26T11:40:23.876Z"
+  }
+]

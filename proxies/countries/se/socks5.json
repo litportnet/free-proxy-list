@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "217.211.110.50",
+    "port": 1080,
+    "url": "socks5://217.211.110.50:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 980,
+    "latency_median_ms": 917,
+    "uptime_24h": 20,
+    "uptime_7d": 1.6,
+    "checks_7d": 61,
+    "exit_ip": "217.211.110.50",
+    "exit_shared": 1,
+    "country": "se",
+    "region": "Östergötland",
+    "city": "Linköping",
+    "timezone": "Europe/Stockholm",
+    "asn": 3301,
+    "asn_org": "Telia Company AB",
+    "sources_count": 12,
+    "first_seen": "2026-11-29T02:07:27.446Z",
+    "last_checked": "2026-12-26T11:36:54.891Z"
+  }
+]

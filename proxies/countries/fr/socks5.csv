@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,130.93.44.160,1080,socks5://130.93.44.160:1080,elite,false,1834,1696.5,48.9,58.5,438,130.93.44.160,1,fr,New Aquitaine,Pau,Europe/Paris,25540,Alphalink SASU,14,2026-12-23T06:13:00.271Z,2026-12-26T11:34:03.719Z

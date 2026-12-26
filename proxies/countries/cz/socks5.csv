@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,89.239.8.172,1080,socks5://89.239.8.172:1080,elite,true,7803,3812,41.8,44,860,89.239.8.172,1,cz,Liberec Region,Jablonec nad Nisou,Europe/Prague,44489,"STARNET, s.r.o.",15,2026-12-17T04:56:22.033Z,2026-12-26T11:37:42.628Z

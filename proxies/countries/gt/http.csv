@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,45.228.233.78,999,http://45.228.233.78:999,anonymous,false,7235,4283,38.9,32.1,644,45.228.233.78,1,gt,Quetzaltenango,Colomba,America/Guatemala,52468,UFINET PANAMA S.A.,16,2025-12-09T22:18:25.098Z,2026-12-26T11:34:41.766Z
+http,181.174.115.9,1994,http://181.174.115.9:1994,anonymous,false,2208,2858.5,40.5,30.7,485,181.174.115.9,1,gt,Quiché,San Andrés Sajcabajá,America/Guatemala,23243,COMCEL GUATEMALA S.A.,23,2025-09-05T20:06:36.550Z,2026-12-26T11:40:21.743Z
+http,186.33.0.203,999,http://186.33.0.203:999,anonymous,false,5501,4827.5,33.6,30,656,186.33.0.203,1,gt,Guatemala,Guatemala City,America/Guatemala,52468,UFINET PANAMA S.A.,19,2026-10-07T22:08:36.042Z,2026-12-26T11:41:59.243Z
+http,190.106.216.26,999,http://190.106.216.26:999,anonymous,false,1456,3702.5,32.5,26.1,525,190.106.216.26,1,gt,Quiché,San Andrés Sajcabajá,America/Guatemala,23243,COMCEL GUATEMALA S.A.,19,2026-12-16T08:45:50.133Z,2026-12-26T11:41:59.161Z

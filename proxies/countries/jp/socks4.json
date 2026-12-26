@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "43.163.219.10",
+    "port": 20000,
+    "url": "socks4://43.163.219.10:20000",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 3072,
+    "latency_median_ms": 1299,
+    "uptime_24h": 26.7,
+    "uptime_7d": 26.4,
+    "checks_7d": 626,
+    "exit_ip": "43.163.219.10",
+    "exit_shared": 1,
+    "country": "jp",
+    "region": "Tokyo",
+    "city": "Tokyo",
+    "timezone": "Asia/Tokyo",
+    "asn": 132203,
+    "asn_org": "Tencent Building, Kejizhongyi Avenue",
+    "sources_count": 13,
+    "first_seen": "2026-03-19T19:50:21.621Z",
+    "last_checked": "2026-12-26T11:43:39.614Z"
+  }
+]

@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,586,503.5,96.5,98.2,1002,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-26T11:39:07.649Z
+http,82.69.119.68,49200,http://82.69.119.68:49200,elite,false,1198,642.5,67.9,68.5,381,82.69.119.68,1,gb,England,Rochdale,Europe/London,13037,Zen Internet Ltd,16,2025-10-03T21:41:53.577Z,2026-12-26T11:36:37.895Z
