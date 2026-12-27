@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,124.120.108.240,1080,socks5://124.120.108.240:1080,elite,false,4672,2612,41.7,46.6,714,124.120.108.240,1,th,Bangkok,Bangkok,Asia/Bangkok,17552,True Online,15,2026-12-20T07:35:45.558Z,2026-12-26T04:29:16.655Z
-socks5,110.77.134.70,1080,socks5://110.77.134.70:1080,elite,false,2596,3676,15.2,13.3,225,110.77.134.70,1,th,Bangkok,Bangkok,Asia/Bangkok,131090,National Telecom Public Company Limited,15,2026-12-17T04:56:22.033Z,2026-12-26T04:22:46.312Z
+socks5,118.174.196.205,1080,socks5://118.174.196.205:1080,elite,false,8749,3353,41,48.4,925,118.174.196.205,1,th,Phuket,Kathu,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-17T15:01:40.576Z,2026-12-27T04:30:02.096Z
+socks5,1.10.186.131,1080,socks5://1.10.186.131:1080,elite,false,1520,3819.5,43.9,47.3,873,1.10.186.131,1,th,Ubon Ratchathani,Warin Chamrap,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-17T04:56:22.033Z,2026-12-27T04:28:50.900Z
+socks5,124.120.108.240,1080,socks5://124.120.108.240:1080,elite,false,1540,2543.5,34.2,44.7,836,124.120.108.240,1,th,Bangkok,Bangkok,Asia/Bangkok,17552,True Online,15,2026-12-20T07:35:45.558Z,2026-12-27T04:28:15.324Z

@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,7533,2365.5,61.8,49.8,795,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-26T04:28:23.509Z
-socks4,149.248.18.106,1081,socks4://149.248.18.106:1081,elite,false,9744,8080,63,44.9,887,104.193.135.101,2,ca,British Columbia,Vancouver,America/Vancouver,394256,Tech Futures Interactive Inc.,16,2026-09-12T09:12:25.731Z,2026-12-26T04:29:52.836Z
+socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,true,238,234.5,53.7,50.8,899,24.37.245.42,1,ca,Quebec,Montréal,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2026-12-27T04:23:01.411Z
+socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,329,1354,46.3,50.6,787,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-27T04:25:37.731Z
+socks4,149.248.18.106,1080,socks4://149.248.18.106:1080,elite,false,6852,7728.5,35.2,37.4,814,23.234.85.19,1,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",19,2026-09-12T00:07:29.017Z,2026-12-27T04:31:23.032Z

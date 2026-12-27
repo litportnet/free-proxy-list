@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,65.109.189.103,443,socks5://65.109.189.103:443,elite,true,1720,817.5,82.4,84.9,231,65.109.189.103,2,fi,Uusimaa,Helsinki,Europe/Helsinki,24940,Hetzner Online GmbH,14,2026-12-24T13:29:28.278Z,2026-12-26T04:27:58.584Z
+socks5,65.109.189.103,443,socks5://65.109.189.103:443,elite,true,8046,812.5,73.9,80.7,372,65.109.189.103,1,fi,Uusimaa,Helsinki,Europe/Helsinki,24940,Hetzner Online GmbH,14,2026-12-24T13:29:28.278Z,2026-12-27T04:27:47.614Z

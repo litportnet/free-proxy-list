@@ -1,5 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,true,984,1000.5,65,57.4,938,212.112.106.210,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T16:21:18.679Z,2026-12-26T04:28:30.980Z
-socks4,212.112.98.248,1080,socks4://212.112.98.248:1080,elite,true,989,1532,60.4,57.1,933,212.112.98.248,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T06:15:59.922Z,2026-12-26T04:28:46.410Z
-socks4,92.62.74.75,1080,socks4://92.62.74.75:1080,elite,true,2075,2080.5,53.6,48.2,768,92.62.74.75,1,kg,Bishkek,Bishkek,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:46.376Z,2026-12-26T04:26:24.582Z
-socks5,80.72.176.101,1080,socks5://80.72.176.101:1080,elite,false,2497,3467.5,34.4,39.3,326,80.72.176.101,1,kg,Bishkek,Bishkek,Asia/Bishkek,12997,OJSC Kyrgyztelecom,14,2026-12-23T13:16:43.048Z,2026-12-26T04:26:41.519Z
+http,212.112.106.79,3128,http://212.112.106.79:3128,anonymous,true,5973,3650,66.7,66.7,66,212.112.106.79,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-26T16:56:33.092Z,2026-12-27T04:23:07.228Z
+socks4,212.112.98.248,1080,socks4://212.112.98.248:1080,elite,false,1011,1013.5,68.1,61.7,956,212.112.98.248,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T06:15:59.922Z,2026-12-27T04:31:54.648Z
+socks5,212.112.106.79,1080,socks5://212.112.106.79:1080,elite,false,4352,4646.5,41.8,44,810,212.112.106.79,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-27T04:28:20.619Z
+http,31.192.248.55,8080,http://31.192.248.55:8080,elite,true,4060,4016,22.4,26.8,643,31.192.248.55,1,kg,Bishkek,Bishkek,Asia/Bishkek,8449,"""ElCat"" Ltd.",17,2026-06-07T07:49:32.622Z,2026-12-27T04:27:16.363Z
+socks5,213.109.69.84,1080,socks5://213.109.69.84:1080,elite,false,4357,3522.5,13.3,22.4,557,213.109.69.84,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-07T02:48:56.709Z,2026-12-27T04:31:10.288Z

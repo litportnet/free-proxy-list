@@ -1,2 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,true,422,1615.5,50.4,51.3,933,200.192.236.242,1,cr,Cartago Province,Cartago,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,14,2025-09-17T00:22:38.251Z,2026-12-26T04:30:01.867Z
+socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,true,7955,1604.5,55.4,52.6,943,200.192.236.242,1,cr,Cartago Province,Cartago,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,14,2025-09-17T00:22:38.251Z,2026-12-27T04:27:56.116Z
+http,186.15.187.158,999,http://186.15.187.158:999,anonymous,true,5498,4816,31.5,28.1,473,186.15.187.158,1,cr,Puntarenas Province,San Juan Grande,America/Costa_Rica,262202,"Telefonica de Costa Rica TC, SA",19,2026-09-29T10:28:00.376Z,2026-12-27T04:21:48.319Z

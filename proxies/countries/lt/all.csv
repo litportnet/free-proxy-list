@@ -1,6 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,194.67.111.16,80,http://194.67.111.16:80,elite,false,623,615,100,100,1008,172.69.188.140,1,lt,Vilnius,Vilnius,Europe/Vilnius,13335,"Cloudflare, Inc.",3,2026-10-30T06:51:01.438Z,2026-12-26T04:23:27.576Z
-socks4,81.7.112.174,4145,socks4://81.7.112.174:4145,elite,true,665,672.5,82.7,61.8,740,81.7.112.174,1,lt,Vilnius,Elektrėnai,Europe/Vilnius,49602,"Private Limited Liability Company ""KRENA""",16,2026-10-19T14:35:57.010Z,2026-12-26T04:23:57.280Z
-socks4,93.93.61.153,1080,socks4://93.93.61.153:1080,elite,true,1694,925.5,76.9,59,875,93.93.61.153,1,lt,Vilnius,Vilnius,Europe/Vilnius,44613,Ogmios centras AS number,21,2026-07-05T07:46:21.191Z,2026-12-26T04:22:09.760Z
-http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,544,555,58.4,54.9,904,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2026-12-26T04:25:39.084Z
-http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,570,562,53.8,54.6,917,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2026-12-26T04:23:49.818Z
+http,194.67.111.16,80,http://194.67.111.16:80,elite,false,619,611.5,100,100,1006,172.69.188.140,1,lt,Vilnius,Vilnius,Europe/Vilnius,13335,"Cloudflare, Inc.",3,2026-10-30T06:51:01.438Z,2026-12-27T04:30:59.620Z

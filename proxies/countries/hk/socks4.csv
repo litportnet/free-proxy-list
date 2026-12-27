@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,156.238.237.121,1080,socks4://156.238.237.121:1080,elite,false,2279,2314,20.7,18.9,454,156.238.237.121,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,401696,cognetcloud INC,18,2026-08-13T07:03:43.270Z,2026-12-26T04:22:16.639Z
+socks4,43.198.26.236,1080,socks4://43.198.26.236:1080,elite,true,1128,1007.5,90.3,90.3,93,43.198.26.236,2,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,16509,"Amazon.com, Inc.",13,2026-09-29T22:34:08.627Z,2026-12-27T04:30:51.119Z

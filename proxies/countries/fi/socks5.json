@@ -6,13 +6,13 @@
     "url": "socks5://65.109.189.103:443",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1720,
-    "latency_median_ms": 817.5,
-    "uptime_24h": 82.4,
-    "uptime_7d": 84.9,
-    "checks_7d": 231,
+    "latency_ms": 8046,
+    "latency_median_ms": 812.5,
+    "uptime_24h": 73.9,
+    "uptime_7d": 80.7,
+    "checks_7d": 372,
     "exit_ip": "65.109.189.103",
-    "exit_shared": 2,
+    "exit_shared": 1,
     "country": "fi",
     "region": "Uusimaa",
     "city": "Helsinki",
@@ -21,6 +21,6 @@
     "asn_org": "Hetzner Online GmbH",
     "sources_count": 14,
     "first_seen": "2026-12-24T13:29:28.278Z",
-    "last_checked": "2026-12-26T04:27:58.584Z"
+    "last_checked": "2026-12-27T04:27:47.614Z"
   }
 ]

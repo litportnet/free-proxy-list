@@ -5,12 +5,12 @@
     "port": 8080,
     "url": "http://150.228.81.157:8080",
     "anonymity": "anonymous",
-    "https": false,
-    "latency_ms": 8932,
-    "latency_median_ms": 4487,
-    "uptime_24h": 39.4,
-    "uptime_7d": 45.6,
-    "checks_7d": 261,
+    "https": true,
+    "latency_ms": 3251,
+    "latency_median_ms": 4407,
+    "uptime_24h": 44.4,
+    "uptime_7d": 45.2,
+    "checks_7d": 385,
     "exit_ip": "150.228.81.157",
     "exit_shared": 1,
     "country": "qa",
@@ -21,6 +21,6 @@
     "asn_org": "Space Exploration Technologies Corporation",
     "sources_count": 18,
     "first_seen": "2026-12-24T05:25:15.911Z",
-    "last_checked": "2026-12-26T04:24:30.105Z"
+    "last_checked": "2026-12-27T04:29:07.406Z"
   }
 ]

@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,111.119.162.248,10904,socks5://111.119.162.248:10904,elite,true,1326,2165.5,44.9,34.9,338,47.237.48.66,3,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",21,2026-08-15T15:31:42.663Z,2026-12-26T04:27:32.746Z
-socks5,111.119.162.248,10910,socks5://111.119.162.248:10910,elite,true,7725,3975,37.1,33.7,572,47.236.210.224,3,sg,Singapore,Singapore,Asia/Singapore,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T10:30:42.262Z,2026-12-26T04:19:53.188Z
+socks5,43.134.48.140,443,socks5://43.134.48.140:443,elite,true,1488,3617.5,45.3,51,451,104.28.254.46,1,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",14,2026-12-23T19:19:49.622Z,2026-12-27T04:29:25.444Z

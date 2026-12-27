@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,503,513.5,100,100,1007,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-26T04:22:08.685Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,578,553.5,100,100,1009,172.68.50.84,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-27T04:30:49.490Z
+http,51.79.177.155,1082,http://51.79.177.155:1082,elite,true,1262,1345,44.9,44.9,127,146.70.244.30,1,at,Vienna,Vienna,Europe/Vienna,9009,M247 Europe SRL,16,2026-12-26T05:50:43.050Z,2026-12-27T04:29:37.651Z
+http,89.26.83.25,8080,http://89.26.83.25:8080,anonymous,true,3150,4028,40.5,35.7,614,89.26.83.25,1,at,Salzburg,Rauris,Europe/Vienna,8445,"SALZBURG AG fur Energie, Verkehr und Telekommunikation",10,2025-09-06T05:33:34.927Z,2026-12-27T04:25:02.700Z

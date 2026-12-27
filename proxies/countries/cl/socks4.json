@@ -6,11 +6,11 @@
     "url": "socks4://200.114.67.27:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 751,
-    "latency_median_ms": 940,
-    "uptime_24h": 61.4,
-    "uptime_7d": 70,
-    "checks_7d": 910,
+    "latency_ms": 1775,
+    "latency_median_ms": 1774,
+    "uptime_24h": 50.4,
+    "uptime_7d": 66.7,
+    "checks_7d": 925,
     "exit_ip": "200.114.67.27",
     "exit_shared": 1,
     "country": "cl",
@@ -21,7 +21,7 @@
     "asn_org": "CHILE TV CABLE S.A.",
     "sources_count": 15,
     "first_seen": "2026-12-19T09:24:05.276Z",
-    "last_checked": "2026-12-26T04:22:41.552Z"
+    "last_checked": "2026-12-27T04:28:28.564Z"
   },
   {
     "protocol": "socks4",
@@ -30,11 +30,11 @@
     "url": "socks4://190.54.100.74:5678",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 4648,
-    "latency_median_ms": 3419.5,
-    "uptime_24h": 48.2,
-    "uptime_7d": 47,
-    "checks_7d": 874,
+    "latency_ms": 4089,
+    "latency_median_ms": 2888,
+    "uptime_24h": 48.5,
+    "uptime_7d": 48.3,
+    "checks_7d": 878,
     "exit_ip": "190.54.100.74",
     "exit_shared": 1,
     "country": "cl",
@@ -45,7 +45,7 @@
     "asn_org": "Telmex Chile Internet S.A.",
     "sources_count": 22,
     "first_seen": "2025-09-08T19:34:49.363Z",
-    "last_checked": "2026-12-26T04:24:25.329Z"
+    "last_checked": "2026-12-27T04:23:19.892Z"
   },
   {
     "protocol": "socks4",
@@ -54,11 +54,11 @@
     "url": "socks4://152.231.81.19:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 675,
-    "latency_median_ms": 1197,
-    "uptime_24h": 53,
-    "uptime_7d": 45.1,
-    "checks_7d": 858,
+    "latency_ms": 701,
+    "latency_median_ms": 2711.5,
+    "uptime_24h": 30.3,
+    "uptime_7d": 43.7,
+    "checks_7d": 838,
     "exit_ip": "152.231.81.18",
     "exit_shared": 1,
     "country": "cl",
@@ -69,6 +69,6 @@
     "asn_org": "ENTEL CHILE S.A.",
     "sources_count": 16,
     "first_seen": "2026-10-05T23:44:01.078Z",
-    "last_checked": "2026-12-26T04:23:37.657Z"
+    "last_checked": "2026-12-27T04:30:54.303Z"
   }
 ]
