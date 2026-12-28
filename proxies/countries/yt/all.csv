@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,41.242.119.123,50003,http://41.242.119.123:50003,anonymous,false,5375,5275,9.1,16.1,316,41.242.117.3,1,yt,Mamoudzou,Mamoudzou,Indian/Mayotte,37614,STOI Internet,20,2026-10-05T13:38:46.627Z,2026-12-28T04:22:49.554Z

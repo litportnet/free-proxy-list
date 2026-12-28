@@ -6,11 +6,11 @@
     "url": "http://83.168.74.163:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 549,
-    "latency_median_ms": 549,
+    "latency_ms": 539,
+    "latency_median_ms": 540,
     "uptime_24h": 100,
     "uptime_7d": 98.2,
-    "checks_7d": 1006,
+    "checks_7d": 1005,
     "exit_ip": "83.168.74.163",
     "exit_shared": 1,
     "country": "pl",
@@ -21,7 +21,7 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-10T19:34:21.897Z",
-    "last_checked": "2026-12-27T04:27:56.103Z"
+    "last_checked": "2026-12-28T04:21:39.723Z"
   },
   {
     "protocol": "http",
@@ -29,12 +29,12 @@
     "port": 8080,
     "url": "http://148.253.212.68:8080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 1815,
-    "latency_median_ms": 2722,
-    "uptime_24h": 26.4,
-    "uptime_7d": 19.4,
-    "checks_7d": 279,
+    "https": true,
+    "latency_ms": 3574,
+    "latency_median_ms": 2982.5,
+    "uptime_24h": 21.8,
+    "uptime_7d": 20.7,
+    "checks_7d": 339,
     "exit_ip": "148.253.212.68",
     "exit_shared": 1,
     "country": "pl",
@@ -45,6 +45,6 @@
     "asn_org": "SEBEK sp. z o.o",
     "sources_count": 18,
     "first_seen": "2026-10-28T20:32:45.482Z",
-    "last_checked": "2026-12-27T04:28:48.263Z"
+    "last_checked": "2026-12-28T04:25:36.404Z"
   }
 ]

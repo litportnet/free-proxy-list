@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,true,238,234.5,53.7,50.8,899,24.37.245.42,1,ca,Quebec,Montréal,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2026-12-27T04:23:01.411Z
-socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,329,1354,46.3,50.6,787,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-27T04:25:37.731Z
-socks4,149.248.18.106,1080,socks4://149.248.18.106:1080,elite,false,6852,7728.5,35.2,37.4,814,23.234.85.19,1,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",19,2026-09-12T00:07:29.017Z,2026-12-27T04:31:23.032Z
+socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,false,219,1242,60.1,53.9,930,24.37.245.42,1,ca,Quebec,Montréal,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2026-12-28T04:23:59.024Z
+socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,true,164,163.5,41.5,53.6,815,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2026-12-28T04:22:30.035Z
+socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,1401,1376,55.7,52.2,871,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2026-12-28T04:23:33.271Z

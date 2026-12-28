@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,95.3.66.230,1080,socks5://95.3.66.230:1080,elite,false,997,1984,32.7,38.4,331,95.3.66.230,1,tr,Ankara,Ankara,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,15,2026-12-24T08:26:44.529Z,2026-12-27T04:31:49.775Z
+socks5,78.187.157.235,1080,socks5://78.187.157.235:1080,elite,false,1092,1588,44.2,47.9,760,78.187.157.235,1,tr,Adana,Pozantı,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,15,2026-10-24T22:43:21.952Z,2026-12-28T04:23:53.247Z
+socks5,91.106.247.198,1080,socks5://91.106.247.198:1080,elite,true,4129,2026,41.7,43.3,850,91.106.247.198,1,tr,Aksaray,Bozkır,Europe/Istanbul,15924,Vodafone Net Iletisim Hizmetler AS,15,2026-12-16T08:45:49.789Z,2026-12-28T04:28:22.750Z
+socks5,79.98.34.73,1080,socks5://79.98.34.73:1080,elite,false,1035,2040.5,19.8,29.7,727,79.98.34.73,1,tr,Hatay,Reyhanlı,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,15,2026-12-16T21:52:44.745Z,2026-12-28T04:18:17.105Z

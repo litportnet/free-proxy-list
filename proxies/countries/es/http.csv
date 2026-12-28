@@ -1,6 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,451,520.5,92.3,97.2,1003,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2026-12-27T04:27:44.941Z
-http,83.97.79.114,8443,http://83.97.79.114:8443,elite,false,5893,5962.5,57.4,57.4,54,83.97.79.114,1,es,Madrid,Madrid,Europe/Madrid,62005,BlueVPS OU,6,2026-04-18T10:30:14.389Z,2026-12-27T04:22:37.505Z
-http,185.174.80.7,3128,http://185.174.80.7:3128,anonymous,true,4153,4422.5,51.2,40.2,701,185.174.80.7,1,es,Andalusia,Barbate,Europe/Madrid,206853,NOLU NETWORK S.L.,18,2026-08-20T00:46:23.768Z,2026-12-27T04:29:28.117Z
-http,80.78.128.94,8080,http://80.78.128.94:8080,anonymous,false,4103,4413.5,25,27.3,543,80.78.128.94,1,es,Valencia,Benidorm,Europe/Madrid,202913,"CLOUDWIFI, SL",17,2025-09-05T20:06:21.937Z,2026-12-27T04:27:01.467Z
-http,90.161.186.147,3128,http://90.161.186.147:3128,anonymous,false,9325,4519,19.2,18.6,355,90.161.186.147,1,es,Canary Islands,Santiago del Teide,Atlantic/Canary,12479,Orange Espagne SA,22,2025-09-06T21:22:58.878Z,2026-12-27T04:23:44.763Z
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,470,465,100,100,1008,104.22.180.11,1,es,Catalonia,Barcelona,Europe/Madrid,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-28T04:20:33.846Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,464,456.5,97.9,97.4,1004,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2026-12-28T04:27:06.298Z
+http,194.224.186.253,8000,http://194.224.186.253:8000,anonymous,true,846,838.5,69.5,73.6,660,194.224.186.252,1,es,Catalonia,Barcelona,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,18,2026-12-23T10:15:05.977Z,2026-12-28T04:26:38.506Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,160.119.151.50,1080,socks5://160.119.151.50:1080,elite,false,9071,2920,37.7,40.1,874,160.119.151.50,1,ug,Central Region,Kampala,Africa/Kampala,328198,Blue Crane Communications (U) Ltd,15,2026-12-16T18:51:08.233Z,2026-12-27T04:25:47.785Z
+socks5,137.63.233.122,1080,socks5://137.63.233.122:1080,elite,false,2125,4449.5,22.1,27.7,462,137.63.233.122,1,ug,Central Region,Kampala,Africa/Kampala,327687,Research and Education Network for Uganda,15,2026-12-23T04:11:57.739Z,2026-12-28T04:24:52.246Z

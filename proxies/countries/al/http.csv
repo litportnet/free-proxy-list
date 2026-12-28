@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,217.24.245.58,8079,http://217.24.245.58:8079,anonymous,false,4642,4421.5,23.5,25.6,523,217.24.245.58,1,al,Tirana,Tirana,Europe/Tirane,42313,ONE ALBANIA SH.A.,24,2025-09-11T01:36:36.072Z,2026-12-27T04:30:04.766Z
-http,77.242.21.133,8080,http://77.242.21.133:8080,anonymous,false,6750,4867,25.6,24.4,435,77.242.21.133,1,al,Tirana,Tirana,Europe/Tirane,35047,Abissnet sh.a.,25,2025-09-05T20:06:31.953Z,2026-12-27T04:29:16.469Z
+http,188.164.218.209,8080,http://188.164.218.209:8080,anonymous,true,8803,2815,24.1,26.5,694,188.164.218.209,1,al,Tirana,Tirana,Europe/Tirane,21183,Vodafone Albania Sh.A.,22,2026-05-22T22:29:25.800Z,2026-12-28T04:22:29.520Z

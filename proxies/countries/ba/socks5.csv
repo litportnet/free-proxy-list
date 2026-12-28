@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,185.98.2.220,1080,socks5://185.98.2.220:1080,elite,false,3144,2341.5,34.2,43.6,837,185.98.2.220,1,ba,Federation of B&H,Široki Brijeg,Europe/Sarajevo,20875,JP HT d.d. Mostar,15,2026-12-18T15:14:32.228Z,2026-12-27T04:23:38.391Z

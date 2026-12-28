@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,80.68.183.166,1080,socks5://80.68.183.166:1080,elite,false,7862,1850.5,45.6,47.6,934,80.68.183.166,1,it,Trentino-Alto Adige,Andalo,Europe/Rome,31263,MYNET S.R.L.,15,2026-12-14T05:18:45.354Z,2026-12-27T04:25:46.208Z

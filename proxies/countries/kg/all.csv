@@ -1,6 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,212.112.106.79,3128,http://212.112.106.79:3128,anonymous,true,5973,3650,66.7,66.7,66,212.112.106.79,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-26T16:56:33.092Z,2026-12-27T04:23:07.228Z
-socks4,212.112.98.248,1080,socks4://212.112.98.248:1080,elite,false,1011,1013.5,68.1,61.7,956,212.112.98.248,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T06:15:59.922Z,2026-12-27T04:31:54.648Z
-socks5,212.112.106.79,1080,socks5://212.112.106.79:1080,elite,false,4352,4646.5,41.8,44,810,212.112.106.79,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-27T04:28:20.619Z
-http,31.192.248.55,8080,http://31.192.248.55:8080,elite,true,4060,4016,22.4,26.8,643,31.192.248.55,1,kg,Bishkek,Bishkek,Asia/Bishkek,8449,"""ElCat"" Ltd.",17,2026-06-07T07:49:32.622Z,2026-12-27T04:27:16.363Z
-socks5,213.109.69.84,1080,socks5://213.109.69.84:1080,elite,false,4357,3522.5,13.3,22.4,557,213.109.69.84,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-07T02:48:56.709Z,2026-12-27T04:31:10.288Z
+http,212.112.106.210,3128,http://212.112.106.210:3128,anonymous,true,2073,3109.5,71.8,71.8,103,212.112.106.210,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,10,2026-12-27T10:05:37.130Z,2026-12-28T04:25:39.541Z
+socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,true,4033,1529,54.8,60.6,965,212.112.106.210,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T16:21:18.679Z,2026-12-28T04:21:40.772Z
+http,212.112.98.248,3128,http://212.112.98.248:3128,anonymous,true,5203,3967,60.2,60.2,128,212.112.98.248,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,11,2026-12-27T05:02:56.250Z,2026-12-28T04:25:09.573Z
+socks5,80.72.180.122,1080,socks5://80.72.180.122:1080,elite,true,4399,3570,27.1,39.6,867,80.72.180.122,1,kg,Bishkek,Bishkek,Asia/Bishkek,12997,OJSC Kyrgyztelecom,21,2026-04-16T06:47:08.732Z,2026-12-28T04:23:06.455Z
+socks5,92.62.73.8,1080,socks5://92.62.73.8:1080,elite,false,2695,4196,28.1,31.3,613,92.62.73.8,1,kg,Chuy Region,Lebedinovka,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:42.281Z,2026-12-28T04:22:28.993Z

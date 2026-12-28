@@ -1,5 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,78.83.157.168,1080,socks5://78.83.157.168:1080,elite,false,5130,3868.5,50.8,54.4,320,78.83.157.168,1,bg,Sofia-Capital,Chepintsi,Europe/Sofia,60966,Nikem Net Ltd.,15,2026-12-24T19:32:38.426Z,2026-12-27T04:27:57.719Z
-socks5,176.241.182.72,1080,socks5://176.241.182.72:1080,elite,false,1917,2894,36.2,48.2,494,176.241.182.72,1,bg,Pazardzhik,Sarnitsa,Europe/Sofia,48584,Sarnica-Net LTD,15,2026-12-23T07:13:27.186Z,2026-12-27T04:28:07.306Z
-socks5,212.233.147.252,1080,socks5://212.233.147.252:1080,elite,true,2398,3116.5,32.6,39.8,815,212.233.147.252,1,bg,Pleven,Pleven,Europe/Sofia,29582,Optisprint OOD,15,2026-12-19T01:19:51.581Z,2026-12-27T04:23:13.593Z
-socks5,77.76.158.243,1080,socks5://77.76.158.243:1080,elite,false,8883,3420,31,29.4,636,77.76.158.243,1,bg,Vratsa,Kozloduy,Europe/Sofia,31029,M-REAL NET Ltd.,15,2026-12-09T02:13:52.504Z,2026-12-27T04:29:35.544Z
+socks5,31.211.142.115,8192,socks5://31.211.142.115:8192,elite,false,1843,2862.5,34.2,38.2,817,31.211.142.115,1,bg,Pleven,Pleven,Europe/Sofia,197897,5KOM OOD,23,2025-09-04T23:48:55.053Z,2026-12-28T04:20:01.767Z

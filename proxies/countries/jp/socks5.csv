@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,101.36.104.46,10808,socks5://101.36.104.46:10808,elite,true,918,985,97.2,95.4,997,101.36.104.46,1,jp,Tokyo,Tokyo,Asia/Tokyo,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2026-03-22T05:21:02.311Z,2026-12-27T04:32:26.040Z
-socks5,101.36.104.239,10808,socks5://101.36.104.239:10808,elite,true,1027,1046.5,97.2,93.2,999,101.36.104.239,1,jp,Tokyo,Tokyo,Asia/Tokyo,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2026-03-21T08:09:48.039Z,2026-12-27T04:29:46.124Z
-socks5,210.77.27.162,7890,socks5://210.77.27.162:7890,elite,true,1570,4260.5,67.3,67.3,55,156.231.112.179,3,jp,Tokyo,Tokyo,Asia/Tokyo,61112,AkileCloud Network,14,2026-12-26T18:57:36.840Z,2026-12-27T04:32:21.719Z
+socks5,101.36.104.239,10808,socks5://101.36.104.239:10808,elite,true,925,1024,96.6,94.5,1001,101.36.104.239,1,jp,Tokyo,Tokyo,Asia/Tokyo,135377,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,19,2026-03-21T08:09:48.039Z,2026-12-28T04:19:43.191Z

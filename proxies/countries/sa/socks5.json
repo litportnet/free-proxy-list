@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "45.150.33.190",
+    "port": 11149,
+    "url": "socks5://45.150.33.190:11149",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 4202,
+    "latency_median_ms": 3583.5,
+    "uptime_24h": 45.2,
+    "uptime_7d": 43,
+    "checks_7d": 149,
+    "exit_ip": "95.184.13.30",
+    "exit_shared": 1,
+    "country": "sa",
+    "region": "Riyadh Region",
+    "city": "Riyadh",
+    "timezone": "Asia/Riyadh",
+    "asn": 39891,
+    "asn_org": "Saudi Telecom Company JSC",
+    "sources_count": 14,
+    "first_seen": "2026-12-23T17:18:49.617Z",
+    "last_checked": "2026-12-28T04:23:40.159Z"
+  }
+]

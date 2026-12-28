@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,165.16.246.189,1080,socks5://165.16.246.189:1080,elite,false,2607,2621.5,35.3,48.2,249,165.16.246.189,1,za,Gauteng,Benoni,Africa/Johannesburg,327808,TESUCO TELECOMMUNICATIONS (PTY) LTD,15,2026-12-25T05:37:58.231Z,2026-12-27T04:30:02.099Z

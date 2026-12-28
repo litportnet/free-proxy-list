@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,85.86.236.141,1080,socks5://85.86.236.141:1080,elite,false,4027,1989.5,22.4,39.2,635,85.86.236.141,1,es,Canary Islands,San Bartolomé de Tirajana,Atlantic/Canary,15704,XFERA Moviles S.A.,15,2026-12-21T04:46:56.302Z,2026-12-27T04:29:46.138Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,212.112.98.248,1080,socks4://212.112.98.248:1080,elite,false,1011,1013.5,68.1,61.7,956,212.112.98.248,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T06:15:59.922Z,2026-12-27T04:31:54.648Z
+socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,true,4033,1529,54.8,60.6,965,212.112.106.210,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T16:21:18.679Z,2026-12-28T04:21:40.772Z

@@ -1,26 +1,26 @@
 [
   {
     "protocol": "socks5",
-    "ip": "160.119.151.50",
+    "ip": "137.63.233.122",
     "port": 1080,
-    "url": "socks5://160.119.151.50:1080",
+    "url": "socks5://137.63.233.122:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 9071,
-    "latency_median_ms": 2920,
-    "uptime_24h": 37.7,
-    "uptime_7d": 40.1,
-    "checks_7d": 874,
-    "exit_ip": "160.119.151.50",
+    "latency_ms": 2125,
+    "latency_median_ms": 4449.5,
+    "uptime_24h": 22.1,
+    "uptime_7d": 27.7,
+    "checks_7d": 462,
+    "exit_ip": "137.63.233.122",
     "exit_shared": 1,
     "country": "ug",
     "region": "Central Region",
     "city": "Kampala",
     "timezone": "Africa/Kampala",
-    "asn": 328198,
-    "asn_org": "Blue Crane Communications (U) Ltd",
+    "asn": 327687,
+    "asn_org": "Research and Education Network for Uganda",
     "sources_count": 15,
-    "first_seen": "2026-12-16T18:51:08.233Z",
-    "last_checked": "2026-12-27T04:25:47.785Z"
+    "first_seen": "2026-12-23T04:11:57.739Z",
+    "last_checked": "2026-12-28T04:24:52.246Z"
   }
 ]

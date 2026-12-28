@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,43.134.48.140,443,socks5://43.134.48.140:443,elite,true,1488,3617.5,45.3,51,451,104.28.254.46,1,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",14,2026-12-23T19:19:49.622Z,2026-12-27T04:29:25.444Z
+socks5,43.134.48.140,443,socks5://43.134.48.140:443,elite,true,3618,3986.5,36.8,48.2,556,104.28.254.47,1,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",14,2026-12-23T19:19:49.622Z,2026-12-28T04:21:13.764Z

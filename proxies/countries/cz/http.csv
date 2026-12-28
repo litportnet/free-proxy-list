@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,95.129.101.73,80,http://95.129.101.73:80,elite,false,4987,5686.5,42.4,46,850,95.129.101.73,1,cz,South Moravian,Brno,Europe/Prague,24641,FASTER CZ spol. s r.o.,19,2025-09-08T03:28:25.725Z,2026-12-27T04:29:24.384Z
-http,93.91.156.65,8080,http://93.91.156.65:8080,anonymous,false,4995,4378.5,17.4,11.8,237,217.75.208.178,1,cz,Hradec Králové Region,Nové Město,Europe/Prague,210712,ISP Alliance a.s.,22,2026-09-04T01:43:47.014Z,2026-12-27T04:31:22.491Z
+http,95.129.101.73,80,http://95.129.101.73:80,elite,false,7678,7715.5,33.3,43.1,801,95.129.101.73,1,cz,South Moravian,Brno,Europe/Prague,24641,FASTER CZ spol. s r.o.,19,2025-09-08T03:28:25.725Z,2026-12-28T04:23:30.054Z
+http,217.75.208.178,8080,http://217.75.208.178:8080,anonymous,false,3920,3509,13.3,7.4,148,217.75.208.178,1,cz,Hradec Králové Region,Nové Město,Europe/Prague,210712,ISP Alliance a.s.,23,2026-09-04T01:43:46.439Z,2026-12-28T04:22:44.776Z

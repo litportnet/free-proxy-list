@@ -6,11 +6,11 @@
     "url": "http://185.129.0.78:8080",
     "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 5375,
-    "latency_median_ms": 4578.5,
-    "uptime_24h": 41.2,
-    "uptime_7d": 45,
-    "checks_7d": 809,
+    "latency_ms": 2855,
+    "latency_median_ms": 2948,
+    "uptime_24h": 37.9,
+    "uptime_7d": 45.3,
+    "checks_7d": 821,
     "exit_ip": "185.129.0.78",
     "exit_shared": 1,
     "country": "az",
@@ -21,6 +21,6 @@
     "asn_org": "GSP LLC",
     "sources_count": 17,
     "first_seen": "2026-11-11T08:23:19.175Z",
-    "last_checked": "2026-12-27T04:23:18.339Z"
+    "last_checked": "2026-12-28T04:25:47.841Z"
   }
 ]
