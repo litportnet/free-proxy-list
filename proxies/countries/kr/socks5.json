@@ -6,11 +6,11 @@
     "url": "socks5://121.169.46.116:1090",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1182,
-    "latency_median_ms": 1090,
-    "uptime_24h": 98.6,
-    "uptime_7d": 97.9,
-    "checks_7d": 950,
+    "latency_ms": 1118,
+    "latency_median_ms": 1125,
+    "uptime_24h": 94.4,
+    "uptime_7d": 97.6,
+    "checks_7d": 1000,
     "exit_ip": "121.169.46.116",
     "exit_shared": 1,
     "country": "kr",
@@ -21,7 +21,7 @@
     "asn_org": "Korea Telecom",
     "sources_count": 23,
     "first_seen": "2025-09-04T23:50:06.749Z",
-    "last_checked": "2026-12-28T04:22:00.639Z"
+    "last_checked": "2026-12-29T04:28:14.810Z"
   },
   {
     "protocol": "socks5",
@@ -30,11 +30,11 @@
     "url": "socks5://183.106.215.208:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1085,
-    "latency_median_ms": 1564.5,
-    "uptime_24h": 90.3,
-    "uptime_7d": 92.6,
-    "checks_7d": 1000,
+    "latency_ms": 2712,
+    "latency_median_ms": 1240.5,
+    "uptime_24h": 95.2,
+    "uptime_7d": 92.5,
+    "checks_7d": 1001,
     "exit_ip": "59.24.42.101",
     "exit_shared": 2,
     "country": "kr",
@@ -45,6 +45,6 @@
     "asn_org": "Korea Telecom",
     "sources_count": 16,
     "first_seen": "2026-10-05T02:32:54.806Z",
-    "last_checked": "2026-12-28T04:25:52.590Z"
+    "last_checked": "2026-12-29T04:31:28.085Z"
   }
 ]

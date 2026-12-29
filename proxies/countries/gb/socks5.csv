@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,111.119.162.248,10914,socks5://111.119.162.248:10914,elite,true,2546,2480,43,30.5,439,8.208.75.96,2,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T15:31:43.668Z,2026-12-29T04:24:25.721Z

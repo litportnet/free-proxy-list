@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,895,1208.5,88.8,92.4,998,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-28T04:19:32.802Z
-socks4,114.108.177.104,60984,socks4://114.108.177.104:60984,elite,false,1948,1935.5,70.9,70.5,973,114.108.177.104,1,kr,Seoul,Seoul,Asia/Seoul,3786,LG DACOM Corporation,21,2025-09-04T23:48:54.923Z,2026-12-28T04:24:28.953Z
-socks4,121.139.218.165,43295,socks4://121.139.218.165:43295,elite,false,914,1444,59.3,58.1,794,121.139.218.165,1,kr,Gyeonggi-do,Ansan-si,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:49:05.991Z,2026-12-28T04:21:29.329Z
+socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,982,902,93.8,92.1,998,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2026-12-29T04:27:48.318Z

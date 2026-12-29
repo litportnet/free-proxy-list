@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,137.63.233.122,1080,socks5://137.63.233.122:1080,elite,false,2125,4449.5,22.1,27.7,462,137.63.233.122,1,ug,Central Region,Kampala,Africa/Kampala,327687,Research and Education Network for Uganda,15,2026-12-23T04:11:57.739Z,2026-12-28T04:24:52.246Z
+socks5,154.72.202.230,1080,socks5://154.72.202.230:1080,elite,false,3007,4709,30.6,34.1,610,154.72.202.230,1,ug,Western Region,Kabale,Africa/Kampala,327724,National Information Technology Authority Uganda,15,2026-12-06T17:44:23.331Z,2026-12-29T04:22:21.608Z

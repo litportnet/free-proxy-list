@@ -1,16 +1,16 @@
 [
   {
-    "protocol": "socks4",
+    "protocol": "http",
     "ip": "170.80.16.67",
-    "port": 1080,
-    "url": "socks4://170.80.16.67:1080",
-    "anonymity": "elite",
+    "port": 3128,
+    "url": "http://170.80.16.67:3128",
+    "anonymity": "anonymous",
     "https": false,
-    "latency_ms": 2101,
-    "latency_median_ms": 2802.5,
-    "uptime_24h": 61.9,
-    "uptime_7d": 72.3,
-    "checks_7d": 916,
+    "latency_ms": 634,
+    "latency_median_ms": 4579.5,
+    "uptime_24h": 42.3,
+    "uptime_7d": 59.1,
+    "checks_7d": 264,
     "exit_ip": "170.80.16.67",
     "exit_shared": 1,
     "country": "ni",
@@ -19,8 +19,8 @@
     "timezone": "America/Managua",
     "asn": 52468,
     "asn_org": "UFINET PANAMA S.A.",
-    "sources_count": 15,
-    "first_seen": "2026-12-16T21:52:44.307Z",
-    "last_checked": "2026-12-28T04:21:02.401Z"
+    "sources_count": 13,
+    "first_seen": "2026-12-27T01:00:50.615Z",
+    "last_checked": "2026-12-29T04:24:41.307Z"
   }
 ]

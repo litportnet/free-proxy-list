@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "102.38.6.149",
+    "port": 1080,
+    "url": "socks5://102.38.6.149:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2028,
+    "latency_median_ms": 3946.5,
+    "uptime_24h": 51.1,
+    "uptime_7d": null,
+    "checks_7d": 48,
+    "exit_ip": "102.38.6.133",
+    "exit_shared": 1,
+    "country": "ly",
+    "region": "Tripoli",
+    "city": "Tripoli",
+    "timezone": "Africa/Tripoli",
+    "asn": 328539,
+    "asn_org": "Giga for Telecommunication and Technology Limited",
+    "sources_count": 7,
+    "first_seen": "2026-12-12T18:00:16.283Z",
+    "last_checked": "2026-12-29T04:30:40.616Z"
+  }
+]

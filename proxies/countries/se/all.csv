@@ -1,7 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,544,541.5,99.3,99.7,1001,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-28T04:27:32.462Z
-http,178.253.55.228,80,http://178.253.55.228:80,elite,false,899,932,95.1,98.8,1001,104.22.206.50,2,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2026-12-28T04:22:00.637Z
-http,79.137.192.114,80,http://79.137.192.114:80,elite,false,940,929.5,91.6,98.1,997,104.22.206.50,2,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-28T04:23:05.380Z
-socks5,79.136.112.244,1080,socks5://79.136.112.244:1080,elite,false,4721,2035.5,45.1,44.8,910,79.136.112.244,1,se,Västra Götaland,Gothenburg,Europe/Stockholm,8473,Bahnhof AB,15,2026-12-17T04:56:22.033Z,2026-12-28T04:21:49.112Z
-http,194.14.207.87,80,http://194.14.207.87:80,elite,false,3145,5314.5,44.6,34.1,774,194.14.207.87,2,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-06-08T13:04:45.237Z,2026-12-28T04:20:08.528Z
-http,194.14.207.87,8001,http://194.14.207.87:8001,elite,false,3603,3361,34.4,33.5,768,194.14.207.87,2,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-07-08T17:29:52.111Z,2026-12-28T04:22:40.591Z
+http,176.111.37.5,39811,http://176.111.37.5:39811,anonymous,true,2431,559,100,99.7,1001,176.111.37.5,1,se,Stockholm,Stockholm,Europe/Stockholm,214743,Cogento Backbone Limited,16,2026-05-18T15:42:53.068Z,2026-12-29T04:22:12.350Z
+http,79.137.192.114,80,http://79.137.192.114:80,elite,false,1322,899.5,43.8,90.4,990,104.22.43.78,1,se,Stockholm,Stockholm,Europe/Stockholm,13335,"Cloudflare, Inc.",2,2026-09-21T12:07:00.964Z,2026-12-29T04:26:34.084Z

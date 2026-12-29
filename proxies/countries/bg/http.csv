@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,82.137.90.220,80,http://82.137.90.220:80,elite,false,3811,3369,48.2,31.3,147,82.137.90.220,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,7,2025-09-05T20:06:37.783Z,2026-12-28T04:29:23.841Z
-http,79.110.118.15,8085,http://79.110.118.15:8085,anonymous,false,1975,2026.5,12.5,16,301,79.110.118.15,2,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,15,2026-05-28T19:52:14.036Z,2026-12-28T04:22:27.422Z
+http,151.237.84.9,8080,http://151.237.84.9:8080,anonymous,false,4065,4225.5,100,22.8,294,151.237.84.9,1,bg,Kardzhali,Kardzhali,Europe/Sofia,48233,Netroniks EOOD,26,2026-04-18T12:25:36.946Z,2026-12-29T04:27:52.160Z

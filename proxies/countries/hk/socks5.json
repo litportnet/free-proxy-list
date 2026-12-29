@@ -6,11 +6,11 @@
     "url": "socks5://70.39.200.115:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3259,
-    "latency_median_ms": 3144,
-    "uptime_24h": 93.7,
-    "uptime_7d": 94.2,
-    "checks_7d": 395,
+    "latency_ms": 2221,
+    "latency_median_ms": 2116,
+    "uptime_24h": 91.6,
+    "uptime_7d": 93.5,
+    "checks_7d": 537,
     "exit_ip": "38.175.194.4",
     "exit_shared": 1,
     "country": "hk",
@@ -21,6 +21,6 @@
     "asn_org": "NetLab Global",
     "sources_count": 15,
     "first_seen": "2026-12-25T09:40:07.641Z",
-    "last_checked": "2026-12-28T04:26:03.673Z"
+    "last_checked": "2026-12-29T04:30:04.366Z"
   }
 ]

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "111.119.162.248",
+    "port": 10914,
+    "url": "socks5://111.119.162.248:10914",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 2546,
+    "latency_median_ms": 2480,
+    "uptime_24h": 43,
+    "uptime_7d": 30.5,
+    "checks_7d": 439,
+    "exit_ip": "8.208.75.96",
+    "exit_shared": 2,
+    "country": "gb",
+    "region": "England",
+    "city": "London",
+    "timezone": "Europe/London",
+    "asn": 45102,
+    "asn_org": "Alibaba (US) Technology Co., Ltd.",
+    "sources_count": 20,
+    "first_seen": "2026-08-15T15:31:43.668Z",
+    "last_checked": "2026-12-29T04:24:25.721Z"
+  }
+]

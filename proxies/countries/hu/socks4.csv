@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.107.230.122,1080,socks4://46.107.230.122:1080,elite,true,676,667,82.5,84.5,993,46.107.230.122,1,hu,Bács-Kiskun,Lajosmizse,Europe/Budapest,58098,Szatmarnet Bt.,12,2025-09-04T23:49:05.711Z,2026-12-28T04:19:52.450Z
-socks4,178.48.13.177,80,socks4://178.48.13.177:80,elite,false,775,780,48.5,59.3,548,178.48.13.177,1,hu,Veszprém,Herend,Europe/Budapest,21334,2Connect Telecommunications Infrastructure & Network Services Ltd.,13,2026-07-05T01:42:54.951Z,2026-12-28T04:29:10.071Z
-socks4,86.101.58.81,1080,socks4://86.101.58.81:1080,elite,true,702,1962,25,44.5,566,86.101.58.81,1,hu,Budapest,Budapest,Europe/Budapest,21334,2Connect Telecommunications Infrastructure & Network Services Ltd.,10,2026-12-16T22:53:16.217Z,2026-12-28T04:27:34.073Z
+socks4,46.107.230.122,1080,socks4://46.107.230.122:1080,elite,false,750,711.5,79.6,84.2,992,46.107.230.122,1,hu,Bács-Kiskun,Lajosmizse,Europe/Budapest,58098,Szatmarnet Bt.,12,2025-09-04T23:49:05.711Z,2026-12-29T04:22:58.580Z

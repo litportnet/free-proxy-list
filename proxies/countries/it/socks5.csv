@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,80.68.183.166,1080,socks5://80.68.183.166:1080,elite,true,3791,2430.5,33,44.9,898,80.68.183.166,1,it,Trentino-Alto Adige,Andalo,Europe/Rome,31263,MYNET S.R.L.,15,2026-12-14T05:18:45.354Z,2026-12-29T04:25:53.105Z
+socks5,84.234.102.13,1080,socks5://84.234.102.13:1080,elite,false,2194,2194,100,,1,84.234.102.13,1,it,Veneto,Vicenza,Europe/Rome,34758,Axera SpA,1,2026-12-29T04:28:09.580Z,2026-12-29T04:28:10.099Z
+socks5,185.198.123.124,1080,socks5://185.198.123.124:1080,elite,true,3505,3505,100,,1,185.198.123.124,1,it,Calabria,Mottafollone,Europe/Rome,58316,WiGate S.r.l.,1,2026-12-29T04:27:55.386Z,2026-12-29T04:28:00.999Z

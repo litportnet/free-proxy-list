@@ -5,12 +5,12 @@
     "port": 999,
     "url": "http://192.203.0.142:999",
     "anonymity": "anonymous",
-    "https": false,
-    "latency_ms": 2006,
-    "latency_median_ms": 2333.5,
-    "uptime_24h": 46.5,
-    "uptime_7d": 38.4,
-    "checks_7d": 787,
+    "https": true,
+    "latency_ms": 5284,
+    "latency_median_ms": 1925.5,
+    "uptime_24h": 28.2,
+    "uptime_7d": 36.6,
+    "checks_7d": 771,
     "exit_ip": "192.203.0.142",
     "exit_shared": 1,
     "country": "pr",
@@ -21,6 +21,6 @@
     "asn_org": "BOOM NET",
     "sources_count": 24,
     "first_seen": "2026-05-04T08:39:48.827Z",
-    "last_checked": "2026-12-28T04:22:03.280Z"
+    "last_checked": "2026-12-29T04:25:28.182Z"
   }
 ]

@@ -5,12 +5,12 @@
     "port": 55555,
     "url": "socks4://67.206.213.202:55555",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 632,
-    "latency_median_ms": 478,
-    "uptime_24h": 56.8,
-    "uptime_7d": 57,
-    "checks_7d": 872,
+    "https": true,
+    "latency_ms": 1357,
+    "latency_median_ms": 520.5,
+    "uptime_24h": 63.4,
+    "uptime_7d": 57.9,
+    "checks_7d": 972,
     "exit_ip": "67.206.213.202",
     "exit_shared": 1,
     "country": "pr",
@@ -21,7 +21,7 @@
     "asn_org": "Liberty Mobile Puerto Rico Inc.",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:49:14.427Z",
-    "last_checked": "2026-12-28T04:19:35.912Z"
+    "last_checked": "2026-12-29T04:26:49.166Z"
   },
   {
     "protocol": "http",
@@ -29,12 +29,12 @@
     "port": 999,
     "url": "http://192.203.0.142:999",
     "anonymity": "anonymous",
-    "https": false,
-    "latency_ms": 2006,
-    "latency_median_ms": 2333.5,
-    "uptime_24h": 46.5,
-    "uptime_7d": 38.4,
-    "checks_7d": 787,
+    "https": true,
+    "latency_ms": 5284,
+    "latency_median_ms": 1925.5,
+    "uptime_24h": 28.2,
+    "uptime_7d": 36.6,
+    "checks_7d": 771,
     "exit_ip": "192.203.0.142",
     "exit_shared": 1,
     "country": "pr",
@@ -45,6 +45,6 @@
     "asn_org": "BOOM NET",
     "sources_count": 24,
     "first_seen": "2026-05-04T08:39:48.827Z",
-    "last_checked": "2026-12-28T04:22:03.280Z"
+    "last_checked": "2026-12-29T04:25:28.182Z"
   }
 ]

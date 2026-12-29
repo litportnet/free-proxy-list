@@ -6,10 +6,10 @@
     "url": "http://216.250.14.220:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 817,
-    "latency_median_ms": 819.5,
+    "latency_ms": 838,
+    "latency_median_ms": 832,
     "uptime_24h": 100,
-    "uptime_7d": 99.1,
+    "uptime_7d": 99.2,
     "checks_7d": 990,
     "exit_ip": "216.250.14.220",
     "exit_shared": 2,
@@ -21,7 +21,7 @@
     "asn_org": "State Company of Electro Communications Turkmentelecom",
     "sources_count": 1,
     "first_seen": "2026-11-29T18:15:50.547Z",
-    "last_checked": "2026-12-28T04:24:59.618Z"
+    "last_checked": "2026-12-29T04:21:51.791Z"
   },
   {
     "protocol": "socks5",
@@ -30,10 +30,10 @@
     "url": "socks5://216.250.14.220:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 9305,
-    "latency_median_ms": 9255.5,
-    "uptime_24h": 100,
-    "uptime_7d": 97.7,
+    "latency_ms": 9407,
+    "latency_median_ms": 9246.5,
+    "uptime_24h": 98.6,
+    "uptime_7d": 97.6,
     "checks_7d": 974,
     "exit_ip": "216.250.14.220",
     "exit_shared": 2,
@@ -45,6 +45,6 @@
     "asn_org": "State Company of Electro Communications Turkmentelecom",
     "sources_count": 2,
     "first_seen": "2026-12-08T04:02:07.571Z",
-    "last_checked": "2026-12-28T04:19:48.388Z"
+    "last_checked": "2026-12-29T04:25:52.059Z"
   }
 ]

@@ -1,16 +1,40 @@
 [
   {
     "protocol": "socks4",
+    "ip": "179.189.219.98",
+    "port": 4145,
+    "url": "socks4://179.189.219.98:4145",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1766,
+    "latency_median_ms": 750,
+    "uptime_24h": 47.3,
+    "uptime_7d": 52.6,
+    "checks_7d": 713,
+    "exit_ip": "179.189.219.98",
+    "exit_shared": 1,
+    "country": "py",
+    "region": "Asuncion",
+    "city": "Asunción",
+    "timezone": "America/Asuncion",
+    "asn": 28103,
+    "asn_org": "TECNOLOGIA EN ELECTRONICA E INFORMATICA SOCIEDAD ANONIMA (T.E.I.S.A)",
+    "sources_count": 14,
+    "first_seen": "2025-09-04T23:48:58.729Z",
+    "last_checked": "2026-12-29T04:29:55.355Z"
+  },
+  {
+    "protocol": "socks4",
     "ip": "190.104.143.94",
     "port": 4153,
     "url": "socks4://190.104.143.94:4153",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 4032,
-    "latency_median_ms": 2025,
-    "uptime_24h": 31.5,
-    "uptime_7d": 31.1,
-    "checks_7d": 620,
+    "latency_ms": 4013,
+    "latency_median_ms": 2988.5,
+    "uptime_24h": 30.8,
+    "uptime_7d": 31.5,
+    "checks_7d": 709,
     "exit_ip": "190.104.143.94",
     "exit_shared": 1,
     "country": "py",
@@ -21,6 +45,6 @@
     "asn_org": "Núcleo S.A.",
     "sources_count": 21,
     "first_seen": "2025-09-04T23:49:02.139Z",
-    "last_checked": "2026-12-28T04:18:44.074Z"
+    "last_checked": "2026-12-29T04:25:01.598Z"
   }
 ]

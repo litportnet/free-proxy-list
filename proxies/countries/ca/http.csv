@@ -1,6 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,40.177.65.8,80,http://40.177.65.8:80,elite,false,1326,319,100,100,1006,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-28T04:25:15.856Z
-http,70.38.101.182,40000,http://70.38.101.182:40000,elite,false,141,145,39.2,53.1,791,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",11,2026-11-20T22:24:26.050Z,2026-12-28T04:25:20.052Z
-http,148.113.202.99,3128,http://148.113.202.99:3128,anonymous,false,6800,6075,47.7,51.9,889,148.113.202.99,1,ca,Quebec,Beauharnois,America/Toronto,16276,OVH SAS,14,2026-07-06T09:10:05.787Z,2026-12-28T04:25:03.815Z
-http,81.90.158.110,3128,http://81.90.158.110:3128,elite,true,1058,1158,30.6,27.1,586,104.234.135.177,1,ca,Quebec,Montréal,America/Toronto,16276,OVH SAS,24,2026-08-17T10:57:40.545Z,2026-12-28T04:23:03.808Z
-http,209.97.204.2,8080,http://209.97.204.2:8080,anonymous,false,1017,4216.5,26.5,23.3,494,209.97.204.2,1,ca,British Columbia,Kelowna,America/Vancouver,912,Hut 8 Mining Corp.,18,2026-12-09T21:23:58.364Z,2026-12-28T04:27:46.379Z
+http,40.177.65.8,80,http://40.177.65.8:80,elite,false,276,292,100,100,1007,172.69.156.222,1,ca,Alberta,Calgary,America/Edmonton,13335,"Cloudflare, Inc.",6,2025-09-04T23:49:51.204Z,2026-12-29T04:25:31.285Z

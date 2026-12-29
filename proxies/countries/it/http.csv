@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,93.42.151.100,4443,http://93.42.151.100:4443,anonymous,false,9847,3641,43,37.3,646,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,10,2026-03-19T05:42:49.593Z,2026-12-28T04:18:39.402Z
-http,85.208.200.185,8081,http://85.208.200.185:8081,anonymous,false,4650,4127,12.5,15.8,367,195.36.23.57,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,24,2025-09-05T00:23:14.484Z,2026-12-28T04:25:35.881Z
+http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,543,568,79.1,49.1,159,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-29T04:25:08.936Z
+http,93.187.26.134,58080,http://93.187.26.134:58080,anonymous,true,3623,2621.5,16.2,11.5,182,93.187.26.134,1,it,Tuscany,Radicondoli,Europe/Rome,43960,Consorzio Terrecablate,24,2026-06-15T23:43:01.247Z,2026-12-29T04:23:07.868Z
+http,195.36.29.96,8080,http://195.36.29.96:8080,anonymous,true,1139,1139,100,,1,195.36.29.96,1,it,Piedmont,Lozzolo,Europe/Rome,44092,HAL Service SpA,1,2026-12-29T04:27:55.575Z,2026-12-29T04:28:08.463Z

@@ -1,6 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.133.213.86,8074,http://185.133.213.86:8074,anonymous,true,4648,2699.5,61.2,55.7,902,185.133.213.86,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",23,2026-01-11T19:16:30.748Z,2026-12-28T04:25:48.401Z
-socks4,154.18.220.190,5678,socks4://154.18.220.190:5678,elite,false,1335,1571.5,46.7,53,610,154.18.220.190,1,mm,Yangon,Yangon,Asia/Yangon,136975,Global Technology,10,2025-11-01T10:33:30.995Z,2026-12-28T04:19:15.132Z
-http,103.204.178.120,8080,http://103.204.178.120:8080,elite,true,2334,2398.5,47.8,49.6,746,103.204.178.122,1,mm,Mandalay Region,Mandalay,Asia/Yangon,151341,The Next Success,16,2026-12-13T15:11:18.798Z,2026-12-28T04:24:48.536Z
-http,204.157.171.42,8080,http://204.157.171.42:8080,anonymous,false,6101,5289,28.9,37.4,730,204.157.171.42,1,mm,Yangon,Yangon,Asia/Yangon,133524,"Global Technology Co., Ltd.",16,2026-11-30T05:21:41.307Z,2026-12-28T04:28:46.661Z
-http,103.27.118.138,8080,http://103.27.118.138:8080,anonymous,false,4502,1223.5,92.9,,42,103.27.118.138,1,mm,Yangon,Yangon,Asia/Yangon,58952,Frontiir Co. Ltd,17,2025-09-08T05:28:14.758Z,2026-12-28T04:22:42.152Z

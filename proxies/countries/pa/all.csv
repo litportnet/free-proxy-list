@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,190.218.74.74,1080,socks5://190.218.74.74:1080,elite,false,8043,3885,33.9,36.7,835,190.218.74.74,1,pa,Panamá,Panama City,America/Panama,18809,Cable Onda,15,2026-12-13T03:04:50.973Z,2026-12-29T04:22:27.689Z

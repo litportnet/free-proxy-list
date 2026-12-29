@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,159.148.146.65,5678,socks4://159.148.146.65:5678,elite,false,3707,3697,46.2,51.8,879,159.148.146.65,1,lv,Riga,Riga,Europe/Riga,2588,"SIA ""BITE Latvija""",22,2025-09-04T23:49:06.204Z,2026-12-28T04:18:28.812Z
-http,195.13.182.211,20612,http://195.13.182.211:20612,transparent,false,6649,3559.5,29.6,35.6,761,195.13.182.211,1,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,17,2026-12-21T09:49:38.341Z,2026-12-28T04:23:01.686Z
-socks4,31.170.18.1,4153,socks4://31.170.18.1:4153,elite,false,704,1681,21.4,23.1,468,31.170.19.149,1,lv,Riga,Riga,Europe/Riga,43513,Sia Nano IT,17,2026-09-26T16:53:21.650Z,2026-12-28T04:28:59.943Z

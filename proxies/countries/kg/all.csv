@@ -1,6 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,212.112.106.210,3128,http://212.112.106.210:3128,anonymous,true,2073,3109.5,71.8,71.8,103,212.112.106.210,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,10,2026-12-27T10:05:37.130Z,2026-12-28T04:25:39.541Z
-socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,true,4033,1529,54.8,60.6,965,212.112.106.210,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T16:21:18.679Z,2026-12-28T04:21:40.772Z
-http,212.112.98.248,3128,http://212.112.98.248:3128,anonymous,true,5203,3967,60.2,60.2,128,212.112.98.248,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,11,2026-12-27T05:02:56.250Z,2026-12-28T04:25:09.573Z
-socks5,80.72.180.122,1080,socks5://80.72.180.122:1080,elite,true,4399,3570,27.1,39.6,867,80.72.180.122,1,kg,Bishkek,Bishkek,Asia/Bishkek,12997,OJSC Kyrgyztelecom,21,2026-04-16T06:47:08.732Z,2026-12-28T04:23:06.455Z
-socks5,92.62.73.8,1080,socks5://92.62.73.8:1080,elite,false,2695,4196,28.1,31.3,613,92.62.73.8,1,kg,Chuy Region,Lebedinovka,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:42.281Z,2026-12-28T04:22:28.993Z
+socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,true,4026,4009,57.9,60.3,959,212.112.106.210,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T16:21:18.679Z,2026-12-29T04:23:14.587Z
+socks5,80.72.176.101,1080,socks5://80.72.176.101:1080,elite,false,4834,2762,30.8,35.1,632,80.72.176.101,1,kg,Bishkek,Bishkek,Asia/Bishkek,12997,OJSC Kyrgyztelecom,14,2026-12-23T13:16:43.048Z,2026-12-29T04:22:27.705Z
+socks5,212.112.113.67,1080,socks5://212.112.113.67:1080,elite,false,2269,1892.5,36.6,34.2,547,212.112.113.67,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-29T04:30:10.684Z
+http,178.217.168.164,55443,http://178.217.168.164:55443,elite,true,2124,4826,17.5,31.9,567,178.217.168.164,1,kg,Bishkek,Bishkek,Asia/Bishkek,197119,KRENA - Kyrgyz research and education network association,26,2025-12-24T20:54:24.318Z,2026-12-29T04:21:39.444Z

@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,188.164.218.209,8080,http://188.164.218.209:8080,anonymous,true,8803,2815,24.1,26.5,694,188.164.218.209,1,al,Tirana,Tirana,Europe/Tirane,21183,Vodafone Albania Sh.A.,22,2026-05-22T22:29:25.800Z,2026-12-28T04:22:29.520Z
+http,79.106.165.246,8989,http://79.106.165.246:8989,anonymous,false,3678,4212,16.7,23.4,487,79.106.165.246,1,al,Durrës County,Durrës,Europe/Tirane,42313,ONE ALBANIA SH.A.,25,2025-09-05T20:06:35.092Z,2026-12-29T04:25:56.749Z

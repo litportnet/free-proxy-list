@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,46.99.132.148,1080,socks5://46.99.132.148:1080,elite,false,957,3113.5,36.2,46.8,624,46.99.132.148,1,xk,Pristina,Pristina,Europe/Belgrade,21246,IPKO Telecommunications LLC,15,2026-12-23T07:13:27.186Z,2026-12-28T04:23:38.022Z

@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.38.130.154,1080,socks5://102.38.130.154:1080,elite,true,2465,2950,45.4,40.5,252,102.38.130.154,1,bj,Littoral,Cotonou,Africa/Porto-Novo,37090,ISOCEL SA,15,2026-12-27T05:02:56.250Z,2026-12-29T04:24:14.773Z
+http,41.216.57.75,8080,http://41.216.57.75:8080,anonymous,false,4166,4760,14.8,22.8,473,41.216.57.75,1,bj,Atlantique,Abomey-Calavi,Africa/Porto-Novo,28683,SOCIETE BENINOISE D'INFRASTRUCTURES NUMERIQUES,25,2026-06-30T11:42:54.719Z,2026-12-29T04:27:31.702Z
