@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "204.157.171.42",
+    "port": 8080,
+    "url": "http://204.157.171.42:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 9529,
+    "latency_median_ms": 2640.5,
+    "uptime_24h": 20,
+    "uptime_7d": 38.2,
+    "checks_7d": 704,
+    "exit_ip": "204.157.171.42",
+    "exit_shared": 1,
+    "country": "mm",
+    "region": "Yangon",
+    "city": "Yangon",
+    "timezone": "Asia/Yangon",
+    "asn": 133524,
+    "asn_org": "Global Technology Co., Ltd.",
+    "sources_count": 16,
+    "first_seen": "2026-11-30T05:21:41.307Z",
+    "last_checked": "2026-12-30T04:31:44.230Z"
+  }
+]

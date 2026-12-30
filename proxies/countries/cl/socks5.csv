@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,164.77.99.83,1080,socks5://164.77.99.83:1080,elite,true,4331,3164,61.4,34.1,126,164.77.99.82,1,cl,Santiago Metropolitan,Santiago,America/Santiago,27651,ENTEL CHILE S.A.,14,2026-02-15T12:58:09.104Z,2026-12-29T04:24:52.202Z
+socks5,164.77.99.83,1080,socks5://164.77.99.83:1080,elite,true,7566,1817.5,36.9,36.2,232,164.77.99.82,2,cl,Santiago Metropolitan,Santiago,America/Santiago,27651,ENTEL CHILE S.A.,15,2026-02-15T12:58:09.104Z,2026-12-30T04:27:35.386Z

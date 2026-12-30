@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,89.47.171.62,1080,socks5://89.47.171.62:1080,elite,true,3074,4035.5,38.4,36.6,484,89.47.171.62,1,pl,Kujawsko-Pomorskie,Włocławek,Europe/Warsaw,199451,NET-SPACE Dariusz Zielinski,15,2026-12-25T05:37:59.413Z,2026-12-29T04:24:03.392Z

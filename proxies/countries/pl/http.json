@@ -1,16 +1,40 @@
 [
   {
     "protocol": "http",
+    "ip": "141.101.90.106",
+    "port": 80,
+    "url": "http://141.101.90.106:80",
+    "anonymity": "transparent",
+    "https": false,
+    "latency_ms": 517,
+    "latency_median_ms": 520.5,
+    "uptime_24h": 100,
+    "uptime_7d": 100,
+    "checks_7d": 1006,
+    "exit_ip": "162.158.102.127",
+    "exit_shared": 1,
+    "country": "pl",
+    "region": "Mazovia",
+    "city": "Warsaw",
+    "timezone": "Europe/Warsaw",
+    "asn": 13335,
+    "asn_org": "Cloudflare, Inc.",
+    "sources_count": 6,
+    "first_seen": "2025-09-27T18:23:26.219Z",
+    "last_checked": "2026-12-30T04:23:31.112Z"
+  },
+  {
+    "protocol": "http",
     "ip": "83.168.74.163",
     "port": 8080,
     "url": "http://83.168.74.163:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 513,
-    "latency_median_ms": 527,
-    "uptime_24h": 100,
-    "uptime_7d": 98.5,
-    "checks_7d": 1005,
+    "latency_ms": 549,
+    "latency_median_ms": 524,
+    "uptime_24h": 99.3,
+    "uptime_7d": 99.1,
+    "checks_7d": 1006,
     "exit_ip": "83.168.74.163",
     "exit_shared": 1,
     "country": "pl",
@@ -21,7 +45,7 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-10T19:34:21.897Z",
-    "last_checked": "2026-12-29T04:26:03.071Z"
+    "last_checked": "2026-12-30T04:22:59.523Z"
   },
   {
     "protocol": "http",
@@ -30,11 +54,11 @@
     "url": "http://79.110.202.131:8081",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 539,
-    "latency_median_ms": 538.5,
+    "latency_ms": 545,
+    "latency_median_ms": 544.5,
     "uptime_24h": 100,
-    "uptime_7d": 74.3,
-    "checks_7d": 187,
+    "uptime_7d": 90,
+    "checks_7d": 291,
     "exit_ip": "79.110.202.131",
     "exit_shared": 1,
     "country": "pl",
@@ -45,6 +69,6 @@
     "asn_org": "Korbank S. A.",
     "sources_count": 8,
     "first_seen": "2025-09-05T23:19:57.295Z",
-    "last_checked": "2026-12-29T04:25:41.182Z"
+    "last_checked": "2026-12-30T04:31:05.843Z"
   }
 ]

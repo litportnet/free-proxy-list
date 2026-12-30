@@ -1,4 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,37.110.147.13,80,http://37.110.147.13:80,elite,false,598,583.5,49.2,44.1,864,37.110.147.13,1,ru,Moscow,Moscow,Europe/Moscow,42610,OJSC National Cable Networks,7,2025-12-07T02:42:24.659Z,2026-12-29T04:24:50.129Z
-http,212.41.0.183,58080,http://212.41.0.183:58080,anonymous,false,8556,4390.5,30.8,37.2,769,212.41.0.183,1,ru,Moscow,Moscow,Europe/Moscow,50340,JSC Selectel,19,2026-10-02T03:55:45.483Z,2026-12-29T04:23:11.993Z
-http,45.8.88.156,8095,http://45.8.88.156:8095,anonymous,false,691,3939,18.1,19.8,383,45.8.88.156,1,ru,Voronezh Oblast,Voronezh,Europe/Moscow,43991,Voronezh Telecom LLC,19,2026-09-30T17:44:17.451Z,2026-12-29T04:23:06.840Z
+http,185.224.11.59,8080,http://185.224.11.59:8080,elite,false,610,615.5,88.7,89.6,1001,185.224.11.59,1,ru,Samara Oblast,Samara,Europe/Samara,35032,"LLC SIP ""NIS""",5,2026-10-23T21:29:58.043Z,2026-12-30T04:23:52.372Z
+http,217.198.9.120,80,http://217.198.9.120:80,elite,false,895,898,60.6,87.6,994,217.198.9.120,1,ru,Moscow,Moscow,Europe/Moscow,9123,"JSC ""TIMEWEB""",13,2026-12-21T08:49:19.791Z,2026-12-30T04:30:07.304Z
+http,178.140.3.161,5678,http://178.140.3.161:5678,elite,false,1971,2220,81,74.7,977,178.140.3.161,1,ru,Moscow,Moscow,Europe/Moscow,42610,OJSC National Cable Networks,8,2025-11-27T23:45:45.355Z,2026-12-30T04:30:56.321Z
+http,176.106.241.50,80,http://176.106.241.50:80,elite,false,565,571.5,46.2,49.9,909,176.106.241.50,1,ru,Moscow Oblast,Mytishchi,Europe/Moscow,57712,NPF SOFTVIDEO Ltd.,7,2025-12-07T02:42:24.610Z,2026-12-30T04:25:37.931Z
+http,93.171.157.249,8080,http://93.171.157.249:8080,elite,false,722,778,41.1,43.3,686,93.171.157.249,1,ru,Moscow,Moscow,Europe/Moscow,51214,Vikscom Ltd.,8,2025-09-10T23:05:30.838Z,2026-12-30T04:25:05.637Z

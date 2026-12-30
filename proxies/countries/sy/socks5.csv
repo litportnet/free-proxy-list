@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,178.253.99.68,1080,socks5://178.253.99.68:1080,elite,false,2578,4061,46.9,47.6,920,178.253.99.68,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,15,2026-12-08T12:06:22.652Z,2026-12-30T04:30:03.080Z
+socks5,178.253.103.255,1080,socks5://178.253.103.255:1080,elite,true,8282,4162.5,42.5,46.6,820,178.253.103.255,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,14,2026-12-08T11:05:55.666Z,2026-12-30T04:25:59.275Z
+socks5,178.253.99.53,1080,socks5://178.253.99.53:1080,elite,true,2164,2466,30.3,41.5,857,178.253.99.53,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,15,2026-12-08T11:05:55.666Z,2026-12-30T04:26:55.709Z
+socks5,201.4.65.79,46266,socks5://201.4.65.79:46266,elite,false,2114,4078,28.6,31.4,730,191.44.71.166,1,sy,Idlib,Ad Dānā,Asia/Damascus,216472,High Speed For Internet Services L.L.C,16,2026-11-26T19:38:47.372Z,2026-12-30T04:25:51.426Z

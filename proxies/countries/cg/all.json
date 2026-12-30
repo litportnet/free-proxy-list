@@ -1,16 +1,16 @@
 [
   {
     "protocol": "socks4",
-    "ip": "102.64.117.254",
+    "ip": "102.64.116.121",
     "port": 4145,
-    "url": "socks4://102.64.117.254:4145",
+    "url": "socks4://102.64.116.121:4145",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 4107,
-    "latency_median_ms": 4081,
-    "uptime_24h": 30.8,
-    "uptime_7d": 25.6,
-    "checks_7d": 718,
+    "latency_ms": 4097,
+    "latency_median_ms": 2072.5,
+    "uptime_24h": 25.3,
+    "uptime_7d": 25.2,
+    "checks_7d": 666,
     "exit_ip": "102.129.89.170",
     "exit_shared": 1,
     "country": "cg",
@@ -19,8 +19,8 @@
     "timezone": "Africa/Brazzaville",
     "asn": 37451,
     "asn_org": "CONGO TELECOM",
-    "sources_count": 12,
-    "first_seen": "2025-09-05T20:06:38.018Z",
-    "last_checked": "2026-12-29T04:24:38.192Z"
+    "sources_count": 13,
+    "first_seen": "2026-05-24T19:53:48.324Z",
+    "last_checked": "2026-12-30T04:28:39.228Z"
   }
 ]

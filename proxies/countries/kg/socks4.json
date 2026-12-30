@@ -5,14 +5,14 @@
     "port": 1080,
     "url": "socks4://212.112.106.210:1080",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 4026,
-    "latency_median_ms": 4009,
-    "uptime_24h": 57.9,
-    "uptime_7d": 60.3,
-    "checks_7d": 959,
+    "https": false,
+    "latency_ms": 994,
+    "latency_median_ms": 995.5,
+    "uptime_24h": 64.8,
+    "uptime_7d": 61,
+    "checks_7d": 958,
     "exit_ip": "212.112.106.210",
-    "exit_shared": 1,
+    "exit_shared": 2,
     "country": "kg",
     "region": "Bishkek",
     "city": "Bishkek",
@@ -21,6 +21,6 @@
     "asn_org": "AKNET Ltd.",
     "sources_count": 15,
     "first_seen": "2026-12-09T16:21:18.679Z",
-    "last_checked": "2026-12-29T04:23:14.587Z"
+    "last_checked": "2026-12-30T04:27:04.129Z"
   }
 ]

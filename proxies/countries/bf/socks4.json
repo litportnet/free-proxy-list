@@ -5,12 +5,12 @@
     "port": 37259,
     "url": "socks4://41.223.234.116:37259",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 8211,
-    "latency_median_ms": 2864,
-    "uptime_24h": 73.6,
-    "uptime_7d": 63,
-    "checks_7d": 924,
+    "https": true,
+    "latency_ms": 4136,
+    "latency_median_ms": 2210.5,
+    "uptime_24h": 66.9,
+    "uptime_7d": 63.2,
+    "checks_7d": 923,
     "exit_ip": "41.223.234.116",
     "exit_shared": 1,
     "country": "bf",
@@ -21,6 +21,6 @@
     "asn_org": "Sancfis Faso SA",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:48:59.587Z",
-    "last_checked": "2026-12-29T04:23:07.356Z"
+    "last_checked": "2026-12-30T04:24:06.361Z"
   }
 ]

@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,221.225.48.125,8989,socks5://221.225.48.125:8989,elite,true,1441,2462,11.1,7.4,68,221.225.48.125,1,cn,Jiangsu,Nanjing,Asia/Shanghai,140292,CHINATELECOM Jiangsu province Suzhou 5G network,8,2026-05-07T14:13:03.639Z,2026-12-29T04:26:58.995Z

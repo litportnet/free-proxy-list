@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks5://80.72.176.101:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 4834,
-    "latency_median_ms": 2762,
-    "uptime_24h": 30.8,
-    "uptime_7d": 35.1,
-    "checks_7d": 632,
+    "https": true,
+    "latency_ms": 1601,
+    "latency_median_ms": 2522.5,
+    "uptime_24h": 28.2,
+    "uptime_7d": 34.4,
+    "checks_7d": 703,
     "exit_ip": "80.72.176.101",
     "exit_shared": 1,
     "country": "kg",
@@ -21,7 +21,7 @@
     "asn_org": "OJSC Kyrgyztelecom",
     "sources_count": 14,
     "first_seen": "2026-12-23T13:16:43.048Z",
-    "last_checked": "2026-12-29T04:22:27.705Z"
+    "last_checked": "2026-12-30T04:28:58.301Z"
   },
   {
     "protocol": "socks5",
@@ -30,11 +30,11 @@
     "url": "socks5://212.112.113.67:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 2269,
-    "latency_median_ms": 1892.5,
-    "uptime_24h": 36.6,
-    "uptime_7d": 34.2,
-    "checks_7d": 547,
+    "latency_ms": 4189,
+    "latency_median_ms": 4872,
+    "uptime_24h": 23.1,
+    "uptime_7d": 31.7,
+    "checks_7d": 492,
     "exit_ip": "212.112.113.67",
     "exit_shared": 1,
     "country": "kg",
@@ -45,6 +45,6 @@
     "asn_org": "AKNET Ltd.",
     "sources_count": 15,
     "first_seen": "2026-12-08T02:01:08.166Z",
-    "last_checked": "2026-12-29T04:30:10.684Z"
+    "last_checked": "2026-12-30T04:22:36.202Z"
   }
 ]

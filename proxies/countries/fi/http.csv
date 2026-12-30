@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.221.142.205,80,http://77.221.142.205:80,elite,false,647,590.5,100,99.9,1007,162.158.238.63,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2026-12-29T04:28:33.475Z
-http,31.76.89.26,8080,http://31.76.89.26:8080,anonymous,true,4661,2212.5,79.6,80.7,155,31.76.89.26,1,fi,Uusimaa,Helsinki,Europe/Helsinki,213877,U1 DIGITAL SERVICES LTD,5,2026-12-28T02:14:07.350Z,2026-12-29T04:24:28.312Z
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,630,604.5,100,100,1007,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2026-12-30T04:30:15.713Z
+http,31.76.89.26,8080,http://31.76.89.26:8080,anonymous,true,6484,556.5,74.7,77.8,297,31.76.89.26,1,fi,Uusimaa,Helsinki,Europe/Helsinki,213877,U1 DIGITAL SERVICES LTD,8,2026-12-28T02:14:07.350Z,2026-12-30T04:31:20.584Z
+http,204.168.225.55,8888,http://204.168.225.55:8888,elite,false,1586,1204,22.2,9.1,99,104.28.222.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",25,2026-07-05T22:00:26.276Z,2026-12-30T04:32:32.004Z

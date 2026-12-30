@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.232.249.209,40001,socks4://46.232.249.209:40001,elite,true,688,670.5,60.6,64.2,940,104.28.193.120,2,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-20T00:41:14.743Z,2026-12-29T04:22:16.481Z
-socks4,193.158.12.140,4153,socks4://193.158.12.140:4153,elite,false,572,599,60.1,61,974,193.158.12.140,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,13,2025-09-05T20:06:32.865Z,2026-12-29T04:26:21.088Z
-socks4,178.18.147.109,9050,socks4://178.18.147.109:9050,elite,false,6756,6690.5,12,13.7,226,185.220.100.241,1,de,Bavaria,Nuremberg,Europe/Berlin,205100,F3 Netze e.V.,22,2026-07-21T06:10:57.882Z,2026-12-29T04:21:57.458Z
+socks4,46.232.249.209,40001,socks4://46.232.249.209:40001,elite,true,622,657.5,63.8,66,964,104.28.193.120,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-20T00:41:14.743Z,2026-12-30T04:25:49.339Z
+socks4,193.158.12.141,4153,socks4://193.158.12.141:4153,elite,true,581,583,52.5,58.1,962,193.158.12.141,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,21,2026-08-09T00:08:37.800Z,2026-12-30T04:28:55.629Z
+socks4,5.78.181.0,9052,socks4://5.78.181.0:9052,elite,true,1154,1509,58.6,32.7,587,102.206.48.251,1,de,Hesse,Frankfurt am Main,Europe/Berlin,211619,MAXKO d.o.o.,13,2026-11-11T06:22:09.599Z,2026-12-30T04:25:59.798Z

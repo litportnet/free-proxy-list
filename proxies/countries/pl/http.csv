@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,513,527,100,98.5,1005,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-29T04:26:03.071Z
-http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,539,538.5,100,74.3,187,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-29T04:25:41.182Z
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,517,520.5,100,100,1006,162.158.102.127,1,pl,Mazovia,Warsaw,Europe/Warsaw,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2026-12-30T04:23:31.112Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,549,524,99.3,99.1,1006,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2026-12-30T04:22:59.523Z
+http,79.110.202.131,8081,http://79.110.202.131:8081,elite,false,545,544.5,100,90,291,79.110.202.131,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-05T23:19:57.295Z,2026-12-30T04:31:05.843Z

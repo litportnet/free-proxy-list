@@ -1,6 +1,6 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,809,830.5,100,100,1007,104.22.127.45,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-29T04:27:03.733Z
-http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,816,856.5,100,100,1003,172.68.210.152,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-29T04:22:07.727Z
-http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,880,831,100,100,1007,162.158.164.148,1,au,Queensland,Brisbane,Australia/Brisbane,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-29T04:26:38.770Z
-http,210.8.69.106,808,http://210.8.69.106:808,elite,false,1375,2021,90,96.3,619,210.8.69.106,1,au,South Australia,Adelaide,Australia/Adelaide,7600,Escape.net,18,2026-12-24T19:32:38.426Z,2026-12-29T04:24:40.781Z
-http,180.181.215.232,3128,http://180.181.215.232:3128,anonymous,false,3925,4215,19,29,684,180.181.215.232,1,au,Queensland,Brisbane,Australia/Brisbane,4764,Aussie Fibre Pty Ltd,22,2026-05-20T21:13:51.425Z,2026-12-29T04:24:53.262Z
+http,172.65.90.0,80,http://172.65.90.0:80,transparent,false,812,821,100,100,1008,172.68.210.152,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.119Z,2026-12-30T04:26:38.450Z
+http,172.65.90.3,80,http://172.65.90.3:80,transparent,false,826,866,100,100,1009,108.162.249.88,1,au,New South Wales,Sydney,Australia/Sydney,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:05.059Z,2026-12-30T04:27:39.082Z
+http,172.65.90.2,80,http://172.65.90.2:80,transparent,false,861,857,100,100,1001,162.158.164.148,1,au,Queensland,Brisbane,Australia/Brisbane,13335,"Cloudflare, Inc.",6,2025-09-04T23:50:07.571Z,2026-12-30T04:31:05.849Z
+http,210.8.69.106,808,http://210.8.69.106:808,elite,true,1508,1521.5,81.3,93.5,757,210.8.69.106,1,au,South Australia,Adelaide,Australia/Adelaide,7600,Escape.net,18,2026-12-24T19:32:38.426Z,2026-12-30T04:23:58.073Z
+http,38.9.2.64,8080,http://38.9.2.64:8080,anonymous,true,935,3052,30.5,40.4,549,38.9.2.64,1,au,Victoria,Melbourne,Australia/Melbourne,56087,URL Networks,18,2026-12-24T14:29:59.717Z,2026-12-30T04:28:50.327Z

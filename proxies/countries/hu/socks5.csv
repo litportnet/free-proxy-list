@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,194.149.40.178,1080,socks5://194.149.40.178:1080,elite,false,8464,4276.5,29.7,29.7,74,194.149.40.178,1,hu,Somogy County,Kaposvár,Europe/Budapest,5483,Magyar Telekom Plc.,9,2026-12-28T11:18:54.295Z,2026-12-29T04:27:08.408Z
+socks5,185.47.162.118,1080,socks5://185.47.162.118:1080,elite,false,3736,2759,35.9,41.8,904,185.47.162.118,1,hu,Bács-Kiskun,Baja,Europe/Budapest,47169,Pro-M Zrt.,15,2026-12-17T04:56:22.033Z,2026-12-30T04:26:38.980Z

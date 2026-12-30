@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,192.203.0.142,999,http://192.203.0.142:999,anonymous,true,5284,1925.5,28.2,36.6,771,192.203.0.142,1,pr,Caguas,Caguas,America/Puerto_Rico,63393,BOOM NET,24,2026-05-04T08:39:48.827Z,2026-12-29T04:25:28.182Z
+http,67.206.213.202,3120,http://67.206.213.202:3120,anonymous,false,2517,2230.5,31.7,36.1,640,67.206.213.202,2,pr,Barranquitas,Barranquitas,America/Puerto_Rico,11992,Liberty Mobile Puerto Rico Inc.,23,2025-09-05T00:23:48.169Z,2026-12-30T04:31:36.852Z

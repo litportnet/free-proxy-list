@@ -1,17 +1,17 @@
 [
   {
     "protocol": "http",
-    "ip": "196.1.97.198",
+    "ip": "196.1.93.10",
     "port": 80,
-    "url": "http://196.1.97.198:80",
+    "url": "http://196.1.93.10:80",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 6354,
-    "latency_median_ms": 3055,
-    "uptime_24h": 85.8,
-    "uptime_7d": 86.1,
-    "checks_7d": 991,
-    "exit_ip": "196.1.97.198",
+    "latency_ms": 8173,
+    "latency_median_ms": 802,
+    "uptime_24h": 68.6,
+    "uptime_7d": 75.2,
+    "checks_7d": 982,
+    "exit_ip": "196.1.93.10",
     "exit_shared": 1,
     "country": "sn",
     "region": "Dakar",
@@ -19,8 +19,8 @@
     "timezone": "Africa/Dakar",
     "asn": 329407,
     "asn_org": "Universite Cheikh Anta DIOP de DAKAR",
-    "sources_count": 19,
-    "first_seen": "2025-12-06T18:03:11.613Z",
-    "last_checked": "2026-12-29T04:30:03.143Z"
+    "sources_count": 11,
+    "first_seen": "2025-09-04T23:49:29.089Z",
+    "last_checked": "2026-12-30T04:30:20.473Z"
   }
 ]

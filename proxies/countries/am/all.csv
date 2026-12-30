@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,217.113.31.78,1080,socks5://217.113.31.78:1080,elite,true,4171,3206,39.2,42.2,635,217.113.31.78,1,am,Gegharkunik,Martuni,Asia/Yerevan,210147,ISP SUPPORT LLC,15,2026-12-24T20:33:11.682Z,2026-12-30T04:30:24.689Z
+http,45.133.107.128,81,http://45.133.107.128:81,anonymous,false,1846,3732.5,25.7,22.2,333,45.133.107.238,1,am,Yerevan,Yerevan,Asia/Yerevan,216086,ART-NET LLC,21,2026-09-16T17:25:31.374Z,2026-12-30T04:29:29.979Z

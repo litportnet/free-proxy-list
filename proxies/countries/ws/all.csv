@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,182.50.168.171,1080,socks5://182.50.168.171:1080,elite,false,8741,3825,42.9,,7,182.50.168.171,1,ws,Tuamasaga,Apia,Pacific/Apia,38800,Digicel Samoa Ltd,4,2026-12-29T03:27:17.791Z,2026-12-29T04:30:03.183Z

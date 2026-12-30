@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,3650,2673.5,54.7,53.5,938,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-29T04:23:21.344Z
+socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,false,597,605,55.7,56.3,978,46.21.186.252,1,it,Lombardy,Treviolo,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2026-12-30T04:26:59.396Z
+socks4,5.95.121.180,4153,socks4://5.95.121.180:4153,elite,false,1680,1679.5,44.6,51.5,911,5.95.121.180,1,it,Campania,Sorrento,Europe/Rome,30722,Fastweb SpA,13,2025-09-05T20:05:42.438Z,2026-12-30T04:30:06.271Z
+socks4,84.247.236.86,48293,socks4://84.247.236.86:48293,elite,true,3637,1607,27.7,22,404,84.247.236.86,1,it,Trentino-Alto Adige,Canazei,Europe/Rome,31263,MYNET S.R.L.,13,2025-09-06T05:36:00.631Z,2026-12-30T04:27:17.377Z

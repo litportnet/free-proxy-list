@@ -5,12 +5,12 @@
     "port": 4153,
     "url": "socks4://212.31.100.138:4153",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 776,
-    "latency_median_ms": 756,
-    "uptime_24h": 71.6,
-    "uptime_7d": 74,
-    "checks_7d": 993,
+    "https": true,
+    "latency_ms": 755,
+    "latency_median_ms": 761.5,
+    "uptime_24h": 63.6,
+    "uptime_7d": 70.6,
+    "checks_7d": 991,
     "exit_ip": "212.31.100.138",
     "exit_shared": 1,
     "country": "cy",
@@ -21,6 +21,6 @@
     "asn_org": "Cyprus Telecommunications Authority",
     "sources_count": 13,
     "first_seen": "2025-09-04T23:48:59.836Z",
-    "last_checked": "2026-12-29T04:29:48.010Z"
+    "last_checked": "2026-12-30T04:28:20.752Z"
   }
 ]

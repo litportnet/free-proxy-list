@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "94.70.148.177",
+    "port": 8080,
+    "url": "http://94.70.148.177:8080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2496,
+    "latency_median_ms": 2879.5,
+    "uptime_24h": 20,
+    "uptime_7d": 18.8,
+    "checks_7d": 218,
+    "exit_ip": "62.103.138.76",
+    "exit_shared": 1,
+    "country": "gr",
+    "region": "Attica",
+    "city": "Athens",
+    "timezone": "Europe/Athens",
+    "asn": 6799,
+    "asn_org": "Ote SA (Hellenic Telecommunications Organisation)",
+    "sources_count": 18,
+    "first_seen": "2026-05-20T21:13:09.344Z",
+    "last_checked": "2026-12-30T04:24:03.272Z"
+  }
+]

@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks4",
-    "ip": "102.38.9.242",
+    "ip": "102.38.6.151",
     "port": 1080,
-    "url": "socks4://102.38.9.242:1080",
+    "url": "socks4://102.38.6.151:1080",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 1003,
-    "latency_median_ms": 929.5,
-    "uptime_24h": 57.1,
-    "uptime_7d": 62.2,
-    "checks_7d": 927,
-    "exit_ip": "102.38.9.242",
+    "latency_ms": 739,
+    "latency_median_ms": 731.5,
+    "uptime_24h": 62.9,
+    "uptime_7d": 70.2,
+    "checks_7d": 979,
+    "exit_ip": "102.38.6.135",
     "exit_shared": 1,
     "country": "ly",
     "region": "Tripoli",
@@ -20,8 +20,8 @@
     "asn": 328539,
     "asn_org": "Giga for Telecommunication and Technology Limited",
     "sources_count": 14,
-    "first_seen": "2026-12-10T02:26:37.276Z",
-    "last_checked": "2026-12-29T04:24:37.676Z"
+    "first_seen": "2026-12-10T02:26:38.058Z",
+    "last_checked": "2026-12-30T04:28:52.458Z"
   },
   {
     "protocol": "socks4",
@@ -29,12 +29,12 @@
     "port": 1080,
     "url": "socks4://102.38.24.77:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 831,
-    "latency_median_ms": 2570.5,
-    "uptime_24h": 31.6,
-    "uptime_7d": 50.9,
-    "checks_7d": 859,
+    "https": true,
+    "latency_ms": 1770,
+    "latency_median_ms": 1388.5,
+    "uptime_24h": 36.8,
+    "uptime_7d": 49.4,
+    "checks_7d": 862,
     "exit_ip": "102.38.24.77",
     "exit_shared": 1,
     "country": "ly",
@@ -45,6 +45,6 @@
     "asn_org": "Giga for Telecommunication and Technology Limited",
     "sources_count": 14,
     "first_seen": "2026-12-10T00:25:34.505Z",
-    "last_checked": "2026-12-29T04:29:55.884Z"
+    "last_checked": "2026-12-30T04:29:22.562Z"
   }
 ]

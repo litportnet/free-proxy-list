@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,788,543.5,99.3,98.1,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-29T04:27:34.811Z
-http,82.69.119.68,49200,http://82.69.119.68:49200,elite,false,1586,1553.5,31.3,58.3,734,82.69.119.68,1,gb,England,Rochdale,Europe/London,13037,Zen Internet Ltd,16,2025-10-03T21:41:53.577Z,2026-12-29T04:24:07.544Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,418,555,100,98.6,1000,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2026-12-30T04:25:30.599Z
+http,158.220.93.104,3128,http://158.220.93.104:3128,anonymous,true,458,479,92.8,51.6,124,158.220.93.104,1,gb,England,Portsmouth,Europe/London,51167,Contabo GmbH,13,2026-08-31T04:09:06.759Z,2026-12-30T04:23:07.349Z
+http,34.105.252.3,3128,http://34.105.252.3:3128,anonymous,true,406,408,50,45.7,900,34.105.164.240,1,gb,England,London,Europe/London,396982,Google LLC,18,2026-10-09T17:31:07.709Z,2026-12-30T04:27:59.125Z
+http,167.99.3.26,5786,http://167.99.3.26:5786,elite,false,473,740,15.4,4.8,62,109.121.43.253,1,gb,England,London,Europe/London,25369,Hydra Communications Ltd,12,2026-11-07T14:35:54.073Z,2026-12-30T04:28:12.795Z

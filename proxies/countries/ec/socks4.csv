@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.57.131.158,1080,socks4://190.57.131.158:1080,elite,true,3590,1589.5,67.4,66.4,966,190.57.131.158,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,14,2025-09-04T23:49:02.892Z,2026-12-29T04:26:08.162Z
+socks4,45.238.57.1,3629,socks4://45.238.57.1:3629,elite,true,501,496,63.1,73.8,992,45.238.57.1,1,ec,Guayas,Guayaquil,America/Guayaquil,266834,INSTALACION DE SISTEMAS EN REDES INSYSRED S.A.,14,2025-09-04T23:49:13.193Z,2026-12-30T04:27:19.468Z
+socks4,190.57.131.158,1080,socks4://190.57.131.158:1080,elite,true,542,556,64.7,66.9,960,190.57.131.158,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,14,2025-09-04T23:49:02.892Z,2026-12-30T04:24:59.865Z
+socks4,181.113.59.188,33333,socks4://181.113.59.188:33333,elite,false,1580,1619.5,25.6,14.6,280,181.113.59.186,1,ec,Pichincha,Quito,America/Guayaquil,28006,CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP,12,2025-09-07T02:43:09.022Z,2026-12-30T04:30:05.213Z

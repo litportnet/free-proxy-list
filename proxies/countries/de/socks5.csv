@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,46.232.249.209,40001,socks5://46.232.249.209:40001,elite,true,729,792.5,61,64.6,970,104.28.193.120,2,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-19T22:40:13.134Z,2026-12-29T04:22:32.897Z
-socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,true,1542,1917,73.8,64,887,104.28.207.218,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2026-12-29T04:29:47.861Z
-socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,960,1920,32.5,48.6,861,5.230.245.2,1,de,Hesse,Frankfurt am Main,Europe/Berlin,12586,GHOSTnet GmbH,20,2026-07-31T19:22:14.557Z,2026-12-29T04:29:37.617Z
+socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,true,843,798,71.7,68.1,887,104.28.207.220,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2026-12-30T04:31:01.630Z
+socks5,46.232.249.209,40001,socks5://46.232.249.209:40001,elite,false,731,746,65.3,66.7,976,104.28.225.122,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-19T22:40:13.134Z,2026-12-30T04:27:42.764Z
+socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,1117,1615.5,63.6,50.1,868,77.37.65.185,1,de,Hesse,Frankfurt am Main,Europe/Berlin,46475,"Limestone Networks, Inc.",20,2026-07-31T19:22:14.557Z,2026-12-30T04:28:50.344Z

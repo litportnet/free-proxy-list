@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,41.222.187.181,1080,socks5://41.222.187.181:1080,elite,true,5761,2933,38.4,41.7,497,41.222.187.181,1,mw,Central Region,Lilongwe,Africa/Blantyre,37294,TELEKOM NETWORKS MALAWI LTD,15,2026-12-25T03:36:55.821Z,2026-12-29T04:26:27.819Z
-socks5,216.234.216.39,1080,socks5://216.234.216.39:1080,elite,true,9710,3371,19.1,22.4,559,216.234.216.39,1,mw,Central Region,Lilongwe,Africa/Blantyre,14593,Space Exploration Technologies Corporation,15,2026-11-21T02:26:33.608Z,2026-12-29T04:23:19.267Z

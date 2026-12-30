@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "103.124.97.12",
+    "port": 8080,
+    "url": "http://103.124.97.12:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 1725,
+    "latency_median_ms": 3241,
+    "uptime_24h": 21.1,
+    "uptime_7d": 37,
+    "checks_7d": 740,
+    "exit_ip": "103.124.97.12",
+    "exit_shared": 1,
+    "country": "np",
+    "region": "Gandaki Pradesh",
+    "city": "Pokhara",
+    "timezone": "Asia/Kathmandu",
+    "asn": 138388,
+    "asn_org": "Pokhara Internet Pvt. Ltd.",
+    "sources_count": 15,
+    "first_seen": "2025-09-06T05:35:00.724Z",
+    "last_checked": "2026-12-30T04:31:37.926Z"
+  }
+]

@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,179.189.219.98,4145,socks4://179.189.219.98:4145,elite,false,1766,750,47.3,52.6,713,179.189.219.98,1,py,Asuncion,Asunción,America/Asuncion,28103,TECNOLOGIA EN ELECTRONICA E INFORMATICA SOCIEDAD ANONIMA (T.E.I.S.A),14,2025-09-04T23:48:58.729Z,2026-12-29T04:29:55.355Z
-socks4,190.104.143.94,4153,socks4://190.104.143.94:4153,elite,false,4013,2988.5,30.8,31.5,709,190.104.143.94,1,py,Asuncion,Asunción,America/Asuncion,27895,Núcleo S.A.,21,2025-09-04T23:49:02.139Z,2026-12-29T04:25:01.598Z

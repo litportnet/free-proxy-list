@@ -6,8 +6,8 @@
     "url": "http://103.99.175.54:8080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 1149,
-    "latency_median_ms": 1163.5,
+    "latency_ms": 1204,
+    "latency_median_ms": 1183,
     "uptime_24h": 93.8,
     "uptime_7d": 92.9,
     "checks_7d": 1003,
@@ -21,6 +21,6 @@
     "asn_org": "PNG DATACO LTD",
     "sources_count": 7,
     "first_seen": "2026-09-09T21:22:41.910Z",
-    "last_checked": "2026-12-29T04:31:38.386Z"
+    "last_checked": "2026-12-30T04:30:36.827Z"
   }
 ]

@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,177.253.115.250,1080,socks5://177.253.115.250:1080,elite,true,3813,1323,48.3,44.4,782,177.253.115.250,1,co,Meta Department,Villavicencio,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,15,2026-12-09T23:25:03.277Z,2026-12-29T04:27:53.244Z
-socks5,177.253.195.147,1080,socks5://177.253.195.147:1080,elite,true,7721,3603.5,41,42.3,881,177.253.195.147,1,co,Antioquia,Medellín,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,15,2026-12-17T08:58:35.110Z,2026-12-29T04:25:21.903Z
+socks5,181.129.74.58,1080,socks5://181.129.74.58:1080,elite,false,1785,1731.5,39.5,41.6,591,181.129.74.58,1,co,Antioquia,Medellín,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,15,2026-12-25T07:39:03.756Z,2026-12-30T04:25:55.610Z
+socks5,177.253.163.98,1080,socks5://177.253.163.98:1080,elite,false,662,1135.5,36.8,35.7,796,177.253.163.98,1,co,Antioquia,Medellín,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,15,2026-12-09T17:21:51.338Z,2026-12-30T04:25:06.149Z
