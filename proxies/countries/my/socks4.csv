@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,103.1.105.10,4153,socks4://103.1.105.10:4153,elite,true,1226,2195.5,59.3,66.4,957,210.195.237.210,2,my,Perak,Bidur,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,14,2025-09-05T20:06:27.398Z,2026-12-30T04:31:46.876Z
-socks4,210.195.237.210,4153,socks4://210.195.237.210:4153,elite,false,1181,1200.5,62.4,62.4,93,210.195.237.210,2,my,Perak,Bidur,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,14,2026-12-29T12:32:10.338Z,2026-12-30T04:28:09.603Z
-socks4,103.58.16.106,4145,socks4://103.58.16.106:4145,elite,false,2231,1731.5,47.8,41.6,633,103.58.16.106,1,my,Selangor,Petaling Jaya,Asia/Kuala_Lumpur,134202,E-WORLD COMMUNICATION SDN BHD,14,2025-09-04T23:02:04.839Z,2026-12-30T04:30:40.515Z
+socks4,60.54.19.46,1080,socks4://60.54.19.46:1080,elite,false,1345,1352,36.1,23.8,332,60.54.19.45,1,my,Sarawak,Kuching,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,12,2026-03-10T04:47:34.369Z,2026-12-31T04:26:37.330Z

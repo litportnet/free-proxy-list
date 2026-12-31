@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,41.220.135.11,8080,http://41.220.135.11:8080,anonymous,true,4527,4281,9.1,22.8,495,41.220.135.11,1,tz,Arusha,Arusha,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,19,2026-12-13T15:11:18.798Z,2026-12-30T04:30:54.751Z
+http,41.78.170.119,8080,http://41.78.170.119:8080,anonymous,true,1282,2131.5,34.9,34.9,83,41.78.170.119,1,tz,Kilimanjaro,Moshi,Africa/Dar_es_Salaam,36909,Habari Node Public Limited,17,2026-12-03T13:03:46.808Z,2026-12-31T04:20:20.535Z

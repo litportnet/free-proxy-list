@@ -1,4 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,205.177.85.130,39593,socks4://205.177.85.130:39593,elite,false,1781,1285,55.4,57.6,955,205.177.85.130,1,jp,Tokyo,Tokyo,Asia/Tokyo,63199,"CDS Global Cloud Co., Ltd",14,2025-09-04T23:48:53.699Z,2026-12-30T04:26:49.433Z
-socks4,43.163.219.10,20000,socks4://43.163.219.10:20000,elite,false,933,1028.5,36.9,28.1,523,43.163.219.10,2,jp,Tokyo,Tokyo,Asia/Tokyo,132203,"Tencent Building, Kejizhongyi Avenue",13,2026-03-19T19:50:21.621Z,2026-12-30T04:31:52.693Z
-socks4,167.99.3.26,5479,socks4://167.99.3.26:5479,elite,false,1251,1251,14.3,2.9,70,172.235.193.54,1,jp,Osaka,Osaka,Asia/Tokyo,63949,Akamai Connected Cloud,8,2026-12-17T10:59:38.014Z,2026-12-30T04:27:40.670Z
+socks4,205.177.85.130,39593,socks4://205.177.85.130:39593,elite,false,794,778.5,66.4,57.2,954,205.177.85.130,1,jp,Tokyo,Tokyo,Asia/Tokyo,63199,"CDS Global Cloud Co., Ltd",14,2025-09-04T23:48:53.699Z,2026-12-31T04:25:49.700Z

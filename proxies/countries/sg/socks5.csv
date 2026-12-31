@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,217.216.34.245,1081,socks5://217.216.34.245:1081,elite,true,9552,5110.5,61.4,60.8,176,217.216.34.245,1,sg,Singapore,Singapore,Asia/Singapore,141995,Contabo Asia Private Limited,14,2026-12-28T22:24:51.603Z,2026-12-30T04:31:03.206Z
-socks5,194.233.64.25,1080,socks5://194.233.64.25:1080,elite,true,2243,2300,91.5,47.4,114,194.233.64.25,2,sg,Singapore,Singapore,Asia/Singapore,141995,Contabo Asia Private Limited,12,2026-11-01T06:15:48.989Z,2026-12-30T04:33:02.345Z
+socks5,217.216.34.245,1082,socks5://217.216.34.245:1082,elite,true,4184,5436.5,64,64,86,217.216.34.245,1,sg,Singapore,Singapore,Asia/Singapore,141995,Contabo Asia Private Limited,14,2026-12-30T13:45:23.078Z,2026-12-31T04:28:13.012Z

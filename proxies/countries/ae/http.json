@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "31.57.228.100",
+    "port": 8080,
+    "url": "http://31.57.228.100:8080",
+    "anonymity": "anonymous",
+    "https": true,
+    "latency_ms": 1039,
+    "latency_median_ms": 1003.5,
+    "uptime_24h": 100,
+    "uptime_7d": null,
+    "checks_7d": 10,
+    "exit_ip": "31.57.228.100",
+    "exit_shared": 1,
+    "country": "ae",
+    "region": "Dubai",
+    "city": "Dubai",
+    "timezone": "Asia/Dubai",
+    "asn": 21859,
+    "asn_org": "Zenlayer Inc",
+    "sources_count": 2,
+    "first_seen": "2026-12-31T02:52:23.246Z",
+    "last_checked": "2026-12-31T04:24:48.280Z"
+  }
+]

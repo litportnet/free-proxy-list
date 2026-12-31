@@ -1,6 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,212.112.115.211,3128,http://212.112.115.211:3128,anonymous,true,2672,1681,69.6,69.6,92,212.112.115.211,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,11,2026-12-29T12:32:10.786Z,2026-12-30T04:29:39.940Z
-socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,false,994,995.5,64.8,61,958,212.112.106.210,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T16:21:18.679Z,2026-12-30T04:27:04.129Z
-http,212.112.106.210,3128,http://212.112.106.210:3128,anonymous,false,4908,3903,37.3,49.4,338,212.112.106.210,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,14,2026-12-27T10:05:37.130Z,2026-12-30T04:27:53.326Z
-socks5,80.72.176.101,1080,socks5://80.72.176.101:1080,elite,true,1601,2522.5,28.2,34.4,703,80.72.176.101,1,kg,Bishkek,Bishkek,Asia/Bishkek,12997,OJSC Kyrgyztelecom,14,2026-12-23T13:16:43.048Z,2026-12-30T04:28:58.301Z
-socks5,212.112.113.67,1080,socks5://212.112.113.67:1080,elite,false,4189,4872,23.1,31.7,492,212.112.113.67,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-08T02:01:08.166Z,2026-12-30T04:22:36.202Z
+socks4,212.112.106.210,1080,socks4://212.112.106.210:1080,elite,false,980,995,63.6,60.9,963,212.112.106.210,1,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-09T16:21:18.679Z,2026-12-31T04:25:40.994Z
+socks4,92.62.74.75,1080,socks4://92.62.74.75:1080,elite,true,2082,2075,46.2,44,423,92.62.74.75,1,kg,Bishkek,Bishkek,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:46.376Z,2026-12-31T04:28:17.667Z
+http,178.217.168.164,55443,http://178.217.168.164:55443,elite,true,960,3941,27,30,633,178.217.168.164,1,kg,Bishkek,Bishkek,Asia/Bishkek,197119,KRENA - Kyrgyz research and education network association,26,2025-12-24T20:54:24.318Z,2026-12-31T04:20:15.770Z
+socks5,92.62.73.8,1080,socks5://92.62.73.8:1080,elite,false,3311,3053,30.9,29.9,642,92.62.73.8,1,kg,Chuy Region,Lebedinovka,Asia/Bishkek,29061,CJSC SAIMA TELECOM,15,2026-12-09T15:20:42.281Z,2026-12-31T04:25:57.920Z
+http,77.235.31.24,8080,http://77.235.31.24:8080,anonymous,false,5623,4182.5,28.4,22.3,409,77.235.31.24,1,kg,Bishkek,Bishkek,Asia/Bishkek,41750,Mega-Line Ltd.,18,2025-09-10T19:35:11.224Z,2026-12-31T04:21:40.000Z
+socks5,80.72.176.230,1080,socks5://80.72.176.230:1080,elite,false,1467,1715,21.2,,33,80.72.176.230,1,kg,Bishkek,Bishkek,Asia/Bishkek,12997,OJSC Kyrgyztelecom,7,2026-12-30T20:49:11.941Z,2026-12-31T04:29:05.125Z

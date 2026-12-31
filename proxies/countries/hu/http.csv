@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,78.131.59.191,8080,http://78.131.59.191:8080,anonymous,false,2572,2312.5,29.8,36.2,246,78.131.59.191,1,hu,Budapest,Budapest,Europe/Budapest,20845,2Connect Telecommunications Infrastructure & Network Services Ltd.,17,2026-12-27T16:08:48.075Z,2026-12-30T04:27:51.216Z
-http,34.124.190.108,8090,http://34.124.190.108:8090,elite,true,7556,6343,20,11.1,63,185.225.69.203,1,hu,Budapest,Budapest,Europe/Budapest,41075,ATW Internet Kft.,13,2025-09-10T21:05:09.827Z,2026-12-30T04:23:05.256Z

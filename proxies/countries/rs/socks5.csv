@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,82.214.91.50,1080,socks5://82.214.91.50:1080,elite,true,8395,2515.5,52.3,,44,82.214.91.50,1,rs,Central Serbia,Belgrade,Europe/Belgrade,25467,Akton d.o.o.,11,2026-12-30T19:48:37.672Z,2026-12-31T04:23:31.636Z

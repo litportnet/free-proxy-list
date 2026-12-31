@@ -1,5 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,573,565,87.4,73,274,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-30T04:28:29.737Z
-http,194.105.85.19,8080,http://194.105.85.19:8080,anonymous,false,3682,3428.5,69.4,69.4,85,194.105.85.19,1,it,Campania,Agerola,Europe/Rome,207594,Connectivia S.r.l,9,2026-12-29T13:32:42.781Z,2026-12-30T04:30:29.482Z
-http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,3512,3642.5,82.4,68.6,927,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-30T04:31:49.514Z
-http,45.142.134.5,8080,http://45.142.134.5:8080,anonymous,false,2163,3344,19.5,29.5,502,91.204.250.40,1,it,Abruzzo,Trasacco,Europe/Rome,203540,Witel Srl,18,2026-10-21T18:02:59.697Z,2026-12-30T04:32:43.993Z
+http,87.121.148.126,49200,http://87.121.148.126:49200,elite,false,1186,864,79.7,80.5,385,87.121.148.126,1,it,Lombardy,Milan,Europe/Rome,210218,Open Fiber S.P.A.,10,2025-10-16T01:51:36.355Z,2026-12-31T04:24:49.329Z
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,4099,3628.5,95.8,74.3,936,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2026-12-31T04:25:26.579Z
+http,185.219.118.89,8080,http://185.219.118.89:8080,anonymous,true,795,795,75,,4,185.219.118.89,1,it,Lombardy,Milan,Europe/Rome,44092,HAL Service SpA,1,2026-12-31T03:52:55.488Z,2026-12-31T04:22:52.024Z

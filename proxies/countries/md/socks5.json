@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "89.28.16.242",
+    "port": 1080,
+    "url": "socks5://89.28.16.242:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 926,
+    "latency_median_ms": 1986,
+    "uptime_24h": 18,
+    "uptime_7d": 34.4,
+    "checks_7d": 742,
+    "exit_ip": "89.28.16.242",
+    "exit_shared": 1,
+    "country": "md",
+    "region": "Chișinău Municipality",
+    "city": "Chisinau",
+    "timezone": "Europe/Chisinau",
+    "asn": 31252,
+    "asn_org": "StarNet Solutii SRL",
+    "sources_count": 15,
+    "first_seen": "2026-12-17T04:56:22.033Z",
+    "last_checked": "2026-12-31T04:22:57.797Z"
+  }
+]

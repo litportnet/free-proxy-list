@@ -6,10 +6,10 @@
     "url": "socks4://212.31.100.138:4153",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 755,
+    "latency_ms": 765,
     "latency_median_ms": 761.5,
-    "uptime_24h": 63.6,
-    "uptime_7d": 70.6,
+    "uptime_24h": 67.4,
+    "uptime_7d": 71.9,
     "checks_7d": 991,
     "exit_ip": "212.31.100.138",
     "exit_shared": 1,
@@ -19,8 +19,8 @@
     "timezone": "Asia/Famagusta",
     "asn": 6866,
     "asn_org": "Cyprus Telecommunications Authority",
-    "sources_count": 13,
-    "first_seen": "2025-09-04T23:48:59.836Z",
-    "last_checked": "2026-12-30T04:28:20.752Z"
+    "sources_count": 1,
+    "first_seen": "2026-03-17T17:23:30.574Z",
+    "last_checked": "2026-12-31T04:29:24.475Z"
   }
 ]

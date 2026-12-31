@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "45.229.168.118",
+    "port": 1080,
+    "url": "socks4://45.229.168.118:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 817,
+    "latency_median_ms": 843,
+    "uptime_24h": 57.5,
+    "uptime_7d": 60.4,
+    "checks_7d": 149,
+    "exit_ip": "45.229.168.118",
+    "exit_shared": 1,
+    "country": "py",
+    "region": "Alto Paraná Department",
+    "city": "Santa Rita",
+    "timezone": "America/Asuncion",
+    "asn": 266694,
+    "asn_org": "FULL TELECOMUNICACIONES S.A",
+    "sources_count": 11,
+    "first_seen": "2026-12-29T23:38:03.868Z",
+    "last_checked": "2026-12-31T04:28:02.623Z"
+  }
+]

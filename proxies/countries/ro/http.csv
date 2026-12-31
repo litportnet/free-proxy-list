@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,86.125.19.21,8080,http://86.125.19.21:8080,anonymous,true,4819,4363.5,24.3,23.4,500,86.125.19.21,1,ro,Olt,Slatina,Europe/Bucharest,8708,DIGI ROMANIA S.A.,23,2026-08-26T20:13:39.259Z,2026-12-30T04:27:13.656Z
+http,185.128.240.2,3128,http://185.128.240.2:3128,anonymous,false,3770,3389.5,42.1,29.3,506,185.128.240.2,1,ro,Mehedinți County,Drobeta-Turnu Severin,Europe/Bucharest,49052,DATA ZYX SRL,17,2025-09-11T19:14:42.877Z,2026-12-31T04:24:12.560Z

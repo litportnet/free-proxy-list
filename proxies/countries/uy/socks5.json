@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "190.134.37.163",
+    "port": 1080,
+    "url": "socks5://190.134.37.163:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 4604,
+    "latency_median_ms": 3311.5,
+    "uptime_24h": 40,
+    "uptime_7d": null,
+    "checks_7d": 10,
+    "exit_ip": "190.134.37.163",
+    "exit_shared": 1,
+    "country": "uy",
+    "region": "Canelones",
+    "city": "Las Piedras",
+    "timezone": "America/Montevideo",
+    "asn": 6057,
+    "asn_org": "Administracion Nacional de Telecomunicaciones",
+    "sources_count": 7,
+    "first_seen": "2026-12-31T02:52:20.799Z",
+    "last_checked": "2026-12-31T04:27:05.652Z"
+  }
+]

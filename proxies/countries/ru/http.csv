@@ -1,6 +1,9 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,185.224.11.59,8080,http://185.224.11.59:8080,elite,false,610,615.5,88.7,89.6,1001,185.224.11.59,1,ru,Samara Oblast,Samara,Europe/Samara,35032,"LLC SIP ""NIS""",5,2026-10-23T21:29:58.043Z,2026-12-30T04:23:52.372Z
-http,217.198.9.120,80,http://217.198.9.120:80,elite,false,895,898,60.6,87.6,994,217.198.9.120,1,ru,Moscow,Moscow,Europe/Moscow,9123,"JSC ""TIMEWEB""",13,2026-12-21T08:49:19.791Z,2026-12-30T04:30:07.304Z
-http,178.140.3.161,5678,http://178.140.3.161:5678,elite,false,1971,2220,81,74.7,977,178.140.3.161,1,ru,Moscow,Moscow,Europe/Moscow,42610,OJSC National Cable Networks,8,2025-11-27T23:45:45.355Z,2026-12-30T04:30:56.321Z
-http,176.106.241.50,80,http://176.106.241.50:80,elite,false,565,571.5,46.2,49.9,909,176.106.241.50,1,ru,Moscow Oblast,Mytishchi,Europe/Moscow,57712,NPF SOFTVIDEO Ltd.,7,2025-12-07T02:42:24.610Z,2026-12-30T04:25:37.931Z
-http,93.171.157.249,8080,http://93.171.157.249:8080,elite,false,722,778,41.1,43.3,686,93.171.157.249,1,ru,Moscow,Moscow,Europe/Moscow,51214,Vikscom Ltd.,8,2025-09-10T23:05:30.838Z,2026-12-30T04:25:05.637Z
+http,185.224.11.59,8080,http://185.224.11.59:8080,elite,false,614,613,96.5,89.6,1001,185.224.11.59,1,ru,Samara Oblast,Samara,Europe/Samara,35032,"LLC SIP ""NIS""",5,2026-10-23T21:29:58.043Z,2026-12-31T04:21:48.402Z
+http,217.198.9.120,80,http://217.198.9.120:80,elite,false,919,907,68.4,83.2,990,217.198.9.120,1,ru,Moscow,Moscow,Europe/Moscow,9123,"JSC ""TIMEWEB""",13,2026-12-21T08:49:19.791Z,2026-12-31T04:28:04.689Z
+http,31.10.83.158,8080,http://31.10.83.158:8080,elite,false,609,576.5,56.5,51,918,31.10.83.158,1,ru,Moscow Oblast,Ramenskoye,Europe/Moscow,35271,"JSC ""AVIEL""",9,2025-09-10T21:05:10.769Z,2026-12-31T04:29:07.222Z
+http,188.191.165.159,8080,http://188.191.165.159:8080,elite,false,565,583.5,34.4,48,918,188.191.165.159,1,ru,Moscow Oblast,Ramenskoye,Europe/Moscow,50577,Intelsc Ltd.,8,2025-09-10T19:34:45.979Z,2026-12-31T04:29:44.228Z
+http,37.110.147.13,80,http://37.110.147.13:80,elite,false,665,591.5,51.1,46.3,880,37.110.147.13,1,ru,Moscow,Moscow,Europe/Moscow,42610,OJSC National Cable Networks,7,2025-12-07T02:42:24.659Z,2026-12-31T04:25:28.127Z
+http,81.17.146.38,8080,http://81.17.146.38:8080,anonymous,false,3843,2784,12.5,18.6,215,81.17.146.38,1,ru,Moscow,Moscow,Europe/Moscow,34602,MEGASVYAZ LLC,7,2026-01-24T08:16:07.932Z,2026-12-31T04:22:05.632Z
+http,91.218.244.153,8989,http://91.218.244.153:8989,elite,false,9114,4635.5,16.4,13.2,273,91.218.244.153,1,ru,Moscow,Moscow,Europe/Moscow,50867,HOSTKEY B.V.,23,2025-09-10T21:39:11.378Z,2026-12-31T04:21:40.542Z
+http,62.118.37.106,8090,http://62.118.37.106:8090,anonymous,true,910,1802,75,,4,62.118.37.106,1,ru,Moscow,Moscow,Europe/Moscow,8359,MTS PJSC,1,2026-12-31T03:52:55.488Z,2026-12-31T04:24:17.250Z

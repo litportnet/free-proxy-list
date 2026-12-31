@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,164.77.99.83,1080,socks5://164.77.99.83:1080,elite,true,7566,1817.5,36.9,36.2,232,164.77.99.82,2,cl,Santiago Metropolitan,Santiago,America/Santiago,27651,ENTEL CHILE S.A.,15,2026-02-15T12:58:09.104Z,2026-12-30T04:27:35.386Z
+socks5,200.114.66.176,1080,socks5://200.114.66.176:1080,elite,false,1005,3094,31.3,38.4,677,200.114.66.176,1,cl,Coquimbo Region,Los Vilos,America/Santiago,270065,CHILE TV CABLE S.A.,15,2026-12-19T12:25:34.755Z,2026-12-31T04:24:48.269Z
+socks5,200.114.67.57,1080,socks5://200.114.67.57:1080,elite,false,4076,3354.5,29.6,37,764,200.114.67.57,1,cl,Coquimbo Region,Los Vilos,America/Santiago,270065,CHILE TV CABLE S.A.,15,2026-12-19T09:24:05.629Z,2026-12-31T04:20:44.765Z
+socks5,164.77.99.83,1080,socks5://164.77.99.83:1080,elite,true,4195,1912.5,31.5,36.4,308,164.77.99.82,1,cl,Santiago Metropolitan,Santiago,America/Santiago,27651,ENTEL CHILE S.A.,15,2026-02-15T12:58:09.104Z,2026-12-31T04:24:19.336Z
+socks5,200.114.67.26,1080,socks5://200.114.67.26:1080,elite,false,942,3477,28.9,31.9,292,200.114.67.26,1,cl,Coquimbo Region,Los Vilos,America/Santiago,270065,CHILE TV CABLE S.A.,15,2026-12-19T09:24:05.629Z,2026-12-31T04:29:12.457Z

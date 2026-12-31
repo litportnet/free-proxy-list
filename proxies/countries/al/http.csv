@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,79.106.44.66,2095,http://79.106.44.66:2095,anonymous,false,9037,4172.5,28.8,26.1,528,79.106.44.66,1,al,Tirana,Tirana,Europe/Tirane,42313,ONE ALBANIA SH.A.,23,2026-09-09T08:49:52.257Z,2026-12-30T04:28:45.593Z
-http,37.26.86.206,47464,http://37.26.86.206:47464,elite,true,2704,3018,32.2,19.7,279,37.26.86.206,1,al,Tirana,Tirana,Europe/Tirane,198279,Albanian Telecommunications Union SH. P.K.,23,2025-09-08T10:30:16.529Z,2026-12-30T04:26:09.700Z
+http,185.196.182.29,8080,http://185.196.182.29:8080,anonymous,false,2446,2491,37.4,28.2,518,185.196.182.22,1,al,Kukës County,Kukës,Europe/Tirane,206088,shqiponjaisp.al LLC,20,2026-10-01T11:53:48.940Z,2026-12-31T04:20:08.640Z

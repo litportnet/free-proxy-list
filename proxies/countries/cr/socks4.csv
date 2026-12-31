@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,false,7587,599.5,49.3,54.4,896,200.192.236.242,1,cr,Cartago Province,Cartago,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,1,2026-03-17T17:23:29.573Z,2026-12-30T04:29:08.866Z
+socks4,200.192.236.242,1080,socks4://200.192.236.242:1080,elite,true,1473,950.5,50.4,52.7,892,200.192.236.242,1,cr,Cartago Province,Cartago,America/Costa_Rica,263248,GCI SERVICE PROVIDER S.A.,1,2026-03-17T17:23:29.573Z,2026-12-31T04:29:19.733Z

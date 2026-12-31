@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,166.108.136.193,1080,socks5://166.108.136.193:1080,elite,true,3718,2754.5,33.6,31.4,739,166.108.136.193,1,fr,Auvergne-Rhône-Alpes,Lyon,Europe/Paris,35077,Netwo SAS,15,2026-12-15T00:28:48.774Z,2026-12-30T04:30:12.049Z
+socks5,130.93.44.160,1080,socks5://130.93.44.160:1080,elite,false,1681,698,38.5,43.5,863,130.93.44.160,1,fr,New Aquitaine,Pau,Europe/Paris,25540,Alphalink SASU,15,2026-12-23T06:13:00.271Z,2026-12-31T04:20:01.417Z

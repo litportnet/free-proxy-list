@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,217.113.31.78,1080,socks5://217.113.31.78:1080,elite,true,4171,3206,39.2,42.2,635,217.113.31.78,1,am,Gegharkunik,Martuni,Asia/Yerevan,210147,ISP SUPPORT LLC,15,2026-12-24T20:33:11.682Z,2026-12-30T04:30:24.689Z
+socks5,217.113.31.78,1080,socks5://217.113.31.78:1080,elite,true,1153,2175,47.4,43,767,217.113.31.78,1,am,Gegharkunik,Martuni,Asia/Yerevan,210147,ISP SUPPORT LLC,15,2026-12-24T20:33:11.682Z,2026-12-31T04:29:39.010Z

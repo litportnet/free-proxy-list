@@ -5,12 +5,12 @@
     "port": 1080,
     "url": "socks4://183.106.215.208:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 896,
-    "latency_median_ms": 918,
-    "uptime_24h": 90.1,
-    "uptime_7d": 92.2,
-    "checks_7d": 996,
+    "https": true,
+    "latency_ms": 1494,
+    "latency_median_ms": 1559,
+    "uptime_24h": 87.9,
+    "uptime_7d": 91.1,
+    "checks_7d": 994,
     "exit_ip": "59.24.42.101",
     "exit_shared": 2,
     "country": "kr",
@@ -21,7 +21,7 @@
     "asn_org": "Korea Telecom",
     "sources_count": 15,
     "first_seen": "2026-10-05T02:32:52.292Z",
-    "last_checked": "2026-12-30T04:27:48.582Z"
+    "last_checked": "2026-12-31T04:20:15.697Z"
   },
   {
     "protocol": "socks4",
@@ -30,11 +30,11 @@
     "url": "socks4://114.108.177.104:60984",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 3995,
-    "latency_median_ms": 1945,
-    "uptime_24h": 54.6,
-    "uptime_7d": 67.4,
-    "checks_7d": 962,
+    "latency_ms": 2296,
+    "latency_median_ms": 1929,
+    "uptime_24h": 61.5,
+    "uptime_7d": 66,
+    "checks_7d": 959,
     "exit_ip": "114.108.177.104",
     "exit_shared": 1,
     "country": "kr",
@@ -45,7 +45,7 @@
     "asn_org": "LG DACOM Corporation",
     "sources_count": 21,
     "first_seen": "2025-09-04T23:48:54.923Z",
-    "last_checked": "2026-12-30T04:29:57.799Z"
+    "last_checked": "2026-12-31T04:21:09.895Z"
   },
   {
     "protocol": "socks4",
@@ -54,11 +54,11 @@
     "url": "socks4://121.139.218.165:43295",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 8169,
-    "latency_median_ms": 1895.5,
-    "uptime_24h": 79.7,
-    "uptime_7d": 59.8,
-    "checks_7d": 691,
+    "latency_ms": 3903,
+    "latency_median_ms": 3911,
+    "uptime_24h": 70.2,
+    "uptime_7d": 59.9,
+    "checks_7d": 719,
     "exit_ip": "121.139.218.165",
     "exit_shared": 1,
     "country": "kr",
@@ -69,7 +69,7 @@
     "asn_org": "Korea Telecom",
     "sources_count": 23,
     "first_seen": "2025-09-04T23:49:05.991Z",
-    "last_checked": "2026-12-30T04:28:50.329Z"
+    "last_checked": "2026-12-31T04:27:21.611Z"
   },
   {
     "protocol": "socks4",
@@ -78,12 +78,12 @@
     "url": "socks4://152.70.237.238:3128",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 8203,
-    "latency_median_ms": 1985.5,
-    "uptime_24h": 43.2,
-    "uptime_7d": 43.1,
-    "checks_7d": 882,
-    "exit_ip": "104.28.249.214",
+    "latency_ms": 852,
+    "latency_median_ms": 3853,
+    "uptime_24h": 38,
+    "uptime_7d": 42.4,
+    "checks_7d": 873,
+    "exit_ip": "104.28.249.212",
     "exit_shared": 1,
     "country": "kr",
     "region": "Incheon",
@@ -93,6 +93,6 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 20,
     "first_seen": "2026-03-18T10:32:34.347Z",
-    "last_checked": "2026-12-30T04:27:57.556Z"
+    "last_checked": "2026-12-31T04:20:15.721Z"
   }
 ]

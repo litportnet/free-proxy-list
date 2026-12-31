@@ -5,11 +5,11 @@
     "port": 8888,
     "url": "http://195.226.213.254:8888",
     "anonymity": "anonymous",
-    "https": false,
-    "latency_ms": 4111,
-    "latency_median_ms": 3434.5,
-    "uptime_24h": 55.9,
-    "uptime_7d": 54.8,
+    "https": true,
+    "latency_ms": 1534,
+    "latency_median_ms": 3661.5,
+    "uptime_24h": 51.9,
+    "uptime_7d": 53.8,
     "checks_7d": 940,
     "exit_ip": "195.226.213.254",
     "exit_shared": 1,
@@ -21,6 +21,6 @@
     "asn_org": "Private Enterprise KTV AIDA",
     "sources_count": 25,
     "first_seen": "2026-08-07T02:43:06.398Z",
-    "last_checked": "2026-12-30T04:23:39.346Z"
+    "last_checked": "2026-12-31T04:23:15.473Z"
   }
 ]

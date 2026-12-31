@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,185.110.142.164,1080,socks4://185.110.142.164:1080,elite,false,7755,1138.5,67.1,64.4,871,185.110.142.164,1,sk,Košice Region,Košice,Europe/Bratislava,34820,DELTA ONLINE spol. s r.o.,15,2026-12-24T22:34:14.412Z,2026-12-31T04:29:15.557Z
+http,213.81.159.123,8080,http://213.81.159.123:8080,anonymous,false,986,2426,41.7,41.7,60,213.81.159.123,1,sk,Trnava Region,Šaštín-Stráže,Europe/Bratislava,6855,"Slovak Telekom, a.s.",9,2026-12-30T17:47:34.307Z,2026-12-31T04:22:04.069Z
+http,45.129.141.174,3128,http://45.129.141.174:3128,anonymous,false,8957,2522,28.1,34.8,158,45.129.141.174,1,sk,Bratislava Region,Bratislava,Europe/Bratislava,61424,eServer s.r.o.,11,2026-04-20T17:59:49.612Z,2026-12-31T04:28:16.108Z

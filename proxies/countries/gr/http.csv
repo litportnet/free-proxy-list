@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,94.70.148.177,8080,http://94.70.148.177:8080,elite,false,2496,2879.5,20,18.8,218,62.103.138.76,1,gr,Attica,Athens,Europe/Athens,6799,Ote SA (Hellenic Telecommunications Organisation),18,2026-05-20T21:13:09.344Z,2026-12-30T04:24:03.272Z
