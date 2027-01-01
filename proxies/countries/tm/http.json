@@ -6,13 +6,13 @@
     "url": "http://216.250.14.220:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 746,
-    "latency_median_ms": 736,
+    "latency_ms": 730,
+    "latency_median_ms": 732,
     "uptime_24h": 100,
     "uptime_7d": 99.6,
-    "checks_7d": 991,
+    "checks_7d": 990,
     "exit_ip": "216.250.14.220",
-    "exit_shared": 2,
+    "exit_shared": 1,
     "country": "tm",
     "region": "Ashgabat",
     "city": "Ashgabat",
@@ -21,6 +21,6 @@
     "asn_org": "State Company of Electro Communications Turkmentelecom",
     "sources_count": 1,
     "first_seen": "2026-11-29T18:15:50.547Z",
-    "last_checked": "2026-12-31T04:25:33.741Z"
+    "last_checked": "2027-01-01T04:28:42.202Z"
   }
 ]

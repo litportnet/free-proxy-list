@@ -9,7 +9,7 @@ Free HTTP, SOCKS4 and SOCKS5 proxies, re-checked every few minutes, with latency
 <!-- STATS:START -->
 **The proxy files refresh every 5 minutes on the [`live`](https://github.com/litportnet/free-proxy-list/tree/live) branch, and every download link on this page points there.**
 
-This page is the daily snapshot taken at 2026-12-31 04:30 UTC: 2373 working proxies from 103 countries, each checked within the 30 minutes before it was taken. Its prose is fixed until the next daily snapshot, so use the counts in the table below — they are read live from the `live` branch and update with the files.
+This page is the daily snapshot taken at 2027-01-01 04:32 UTC: 1987 working proxies from 97 countries, each checked within the 30 minutes before it was taken. Its prose is fixed until the next daily snapshot, so use the counts in the table below — they are read live from the `live` branch and update with the files.
 <!-- STATS:END -->
 
 ![total](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Flitportnet%2Ffree-proxy-list%2Flive%2Fproxies%2Fbadges%2Ftotal.json)
@@ -170,113 +170,107 @@ Free proxies are shared, unauthenticated and can disappear mid-session. Use them
 ## All countries
 
 <!-- COUNTRIES:START -->
-<details><summary>All countries (103)</summary>
+<details><summary>All countries (97)</summary>
 
 | Country | Count | Link |
 |---|---|---|
-| us | 824 | [all.txt](proxies/countries/us/all.txt) |
+| us | 821 | [all.txt](proxies/countries/us/all.txt) |
 | tr | 234 | [all.txt](proxies/countries/tr/all.txt) |
-| id | 204 | [all.txt](proxies/countries/id/all.txt) |
-| in | 94 | [all.txt](proxies/countries/in/all.txt) |
-| br | 71 | [all.txt](proxies/countries/br/all.txt) |
-| mx | 53 | [all.txt](proxies/countries/mx/all.txt) |
-| bd | 47 | [all.txt](proxies/countries/bd/all.txt) |
-| th | 46 | [all.txt](proxies/countries/th/all.txt) |
-| co | 39 | [all.txt](proxies/countries/co/all.txt) |
-| ph | 34 | [all.txt](proxies/countries/ph/all.txt) |
-| ua | 32 | [all.txt](proxies/countries/ua/all.txt) |
-| ru | 30 | [all.txt](proxies/countries/ru/all.txt) |
-| zw | 28 | [all.txt](proxies/countries/zw/all.txt) |
-| pk | 27 | [all.txt](proxies/countries/pk/all.txt) |
-| eg | 25 | [all.txt](proxies/countries/eg/all.txt) |
-| np | 25 | [all.txt](proxies/countries/np/all.txt) |
-| ar | 24 | [all.txt](proxies/countries/ar/all.txt) |
-| ve | 24 | [all.txt](proxies/countries/ve/all.txt) |
-| kh | 23 | [all.txt](proxies/countries/kh/all.txt) |
-| za | 23 | [all.txt](proxies/countries/za/all.txt) |
-| ec | 22 | [all.txt](proxies/countries/ec/all.txt) |
-| vn | 22 | [all.txt](proxies/countries/vn/all.txt) |
-| de | 19 | [all.txt](proxies/countries/de/all.txt) |
-| bg | 17 | [all.txt](proxies/countries/bg/all.txt) |
-| ke | 17 | [all.txt](proxies/countries/ke/all.txt) |
-| jp | 16 | [all.txt](proxies/countries/jp/all.txt) |
-| nl | 14 | [all.txt](proxies/countries/nl/all.txt) |
-| ir | 14 | [all.txt](proxies/countries/ir/all.txt) |
+| id | 131 | [all.txt](proxies/countries/id/all.txt) |
+| in | 67 | [all.txt](proxies/countries/in/all.txt) |
+| br | 54 | [all.txt](proxies/countries/br/all.txt) |
+| ua | 33 | [all.txt](proxies/countries/ua/all.txt) |
+| jp | 32 | [all.txt](proxies/countries/jp/all.txt) |
+| bd | 32 | [all.txt](proxies/countries/bd/all.txt) |
+| zw | 26 | [all.txt](proxies/countries/zw/all.txt) |
+| co | 24 | [all.txt](proxies/countries/co/all.txt) |
+| ar | 23 | [all.txt](proxies/countries/ar/all.txt) |
+| mx | 23 | [all.txt](proxies/countries/mx/all.txt) |
+| kh | 22 | [all.txt](proxies/countries/kh/all.txt) |
+| ph | 22 | [all.txt](proxies/countries/ph/all.txt) |
+| th | 21 | [all.txt](proxies/countries/th/all.txt) |
+| vn | 20 | [all.txt](proxies/countries/vn/all.txt) |
+| ve | 20 | [all.txt](proxies/countries/ve/all.txt) |
+| nl | 17 | [all.txt](proxies/countries/nl/all.txt) |
+| pk | 16 | [all.txt](proxies/countries/pk/all.txt) |
+| ec | 14 | [all.txt](proxies/countries/ec/all.txt) |
+| ru | 14 | [all.txt](proxies/countries/ru/all.txt) |
+| eg | 14 | [all.txt](proxies/countries/eg/all.txt) |
 | pl | 13 | [all.txt](proxies/countries/pl/all.txt) |
-| ro | 13 | [all.txt](proxies/countries/ro/all.txt) |
-| do | 13 | [all.txt](proxies/countries/do/all.txt) |
-| ch | 12 | [all.txt](proxies/countries/ch/all.txt) |
-| sy | 12 | [all.txt](proxies/countries/sy/all.txt) |
-| fr | 12 | [all.txt](proxies/countries/fr/all.txt) |
-| cl | 12 | [all.txt](proxies/countries/cl/all.txt) |
-| sg | 11 | [all.txt](proxies/countries/sg/all.txt) |
-| cn | 11 | [all.txt](proxies/countries/cn/all.txt) |
-| it | 11 | [all.txt](proxies/countries/it/all.txt) |
-| kr | 10 | [all.txt](proxies/countries/kr/all.txt) |
-| cm | 10 | [all.txt](proxies/countries/cm/all.txt) |
+| np | 13 | [all.txt](proxies/countries/np/all.txt) |
+| de | 11 | [all.txt](proxies/countries/de/all.txt) |
+| ch | 11 | [all.txt](proxies/countries/ch/all.txt) |
+| cm | 11 | [all.txt](proxies/countries/cm/all.txt) |
+| za | 11 | [all.txt](proxies/countries/za/all.txt) |
+| cn | 10 | [all.txt](proxies/countries/cn/all.txt) |
+| bg | 10 | [all.txt](proxies/countries/bg/all.txt) |
+| fr | 9 | [all.txt](proxies/countries/fr/all.txt) |
 | hk | 9 | [all.txt](proxies/countries/hk/all.txt) |
-| my | 8 | [all.txt](proxies/countries/my/all.txt) |
-| ly | 8 | [all.txt](proxies/countries/ly/all.txt) |
-| ca | 7 | [all.txt](proxies/countries/ca/all.txt) |
-| al | 7 | [all.txt](proxies/countries/al/all.txt) |
-| gb | 6 | [all.txt](proxies/countries/gb/all.txt) |
-| iq | 6 | [all.txt](proxies/countries/iq/all.txt) |
-| hu | 6 | [all.txt](proxies/countries/hu/all.txt) |
-| pe | 6 | [all.txt](proxies/countries/pe/all.txt) |
-| kg | 6 | [all.txt](proxies/countries/kg/all.txt) |
-| se | 5 | [all.txt](proxies/countries/se/all.txt) |
+| sg | 9 | [all.txt](proxies/countries/sg/all.txt) |
+| sy | 8 | [all.txt](proxies/countries/sy/all.txt) |
+| tw | 8 | [all.txt](proxies/countries/tw/all.txt) |
+| ke | 8 | [all.txt](proxies/countries/ke/all.txt) |
+| my | 7 | [all.txt](proxies/countries/my/all.txt) |
+| ro | 7 | [all.txt](proxies/countries/ro/all.txt) |
+| es | 7 | [all.txt](proxies/countries/es/all.txt) |
+| do | 7 | [all.txt](proxies/countries/do/all.txt) |
+| kg | 7 | [all.txt](proxies/countries/kg/all.txt) |
+| ir | 7 | [all.txt](proxies/countries/ir/all.txt) |
+| bw | 7 | [all.txt](proxies/countries/bw/all.txt) |
+| kr | 6 | [all.txt](proxies/countries/kr/all.txt) |
+| ng | 6 | [all.txt](proxies/countries/ng/all.txt) |
+| cl | 6 | [all.txt](proxies/countries/cl/all.txt) |
+| ca | 5 | [all.txt](proxies/countries/ca/all.txt) |
+| al | 5 | [all.txt](proxies/countries/al/all.txt) |
+| iq | 5 | [all.txt](proxies/countries/iq/all.txt) |
 | au | 4 | [all.txt](proxies/countries/au/all.txt) |
-| es | 4 | [all.txt](proxies/countries/es/all.txt) |
-| sn | 4 | [all.txt](proxies/countries/sn/all.txt) |
-| ug | 4 | [all.txt](proxies/countries/ug/all.txt) |
-| hn | 4 | [all.txt](proxies/countries/hn/all.txt) |
-| bw | 4 | [all.txt](proxies/countries/bw/all.txt) |
-| gt | 4 | [all.txt](proxies/countries/gt/all.txt) |
+| lv | 4 | [all.txt](proxies/countries/lv/all.txt) |
+| hr | 4 | [all.txt](proxies/countries/hr/all.txt) |
+| ne | 4 | [all.txt](proxies/countries/ne/all.txt) |
 | at | 3 | [all.txt](proxies/countries/at/all.txt) |
-| bo | 3 | [all.txt](proxies/countries/bo/all.txt) |
-| lv | 3 | [all.txt](proxies/countries/lv/all.txt) |
-| cz | 3 | [all.txt](proxies/countries/cz/all.txt) |
-| ng | 3 | [all.txt](proxies/countries/ng/all.txt) |
-| hr | 3 | [all.txt](proxies/countries/hr/all.txt) |
-| tw | 3 | [all.txt](proxies/countries/tw/all.txt) |
-| lt | 3 | [all.txt](proxies/countries/lt/all.txt) |
-| rs | 3 | [all.txt](proxies/countries/rs/all.txt) |
-| sk | 3 | [all.txt](proxies/countries/sk/all.txt) |
-| tz | 3 | [all.txt](proxies/countries/tz/all.txt) |
-| fi | 2 | [all.txt](proxies/countries/fi/all.txt) |
+| it | 3 | [all.txt](proxies/countries/it/all.txt) |
+| pe | 3 | [all.txt](proxies/countries/pe/all.txt) |
+| hu | 3 | [all.txt](proxies/countries/hu/all.txt) |
+| se | 3 | [all.txt](proxies/countries/se/all.txt) |
+| am | 3 | [all.txt](proxies/countries/am/all.txt) |
 | sa | 2 | [all.txt](proxies/countries/sa/all.txt) |
-| tm | 2 | [all.txt](proxies/countries/tm/all.txt) |
-| md | 2 | [all.txt](proxies/countries/md/all.txt) |
-| cy | 2 | [all.txt](proxies/countries/cy/all.txt) |
-| ba | 2 | [all.txt](proxies/countries/ba/all.txt) |
+| gb | 2 | [all.txt](proxies/countries/gb/all.txt) |
+| bo | 2 | [all.txt](proxies/countries/bo/all.txt) |
 | ps | 2 | [all.txt](proxies/countries/ps/all.txt) |
-| pr | 2 | [all.txt](proxies/countries/pr/all.txt) |
-| cr | 2 | [all.txt](proxies/countries/cr/all.txt) |
-| uy | 2 | [all.txt](proxies/countries/uy/all.txt) |
+| dk | 2 | [all.txt](proxies/countries/dk/all.txt) |
+| bi | 2 | [all.txt](proxies/countries/bi/all.txt) |
+| py | 2 | [all.txt](proxies/countries/py/all.txt) |
+| ug | 2 | [all.txt](proxies/countries/ug/all.txt) |
 | ge | 2 | [all.txt](proxies/countries/ge/all.txt) |
-| am | 2 | [all.txt](proxies/countries/am/all.txt) |
+| tz | 2 | [all.txt](proxies/countries/tz/all.txt) |
 | mw | 2 | [all.txt](proxies/countries/mw/all.txt) |
-| ne | 2 | [all.txt](proxies/countries/ne/all.txt) |
-| mn | 2 | [all.txt](proxies/countries/mn/all.txt) |
-| cg | 2 | [all.txt](proxies/countries/cg/all.txt) |
+| sc | 2 | [all.txt](proxies/countries/sc/all.txt) |
+| fi | 1 | [all.txt](proxies/countries/fi/all.txt) |
+| tm | 1 | [all.txt](proxies/countries/tm/all.txt) |
 | pg | 1 | [all.txt](proxies/countries/pg/all.txt) |
-| ee | 1 | [all.txt](proxies/countries/ee/all.txt) |
-| ni | 1 | [all.txt](proxies/countries/ni/all.txt) |
-| mz | 1 | [all.txt](proxies/countries/mz/all.txt) |
+| sn | 1 | [all.txt](proxies/countries/sn/all.txt) |
+| rs | 1 | [all.txt](proxies/countries/rs/all.txt) |
+| md | 1 | [all.txt](proxies/countries/md/all.txt) |
 | mt | 1 | [all.txt](proxies/countries/mt/all.txt) |
+| ba | 1 | [all.txt](proxies/countries/ba/all.txt) |
+| mz | 1 | [all.txt](proxies/countries/mz/all.txt) |
+| be | 1 | [all.txt](proxies/countries/be/all.txt) |
 | bf | 1 | [all.txt](proxies/countries/bf/all.txt) |
-| bi | 1 | [all.txt](proxies/countries/bi/all.txt) |
-| lb | 1 | [all.txt](proxies/countries/lb/all.txt) |
-| py | 1 | [all.txt](proxies/countries/py/all.txt) |
 | mm | 1 | [all.txt](proxies/countries/mm/all.txt) |
+| lt | 1 | [all.txt](proxies/countries/lt/all.txt) |
+| lb | 1 | [all.txt](proxies/countries/lb/all.txt) |
+| ly | 1 | [all.txt](proxies/countries/ly/all.txt) |
 | me | 1 | [all.txt](proxies/countries/me/all.txt) |
-| no | 1 | [all.txt](proxies/countries/no/all.txt) |
-| bt | 1 | [all.txt](proxies/countries/bt/all.txt) |
-| gq | 1 | [all.txt](proxies/countries/gq/all.txt) |
-| mo | 1 | [all.txt](proxies/countries/mo/all.txt) |
-| pa | 1 | [all.txt](proxies/countries/pa/all.txt) |
-| il | 1 | [all.txt](proxies/countries/il/all.txt) |
-| ae | 1 | [all.txt](proxies/countries/ae/all.txt) |
+| gt | 1 | [all.txt](proxies/countries/gt/all.txt) |
+| uy | 1 | [all.txt](proxies/countries/uy/all.txt) |
+| cz | 1 | [all.txt](proxies/countries/cz/all.txt) |
+| hn | 1 | [all.txt](proxies/countries/hn/all.txt) |
+| pr | 1 | [all.txt](proxies/countries/pr/all.txt) |
+| cr | 1 | [all.txt](proxies/countries/cr/all.txt) |
+| cd | 1 | [all.txt](proxies/countries/cd/all.txt) |
+| mn | 1 | [all.txt](proxies/countries/mn/all.txt) |
+| cg | 1 | [all.txt](proxies/countries/cg/all.txt) |
+| mg | 1 | [all.txt](proxies/countries/mg/all.txt) |
 
 </details>
 <!-- COUNTRIES:END -->

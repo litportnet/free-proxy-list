@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,200.119.141.114,999,http://200.119.141.114:999,anonymous,false,8504,4642.5,30.9,31.2,680,200.119.141.114,1,gt,Izabal Department,Lívingston,America/Guatemala,13682,"TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA",16,2025-09-05T20:06:36.713Z,2026-12-31T04:24:13.089Z
-http,143.208.57.165,999,http://143.208.57.165:999,anonymous,false,2117,3980,22.2,18.3,323,204.157.150.18,1,gt,Guatemala,Guatemala City,America/Guatemala,22869,CABLECOLOR S.A.,26,2025-09-06T05:35:59.277Z,2026-12-31T04:20:43.731Z

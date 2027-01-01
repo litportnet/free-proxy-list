@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,212.39.114.139,5678,socks4://212.39.114.139:5678,elite,false,1671,1667.5,67.4,69.3,971,212.39.114.139,1,ba,Federation of B&H,Drežnica,Europe/Sarajevo,20875,JP HT d.d. Mostar,22,2025-09-04T23:48:53.450Z,2026-12-31T04:20:07.620Z
-socks4,185.98.2.51,1080,socks4://185.98.2.51:1080,elite,false,8007,1857.5,65.9,65.9,91,185.98.2.51,1,ba,Federation of B&H,Stolac,Europe/Sarajevo,20875,JP HT d.d. Mostar,13,2026-12-30T12:44:57.375Z,2026-12-31T04:26:50.114Z
+socks4,212.39.114.139,5678,socks4://212.39.114.139:5678,elite,true,649,664,66.7,69.3,972,212.39.114.139,1,ba,Federation of B&H,Drežnica,Europe/Sarajevo,20875,JP HT d.d. Mostar,22,2025-09-04T23:48:53.450Z,2027-01-01T04:30:18.637Z

@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,538,554.5,100,100,1006,172.68.50.84,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-31T04:23:34.221Z
-http,51.79.177.155,1082,http://51.79.177.155:1082,elite,true,1187,1596.5,33.9,38.7,620,95.177.87.11,1,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,18,2026-12-26T05:50:43.050Z,2026-12-31T04:22:00.941Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,544,542.5,100,100,1006,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2027-01-01T04:32:14.706Z

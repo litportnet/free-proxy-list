@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.221.142.205,80,http://77.221.142.205:80,elite,false,587,585.5,100,100,1005,104.22.167.38,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2026-12-31T04:29:58.908Z
-http,31.76.89.26,8080,http://31.76.89.26:8080,anonymous,true,534,576.5,69.1,74.9,435,31.76.89.26,1,fi,Uusimaa,Helsinki,Europe/Helsinki,213877,U1 DIGITAL SERVICES LTD,8,2026-12-28T02:14:07.350Z,2026-12-31T04:29:00.943Z
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,594,592,100,100,1006,162.158.238.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2027-01-01T04:29:01.026Z

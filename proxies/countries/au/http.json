@@ -6,13 +6,13 @@
     "url": "http://172.65.90.2:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 793,
-    "latency_median_ms": 799,
+    "latency_ms": 811,
+    "latency_median_ms": 834,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1002,
-    "exit_ip": "172.68.210.152",
-    "exit_shared": 2,
+    "checks_7d": 1004,
+    "exit_ip": "104.22.127.45",
+    "exit_shared": 1,
     "country": "au",
     "region": "New South Wales",
     "city": "Sydney",
@@ -21,7 +21,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-04T23:50:07.571Z",
-    "last_checked": "2026-12-31T04:24:06.903Z"
+    "last_checked": "2027-01-01T04:26:57.758Z"
   },
   {
     "protocol": "http",
@@ -30,12 +30,12 @@
     "url": "http://172.65.90.0:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 825,
-    "latency_median_ms": 852,
+    "latency_ms": 821,
+    "latency_median_ms": 830.5,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1007,
-    "exit_ip": "108.162.249.88",
+    "checks_7d": 1005,
+    "exit_ip": "172.68.210.152",
     "exit_shared": 1,
     "country": "au",
     "region": "New South Wales",
@@ -45,7 +45,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-04T23:50:05.119Z",
-    "last_checked": "2026-12-31T04:21:02.073Z"
+    "last_checked": "2027-01-01T04:30:02.860Z"
   },
   {
     "protocol": "http",
@@ -54,13 +54,13 @@
     "url": "http://172.65.90.3:80",
     "anonymity": "transparent",
     "https": false,
-    "latency_ms": 837,
-    "latency_median_ms": 838.5,
+    "latency_ms": 867,
+    "latency_median_ms": 859,
     "uptime_24h": 100,
     "uptime_7d": 100,
-    "checks_7d": 1010,
-    "exit_ip": "172.68.210.152",
-    "exit_shared": 2,
+    "checks_7d": 1008,
+    "exit_ip": "108.162.249.88",
+    "exit_shared": 1,
     "country": "au",
     "region": "New South Wales",
     "city": "Sydney",
@@ -69,7 +69,7 @@
     "asn_org": "Cloudflare, Inc.",
     "sources_count": 6,
     "first_seen": "2025-09-04T23:50:05.059Z",
-    "last_checked": "2026-12-31T04:22:46.785Z"
+    "last_checked": "2027-01-01T04:26:12.412Z"
   },
   {
     "protocol": "http",
@@ -77,12 +77,12 @@
     "port": 808,
     "url": "http://210.8.69.106:808",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 1647,
-    "latency_median_ms": 2095,
-    "uptime_24h": 94.4,
-    "uptime_7d": 93.7,
-    "checks_7d": 899,
+    "https": false,
+    "latency_ms": 1651,
+    "latency_median_ms": 1734.5,
+    "uptime_24h": 77.9,
+    "uptime_7d": 91.1,
+    "checks_7d": 981,
     "exit_ip": "210.8.69.106",
     "exit_shared": 1,
     "country": "au",
@@ -93,6 +93,6 @@
     "asn_org": "Escape.net",
     "sources_count": 18,
     "first_seen": "2026-12-24T19:32:38.426Z",
-    "last_checked": "2026-12-31T04:21:09.371Z"
+    "last_checked": "2027-01-01T04:24:00.290Z"
   }
 ]

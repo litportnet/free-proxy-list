@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.226.213.254,8888,http://195.226.213.254:8888,anonymous,true,1534,3661.5,51.9,53.8,940,195.226.213.254,1,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,25,2026-08-07T02:43:06.398Z,2026-12-31T04:23:15.473Z
+http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,true,4062,3498.5,56.5,54.8,935,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2027-01-01T04:30:15.494Z
+http,195.226.213.254,8888,http://195.226.213.254:8888,anonymous,false,6072,4387.5,60.4,53.7,942,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,25,2026-08-07T02:43:06.398Z,2027-01-01T04:29:58.129Z
+http,31.202.84.127,38777,http://31.202.84.127:38777,anonymous,false,2048,4000,44.3,31.5,498,31.202.84.127,1,ua,Kharkiv,Kharkiv,Europe/Kyiv,34700,"MAXNET TELECOM, LTD",17,2026-05-18T16:46:14.226Z,2027-01-01T04:22:32.864Z

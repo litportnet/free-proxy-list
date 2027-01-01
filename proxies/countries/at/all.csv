@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,538,554.5,100,100,1006,172.68.50.84,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2026-12-31T04:23:34.221Z
-socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,false,2073,1331.5,66.4,60.8,666,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2026-12-31T04:22:25.901Z
-http,51.79.177.155,1082,http://51.79.177.155:1082,elite,true,1187,1596.5,33.9,38.7,620,95.177.87.11,1,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,18,2026-12-26T05:50:43.050Z,2026-12-31T04:22:00.941Z
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,544,542.5,100,100,1006,141.101.105.187,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2027-01-01T04:32:14.706Z
+socks4,178.189.56.158,4153,socks4://178.189.56.158:4153,elite,true,645,1178.5,56.5,56.2,950,178.189.56.158,1,at,Styria,Vorstadt,Europe/Vienna,8447,A1 Telekom Austria AG,14,2026-07-06T13:59:25.623Z,2027-01-01T04:23:21.015Z
+socks5,5.189.160.163,9100,socks5://5.189.160.163:9100,elite,true,9524,8664.5,23.9,15.7,159,109.70.100.8,1,at,Vienna,Vienna,Europe/Vienna,208323,Foundation for Applied Privacy,21,2026-05-11T06:04:06.116Z,2027-01-01T04:24:16.014Z

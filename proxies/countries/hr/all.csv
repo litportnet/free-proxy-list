@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,82.132.19.108,4153,socks4://82.132.19.108:4153,elite,true,675,672.5,81.1,71.7,696,82.132.19.108,1,hr,Krapina-Zagorje,Oroslavje,Europe/Zagreb,2108,Croatian Academic and Research Network,11,2025-09-04T23:01:27.495Z,2026-12-31T04:24:19.852Z
-socks4,212.92.204.54,1080,socks4://212.92.204.54:1080,elite,true,634,640.5,52.3,58.2,969,212.92.204.54,1,hr,Zagreb,Zagreb,Europe/Zagreb,35549,A1 Hrvatska d.o.o.,15,2026-12-23T13:16:42.891Z,2026-12-31T04:22:13.403Z
-http,188.129.8.242,81,http://188.129.8.242:81,elite,false,6809,5396.5,33.6,40.9,829,188.129.8.242,1,hr,Primorje-Gorski Kotar,Rijeka,Europe/Zagreb,29485,A1 Hrvatska d.o.o.,19,2026-06-14T10:16:56.085Z,2026-12-31T04:21:55.142Z
+socks4,176.9.107.170,1081,socks4://176.9.107.170:1081,elite,true,534,552.5,93.7,79.9,179,217.9.244.86,2,hr,Zagreb,Zagreb,Europe/Zagreb,209854,Cyberzone S.A.,12,2026-06-25T08:39:56.195Z,2027-01-01T04:29:44.507Z
+socks4,82.132.19.108,4153,socks4://82.132.19.108:4153,elite,true,702,670.5,76.8,73.4,700,82.132.19.108,1,hr,Krapina-Zagorje,Oroslavje,Europe/Zagreb,2108,Croatian Academic and Research Network,11,2025-09-04T23:01:27.495Z,2027-01-01T04:25:16.707Z
+socks5,176.9.107.170,1081,socks5://176.9.107.170:1081,elite,true,1697,693,95.9,65.4,205,217.9.244.86,2,hr,Zagreb,Zagreb,Europe/Zagreb,209854,Cyberzone S.A.,22,2026-06-25T09:36:53.359Z,2027-01-01T04:26:04.001Z
+http,188.129.8.242,81,http://188.129.8.242:81,elite,false,2658,2764.5,51.4,43.7,854,188.129.8.242,1,hr,Primorje-Gorski Kotar,Rijeka,Europe/Zagreb,29485,A1 Hrvatska d.o.o.,19,2026-06-14T10:16:56.085Z,2027-01-01T04:27:37.235Z

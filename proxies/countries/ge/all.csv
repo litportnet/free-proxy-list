@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,85.117.32.166,4153,socks4://85.117.32.166:4153,elite,true,810,827.5,65,49.5,533,85.117.32.166,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-07-04T18:38:41.976Z,2026-12-31T04:27:52.225Z
-http,178.134.100.66,80,http://178.134.100.66:80,anonymous,false,9823,3209,30.9,34.7,757,178.134.100.66,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,35805,"JSC ""Silknet""",19,2026-11-02T14:32:47.923Z,2026-12-31T04:22:22.790Z
+socks4,85.117.32.166,4153,socks4://85.117.32.166:4153,elite,true,828,1323,51.9,51.5,584,85.117.32.166,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-07-04T18:38:41.976Z,2027-01-01T04:25:04.232Z
+socks5,185.143.176.162,1080,socks5://185.143.176.162:1080,elite,false,4763,2432,38.7,40.7,858,185.143.176.162,1,ge,Samegrelo and Zemo Svaneti,Zugdidi,Asia/Tbilisi,203136,LLC Ordunet,14,2026-12-06T19:45:12.607Z,2027-01-01T04:26:29.297Z

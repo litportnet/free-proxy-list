@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,121.169.46.116,1090,socks5://121.169.46.116:1090,elite,true,1200,1209.5,92.3,97,999,121.169.46.116,1,kr,Gyeonggi-do,Haegok,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:50:06.749Z,2026-12-31T04:27:16.488Z
-socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,1187,1536.5,95.8,92.7,1000,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2026-12-31T04:29:51.521Z
+socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,1448,1924,95.8,92.1,999,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2027-01-01T04:32:00.551Z

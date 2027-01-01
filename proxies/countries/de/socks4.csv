@@ -1,5 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,46.232.249.209,40001,socks4://46.232.249.209:40001,elite,false,605,643,48,64,958,104.28.225.121,2,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-20T00:41:14.743Z,2026-12-31T04:21:44.720Z
-socks4,193.158.12.140,4153,socks4://193.158.12.140:4153,elite,true,554,584,49.3,59.2,975,193.158.12.140,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,13,2025-09-05T20:06:32.865Z,2026-12-31T04:22:57.271Z
-socks4,193.158.12.141,4153,socks4://193.158.12.141:4153,elite,true,1602,1599.5,60.9,57.8,961,193.158.12.141,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,21,2026-08-09T00:08:37.800Z,2026-12-31T04:22:02.497Z
-socks4,92.5.160.32,1080,socks4://92.5.160.32:1080,elite,false,2467,4331.5,23.7,22.6,540,92.5.160.32,1,de,Hesse,Frankfurt am Main,Europe/Berlin,31898,Oracle Corporation,13,2026-11-21T11:31:33.229Z,2026-12-31T04:29:52.580Z

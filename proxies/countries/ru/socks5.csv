@@ -1,7 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,78.109.137.53,1080,socks5://78.109.137.53:1080,elite,false,1485,1710,52.1,52.8,373,78.109.137.53,1,ru,Altai Krai,Barnaul,Asia/Barnaul,50512,"JSC ""ER-Telecom Holding""",19,2026-07-25T02:59:15.292Z,2026-12-31T04:27:59.013Z
-socks5,91.215.189.234,1080,socks5://91.215.189.234:1080,elite,false,875,929.5,45,46,420,91.215.189.234,1,ru,Bryansk Oblast,Bryansk,Europe/Moscow,49701,RIA Link Ltd,20,2026-08-04T21:15:32.974Z,2026-12-31T04:22:28.006Z
-socks5,94.19.45.97,1080,socks5://94.19.45.97:1080,elite,true,3875,1895.5,37,41.5,639,94.19.45.97,1,ru,St. Petersburg,Saint Petersburg,Europe/Moscow,35807,SkyNet Ltd.,14,2026-12-25T20:45:57.008Z,2026-12-31T04:27:36.664Z
-socks5,95.84.178.39,1080,socks5://95.84.178.39:1080,elite,false,2025,1942.5,20,21.6,453,95.84.178.39,1,ru,Moscow,Moscow,Europe/Moscow,42610,OJSC National Cable Networks,16,2026-09-25T16:40:37.220Z,2026-12-31T04:20:54.240Z
-socks5,188.134.95.74,1080,socks5://188.134.95.74:1080,elite,true,945,1944,10.7,18.4,315,188.134.95.74,1,ru,St. Petersburg,Saint Petersburg,Europe/Moscow,41733,"JSC ""ER-Telecom Holding""",20,2026-09-17T02:30:19.552Z,2026-12-31T04:21:16.648Z
-socks5,83.237.210.138,10808,socks5://83.237.210.138:10808,elite,false,2286,1087.5,44,,25,83.237.210.138,1,ru,Moscow,Moscow,Europe/Moscow,8359,MTS PJSC,11,2026-12-30T22:50:13.537Z,2026-12-31T04:28:44.683Z
+socks5,91.123.24.163,2080,socks5://91.123.24.163:2080,elite,false,1904,1917,62.3,52.6,411,91.123.24.163,1,ru,Moscow Oblast,Odintsovo,Europe/Moscow,29124,Iskratelecom JSC,17,2026-09-21T04:02:25.246Z,2027-01-01T04:21:50.523Z
+socks5,5.167.171.79,1080,socks5://5.167.171.79:1080,elite,true,8054,2388,26,23.6,488,5.167.171.79,1,ru,Kirov Oblast,Kirov,Europe/Kirov,41727,"JSC ""ER-Telecom Holding""",20,2026-09-16T08:20:47.345Z,2027-01-01T04:27:27.272Z

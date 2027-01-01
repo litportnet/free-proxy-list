@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "181.94.197.37",
+    "port": 8080,
+    "url": "http://181.94.197.37:8080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1901,
+    "latency_median_ms": 1992,
+    "uptime_24h": 64.3,
+    "uptime_7d": 52.1,
+    "checks_7d": 880,
+    "exit_ip": "181.94.197.37",
+    "exit_shared": 1,
+    "country": "py",
+    "region": "Asuncion",
+    "city": "Asunción",
+    "timezone": "America/Asuncion",
+    "asn": 27895,
+    "asn_org": "Núcleo S.A.",
+    "sources_count": 15,
+    "first_seen": "2026-02-05T17:54:21.140Z",
+    "last_checked": "2027-01-01T04:23:01.669Z"
+  }
+]

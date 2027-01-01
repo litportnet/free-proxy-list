@@ -5,12 +5,12 @@
     "port": 4153,
     "url": "socks4://213.165.185.211:4153",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 3789,
-    "latency_median_ms": 810.5,
-    "uptime_24h": 80.1,
-    "uptime_7d": 64.5,
-    "checks_7d": 611,
+    "https": false,
+    "latency_ms": 761,
+    "latency_median_ms": 809.5,
+    "uptime_24h": 82.5,
+    "uptime_7d": 72.5,
+    "checks_7d": 666,
     "exit_ip": "213.165.185.211",
     "exit_shared": 1,
     "country": "mt",
@@ -21,6 +21,6 @@
     "asn_org": "Melita Limited",
     "sources_count": 22,
     "first_seen": "2025-09-04T23:02:08.138Z",
-    "last_checked": "2026-12-31T04:26:23.957Z"
+    "last_checked": "2027-01-01T04:25:33.023Z"
   }
 ]

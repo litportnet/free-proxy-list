@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "102.69.240.22",
+    "port": 1080,
+    "url": "socks5://102.69.240.22:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2178,
+    "latency_median_ms": 3880,
+    "uptime_24h": 28.1,
+    "uptime_7d": 30.2,
+    "checks_7d": 440,
+    "exit_ip": "102.69.240.22",
+    "exit_shared": 1,
+    "country": "ng",
+    "region": "Lagos",
+    "city": "Apapa",
+    "timezone": "Africa/Lagos",
+    "asn": 328457,
+    "asn_org": "Brainshare Technologies and Services Nigeria Limited",
+    "sources_count": 15,
+    "first_seen": "2026-12-27T12:06:38.636Z",
+    "last_checked": "2027-01-01T04:25:05.302Z"
+  }
+]

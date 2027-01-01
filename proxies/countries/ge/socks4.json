@@ -6,11 +6,11 @@
     "url": "socks4://85.117.32.166:4153",
     "anonymity": "elite",
     "https": true,
-    "latency_ms": 810,
-    "latency_median_ms": 827.5,
-    "uptime_24h": 65,
-    "uptime_7d": 49.5,
-    "checks_7d": 533,
+    "latency_ms": 828,
+    "latency_median_ms": 1323,
+    "uptime_24h": 51.9,
+    "uptime_7d": 51.5,
+    "checks_7d": 584,
     "exit_ip": "85.117.32.166",
     "exit_shared": 1,
     "country": "ge",
@@ -21,6 +21,6 @@
     "asn_org": "Caucasus Online Ltd.",
     "sources_count": 21,
     "first_seen": "2026-07-04T18:38:41.976Z",
-    "last_checked": "2026-12-31T04:27:52.225Z"
+    "last_checked": "2027-01-01T04:25:04.232Z"
   }
 ]

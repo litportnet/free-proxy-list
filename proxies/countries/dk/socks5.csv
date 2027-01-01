@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,2.110.43.58,1080,socks5://2.110.43.58:1080,elite,false,1420,1275.5,10,1.5,65,2.110.43.58,1,dk,Capital Region,Copenhagen,Europe/Copenhagen,3292,TDC Holding A/S,14,2026-11-02T21:36:31.546Z,2027-01-01T04:27:37.241Z

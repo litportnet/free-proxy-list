@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,5.133.99.199,1080,socks5://5.133.99.199:1080,elite,false,3940,3977.5,41.8,42.2,849,5.133.99.199,1,it,Tuscany,Portoferraio,Europe/Rome,35617,air2bite s.r.l.,15,2026-12-07T16:56:21.682Z,2026-12-31T04:24:13.079Z
-socks5,80.68.183.166,1080,socks5://80.68.183.166:1080,elite,false,760,1792.5,40,40.6,880,80.68.183.166,1,it,Trentino-Alto Adige,Andalo,Europe/Rome,31263,MYNET S.R.L.,15,2026-12-14T05:18:45.354Z,2026-12-31T04:28:01.582Z
-socks5,5.172.72.52,1080,socks5://5.172.72.52:1080,elite,false,8072,3782,35.4,34.5,744,5.172.72.52,1,it,Lombardy,Brescia,Europe/Rome,31115,INTRED S.p.A.,15,2026-12-20T05:34:42.462Z,2026-12-31T04:29:48.897Z

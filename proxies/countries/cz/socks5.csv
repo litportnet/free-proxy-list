@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,185.199.85.91,1080,socks5://185.199.85.91:1080,elite,false,3784,2283,46.2,49.4,166,185.199.85.91,1,cz,Olomouc Region,Velký Týnec,Europe/Prague,205968,GeneralNet s.r.o.,14,2026-12-29T22:37:30.400Z,2026-12-31T04:24:44.228Z
+socks5,185.199.85.91,1080,socks5://185.199.85.91:1080,elite,false,1761,3777.5,43.3,46.6,292,185.199.85.91,1,cz,Olomouc Region,Velký Týnec,Europe/Prague,205968,GeneralNet s.r.o.,14,2026-12-29T22:37:30.400Z,2027-01-01T04:23:30.457Z

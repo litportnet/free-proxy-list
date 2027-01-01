@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,124.41.215.221,3128,http://124.41.215.221:3128,anonymous,false,2772,2160.5,35.5,39.5,403,124.41.215.221,2,np,Bagmati Province,Kathmandu,Asia/Kathmandu,17501,WorldLink Communications Pvt Ltd,16,2026-12-27T16:08:48.075Z,2026-12-31T04:20:02.479Z
+http,103.124.97.12,8080,http://103.124.97.12:8080,anonymous,false,4853,4245,25.5,33.4,659,103.124.97.12,1,np,Gandaki Pradesh,Pokhara,Asia/Kathmandu,138388,Pokhara Internet Pvt. Ltd.,15,2025-09-06T05:35:00.724Z,2027-01-01T04:23:08.479Z

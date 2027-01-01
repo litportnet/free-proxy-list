@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,80.210.50.139,1080,socks5://80.210.50.139:1080,elite,true,8436,1628,44.3,46.4,153,80.210.50.139,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,11,2026-12-30T00:38:35.692Z,2026-12-31T04:21:42.136Z
+socks5,80.210.34.184,1080,socks5://80.210.34.184:1080,elite,false,2885,5231,20,16.4,281,80.210.34.184,1,ir,Tehran,Tehran,Asia/Tehran,58224,Iran Telecommunication Company PJS,11,2026-12-23T10:15:11.597Z,2027-01-01T04:29:16.818Z

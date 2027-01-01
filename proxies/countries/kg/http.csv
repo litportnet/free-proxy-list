@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,178.217.168.164,55443,http://178.217.168.164:55443,elite,true,960,3941,27,30,633,178.217.168.164,1,kg,Bishkek,Bishkek,Asia/Bishkek,197119,KRENA - Kyrgyz research and education network association,26,2025-12-24T20:54:24.318Z,2026-12-31T04:20:15.770Z
-http,77.235.31.24,8080,http://77.235.31.24:8080,anonymous,false,5623,4182.5,28.4,22.3,409,77.235.31.24,1,kg,Bishkek,Bishkek,Asia/Bishkek,41750,Mega-Line Ltd.,18,2025-09-10T19:35:11.224Z,2026-12-31T04:21:40.000Z
+http,212.112.115.211,3128,http://212.112.115.211:3128,anonymous,false,953,2389.5,42.1,60.6,170,212.112.115.211,2,kg,Bishkek,Bishkek,Asia/Bishkek,12764,AKNET Ltd.,15,2026-12-29T12:32:10.786Z,2027-01-01T04:30:25.512Z

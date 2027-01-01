@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,161.97.78.86,1080,socks5://161.97.78.86:1080,elite,false,7996,7980,37.7,46.4,733,66.212.22.143,1,th,Bangkok,Bangkok,Asia/Bangkok,138156,"CSNE Co., Ltd.",15,2026-12-24T20:33:11.682Z,2026-12-31T04:29:09.833Z
-socks5,118.174.196.205,1080,socks5://118.174.196.205:1080,elite,false,4342,3233,35.9,43.8,882,118.174.196.205,1,th,Phuket,Kathu,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-17T15:01:40.576Z,2026-12-31T04:23:18.132Z
+socks5,61.91.180.10,1080,socks5://61.91.180.10:1080,elite,false,4707,4918.5,35.7,23.4,406,61.91.180.10,1,th,Bangkok,Bangkok,Asia/Bangkok,7470,"TRUE INTERNET Co.,Ltd.",15,2026-12-17T19:03:48.710Z,2027-01-01T04:23:27.323Z

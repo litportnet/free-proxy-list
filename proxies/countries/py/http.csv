@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,181.94.197.37,8080,http://181.94.197.37:8080,elite,false,1901,1992,64.3,52.1,880,181.94.197.37,1,py,Asuncion,Asunción,America/Asuncion,27895,Núcleo S.A.,15,2026-02-05T17:54:21.140Z,2027-01-01T04:23:01.669Z

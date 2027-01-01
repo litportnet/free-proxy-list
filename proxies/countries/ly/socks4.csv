@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,102.38.6.151,1080,socks4://102.38.6.151:1080,elite,true,1678,722,72.7,71.1,981,102.38.6.135,1,ly,Tripoli,Tripoli,Africa/Tripoli,328539,Giga for Telecommunication and Technology Limited,14,2026-12-10T02:26:38.058Z,2026-12-31T04:26:44.016Z
-socks4,102.38.13.135,1080,socks4://102.38.13.135:1080,elite,true,724,758.5,68.4,58.8,560,102.38.13.135,1,ly,Tripoli,Tripoli,Africa/Tripoli,328539,Giga for Telecommunication and Technology Limited,13,2026-12-16T22:53:16.217Z,2026-12-31T04:27:49.089Z
+socks4,102.38.13.135,1080,socks4://102.38.13.135:1080,elite,false,732,735,61.5,61.5,629,102.38.13.135,1,ly,Tripoli,Tripoli,Africa/Tripoli,328539,Giga for Telecommunication and Technology Limited,13,2026-12-16T22:53:16.217Z,2027-01-01T04:28:36.975Z

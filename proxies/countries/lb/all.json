@@ -6,11 +6,11 @@
     "url": "socks4://185.114.89.74:1080",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 797,
-    "latency_median_ms": 784.5,
-    "uptime_24h": 76.6,
-    "uptime_7d": 61,
-    "checks_7d": 592,
+    "latency_ms": 753,
+    "latency_median_ms": 811,
+    "uptime_24h": 58.6,
+    "uptime_7d": 64.4,
+    "checks_7d": 629,
     "exit_ip": "185.114.89.74",
     "exit_shared": 1,
     "country": "lb",
@@ -21,6 +21,6 @@
     "asn_org": "BITAR NET SARL",
     "sources_count": 14,
     "first_seen": "2025-12-18T07:04:07.164Z",
-    "last_checked": "2026-12-31T04:25:18.773Z"
+    "last_checked": "2027-01-01T04:27:00.400Z"
   }
 ]

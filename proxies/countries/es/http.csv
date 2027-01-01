@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,195.114.209.50,80,http://195.114.209.50:80,elite,false,442,450.5,100,96.7,1001,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2026-12-31T04:22:21.740Z
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,1297,3624,73.8,94,998,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,1,2026-03-17T17:23:33.237Z,2027-01-01T04:30:52.761Z
+http,194.224.186.253,8000,http://194.224.186.253:8000,anonymous,false,831,1346,34.2,57.8,869,194.224.186.252,1,es,Catalonia,Barcelona,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,18,2026-12-23T10:15:05.977Z,2027-01-01T04:26:01.882Z
+http,185.174.80.7,3128,http://185.174.80.7:3128,anonymous,true,906,3045.5,29.2,40.3,765,185.174.80.7,1,es,Andalusia,Barbate,Europe/Madrid,206853,NOLU NETWORK S.L.,18,2026-08-20T00:46:23.768Z,2027-01-01T04:24:47.537Z

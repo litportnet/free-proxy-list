@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,102.69.240.22,1080,socks5://102.69.240.22:1080,elite,false,2178,3880,28.1,30.2,440,102.69.240.22,1,ng,Lagos,Apapa,Africa/Lagos,328457,Brainshare Technologies and Services Nigeria Limited,15,2026-12-27T12:06:38.636Z,2027-01-01T04:25:05.302Z

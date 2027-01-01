@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,92.205.186.129,1080,socks4://92.205.186.129:1080,elite,false,3842,3869.5,39.1,34.5,417,92.205.186.129,1,fr,Grand Est,Strasbourg,Europe/Paris,21499,Host Europe GmbH,12,2026-06-13T08:09:02.541Z,2026-12-31T04:22:31.154Z

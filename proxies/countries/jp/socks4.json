@@ -6,11 +6,11 @@
     "url": "socks4://205.177.85.130:39593",
     "anonymity": "elite",
     "https": false,
-    "latency_ms": 794,
-    "latency_median_ms": 778.5,
-    "uptime_24h": 66.4,
-    "uptime_7d": 57.2,
-    "checks_7d": 954,
+    "latency_ms": 749,
+    "latency_median_ms": 1289,
+    "uptime_24h": 39,
+    "uptime_7d": 54.8,
+    "checks_7d": 944,
     "exit_ip": "205.177.85.130",
     "exit_shared": 1,
     "country": "jp",
@@ -21,6 +21,6 @@
     "asn_org": "CDS Global Cloud Co., Ltd",
     "sources_count": 14,
     "first_seen": "2025-09-04T23:48:53.699Z",
-    "last_checked": "2026-12-31T04:25:49.700Z"
+    "last_checked": "2027-01-01T04:22:25.006Z"
   }
 ]

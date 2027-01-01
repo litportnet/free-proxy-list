@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,154.127.83.187,1080,socks4://154.127.83.187:1080,elite,false,3374,4850.5,23.6,34.6,335,154.127.83.187,1,ne,Niamey,Niamey,Africa/Niamey,37385,Societe Nigerienne des Telecommunications (SONITEL),13,2026-12-28T22:24:43.803Z,2027-01-01T04:31:05.866Z

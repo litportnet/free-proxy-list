@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,217.216.34.245,1082,socks5://217.216.34.245:1082,elite,true,4184,5436.5,64,64,86,217.216.34.245,1,sg,Singapore,Singapore,Asia/Singapore,141995,Contabo Asia Private Limited,14,2026-12-30T13:45:23.078Z,2026-12-31T04:28:13.012Z
+socks5,43.134.48.140,443,socks5://43.134.48.140:443,elite,false,6920,2164.5,31.7,36.3,789,104.28.222.47,2,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",14,2026-12-23T19:19:49.622Z,2027-01-01T04:23:52.975Z
