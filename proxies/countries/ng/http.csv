@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,41.184.92.221,80,http://41.184.92.221:80,anonymous,false,1024,1017.5,57.8,44.2,633,41.73.242.219,1,ng,Lagos,Lagos,Africa/Lagos,16284,Inq. Digital Nigeria,18,2026-08-28T02:30:34.573Z,2027-01-02T04:27:31.351Z
+http,197.156.229.82,3128,http://197.156.229.82:3128,anonymous,true,1743,4052,25.3,31.5,391,197.156.229.82,1,ng,Lagos,Lagos,Africa/Lagos,30988,IS InternetSolutions Limited,17,2026-12-29T00:25:48.237Z,2027-01-02T04:33:31.009Z
+http,41.203.76.166,8080,http://41.203.76.166:8080,anonymous,false,4664,3896,27.9,24.2,549,41.203.76.166,1,ng,Lagos,Lagos,Africa/Lagos,37148,Globacom Limited,23,2025-09-06T05:35:18.158Z,2027-01-02T04:28:19.828Z

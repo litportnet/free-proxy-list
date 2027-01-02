@@ -1,5 +1,7 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.38.244.214,80,http://77.38.244.214:80,elite,false,625,555.5,85.1,81.5,552,77.38.244.214,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",6,2025-12-09T07:10:03.154Z,2027-01-01T04:25:16.114Z
-socks4,159.148.146.65,5678,socks4://159.148.146.65:5678,elite,true,1708,1695.5,57.3,50.3,803,159.148.146.65,1,lv,Riga,Riga,Europe/Riga,2588,"SIA ""BITE Latvija""",22,2025-09-04T23:49:06.204Z,2027-01-01T04:23:41.405Z
-http,87.226.22.225,80,http://87.226.22.225:80,elite,false,572,567.5,42.5,46.4,896,87.226.22.225,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",3,2026-04-14T06:15:14.643Z,2027-01-01T04:26:23.448Z
-http,109.248.161.54,8081,http://109.248.161.54:8081,elite,true,7428,8093.5,31.2,20.7,271,109.248.161.54,1,lv,Riga,Riga,Europe/Riga,56971,AS56971 Cloud,10,2026-08-10T12:27:37.412Z,2027-01-01T04:27:00.403Z
+http,77.38.244.214,80,http://77.38.244.214:80,elite,false,571,564,75.2,81.6,555,77.38.244.214,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",6,2025-12-09T07:10:03.154Z,2027-01-02T04:32:53.310Z
+socks4,159.148.146.65,5678,socks4://159.148.146.65:5678,elite,false,3695,1706.5,64.9,51.4,800,159.148.146.65,1,lv,Riga,Riga,Europe/Riga,2588,"SIA ""BITE Latvija""",22,2025-09-04T23:49:06.204Z,2027-01-02T04:33:13.027Z
+http,87.226.22.225,80,http://87.226.22.225:80,elite,false,547,555,48.5,45.9,898,87.226.22.225,1,lv,Riga,Riga,Europe/Riga,20910,"SIA ""BITE Latvija""",3,2026-04-14T06:15:14.643Z,2027-01-02T04:27:41.386Z
+socks4,31.170.19.1,4153,socks4://31.170.19.1:4153,elite,false,667,1687.5,25.3,21.8,404,31.170.19.149,2,lv,Riga,Riga,Europe/Riga,43513,Sia Nano IT,12,2025-09-04T23:48:59.470Z,2027-01-02T04:33:03.947Z
+socks4,31.170.19.181,4153,socks4://31.170.19.181:4153,elite,false,1697,2758.5,19.3,20.6,214,31.170.19.149,2,lv,Riga,Riga,Europe/Riga,43513,Sia Nano IT,15,2026-12-25T01:35:57.586Z,2027-01-02T04:25:23.283Z
+socks4,195.13.182.211,8080,socks4://195.13.182.211:8080,elite,true,7238,5135.5,23.2,13.2,228,195.13.182.211,1,lv,Riga,Riga,Europe/Riga,12578,SIA Tet,10,2026-10-07T10:02:02.238Z,2027-01-02T04:25:56.450Z

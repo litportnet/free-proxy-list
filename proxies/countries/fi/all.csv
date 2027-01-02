@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,77.221.142.205,80,http://77.221.142.205:80,elite,false,594,592,100,100,1006,162.158.238.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2027-01-01T04:29:01.026Z
+http,77.221.142.205,80,http://77.221.142.205:80,elite,false,606,592,100,100,1007,162.158.238.16,1,fi,Uusimaa,Helsinki,Europe/Helsinki,13335,"Cloudflare, Inc.",5,2026-09-18T15:36:04.858Z,2027-01-02T04:29:45.163Z
+http,45.149.115.116,443,http://45.149.115.116:443,anonymous,true,1655,1879,100,100,50,45.149.115.116,1,fi,Uusimaa,Helsinki,Europe/Helsinki,51765,Oy Creanova Hosting Solutions Ltd.,4,2027-01-01T20:14:09.420Z,2027-01-02T04:24:51.356Z
+socks4,109.120.133.46,1080,socks4://109.120.133.46:1080,elite,true,3092,2808,92.9,,14,109.120.133.46,2,fi,Uusimaa,Helsinki,Europe/Helsinki,210644,AEZA GROUP LLC,3,2027-01-02T02:17:35.475Z,2027-01-02T04:29:10.389Z
+socks5,109.120.133.46,1080,socks5://109.120.133.46:1080,elite,true,4908,4057,75,,8,109.120.133.46,2,fi,Uusimaa,Helsinki,Europe/Helsinki,210644,AEZA GROUP LLC,4,2027-01-02T03:17:52.448Z,2027-01-02T04:31:10.681Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,524,547,66.2,72.4,786,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2027-01-02T04:26:12.228Z
+http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,571,557.5,85.5,69.9,745,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2027-01-02T04:34:54.107Z
+http,80.209.227.196,8443,http://80.209.227.196:8443,elite,true,857,1065,100,,14,80.209.227.196,2,lt,Vilnius,Vilnius,Europe/Vilnius,212531,Interneto vizija,8,2027-01-02T02:17:18.202Z,2027-01-02T04:30:29.797Z

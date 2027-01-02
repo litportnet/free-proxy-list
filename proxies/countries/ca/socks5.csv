@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,70.38.101.182,40000,socks5://70.38.101.182:40000,elite,false,4429,2066.5,40.7,55.7,937,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-19T19:10:04.602Z,2027-01-01T04:23:25.754Z
+socks5,185.210.155.81,1080,socks5://185.210.155.81:1080,elite,false,3032,2354,66.7,66.7,54,185.210.155.81,2,ca,Quebec,Montréal,America/Toronto,400992,ZhouyiSat Communications,13,2027-01-01T19:13:36.825Z,2027-01-02T04:27:54.574Z
+socks5,149.248.18.106,1081,socks5://149.248.18.106:1081,elite,false,6935,4140.5,62.8,44.5,858,149.22.81.208,2,ca,British Columbia,Vancouver,America/Vancouver,212238,Datacamp Limited,16,2026-09-11T22:06:41.545Z,2027-01-02T04:32:09.218Z
+socks5,149.248.18.106,1080,socks5://149.248.18.106:1080,elite,false,7486,7521.5,35.9,34.3,700,23.234.86.19,1,ca,Ontario,Toronto,America/Toronto,11878,"tzulo, inc.",20,2026-09-11T21:05:56.215Z,2027-01-02T04:29:40.381Z

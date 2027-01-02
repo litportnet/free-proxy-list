@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "2.87.157.90",
+    "port": 8080,
+    "url": "http://2.87.157.90:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 3854,
+    "latency_median_ms": 3854,
+    "uptime_24h": 50,
+    "uptime_7d": null,
+    "checks_7d": 2,
+    "exit_ip": "2.87.157.90",
+    "exit_shared": 1,
+    "country": "gr",
+    "region": "Peloponnese",
+    "city": "Zevgolateió",
+    "timezone": "Europe/Athens",
+    "asn": 6799,
+    "asn_org": "Ote SA (Hellenic Telecommunications Organisation)",
+    "sources_count": 1,
+    "first_seen": "2027-01-02T04:18:25.845Z",
+    "last_checked": "2027-01-02T04:29:16.127Z"
+  }
+]

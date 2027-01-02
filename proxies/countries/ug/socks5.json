@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "137.63.233.122",
+    "port": 1080,
+    "url": "socks5://137.63.233.122:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1865,
+    "latency_median_ms": 3097.5,
+    "uptime_24h": 32,
+    "uptime_7d": 29.7,
+    "checks_7d": 799,
+    "exit_ip": "137.63.233.122",
+    "exit_shared": 1,
+    "country": "ug",
+    "region": "Central Region",
+    "city": "Kampala",
+    "timezone": "Africa/Kampala",
+    "asn": 327687,
+    "asn_org": "Research and Education Network for Uganda",
+    "sources_count": 15,
+    "first_seen": "2026-12-23T04:11:57.739Z",
+    "last_checked": "2027-01-02T04:28:13.005Z"
+  }
+]

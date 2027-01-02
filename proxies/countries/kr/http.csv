@@ -1,4 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.213.151.128,3128,http://8.213.151.128:3128,elite,false,776,764,99.3,99.1,1004,8.213.151.128,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",21,2025-09-06T14:20:07.319Z,2027-01-01T04:31:03.225Z
-http,175.210.254.155,80,http://175.210.254.155:80,elite,false,761,733.5,55.9,50.7,942,175.210.254.155,1,kr,Gyeonggi-do,Bucheon-si,Asia/Seoul,4766,Korea Telecom,7,2026-07-11T02:58:01.319Z,2027-01-01T04:23:44.048Z
-http,112.184.234.229,80,http://112.184.234.229:80,elite,false,768,1756,46,47.8,918,112.184.234.229,1,kr,Gangwon-do,Kosong,Asia/Seoul,4766,Korea Telecom,1,2025-12-07T12:47:40.543Z,2027-01-01T04:26:12.941Z
+http,8.213.151.128,3128,http://8.213.151.128:3128,elite,false,600,769,97.9,98.8,1005,8.213.151.128,1,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",21,2025-09-06T14:20:07.319Z,2027-01-02T04:34:13.293Z
+http,152.67.217.8,1080,http://152.67.217.8:1080,elite,false,10001,1491.5,91.7,79.1,129,152.67.217.8,2,kr,Gangwon-do,Chuncheon,Asia/Seoul,31898,Oracle Corporation,6,2026-05-23T10:44:41.364Z,2027-01-02T04:30:36.725Z
+http,175.210.254.155,80,http://175.210.254.155:80,elite,false,711,727.5,48.5,50.6,944,175.210.254.155,1,kr,Gyeonggi-do,Bucheon-si,Asia/Seoul,4766,Korea Telecom,7,2026-07-11T02:58:01.319Z,2027-01-02T04:26:09.577Z
+http,220.116.142.217,80,http://220.116.142.217:80,elite,false,7937,5847,51.5,49.6,942,220.116.142.217,1,kr,Seoul,Seoul,Asia/Seoul,4766,Korea Telecom,8,2025-09-10T21:05:11.622Z,2027-01-02T04:25:52.746Z

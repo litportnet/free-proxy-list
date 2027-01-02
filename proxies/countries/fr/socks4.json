@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "54.37.114.205",
+    "port": 1080,
+    "url": "socks4://54.37.114.205:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1587,
+    "latency_median_ms": 5015,
+    "uptime_24h": 24.1,
+    "uptime_7d": null,
+    "checks_7d": 29,
+    "exit_ip": "54.37.114.205",
+    "exit_shared": 1,
+    "country": "fr",
+    "region": "Hauts-de-France",
+    "city": "Dunkirk",
+    "timezone": "Europe/Paris",
+    "asn": 16276,
+    "asn_org": "OVH SAS",
+    "sources_count": 5,
+    "first_seen": "2027-01-01T22:15:24.346Z",
+    "last_checked": "2027-01-02T04:25:06.516Z"
+  }
+]

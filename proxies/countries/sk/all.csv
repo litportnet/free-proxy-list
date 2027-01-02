@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,88.212.55.32,1080,socks5://88.212.55.32:1080,elite,false,747,3235,60.5,,43,88.212.55.32,1,sk,Košice Region,Košice,Europe/Bratislava,42841,ANTIK Telecom s.r.o,11,2027-01-01T21:14:37.984Z,2027-01-02T04:29:20.354Z

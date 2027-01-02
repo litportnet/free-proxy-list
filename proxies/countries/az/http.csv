@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,94.20.247.34,8080,http://94.20.247.34:8080,elite,true,815,1207,82.2,,45,94.20.247.34,1,az,Baki,Baku,Asia/Baku,49345,BEEONLINE OJSC,12,2027-01-01T20:14:09.420Z,2027-01-02T04:30:29.247Z

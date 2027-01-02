@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "81.85.93.225",
+    "port": 1080,
+    "url": "socks5://81.85.93.225:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 6226,
+    "latency_median_ms": 5038,
+    "uptime_24h": 76.9,
+    "uptime_7d": null,
+    "checks_7d": 13,
+    "exit_ip": "81.85.93.225",
+    "exit_shared": 2,
+    "country": "ae",
+    "region": "Dubai",
+    "city": "Dubai",
+    "timezone": "Asia/Dubai",
+    "asn": 44578,
+    "asn_org": "ITGLOBAL COM DMCC",
+    "sources_count": 10,
+    "first_seen": "2027-01-02T02:17:18.202Z",
+    "last_checked": "2027-01-02T04:27:54.576Z"
+  }
+]

@@ -1,4 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,78.83.157.168,1080,socks5://78.83.157.168:1080,elite,false,4299,2025.5,46.2,48.8,886,78.83.157.168,1,bg,Sofia-Capital,Chepintsi,Europe/Sofia,60966,Nikem Net Ltd.,15,2026-12-24T19:32:38.426Z,2027-01-01T04:31:04.279Z
-socks5,176.241.182.72,1080,socks5://176.241.182.72:1080,elite,true,1778,2593.5,42.4,42.7,886,176.241.182.72,1,bg,Pazardzhik,Sarnitsa,Europe/Sofia,48584,Sarnica-Net LTD,15,2026-12-23T07:13:27.186Z,2027-01-01T04:31:44.273Z
-socks5,31.13.239.6,1080,socks5://31.13.239.6:1080,elite,false,3922,3924,25.7,25.4,670,31.13.239.6,1,bg,Yambol,Elhovo,Europe/Sofia,34224,Neterra Ltd.,15,2026-12-06T21:46:15.536Z,2027-01-01T04:26:14.522Z

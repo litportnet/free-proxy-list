@@ -1,3 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,548,541.5,97.2,98.4,1001,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2027-01-01T04:31:10.578Z
-http,158.220.93.104,3128,http://158.220.93.104:3128,anonymous,false,8946,6704,65.1,74.2,383,158.220.93.104,1,gb,England,Portsmouth,Europe/London,51167,Contabo GmbH,13,2026-08-31T04:09:06.759Z,2027-01-01T04:31:17.440Z
+http,8.208.98.106,3128,http://8.208.98.106:3128,elite,false,403,482.5,99.3,98.9,1003,8.208.98.106,1,gb,England,London,Europe/London,45102,"Alibaba (US) Technology Co., Ltd.",12,2026-12-06T01:35:47.817Z,2027-01-02T04:31:07.998Z
+http,206.245.166.167,8443,http://206.245.166.167:8443,elite,false,4939,2480.5,63.2,63.2,57,206.245.166.167,2,gb,England,City of London,Europe/London,213535,YottaSrc,9,2027-01-01T18:12:56.908Z,2027-01-02T04:30:32.495Z

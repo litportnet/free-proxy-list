@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,165.16.192.6,1080,socks4://165.16.192.6:1080,elite,false,1451,1461,49.3,49.9,623,165.16.192.6,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,327792,Computer Sales & Services,14,2026-12-09T14:20:14.456Z,2027-01-01T04:31:15.335Z
-socks5,165.16.192.81,1080,socks5://165.16.192.81:1080,elite,false,1838,2950,13.6,8.7,196,41.175.45.10,1,tz,Dar es Salaam Region,Dar es Salaam,Africa/Dar_es_Salaam,30844,Liquid Telecommunications Ltd,20,2026-04-14T07:25:03.870Z,2027-01-01T04:27:46.730Z

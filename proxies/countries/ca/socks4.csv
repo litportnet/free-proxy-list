@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,true,3491,1985.5,55.1,53.8,954,24.37.245.42,1,ca,Quebec,Saint-Jean-sur-Richelieu,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2027-01-02T04:26:03.795Z
+socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,false,270,204,36.1,53.7,909,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2027-01-02T04:31:18.707Z
+socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,true,1358,1350.5,46.6,46.3,648,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2027-01-02T04:27:25.023Z
+socks4,149.248.18.106,1081,socks4://149.248.18.106:1081,elite,false,2812,4646.5,60.5,45.2,919,149.22.81.208,2,ca,British Columbia,Vancouver,America/Vancouver,212238,Datacamp Limited,16,2026-09-12T09:12:25.731Z,2027-01-02T04:27:01.403Z
+socks4,185.210.155.81,1080,socks4://185.210.155.81:1080,elite,false,3001,2837.5,72.9,,48,185.210.155.81,2,ca,Quebec,Montréal,America/Toronto,400992,ZhouyiSat Communications,9,2027-01-01T20:14:02.573Z,2027-01-02T04:27:29.761Z

@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,81.85.93.225,1080,socks4://81.85.93.225:1080,elite,true,7169,4772.5,76.9,,13,81.85.93.225,2,ae,Dubai,Dubai,Asia/Dubai,44578,ITGLOBAL COM DMCC,6,2027-01-02T02:17:17.488Z,2027-01-02T04:25:59.064Z

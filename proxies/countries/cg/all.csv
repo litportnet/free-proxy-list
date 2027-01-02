@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,102.129.89.170,4145,socks4://102.129.89.170:4145,elite,true,1061,2074,25,24.1,158,102.129.89.170,1,cg,Brazzaville,Brazzaville,Africa/Brazzaville,37451,CONGO TELECOM,10,2026-12-29T17:34:49.869Z,2027-01-01T04:23:14.245Z
+socks4,102.64.116.97,4145,socks4://102.64.116.97:4145,elite,false,8245,3080,30.4,25.6,636,102.129.89.170,1,cg,Brazzaville,Brazzaville,Africa/Brazzaville,37451,CONGO TELECOM,12,2025-09-04T23:49:01.199Z,2027-01-02T04:25:02.834Z

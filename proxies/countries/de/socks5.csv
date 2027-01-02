@@ -1,4 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,1038,1008.5,49.6,48.1,889,150.40.119.82,1,de,Hesse,Frankfurt am Main,Europe/Berlin,211619,MAXKO d.o.o.,20,2026-07-31T19:22:14.557Z,2027-01-01T04:25:54.511Z
-socks5,5.78.181.0,9052,socks5://5.78.181.0:9052,elite,true,1768,1798.5,52.2,38.6,625,102.206.48.232,1,de,Hesse,Frankfurt am Main,Europe/Berlin,211619,MAXKO d.o.o.,13,2026-11-11T06:22:10.001Z,2027-01-01T04:29:25.660Z
-socks5,95.156.200.29,1080,socks5://95.156.200.29:1080,elite,false,7943,2724.5,34.6,31.4,657,95.156.200.29,1,de,Rheinland-Pfalz,Kaiserslautern,Europe/Berlin,210298,K-net Telekommunikation GmbH,15,2026-12-09T23:25:01.952Z,2027-01-01T04:30:40.702Z
+socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,true,3362,3525.5,55.1,70.7,901,104.28.239.219,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2027-01-02T04:30:14.796Z
+socks5,157.90.113.23,9052,socks5://157.90.113.23:9052,elite,true,951,1213,64.5,49.1,898,5.230.245.2,1,de,Hesse,Frankfurt am Main,Europe/Berlin,12586,GHOSTnet GmbH,20,2026-07-31T19:22:14.557Z,2027-01-02T04:31:13.366Z
+socks5,5.78.181.0,9052,socks5://5.78.181.0:9052,elite,true,1326,1229.5,53,42.4,635,82.108.206.215,1,de,Hesse,Frankfurt am Main,Europe/Berlin,211693,NolimitCloud s.r.o,13,2026-11-11T06:22:10.001Z,2027-01-02T04:28:42.405Z

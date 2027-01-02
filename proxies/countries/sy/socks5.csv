@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,178.253.99.241,1080,socks5://178.253.99.241:1080,elite,false,8675,2278,33.6,29.2,691,178.253.99.241,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,15,2026-12-08T11:05:55.666Z,2027-01-01T04:24:51.720Z
+socks5,178.253.99.68,1080,socks5://178.253.99.68:1080,elite,true,4095,4035,37.3,41.1,864,178.253.99.68,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,15,2026-12-08T12:06:22.652Z,2027-01-02T04:33:22.041Z
+socks5,178.253.99.241,1080,socks5://178.253.99.241:1080,elite,false,1660,3257,38.9,30.8,694,178.253.99.241,1,sy,Damascus Governorate,Damascus,Asia/Damascus,29256,STE PDN Internal AS,15,2026-12-08T11:05:55.666Z,2027-01-02T04:25:31.681Z
+socks5,188.132.150.241,1080,socks5://188.132.150.241:1080,elite,false,1029,3157.5,40.3,25.8,465,188.132.150.241,1,sy,Aleppo,Aleppo,Asia/Damascus,216472,High Speed For Internet Services L.L.C,15,2026-11-19T04:02:06.717Z,2027-01-02T04:27:49.827Z
+socks5,193.43.149.54,1080,socks5://193.43.149.54:1080,elite,true,1045,2139,21.9,17.7,265,185.225.42.51,1,sy,Rif-dimashq,Dūmā,Asia/Damascus,29256,STE PDN Internal AS,14,2026-05-06T12:04:17.650Z,2027-01-02T04:28:47.676Z

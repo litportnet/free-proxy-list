@@ -1,4 +1,3 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,57.128.231.218,1008,socks5://57.128.231.218:1008,elite,true,4586,4033,95.1,92.9,991,135.136.63.212,2,ro,Bucharest,Bucharest,Europe/Bucharest,9009,M247 Europe SRL,16,2026-09-22T17:22:01.575Z,2027-01-01T04:23:43.519Z
-socks5,89.121.205.186,1080,socks5://89.121.205.186:1080,elite,false,1892,1891.5,37.7,44.3,892,89.121.205.186,1,ro,Vrancea,Focșani,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-17T04:56:22.033Z,2027-01-01T04:27:29.384Z
-socks5,109.100.133.66,1080,socks5://109.100.133.66:1080,elite,false,1837,1133,34.3,37.2,745,109.100.133.66,1,ro,Hunedoara County,Hunedoara,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-07T00:47:48.523Z,2027-01-01T04:29:08.859Z
+socks5,82.152.132.170,40000,socks5://82.152.132.170:40000,elite,true,2102,859,52.2,53.7,928,104.28.225.130,2,ro,Bucharest,Bucharest,Europe/Bucharest,13335,"Cloudflare, Inc.",16,2026-12-24T20:33:11.682Z,2027-01-02T04:34:53.570Z
+socks5,89.121.205.186,1080,socks5://89.121.205.186:1080,elite,true,866,912.5,49.3,44.4,895,89.121.205.186,1,ro,Vrancea,Focșani,Europe/Bucharest,9050,Orange Romania S.A.,15,2026-12-17T04:56:22.033Z,2027-01-02T04:25:30.604Z

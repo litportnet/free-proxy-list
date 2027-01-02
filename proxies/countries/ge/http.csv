@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,85.117.61.120,8080,http://85.117.61.120:8080,anonymous,true,1189,2217.5,25,24.3,470,85.117.61.120,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,18,2026-11-18T17:56:40.750Z,2027-01-02T04:28:16.681Z
+http,85.117.61.111,8080,http://85.117.61.111:8080,anonymous,false,3888,3887,24.1,16,238,85.117.61.108,1,ge,Kvemo Kartli,Rustavi,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-05-09T16:45:14.490Z,2027-01-02T04:23:41.091Z
+http,85.117.56.114,8080,http://85.117.56.114:8080,anonymous,false,1499,3756,13.8,7.6,145,85.117.56.114,1,ge,Kvemo Kartli,Marneuli,Asia/Tbilisi,20771,Caucasus Online Ltd.,19,2026-10-19T03:30:01.445Z,2027-01-02T04:24:34.105Z
+http,185.207.128.237,3129,http://185.207.128.237:3129,elite,false,2419,2017,92.9,,14,185.207.128.237,1,ge,Tbilisi,Dighomi,Asia/Tbilisi,42140,New Georgia LLC,8,2027-01-02T02:17:19.454Z,2027-01-02T04:27:34.519Z
+http,185.168.226.14,8888,http://185.168.226.14:8888,anonymous,true,3063,2918.5,52.8,,36,185.168.226.14,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,49628,LLC Skytel,11,2027-01-01T22:15:10.009Z,2027-01-02T04:27:37.151Z

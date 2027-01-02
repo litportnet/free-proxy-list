@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,137.63.233.122,1080,socks5://137.63.233.122:1080,elite,false,1865,3097.5,32,29.7,799,137.63.233.122,1,ug,Central Region,Kampala,Africa/Kampala,327687,Research and Education Network for Uganda,15,2026-12-23T04:11:57.739Z,2027-01-02T04:28:13.005Z

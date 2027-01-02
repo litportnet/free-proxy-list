@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "213.6.241.27",
+    "port": 1080,
+    "url": "socks5://213.6.241.27:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1486,
+    "latency_median_ms": 1326,
+    "uptime_24h": 46.9,
+    "uptime_7d": 34,
+    "checks_7d": 706,
+    "exit_ip": "213.6.241.27",
+    "exit_shared": 1,
+    "country": "ps",
+    "region": "Gaza Strip",
+    "city": "An Nuşayrāt",
+    "timezone": "Asia/Gaza",
+    "asn": 12975,
+    "asn_org": "PALTEL Autonomous System",
+    "sources_count": 15,
+    "first_seen": "2026-12-09T14:20:14.538Z",
+    "last_checked": "2027-01-02T04:28:51.360Z"
+  }
+]

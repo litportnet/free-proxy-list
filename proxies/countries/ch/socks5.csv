@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,179.43.187.120,8080,socks5://179.43.187.120:8080,elite,true,2291,1731,73.2,73.2,108,179.43.187.120,5,ch,Ticino,Lugano,Europe/Zurich,51852,Private Layer INC,10,2027-01-01T10:09:03.982Z,2027-01-02T04:31:54.911Z

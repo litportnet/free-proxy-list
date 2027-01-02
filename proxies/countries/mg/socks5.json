@@ -1,17 +1,17 @@
 [
   {
     "protocol": "socks5",
-    "ip": "102.17.217.254",
+    "ip": "102.17.206.238",
     "port": 1080,
-    "url": "socks5://102.17.217.254:1080",
+    "url": "socks5://102.17.206.238:1080",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 4634,
-    "latency_median_ms": 2975,
-    "uptime_24h": 64.5,
+    "https": true,
+    "latency_ms": 1621,
+    "latency_median_ms": 1788,
+    "uptime_24h": 100,
     "uptime_7d": null,
-    "checks_7d": 31,
-    "exit_ip": "102.17.217.254",
+    "checks_7d": 2,
+    "exit_ip": "102.17.206.238",
     "exit_shared": 1,
     "country": "mg",
     "region": "Analamanga",
@@ -19,8 +19,8 @@
     "timezone": "Indian/Antananarivo",
     "asn": 37054,
     "asn_org": "Telecom Malagasy",
-    "sources_count": 9,
-    "first_seen": "2026-12-19T17:28:28.395Z",
-    "last_checked": "2027-01-01T04:30:35.451Z"
+    "sources_count": 1,
+    "first_seen": "2027-01-02T04:18:45.475Z",
+    "last_checked": "2027-01-02T04:29:15.598Z"
   }
 ]

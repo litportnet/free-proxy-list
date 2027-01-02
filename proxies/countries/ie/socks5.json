@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "91.142.225.50",
+    "port": 1080,
+    "url": "socks5://91.142.225.50:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 3857,
+    "latency_median_ms": 1703.5,
+    "uptime_24h": 92.9,
+    "uptime_7d": null,
+    "checks_7d": 14,
+    "exit_ip": "91.142.225.50",
+    "exit_shared": 1,
+    "country": "ie",
+    "region": "Munster",
+    "city": "Clonakilty",
+    "timezone": "Europe/Dublin",
+    "asn": 42090,
+    "asn_org": "Rapid Broadband Ltd",
+    "sources_count": 1,
+    "first_seen": "2027-01-02T02:17:35.475Z",
+    "last_checked": "2027-01-02T04:29:50.463Z"
+  }
+]

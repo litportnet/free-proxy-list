@@ -1,6 +1,9 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,212.50.19.150,4153,socks4://212.50.19.150:4153,elite,true,1676,679.5,75.2,70.5,634,212.50.19.150,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,1,2026-03-17T17:23:29.595Z,2027-01-01T04:31:21.113Z
-socks4,109.120.222.90,1080,socks4://109.120.222.90:1080,elite,false,714,713,56.2,64.3,976,109.120.222.90,1,bg,Lovech,Troyan,Europe/Sofia,8866,Vivacom Bulgaria EAD,10,2025-10-01T13:11:19.851Z,2027-01-01T04:29:08.339Z
-socks4,77.238.79.111,5678,socks4://77.238.79.111:5678,elite,true,3749,1513.5,78.7,60.1,816,77.238.79.111,1,bg,Sofia-Capital,Sofia,Europe/Sofia,39135,Fiber 1 Ltd.,13,2025-09-04T23:48:55.201Z,2027-01-01T04:30:09.675Z
-socks4,79.110.118.15,1080,socks4://79.110.118.15:1080,elite,false,867,1296.5,56.1,58.8,950,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,13,2025-09-05T20:06:32.134Z,2027-01-01T04:21:28.133Z
-socks4,88.213.214.254,4145,socks4://88.213.214.254:4145,elite,false,727,733.5,55.3,54.2,968,88.213.215.28,1,bg,Shumen,Venets,Europe/Sofia,61071,NETBOX LTD,13,2025-09-04T23:49:06.901Z,2027-01-01T04:31:53.180Z
+socks4,213.149.154.213,5678,socks4://213.149.154.213:5678,elite,true,1762,1468,66.4,70,976,213.149.154.213,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.147Z,2027-01-02T04:27:18.220Z
+socks4,212.50.19.150,4153,socks4://212.50.19.150:4153,elite,true,667,667,75.5,68.4,721,212.50.19.150,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,22,2025-09-04T23:48:54.819Z,2027-01-02T04:33:11.993Z
+socks4,213.149.156.87,5678,socks4://213.149.156.87:5678,elite,true,2223,1659,74.8,62.4,757,213.149.156.87,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.811Z,2027-01-02T04:32:47.433Z
+socks4,109.120.222.90,1080,socks4://109.120.222.90:1080,elite,true,7938,1241.5,61.2,62.3,977,109.120.222.90,1,bg,Lovech,Troyan,Europe/Sofia,8866,Vivacom Bulgaria EAD,10,2025-10-01T13:11:19.851Z,2027-01-02T04:27:45.605Z
+socks4,79.110.118.15,1080,socks4://79.110.118.15:1080,elite,true,1925,1916,63.6,58,951,79.110.118.15,2,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,13,2025-09-05T20:06:32.134Z,2027-01-02T04:28:58.207Z
+socks4,46.10.198.10,4153,socks4://46.10.198.10:4153,elite,true,3755,1205.5,55,57.1,976,46.10.198.10,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,21,2026-07-04T21:40:44.439Z,2027-01-02T04:34:54.112Z
+socks4,88.213.214.254,4145,socks4://88.213.214.254:4145,elite,true,723,741.5,55,54.2,972,88.213.215.28,1,bg,Shumen,Venets,Europe/Sofia,61071,NETBOX LTD,13,2025-09-04T23:49:06.901Z,2027-01-02T04:27:20.811Z
+socks4,94.72.158.129,4153,socks4://94.72.158.129:4153,elite,false,695,674.5,43.8,54.1,895,94.72.158.1,1,bg,Plovdiv,Plovdiv,Europe/Sofia,57344,Telehouse AD,14,2025-09-04T23:49:06.669Z,2027-01-02T04:31:53.838Z

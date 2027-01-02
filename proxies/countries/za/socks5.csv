@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.218.47.62,1080,socks5://102.218.47.62:1080,elite,true,3802,2207,55.8,54.3,300,102.218.47.62,1,za,Mpumalanga,Emalahleni,Africa/Johannesburg,328946,Firmlinx (Pty) Ltd,14,2026-12-29T22:37:30.400Z,2027-01-01T04:21:38.541Z
-socks5,168.253.92.93,10808,socks5://168.253.92.93:10808,elite,false,5203,2683.5,39.5,32.3,740,168.253.92.93,1,za,Mpumalanga,Delmas,Africa/Johannesburg,37650,CM Value Added Services (Pty) Ltd,20,2025-11-06T12:07:21.653Z,2027-01-01T04:22:57.506Z
+socks5,102.33.218.227,1080,socks5://102.33.218.227:1080,elite,false,4991,4991,50,,2,102.33.218.227,1,za,Gauteng,Johannesburg,Africa/Johannesburg,327782,Metro Fibre Networx (Pty) Ltd,1,2027-01-02T04:18:45.475Z,2027-01-02T04:28:53.510Z

@@ -1,3 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,197.234.13.43,4145,socks4://197.234.13.43:4145,elite,false,1190,3238,9.7,8.8,68,197.234.14.2,2,sc,Glacis,Glacis,Indian/Mahe,36902,Intelvision Ltd,6,2025-09-17T16:57:41.292Z,2027-01-01T04:31:51.086Z
-socks4,197.234.13.72,4145,socks4://197.234.13.72:4145,elite,false,8402,4220,7.7,3.8,53,197.234.14.2,2,sc,Glacis,Glacis,Indian/Mahe,36902,Intelvision Ltd,6,2025-09-07T21:00:10.342Z,2027-01-01T04:29:27.242Z

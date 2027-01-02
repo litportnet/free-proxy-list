@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,185.157.111.3,5678,socks4://185.157.111.3:5678,elite,true,1872,1792.5,88.8,72.2,877,185.157.111.3,1,ee,Põlvamaa,Põlva,Europe/Tallinn,202652,Elevi AS,22,2026-07-04T17:38:40.433Z,2027-01-02T04:25:15.989Z

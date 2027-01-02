@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,80.68.183.166,1080,socks5://80.68.183.166:1080,elite,false,1819,1428,39.9,40.3,884,80.68.183.166,1,it,Trentino-Alto Adige,Andalo,Europe/Rome,31263,MYNET S.R.L.,15,2026-12-14T05:18:45.354Z,2027-01-02T04:27:39.800Z
+socks5,5.172.72.52,1080,socks5://5.172.72.52:1080,elite,false,1374,1152.5,32.7,33.5,744,5.172.72.52,1,it,Lombardy,Brescia,Europe/Rome,31115,INTRED S.p.A.,15,2026-12-20T05:34:42.462Z,2027-01-02T04:28:36.620Z
+socks5,79.98.46.212,1080,socks5://79.98.46.212:1080,elite,true,836,1574.5,34.9,29.3,696,79.98.46.212,1,it,Lazio,Pomezia,Europe/Rome,43989,Ehinet Srl,15,2026-12-16T22:53:17.555Z,2027-01-02T04:33:55.072Z

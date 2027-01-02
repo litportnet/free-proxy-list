@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,109.120.133.46,1080,socks5://109.120.133.46:1080,elite,true,4908,4057,75,,8,109.120.133.46,2,fi,Uusimaa,Helsinki,Europe/Helsinki,210644,AEZA GROUP LLC,4,2027-01-02T03:17:52.448Z,2027-01-02T04:31:10.681Z

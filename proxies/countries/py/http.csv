@@ -1,2 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,181.94.197.37,8080,http://181.94.197.37:8080,elite,false,1901,1992,64.3,52.1,880,181.94.197.37,1,py,Asuncion,Asunción,America/Asuncion,27895,Núcleo S.A.,15,2026-02-05T17:54:21.140Z,2027-01-01T04:23:01.669Z
+http,181.78.95.217,999,http://181.78.95.217:999,anonymous,false,4310,2990,44.6,54.8,876,181.78.95.216,1,py,Asuncion,Asunción,America/Asuncion,52468,UFINET PANAMA S.A.,13,2026-12-23T18:19:20.540Z,2027-01-02T04:27:52.997Z
+http,170.245.132.83,999,http://170.245.132.83:999,anonymous,true,703,3629,38.5,33.5,583,170.245.132.83,1,py,Asuncion,Asunción,America/Asuncion,270096,"MACHADO BAEZ, NERY JAVIER (LOCAL NET PARAGUAY)",18,2026-11-24T10:08:31.558Z,2027-01-02T04:27:28.671Z
+http,37.230.57.236,999,http://37.230.57.236:999,anonymous,false,692,2075,35.5,16.5,272,37.230.57.236,1,py,Cordillera Department,Emboscada,America/Asuncion,270052,STARTELECOM S.A.,19,2026-10-25T14:51:52.318Z,2027-01-02T04:26:59.300Z

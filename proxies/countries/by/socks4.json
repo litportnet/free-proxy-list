@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "194.158.213.84",
+    "port": 1080,
+    "url": "socks4://194.158.213.84:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 1103,
+    "latency_median_ms": 1114.5,
+    "uptime_24h": 98,
+    "uptime_7d": 98,
+    "checks_7d": 50,
+    "exit_ip": "194.158.213.84",
+    "exit_shared": 1,
+    "country": "by",
+    "region": "Minsk City",
+    "city": "Minsk",
+    "timezone": "Europe/Minsk",
+    "asn": 6697,
+    "asn_org": "Republican Unitary Telecommunication Enterprise Beltelecom",
+    "sources_count": 13,
+    "first_seen": "2027-01-01T20:14:09.084Z",
+    "last_checked": "2027-01-02T04:27:27.621Z"
+  }
+]

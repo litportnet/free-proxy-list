@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,5.149.79.236,1080,socks5://5.149.79.236:1080,elite,false,6759,6759,50,,2,5.149.79.236,1,ba,Brčko,Brčko,Europe/Sarajevo,57888,Telesat d.o.o.,3,2027-01-02T04:18:23.637Z,2027-01-02T04:29:46.204Z

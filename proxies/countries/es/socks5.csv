@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,91.126.220.227,1080,socks5://91.126.220.227:1080,elite,false,3998,1982.5,34.3,25.6,563,149.6.208.185,1,es,Aragon,Alcorisa,Europe/Madrid,209265,INFINITY LOOP SLU,15,2026-12-23T21:20:58.895Z,2027-01-02T04:26:35.784Z
+socks5,85.117.248.36,1080,socks5://85.117.248.36:1080,elite,false,817,1794,23.3,22.2,514,85.117.248.36,1,es,Catalonia,Olot,Europe/Madrid,210086,CONNECTA 1876 SLU,21,2026-04-27T13:05:58.882Z,2027-01-02T04:24:57.099Z

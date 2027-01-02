@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,82.137.90.253,80,http://82.137.90.253:80,elite,false,5834,4825.5,58.8,52.1,753,82.137.90.253,1,bg,Plovdiv,Karlovo,Europe/Sofia,8866,Vivacom Bulgaria EAD,11,2025-09-08T11:37:06.818Z,2027-01-01T04:26:39.299Z
-http,91.216.104.108,3128,http://91.216.104.108:3128,anonymous,false,4946,3246.5,76.9,,35,91.216.104.108,1,bg,Sofia-Capital,Sofia,Europe/Sofia,212552,BitCommand LLC,14,2026-12-12T02:52:03.260Z,2027-01-01T04:22:11.379Z
+http,213.169.33.12,8001,http://213.169.33.12:8001,anonymous,true,6161,3899.5,33.3,29.4,503,213.169.33.7,1,bg,Dobrich,Dobrich,Europe/Sofia,8717,A1 Bulgaria EAD,22,2025-09-05T20:06:27.889Z,2027-01-02T04:26:25.810Z
+http,46.10.209.230,8080,http://46.10.209.230:8080,elite,false,2976,2722.5,25.5,28.6,419,46.10.209.230,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,25,2025-09-10T19:34:16.104Z,2027-01-02T04:27:14.000Z
+http,79.110.118.15,8085,http://79.110.118.15:8085,anonymous,true,1048,1711,16.7,8.7,115,79.110.118.15,2,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,15,2026-05-28T19:52:14.036Z,2027-01-02T04:26:40.489Z

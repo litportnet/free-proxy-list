@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,43.134.48.140,443,socks4://43.134.48.140:443,elite,true,2836,1593.5,31.3,35.3,719,104.28.254.46,2,sg,Singapore,Singapore,Asia/Singapore,13335,"Cloudflare, Inc.",15,2026-12-23T19:19:49.246Z,2027-01-02T04:25:47.990Z

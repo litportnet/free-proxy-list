@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,102.17.217.254,1080,socks5://102.17.217.254:1080,elite,false,4634,2975,64.5,,31,102.17.217.254,1,mg,Analamanga,Antananarivo,Indian/Antananarivo,37054,Telecom Malagasy,9,2026-12-19T17:28:28.395Z,2027-01-01T04:30:35.451Z
+socks5,102.17.206.238,1080,socks5://102.17.206.238:1080,elite,true,1621,1788,100,,2,102.17.206.238,1,mg,Analamanga,Antananarivo,Indian/Antananarivo,37054,Telecom Malagasy,1,2027-01-02T04:18:45.475Z,2027-01-02T04:29:15.598Z

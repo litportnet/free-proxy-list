@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "179.43.187.120",
+    "port": 8080,
+    "url": "socks5://179.43.187.120:8080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 2291,
+    "latency_median_ms": 1731,
+    "uptime_24h": 73.2,
+    "uptime_7d": 73.2,
+    "checks_7d": 108,
+    "exit_ip": "179.43.187.120",
+    "exit_shared": 5,
+    "country": "ch",
+    "region": "Ticino",
+    "city": "Lugano",
+    "timezone": "Europe/Zurich",
+    "asn": 51852,
+    "asn_org": "Private Layer INC",
+    "sources_count": 10,
+    "first_seen": "2027-01-01T10:09:03.982Z",
+    "last_checked": "2027-01-02T04:31:54.911Z"
+  }
+]

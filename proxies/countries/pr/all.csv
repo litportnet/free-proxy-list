@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,172.99.187.33,4145,socks4://172.99.187.33:4145,elite,false,3420,1406.5,44.5,44,854,172.99.184.65,1,pr,San Juan,San Juan,America/Puerto_Rico,396899,Natural G.C. Inc.,14,2025-09-04T23:49:03.873Z,2027-01-01T04:30:52.231Z
+http,154.64.211.145,999,http://154.64.211.145:999,anonymous,true,2519,3459.5,25,29.3,567,198.52.241.102,1,pr,Humacao,Humacao,America/Puerto_Rico,21559,OSNET,15,2025-09-05T20:06:35.987Z,2027-01-02T04:32:04.452Z

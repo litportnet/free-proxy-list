@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,223.254.131.51,10802,socks4://223.254.131.51:10802,elite,true,2639,2552,40.3,40,500,223.254.131.51,1,hk,Tsuen Wan,Tsuen Wan,Asia/Hong_Kong,40004,"CONRADIT, LLC",15,2026-12-05T08:26:31.926Z,2027-01-02T04:25:02.836Z
+socks4,156.238.237.121,1080,socks4://156.238.237.121:1080,elite,false,2621,5060,23.5,18.9,382,156.238.237.121,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,401696,cognetcloud INC,19,2026-08-13T07:03:43.270Z,2027-01-02T04:26:25.285Z
+socks4,36.103.198.235,7890,socks4://36.103.198.235:7890,elite,false,2634,3287,37,,46,119.237.188.146,1,hk,Sha Tin,Sha Tin,Asia/Hong_Kong,4760,HKT Limited,5,2026-04-13T16:10:09.227Z,2027-01-02T04:34:21.778Z

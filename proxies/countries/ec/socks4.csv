@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,190.57.131.158,1080,socks4://190.57.131.158:1080,elite,false,3598,578.5,72.1,69.7,967,190.57.131.158,1,ec,Pichincha,Quito,America/Guayaquil,22724,PUNTONET S.A.,14,2025-09-04T23:49:02.892Z,2027-01-01T04:31:35.327Z
-socks4,45.163.207.18,1080,socks4://45.163.207.18:1080,elite,true,1556,1583,40.8,39.4,861,45.163.207.18,1,ec,Los Ríos,Ventanas,America/Guayaquil,267684,VISIONMAGICA SOCIEDAD ANONIMA,14,2026-07-13T05:24:59.944Z,2027-01-01T04:23:38.275Z
+socks4,45.238.57.1,3629,socks4://45.238.57.1:3629,elite,false,499,498,67.6,69.7,842,45.238.57.1,1,ec,Guayas,Guayaquil,America/Guayaquil,266834,INSTALACION DE SISTEMAS EN REDES INSYSRED S.A.,1,2026-03-17T17:23:30.243Z,2027-01-02T04:34:18.603Z

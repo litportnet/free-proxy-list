@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,185.196.182.29,8080,http://185.196.182.29:8080,anonymous,false,2719,3466,31.1,26.3,556,185.196.182.22,1,al,Kukës County,Kukës,Europe/Tirane,206088,shqiponjaisp.al LLC,20,2026-10-01T11:53:48.940Z,2027-01-02T04:32:48.501Z
+http,66.186.199.33,8080,http://66.186.199.33:8080,anonymous,false,2824,3328,15.3,13.3,234,66.186.199.33,1,al,Vlorë County,Vlorë,Europe/Tirane,21183,Vodafone Albania Sh.A.,26,2026-04-12T11:53:22.452Z,2027-01-02T04:26:30.530Z

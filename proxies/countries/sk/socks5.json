@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "88.212.55.32",
+    "port": 1080,
+    "url": "socks5://88.212.55.32:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 747,
+    "latency_median_ms": 3235,
+    "uptime_24h": 60.5,
+    "uptime_7d": null,
+    "checks_7d": 43,
+    "exit_ip": "88.212.55.32",
+    "exit_shared": 1,
+    "country": "sk",
+    "region": "Košice Region",
+    "city": "Košice",
+    "timezone": "Europe/Bratislava",
+    "asn": 42841,
+    "asn_org": "ANTIK Telecom s.r.o",
+    "sources_count": 11,
+    "first_seen": "2027-01-01T21:14:37.984Z",
+    "last_checked": "2027-01-02T04:29:20.354Z"
+  }
+]

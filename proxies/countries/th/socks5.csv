@@ -1,2 +1,8 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,61.91.180.10,1080,socks5://61.91.180.10:1080,elite,false,4707,4918.5,35.7,23.4,406,61.91.180.10,1,th,Bangkok,Bangkok,Asia/Bangkok,7470,"TRUE INTERNET Co.,Ltd.",15,2026-12-17T19:03:48.710Z,2027-01-01T04:23:27.323Z
+socks5,161.97.78.86,1080,socks5://161.97.78.86:1080,elite,true,6888,4279,48.2,42.7,824,66.212.22.143,2,th,Bangkok,Bangkok,Asia/Bangkok,138156,"CSNE Co., Ltd.",15,2026-12-24T20:33:11.682Z,2027-01-02T04:26:10.638Z
+socks5,1.1.176.212,1080,socks5://1.1.176.212:1080,elite,true,4495,2549.5,44.4,39.3,805,1.1.176.212,1,th,Bangkok,Bangkok,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-12T07:54:49.389Z,2027-01-02T04:26:39.968Z
+socks5,113.53.91.21,1080,socks5://113.53.91.21:1080,elite,false,9339,3197.5,30.6,38.3,852,113.53.91.21,1,th,Trat,Ko Chang,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-17T04:56:22.033Z,2027-01-02T04:24:29.389Z
+socks5,1.1.176.87,1080,socks5://1.1.176.87:1080,elite,true,2427,3452.5,44.7,28.7,672,1.1.176.87,1,th,Bangkok,Bangkok,Asia/Bangkok,23969,TOT Public Company Limited,15,2026-12-17T04:56:22.033Z,2027-01-02T04:25:58.555Z
+socks5,202.44.245.115,1080,socks5://202.44.245.115:1080,elite,true,4428,4487,34.2,28.4,475,202.44.245.115,1,th,Phuket,Patong,Asia/Bangkok,4618,Internet Thailand Company Limited,14,2026-12-28T16:21:30.259Z,2027-01-02T04:31:20.319Z
+socks5,61.91.180.10,1080,socks5://61.91.180.10:1080,elite,true,1565,1575.5,23.1,22.7,405,61.91.180.10,1,th,Bangkok,Bangkok,Asia/Bangkok,7470,"TRUE INTERNET Co.,Ltd.",15,2026-12-17T19:03:48.710Z,2027-01-02T04:33:52.938Z
+socks5,114.131.74.90,1080,socks5://114.131.74.90:1080,elite,false,1459,2479,25.3,17.7,356,114.131.74.90,1,th,Bangkok,Bangkok,Asia/Bangkok,9931,National Telecom Public Company Limited,15,2026-12-10T13:32:28.602Z,2027-01-02T04:31:16.059Z

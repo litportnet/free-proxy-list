@@ -1,3 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,193.181.35.167,8118,http://193.181.35.167:8118,elite,false,2046,2172,47.3,47.3,55,193.181.35.167,1,se,Stockholm,Stockholm,Europe/Stockholm,42201,PVDataNet AB,9,2026-11-11T01:19:36.451Z,2027-01-01T04:31:44.269Z
-http,194.14.207.87,8001,http://194.14.207.87:8001,elite,false,7457,2908.5,43.5,38.6,795,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-07-08T17:29:52.111Z,2027-01-01T04:31:50.037Z
+http,194.14.207.87,8001,http://194.14.207.87:8001,elite,false,3376,3209,47.8,40.5,843,194.14.207.87,1,se,Stockholm,Stockholm,Europe/Stockholm,206170,Yelles AB,19,2026-07-08T17:29:52.111Z,2027-01-02T04:28:17.737Z

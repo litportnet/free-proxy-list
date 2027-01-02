@@ -1,2 +1,0 @@
-protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,79.136.112.244,1080,socks5://79.136.112.244:1080,elite,false,752,1294,41.6,41.8,871,79.136.112.244,1,se,Västra Götaland,Gothenburg,Europe/Stockholm,8473,Bahnhof AB,15,2026-12-17T04:56:22.033Z,2027-01-01T04:28:39.598Z

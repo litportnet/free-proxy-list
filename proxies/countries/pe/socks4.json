@@ -5,12 +5,12 @@
     "port": 37209,
     "url": "socks4://190.12.95.170:37209",
     "anonymity": "elite",
-    "https": false,
-    "latency_ms": 4033,
-    "latency_median_ms": 2818,
-    "uptime_24h": 67.4,
-    "uptime_7d": 63.7,
-    "checks_7d": 967,
+    "https": true,
+    "latency_ms": 3618,
+    "latency_median_ms": 2792.5,
+    "uptime_24h": 57.5,
+    "uptime_7d": 61.1,
+    "checks_7d": 962,
     "exit_ip": "190.12.95.170",
     "exit_shared": 1,
     "country": "pe",
@@ -21,6 +21,6 @@
     "asn_org": "ON EMPRESAS S.A.C.",
     "sources_count": 21,
     "first_seen": "2025-09-04T23:49:14.401Z",
-    "last_checked": "2027-01-01T04:31:22.715Z"
+    "last_checked": "2027-01-02T04:26:08.540Z"
   }
 ]

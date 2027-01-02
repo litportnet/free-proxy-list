@@ -5,12 +5,12 @@
     "port": 4153,
     "url": "socks4://179.27.86.36:4153",
     "anonymity": "elite",
-    "https": true,
-    "latency_ms": 3863,
-    "latency_median_ms": 1348,
-    "uptime_24h": 45.7,
-    "uptime_7d": 49.5,
-    "checks_7d": 932,
+    "https": false,
+    "latency_ms": 8049,
+    "latency_median_ms": 2849.5,
+    "uptime_24h": 50.8,
+    "uptime_7d": 48.9,
+    "checks_7d": 927,
     "exit_ip": "179.27.86.36",
     "exit_shared": 1,
     "country": "uy",
@@ -21,6 +21,6 @@
     "asn_org": "Administracion Nacional de Telecomunicaciones",
     "sources_count": 22,
     "first_seen": "2025-09-04T23:49:06.130Z",
-    "last_checked": "2027-01-01T04:28:38.544Z"
+    "last_checked": "2027-01-02T04:27:07.702Z"
   }
 ]

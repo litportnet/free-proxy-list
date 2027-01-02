@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "159.196.163.64",
+    "port": 80,
+    "url": "socks5://159.196.163.64:80",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1591,
+    "latency_median_ms": 1566,
+    "uptime_24h": 21.4,
+    "uptime_7d": 19.2,
+    "checks_7d": 141,
+    "exit_ip": "220.158.199.250",
+    "exit_shared": 1,
+    "country": "au",
+    "region": "New South Wales",
+    "city": "Sydney",
+    "timezone": "Australia/Sydney",
+    "asn": 137409,
+    "asn_org": "GSL Networks Pty LTD",
+    "sources_count": 14,
+    "first_seen": "2026-10-05T08:36:04.345Z",
+    "last_checked": "2027-01-02T04:25:26.952Z"
+  }
+]

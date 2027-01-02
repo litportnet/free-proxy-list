@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,194.158.213.84,1080,socks4://194.158.213.84:1080,elite,true,1103,1114.5,98,98,50,194.158.213.84,1,by,Minsk City,Minsk,Europe/Minsk,6697,Republican Unitary Telecommunication Enterprise Beltelecom,13,2027-01-01T20:14:09.084Z,2027-01-02T04:27:27.621Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "5.149.79.236",
+    "port": 1080,
+    "url": "socks5://5.149.79.236:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 6759,
+    "latency_median_ms": 6759,
+    "uptime_24h": 50,
+    "uptime_7d": null,
+    "checks_7d": 2,
+    "exit_ip": "5.149.79.236",
+    "exit_shared": 1,
+    "country": "ba",
+    "region": "Brčko",
+    "city": "Brčko",
+    "timezone": "Europe/Sarajevo",
+    "asn": 57888,
+    "asn_org": "Telesat d.o.o.",
+    "sources_count": 3,
+    "first_seen": "2027-01-02T04:18:23.637Z",
+    "last_checked": "2027-01-02T04:29:46.204Z"
+  }
+]

@@ -1,3 +1,4 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,60.54.19.45,1080,socks4://60.54.19.45:1080,elite,false,1389,1188,34.2,29.5,393,60.54.19.45,2,my,Sarawak,Kuching,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,13,2025-12-07T12:46:34.467Z,2027-01-01T04:25:16.144Z
-socks4,60.54.19.46,1080,socks4://60.54.19.46:1080,elite,false,1449,1215.5,35,27.9,394,60.54.19.45,2,my,Sarawak,Kuching,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,12,2026-03-10T04:47:34.369Z,2027-01-01T04:29:46.617Z
+socks4,103.1.105.10,4153,socks4://103.1.105.10:4153,elite,false,4320,2236.5,44.3,54.1,920,210.195.237.210,2,my,Perak,Bidur,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,14,2025-09-05T20:06:27.398Z,2027-01-02T04:27:15.586Z
+socks4,210.195.237.210,4153,socks4://210.195.237.210:4153,elite,false,1165,2190.5,41.9,46.7,473,210.195.237.210,2,my,Perak,Bidur,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,15,2026-12-29T12:32:10.338Z,2027-01-02T04:25:34.302Z
+socks4,60.54.19.45,1080,socks4://60.54.19.45:1080,elite,false,1486,1293.5,31,30.3,501,60.54.19.45,1,my,Sarawak,Kuching,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,13,2025-12-07T12:46:34.467Z,2027-01-02T04:27:13.448Z

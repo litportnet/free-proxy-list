@@ -1,2 +1,2 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-http,103.99.175.54,8080,http://103.99.175.54:8080,elite,false,1193,1158.5,100,93.8,1005,202.165.193.140,1,pg,Eastern Highlands Province,Goroka,Pacific/Port_Moresby,17828,PNG DATACO LTD,7,2026-09-09T21:22:41.910Z,2027-01-01T04:31:20.053Z
+http,103.99.175.54,8080,http://103.99.175.54:8080,elite,false,1154,1160,98.6,94.3,1006,202.165.193.140,1,pg,Eastern Highlands Province,Goroka,Pacific/Port_Moresby,17828,PNG DATACO LTD,7,2026-09-09T21:22:41.910Z,2027-01-02T04:31:20.838Z

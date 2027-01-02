@@ -1,3 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks4,213.6.68.210,4145,socks4://213.6.68.210:4145,elite,true,779,793,74.5,72.4,659,213.6.68.210,1,ps,West Bank,Nablus,Asia/Hebron,12975,PALTEL Autonomous System,13,2025-09-04T23:49:05.420Z,2027-01-01T04:30:41.761Z
-socks4,213.6.253.113,1080,socks4://213.6.253.113:1080,elite,true,7923,839.5,51.8,61.4,621,213.6.253.113,1,ps,Gaza Strip,Khān Yūnis,Asia/Gaza,12975,PALTEL Autonomous System,15,2026-12-16T23:53:48.050Z,2027-01-01T04:24:37.551Z
+socks4,213.6.68.210,4145,socks4://213.6.68.210:4145,elite,false,772,798,86.7,76.1,687,213.6.68.210,1,ps,West Bank,Nablus,Asia/Hebron,12975,PALTEL Autonomous System,13,2025-09-04T23:49:05.420Z,2027-01-02T04:34:04.640Z
+socks5,213.6.241.27,1080,socks5://213.6.241.27:1080,elite,false,1486,1326,46.9,34,706,213.6.241.27,1,ps,Gaza Strip,An Nuşayrāt,Asia/Gaza,12975,PALTEL Autonomous System,15,2026-12-09T14:20:14.538Z,2027-01-02T04:28:51.360Z
+socks4,93.184.7.217,1080,socks4://93.184.7.217:1080,elite,false,7895,1812.5,33,29.5,533,93.184.7.26,1,ps,West Bank,Janīn,Asia/Hebron,47253,BCI Telecommunication & Advanced Technology Company,20,2026-04-14T22:23:51.684Z,2027-01-02T04:24:39.838Z
+http,213.6.249.37,19000,http://213.6.249.37:19000,anonymous,false,2352,3215.5,30.5,21.1,479,213.6.196.109,1,ps,West Bank,Nablus,Asia/Hebron,12975,PALTEL Autonomous System,14,2026-05-27T03:23:13.655Z,2027-01-02T04:28:24.007Z

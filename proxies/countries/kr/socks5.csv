@@ -1,2 +1,5 @@
 protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
-socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,1448,1924,95.8,92.1,999,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2027-01-01T04:32:00.551Z
+socks5,121.169.46.116,1090,socks5://121.169.46.116:1090,elite,true,1056,1121.5,88.8,92.6,998,121.169.46.116,1,kr,Gyeonggi-do,Haegok,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:50:06.749Z,2027-01-02T04:32:40.999Z
+socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,1143,1135,87.4,90.6,999,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2027-01-02T04:32:00.184Z
+socks5,152.67.217.8,1080,socks5://152.67.217.8:1080,elite,false,1374,2340.5,80.7,53.7,190,152.67.217.8,2,kr,Gangwon-do,Chuncheon,Asia/Seoul,31898,Oracle Corporation,10,2026-05-23T12:44:30.428Z,2027-01-02T04:25:11.770Z
+socks5,152.70.237.238,3128,socks5://152.70.237.238:3128,elite,true,2035,2485,43.5,40.2,856,104.28.249.212,1,kr,Incheon,Incheon,Asia/Seoul,13335,"Cloudflare, Inc.",20,2026-03-18T13:34:09.638Z,2027-01-02T04:34:43.839Z
