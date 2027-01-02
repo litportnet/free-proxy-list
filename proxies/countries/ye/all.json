@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "209.198.150.36",
+    "port": 8080,
+    "url": "http://209.198.150.36:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 3644,
+    "latency_median_ms": 4232,
+    "uptime_24h": 23.3,
+    "uptime_7d": 19.7,
+    "checks_7d": 341,
+    "exit_ip": "209.198.150.36",
+    "exit_shared": 1,
+    "country": "ye",
+    "region": "Aden",
+    "city": "Aden",
+    "timezone": "Asia/Aden",
+    "asn": 14593,
+    "asn_org": "Space Exploration Technologies Corporation",
+    "sources_count": 18,
+    "first_seen": "2026-12-24T02:23:30.179Z",
+    "last_checked": "2027-01-02T20:06:50.490Z"
+  }
+]

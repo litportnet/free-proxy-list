@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,24.37.245.42,51056,socks4://24.37.245.42:51056,elite,false,1211,230,53.7,54.1,952,24.37.245.42,1,ca,Quebec,Saint-Jean-sur-Richelieu,America/Toronto,5769,Videotron Ltee,21,2025-09-04T23:49:11.832Z,2027-01-02T19:59:09.618Z
+socks4,70.38.101.182,40000,socks4://70.38.101.182:40000,elite,true,155,155,38.5,50.8,894,104.28.246.50,2,ca,Quebec,Montréal,America/Toronto,13335,"Cloudflare, Inc.",16,2026-11-20T03:14:23.703Z,2027-01-02T20:04:55.354Z
+socks4,50.67.100.178,8080,socks4://50.67.100.178:8080,elite,false,3396,3375,59.4,47.9,655,50.67.100.178,1,ca,British Columbia,West Vancouver,America/Vancouver,6327,Shaw Communications,12,2025-09-04T23:49:13.556Z,2027-01-02T19:58:53.526Z

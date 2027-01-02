@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,156.38.28.126,1080,socks4://156.38.28.126:1080,elite,false,8472,2476,57.5,57.5,127,156.38.28.126,1,bw,Gaborone,Gaborone,Africa/Gaborone,328459,VBN Services,13,2027-01-01T21:14:38.734Z,2027-01-02T20:06:25.478Z
+socks4,83.143.24.29,5678,socks4://83.143.24.29:5678,elite,false,8547,3362,50.4,55.9,943,83.143.24.29,1,bw,Gaborone,Gaborone,Africa/Gaborone,328459,VBN Services,14,2025-09-04T23:48:58.196Z,2027-01-02T20:05:32.147Z
+socks4,83.143.29.161,1080,socks4://83.143.29.161:1080,elite,false,1376,1891,42.6,38.4,869,83.143.24.66,1,bw,Gaborone,Gaborone,Africa/Gaborone,328459,VBN Services,14,2025-09-04T23:49:08.242Z,2027-01-02T20:03:42.079Z

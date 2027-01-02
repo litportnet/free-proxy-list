@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,185.239.9.32,1080,socks5://185.239.9.32:1080,elite,true,915,896.5,84,84,106,185.239.9.32,1,al,Tirana,Tirana,Europe/Tirane,35444,Digicom Albania,14,2027-01-02T02:17:35.475Z,2027-01-02T20:03:11.817Z
+socks4,37.26.86.206,4145,socks4://37.26.86.206:4145,elite,true,1684,1733.5,75.9,76.5,987,37.26.86.206,1,al,Tirana,Tirana,Europe/Tirane,198279,Albanian Telecommunications Union SH. P.K.,13,2025-09-04T23:02:23.648Z,2027-01-02T20:01:32.785Z
+socks4,80.78.78.106,65530,socks4://80.78.78.106:65530,elite,false,7759,1759,76.4,67.8,970,80.78.78.106,1,al,Tirana,Tirana,Europe/Tirane,21183,Vodafone Albania Sh.A.,13,2025-09-05T20:06:27.738Z,2027-01-02T19:57:12.803Z
+socks4,185.190.90.2,4145,socks4://185.190.90.2:4145,elite,true,662,870.5,65.5,66.6,725,185.190.90.2,1,al,Durrës County,Durrës,Europe/Tirane,212637,LightNet Sh.p.k.,21,2025-09-04T23:49:13.395Z,2027-01-02T19:59:08.064Z
+socks4,80.78.74.66,65530,socks4://80.78.74.66:65530,elite,false,3045,2381,41.1,42.1,587,80.78.74.66,1,al,Tirana,Tirana,Europe/Tirane,21183,Vodafone Albania Sh.A.,13,2025-09-05T20:06:32.078Z,2027-01-02T20:06:05.583Z
+http,185.196.182.22,8080,http://185.196.182.22:8080,anonymous,true,5244,2938.5,22.9,26.5,544,185.196.182.22,1,al,Kukës County,Kukës,Europe/Tirane,206088,shqiponjaisp.al LLC,26,2026-03-03T22:27:34.847Z,2027-01-02T19:59:57.903Z
+http,79.106.229.208,8989,http://79.106.229.208:8989,anonymous,false,2042,2108.5,31.3,18.1,254,79.106.229.208,1,al,Berat County,Berat,Europe/Tirane,42313,ONE ALBANIA SH.A.,19,2026-10-14T19:35:19.748Z,2027-01-02T19:57:43.371Z

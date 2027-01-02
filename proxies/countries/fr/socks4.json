@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "92.205.186.129",
+    "port": 1080,
+    "url": "socks4://92.205.186.129:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 9102,
+    "latency_median_ms": 5407,
+    "uptime_24h": 29.3,
+    "uptime_7d": 35.4,
+    "checks_7d": 446,
+    "exit_ip": "92.205.186.129",
+    "exit_shared": 1,
+    "country": "fr",
+    "region": "Grand Est",
+    "city": "Strasbourg",
+    "timezone": "Europe/Paris",
+    "asn": 21499,
+    "asn_org": "Host Europe GmbH",
+    "sources_count": 12,
+    "first_seen": "2026-06-13T08:09:02.541Z",
+    "last_checked": "2027-01-02T20:04:30.781Z"
+  }
+]

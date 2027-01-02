@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,190.12.95.170,37209,socks4://190.12.95.170:37209,elite,true,7655,1623.5,59.7,60.9,961,190.12.95.170,1,pe,Lima Province,Lima,America/Lima,27843,ON EMPRESAS S.A.C.,21,2025-09-04T23:49:14.401Z,2027-01-02T20:04:43.877Z
+socks4,200.62.236.156,1080,socks4://200.62.236.156:1080,elite,false,678,1192,50,51.5,686,200.62.236.156,1,pe,Ancash,Chinchobamba,America/Lima,12252,America Movil Peru S.A.C.,15,2026-12-28T18:22:36.693Z,2027-01-02T20:01:18.617Z
+socks4,190.93.226.244,1080,socks4://190.93.226.244:1080,elite,false,1727,3321.5,7.7,11.4,176,45.166.72.238,1,pe,Callao,Ventanilla,America/Lima,273976,FICOM TELECOMUNICACIONES S.A.C.,8,2026-12-20T14:39:24.378Z,2027-01-02T20:04:24.534Z

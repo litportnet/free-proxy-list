@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,61.247.178.146,1080,socks5://61.247.178.146:1080,elite,true,4617,4235,51.9,41.1,860,203.112.74.79,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,38031,OptiMax Communication Ltd.,15,2026-10-26T19:06:49.722Z,2027-01-02T19:57:16.932Z
+socks5,123.0.24.154,9090,socks5://123.0.24.154:9090,elite,false,2627,2607,30.9,33.9,715,123.0.24.149,1,bd,Dhaka Division,Dhaka,Asia/Dhaka,56054,Icon Infotech Limited,21,2026-07-04T13:36:21.251Z,2027-01-02T20:05:02.766Z
+socks5,118.179.93.24,9090,socks5://118.179.93.24:9090,elite,false,1695,2686.5,36.9,32.5,655,118.179.93.24,1,bd,Dhaka Division,Savar,Asia/Dhaka,23956,AmberIT Limited,20,2026-09-05T19:03:36.518Z,2027-01-02T20:00:16.088Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,46.21.186.252,1080,socks4://46.21.186.252:1080,elite,true,622,676,57.7,56.1,974,46.21.186.252,1,it,Lombardy,Treviolo,Europe/Rome,47217,Planetel SPA,13,2025-09-05T20:06:32.117Z,2027-01-02T20:05:12.217Z
+socks4,91.192.25.158,4145,socks4://91.192.25.158:4145,elite,true,7417,3447.5,53.3,53.4,921,91.192.25.158,1,it,Tuscany,Sesto Fiorentino,Europe/Rome,200100,T&T Tecnologie e Telecomunicazioni Srl,13,2025-09-04T23:02:48.083Z,2027-01-02T20:01:54.227Z
+socks4,185.195.129.116,4153,socks4://185.195.129.116:4153,elite,false,4303,4022.5,17.3,16.5,345,185.195.129.116,1,it,Sicily,Maletto,Europe/Rome,212696,Wicomm SRLS,14,2025-09-04T23:49:00.297Z,2027-01-02T20:02:19.862Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "67.206.213.202",
+    "port": 55555,
+    "url": "socks4://67.206.213.202:55555",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 323,
+    "latency_median_ms": 1363.5,
+    "uptime_24h": 51.5,
+    "uptime_7d": 56.1,
+    "checks_7d": 966,
+    "exit_ip": "67.206.213.202",
+    "exit_shared": 1,
+    "country": "pr",
+    "region": "Barranquitas",
+    "city": "Barranquitas",
+    "timezone": "America/Puerto_Rico",
+    "asn": 11992,
+    "asn_org": "Liberty Mobile Puerto Rico Inc.",
+    "sources_count": 13,
+    "first_seen": "2025-09-04T23:49:14.427Z",
+    "last_checked": "2027-01-02T20:05:59.322Z"
+  }
+]

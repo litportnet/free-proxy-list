@@ -1,0 +1,13 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,141.101.90.106,80,http://141.101.90.106:80,transparent,false,485,475.5,100,100,1009,141.101.69.58,1,fr,Île-de-France,Paris,Europe/Paris,13335,"Cloudflare, Inc.",6,2025-09-27T18:23:26.219Z,2027-01-02T20:04:38.620Z
+http,194.76.154.247,443,http://194.76.154.247:443,elite,true,954,2958.5,95.1,95.1,82,194.76.154.247,1,fr,Île-de-France,Paris,Europe/Paris,34534,FBW NETWORKS SAS,16,2027-01-02T06:19:28.338Z,2027-01-02T19:59:09.093Z
+http,37.187.74.125,80,http://37.187.74.125:80,elite,false,6049,5935,86.6,94.6,998,37.187.74.125,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,11,2025-09-05T00:24:28.901Z,2027-01-02T20:04:21.356Z
+http,51.75.206.209,80,http://51.75.206.209:80,elite,false,3087,3456,74.1,77.2,975,51.75.206.209,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,19,2025-09-10T19:35:12.669Z,2027-01-02T20:00:09.857Z
+http,31.220.78.244,80,http://31.220.78.244:80,elite,false,5247,5572,46.8,68.2,952,31.220.78.244,1,fr,Grand Est,Lauterbourg,Europe/Paris,51167,Contabo GmbH,19,2025-09-10T21:05:05.683Z,2027-01-02T20:03:00.867Z
+http,188.165.199.207,80,http://188.165.199.207:80,elite,false,473,771,80.6,64,941,188.165.199.207,1,fr,Hauts-de-France,Roubaix,Europe/Paris,16276,OVH SAS,18,2025-12-06T18:37:17.689Z,2027-01-02T20:05:49.857Z
+socks5,130.93.44.160,1080,socks5://130.93.44.160:1080,elite,false,683,1943.5,50.4,39.8,841,130.93.44.160,1,fr,New Aquitaine,Pau,Europe/Paris,25540,Alphalink SASU,15,2026-12-23T06:13:00.271Z,2027-01-02T20:06:54.674Z
+socks4,92.205.186.129,1080,socks4://92.205.186.129:1080,elite,false,9102,5407,29.3,35.4,446,92.205.186.129,1,fr,Grand Est,Strasbourg,Europe/Paris,21499,Host Europe GmbH,12,2026-06-13T08:09:02.541Z,2027-01-02T20:04:30.781Z
+socks5,166.108.136.193,1080,socks5://166.108.136.193:1080,elite,false,966,3759.5,38.3,31.4,735,166.108.136.193,1,fr,Auvergne-Rhône-Alpes,Lyon,Europe/Paris,35077,Netwo SAS,15,2026-12-15T00:28:48.774Z,2027-01-02T20:02:36.588Z
+http,20.216.216.194,3128,http://20.216.216.194:3128,anonymous,true,5764,5779.5,28.1,20.1,274,4.178.247.146,1,fr,Île-de-France,Paris,Europe/Paris,8075,Microsoft Corporation,17,2026-12-25T21:46:31.977Z,2027-01-02T20:05:12.207Z
+http,54.36.101.53,3128,http://54.36.101.53:3128,anonymous,false,6347,7644,13.2,9.9,141,54.36.101.53,1,fr,Hauts-de-France,Gravelines,Europe/Paris,16276,OVH SAS,22,2026-08-18T04:28:50.884Z,2027-01-02T20:04:22.406Z
+http,91.207.183.126,443,http://91.207.183.126:443,elite,true,926,1440.5,93.5,,46,5.180.145.72,1,fr,Île-de-France,Paris,Europe/Paris,34534,FBW NETWORKS SAS,10,2027-01-02T12:22:41.714Z,2027-01-02T20:03:26.939Z

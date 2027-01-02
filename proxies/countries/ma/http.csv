@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,41.251.223.251,5001,http://41.251.223.251:5001,elite,false,1218,3596,35.4,35.4,79,41.251.223.251,1,ma,Casablanca-Settat,Settat,Africa/Casablanca,36903,Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM,8,2027-01-02T05:19:14.387Z,2027-01-02T20:01:14.977Z

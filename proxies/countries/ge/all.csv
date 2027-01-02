@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,185.207.128.237,3129,http://185.207.128.237:3129,elite,true,2735,2707,96.2,96.2,106,185.207.128.237,1,ge,Tbilisi,Dighomi,Asia/Tbilisi,42140,New Georgia LLC,15,2027-01-02T02:17:19.454Z,2027-01-02T20:02:05.768Z
+socks5,217.147.236.209,8080,socks5://217.147.236.209:8080,elite,true,1076,1122,93.3,93.3,135,217.147.236.209,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20545,Georgian Research and Educational Networking Association (GRENA),14,2027-01-01T21:14:38.734Z,2027-01-02T19:58:16.593Z
+socks4,85.117.32.166,4153,socks4://85.117.32.166:4153,elite,true,1846,3829,64.9,56.5,659,85.117.32.166,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,20771,Caucasus Online Ltd.,21,2026-07-04T18:38:41.976Z,2027-01-02T20:03:03.995Z
+http,185.168.226.14,8888,http://185.168.226.14:8888,anonymous,false,3223,3489,52.1,52.1,117,185.168.226.14,1,ge,Tbilisi,Tbilisi,Asia/Tbilisi,49628,LLC Skytel,15,2027-01-01T22:15:10.009Z,2027-01-02T19:59:39.150Z

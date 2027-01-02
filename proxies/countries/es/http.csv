@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,195.114.209.50,80,http://195.114.209.50:80,elite,false,446,929.5,98.6,91.8,1001,195.114.209.50,1,es,Madrid,Madrid,Europe/Madrid,57286,GIGAS HOSTING S.A.,20,2025-09-10T19:34:46.844Z,2027-01-02T20:05:39.958Z
+http,194.224.186.252,8000,http://194.224.186.252:8000,anonymous,false,748,825.5,52.2,55.9,564,194.224.186.252,1,es,Catalonia,Barcelona,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,18,2026-12-29T09:30:35.584Z,2027-01-02T19:58:42.571Z
+http,185.174.80.7,3128,http://185.174.80.7:3128,anonymous,false,4085,4093,47.6,36.6,672,185.174.80.7,1,es,Andalusia,Barbate,Europe/Madrid,206853,NOLU NETWORK S.L.,18,2026-08-20T00:46:23.768Z,2027-01-02T20:01:31.199Z
+http,193.38.224.169,8081,http://193.38.224.169:8081,anonymous,false,5734,4834.5,20.7,17.9,368,193.38.224.169,1,es,Madrid,Las Rozas de Madrid,Europe/Madrid,206276,Citelia s.a.,22,2025-09-05T20:06:20.927Z,2027-01-02T20:01:40.622Z
+http,90.161.186.147,3128,http://90.161.186.147:3128,anonymous,false,3630,3661,21.6,15.5,367,90.161.186.147,1,es,Canary Islands,Santiago del Teide,Atlantic/Canary,12479,Orange Espagne SA,22,2025-09-06T21:22:58.878Z,2027-01-02T20:01:08.703Z
+http,137.101.133.103,8080,http://137.101.133.103:8080,anonymous,false,1237,1669,100,,4,137.101.133.103,1,es,Madrid,Madrid,Europe/Madrid,12430,VODAFONE ESPANA S.A.U.,1,2027-01-02T19:26:19.095Z,2027-01-02T19:57:32.984Z
+http,79.154.51.55,8080,http://79.154.51.55:8080,anonymous,false,8867,661,100,,5,79.154.51.55,1,es,Catalonia,Premià de Mar,Europe/Madrid,3352,TELEFONICA DE ESPANA S.A.U.,1,2027-01-02T19:26:19.095Z,2027-01-02T20:06:01.904Z

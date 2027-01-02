@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,91.237.237.201,1080,socks4://91.237.237.201:1080,elite,false,1729,1177,59.3,54.6,949,91.237.237.201,1,cz,Hradec Králové Region,Nové Město nad Metují,Europe/Prague,56624,Rtyne.net s.r.o.,16,2026-12-18T14:13:59.793Z,2027-01-02T20:04:16.652Z
+socks4,185.199.86.123,1080,socks4://185.199.86.123:1080,elite,true,661,1689,27.3,23.7,278,185.199.86.123,1,cz,Olomouc Region,Velký Týnec,Europe/Prague,205968,GeneralNet s.r.o.,14,2026-12-29T22:37:28.036Z,2027-01-02T19:58:36.839Z
+socks4,194.1.188.8,60606,socks4://194.1.188.8:60606,elite,true,1681,2671.5,20.7,22.7,502,194.1.188.8,1,cz,South Bohemian Region,Vimperk,Europe/Prague,3161,IT PROFI s.r.o.,13,2025-09-05T20:06:35.063Z,2027-01-02T20:04:52.737Z

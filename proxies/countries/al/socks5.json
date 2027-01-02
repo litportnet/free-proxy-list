@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "185.239.9.32",
+    "port": 1080,
+    "url": "socks5://185.239.9.32:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 915,
+    "latency_median_ms": 896.5,
+    "uptime_24h": 84,
+    "uptime_7d": 84,
+    "checks_7d": 106,
+    "exit_ip": "185.239.9.32",
+    "exit_shared": 1,
+    "country": "al",
+    "region": "Tirana",
+    "city": "Tirana",
+    "timezone": "Europe/Tirane",
+    "asn": 35444,
+    "asn_org": "Digicom Albania",
+    "sources_count": 14,
+    "first_seen": "2027-01-02T02:17:35.475Z",
+    "last_checked": "2027-01-02T20:03:11.817Z"
+  }
+]

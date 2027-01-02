@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "80.209.227.196",
+    "port": 8443,
+    "url": "socks5://80.209.227.196:8443",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 987,
+    "latency_median_ms": 959,
+    "uptime_24h": 74,
+    "uptime_7d": 74,
+    "checks_7d": 96,
+    "exit_ip": "80.209.227.196",
+    "exit_shared": 2,
+    "country": "lt",
+    "region": "Vilnius",
+    "city": "Vilnius",
+    "timezone": "Europe/Vilnius",
+    "asn": 212531,
+    "asn_org": "Interneto vizija",
+    "sources_count": 13,
+    "first_seen": "2027-01-02T02:17:35.475Z",
+    "last_checked": "2027-01-02T20:02:00.533Z"
+  }
+]

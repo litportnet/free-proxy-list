@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "154.127.83.187",
+    "port": 1080,
+    "url": "socks4://154.127.83.187:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 6853,
+    "latency_median_ms": 4707.5,
+    "uptime_24h": 20.7,
+    "uptime_7d": 32,
+    "checks_7d": 507,
+    "exit_ip": "154.127.83.187",
+    "exit_shared": 1,
+    "country": "ne",
+    "region": "Niamey",
+    "city": "Niamey",
+    "timezone": "Africa/Niamey",
+    "asn": 37385,
+    "asn_org": "Societe Nigerienne des Telecommunications (SONITEL)",
+    "sources_count": 15,
+    "first_seen": "2026-12-28T22:24:43.803Z",
+    "last_checked": "2027-01-02T20:02:17.269Z"
+  }
+]

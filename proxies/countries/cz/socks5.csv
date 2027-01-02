@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,37.44.209.68,1080,socks5://37.44.209.68:1080,elite,true,2305,1911.5,27.6,30.3,758,37.44.209.68,1,cz,Hradec Králové Region,Rohoznice,Europe/Prague,42306,EDERA Group,15,2026-12-10T14:33:00.399Z,2027-01-02T20:04:52.740Z

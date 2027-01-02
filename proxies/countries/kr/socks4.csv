@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,183.106.215.208,1080,socks4://183.106.215.208:1080,elite,true,890,891,93.1,89.8,995,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,15,2026-10-05T02:32:52.292Z,2027-01-02T20:01:39.564Z
+socks4,114.108.177.104,60984,socks4://114.108.177.104:60984,elite,true,1892,1900.5,62.7,64.9,957,114.108.177.104,1,kr,Seoul,Seoul,Asia/Seoul,3786,LG DACOM Corporation,21,2025-09-04T23:48:54.923Z,2027-01-02T19:56:31.677Z
+socks4,121.139.218.165,43295,socks4://121.139.218.165:43295,elite,true,1933,2916.5,64.5,62,732,121.139.218.165,1,kr,Gyeonggi-do,Ansan-si,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:49:05.991Z,2027-01-02T19:58:02.614Z
+socks4,111.119.162.248,10913,socks4://111.119.162.248:10913,elite,true,2092,4632,26.8,27.8,537,8.213.141.130,2,kr,Seoul,Seoul,Asia/Seoul,45102,"Alibaba (US) Technology Co., Ltd.",16,2026-08-15T10:30:42.213Z,2027-01-02T20:03:49.906Z

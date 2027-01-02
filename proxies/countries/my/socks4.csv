@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,103.1.105.10,4153,socks4://103.1.105.10:4153,elite,false,2120,2253.5,46.2,52.1,911,210.195.237.210,1,my,Perak,Bidur,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,14,2025-09-05T20:06:27.398Z,2027-01-02T20:01:37.476Z
+socks4,45.117.228.97,4145,socks4://45.117.228.97:4145,elite,false,1198,2190,50,47.9,587,103.58.16.106,2,my,Selangor,Petaling Jaya,Asia/Kuala_Lumpur,134202,E-WORLD COMMUNICATION SDN BHD,14,2025-09-05T20:06:24.532Z,2027-01-02T19:58:10.377Z
+socks4,103.58.16.106,4145,socks4://103.58.16.106:4145,elite,false,2192,2210.5,43.7,41.7,653,103.58.16.106,2,my,Selangor,Petaling Jaya,Asia/Kuala_Lumpur,134202,E-WORLD COMMUNICATION SDN BHD,14,2025-09-04T23:02:04.839Z,2027-01-02T20:03:23.263Z

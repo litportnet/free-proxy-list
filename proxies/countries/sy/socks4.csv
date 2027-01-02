@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,78.155.67.240,1080,socks4://78.155.67.240:1080,elite,true,1866,1847,58.3,56.3,920,78.155.67.242,1,sy,Rif-dimashq,Dūmā,Asia/Damascus,29256,STE PDN Internal AS,16,2026-12-23T13:16:42.891Z,2027-01-02T20:00:23.311Z
+socks4,89.43.135.181,1080,socks4://89.43.135.181:1080,elite,false,1833,1833.5,65.8,55.6,800,89.43.135.181,1,sy,Aleppo,Manbij,Asia/Damascus,216472,High Speed For Internet Services L.L.C,20,2026-08-29T00:40:02.356Z,2027-01-02T19:59:02.859Z
+socks4,205.209.66.105,1080,socks4://205.209.66.105:1080,elite,false,862,878,43.8,41.1,739,205.209.66.79,1,sy,Al-Hasakah,Al Ḩasakah,Asia/Damascus,214707,RCell LLC,20,2026-07-04T16:35:37.796Z,2027-01-02T20:00:52.903Z

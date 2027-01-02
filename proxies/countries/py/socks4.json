@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "190.104.143.94",
+    "port": 4153,
+    "url": "socks4://190.104.143.94:4153",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1015,
+    "latency_median_ms": 2045,
+    "uptime_24h": 36.4,
+    "uptime_7d": 33.1,
+    "checks_7d": 779,
+    "exit_ip": "190.104.143.94",
+    "exit_shared": 1,
+    "country": "py",
+    "region": "Asuncion",
+    "city": "Asunción",
+    "timezone": "America/Asuncion",
+    "asn": 27895,
+    "asn_org": "Núcleo S.A.",
+    "sources_count": 21,
+    "first_seen": "2025-09-04T23:49:02.139Z",
+    "last_checked": "2027-01-02T20:00:49.769Z"
+  }
+]

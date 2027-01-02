@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "38.210.160.159",
+    "port": 8080,
+    "url": "http://38.210.160.159:8080",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 5370,
+    "latency_median_ms": 1679,
+    "uptime_24h": 26,
+    "uptime_7d": 20.6,
+    "checks_7d": 442,
+    "exit_ip": "38.210.160.159",
+    "exit_shared": 1,
+    "country": "cr",
+    "region": "San José",
+    "city": "San Rafael",
+    "timezone": "America/Costa_Rica",
+    "asn": 266853,
+    "asn_org": "Comunicaciones Metropolitanas METROCOM, S.A.",
+    "sources_count": 19,
+    "first_seen": "2026-10-16T22:01:50.670Z",
+    "last_checked": "2027-01-02T20:01:22.320Z"
+  }
+]

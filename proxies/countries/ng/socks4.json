@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "102.36.231.77",
+    "port": 1080,
+    "url": "socks4://102.36.231.77:1080",
+    "anonymity": "elite",
+    "https": true,
+    "latency_ms": 4063,
+    "latency_median_ms": 2908.5,
+    "uptime_24h": 70.7,
+    "uptime_7d": 69.8,
+    "checks_7d": 980,
+    "exit_ip": "102.36.231.77",
+    "exit_shared": 1,
+    "country": "ng",
+    "region": "Lagos",
+    "city": "Ikeja",
+    "timezone": "Africa/Lagos",
+    "asn": 328555,
+    "asn_org": "Timeless Network Services Ltd",
+    "sources_count": 13,
+    "first_seen": "2026-07-08T00:20:44.106Z",
+    "last_checked": "2027-01-02T20:02:44.992Z"
+  }
+]

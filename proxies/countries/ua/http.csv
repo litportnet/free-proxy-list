@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,195.226.213.254,8888,http://195.226.213.254:8888,anonymous,true,3037,2847.5,53.9,53.2,941,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,25,2026-08-07T02:43:06.398Z,2027-01-02T20:06:38.032Z
+http,195.226.213.251,8888,http://195.226.213.251:8888,anonymous,true,6024,4453,53.8,52.9,935,195.226.213.254,2,ua,Odesa,Fontanka,Europe/Kyiv,197192,Private Enterprise KTV AIDA,17,2026-08-07T01:44:07.721Z,2027-01-02T20:00:33.202Z
+http,176.105.109.134,3128,http://176.105.109.134:3128,anonymous,false,594,1743,23.1,36.7,603,176.105.109.134,1,ua,Kyiv City,Kyiv,Europe/Kyiv,48683,Bilink LLC,16,2026-12-27T11:06:08.547Z,2027-01-02T19:58:19.716Z
+http,95.67.121.206,45554,http://95.67.121.206:45554,anonymous,true,2155,3732.5,22.4,27.7,528,95.67.121.206,1,ua,Kyiv City,Kyiv,Europe/Kyiv,34867,Cosmonova LLC,11,2025-09-10T08:57:11.759Z,2027-01-02T20:05:12.212Z
+http,176.105.220.74,3129,http://176.105.220.74:3129,anonymous,false,3085,3264.5,19.1,18.1,386,176.105.220.74,1,ua,Kyiv City,Kyiv,Europe/Kyiv,24812,RPC HomeNet Ltd.,26,2025-09-10T19:34:04.087Z,2027-01-02T19:58:15.565Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,205.177.85.130,39593,socks4://205.177.85.130:39593,elite,true,3796,1821,60.1,55.9,952,205.177.85.130,1,jp,Tokyo,Tokyo,Asia/Tokyo,63199,"CDS Global Cloud Co., Ltd",14,2025-09-04T23:48:53.699Z,2027-01-02T20:04:33.907Z
+socks4,116.80.47.88,1080,socks4://116.80.47.88:1080,elite,false,3741,2749.5,53.1,53.1,96,116.80.47.88,1,jp,Tokyo,Tokyo,Asia/Tokyo,2514,"NTT PC Communications, Inc.",11,2027-01-02T03:17:50.272Z,2027-01-02T19:57:52.745Z
+socks4,111.119.162.248,10921,socks4://111.119.162.248:10921,elite,true,1493,4202,21.8,26,392,8.216.20.251,1,jp,Tokyo,Tokyo,Asia/Tokyo,45102,"Alibaba (US) Technology Co., Ltd.",20,2026-08-15T21:35:48.957Z,2027-01-02T20:07:11.942Z

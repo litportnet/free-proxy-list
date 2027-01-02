@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,103.178.121.234,1080,socks5://103.178.121.234:1080,elite,false,3280,3266.5,37.5,34.1,784,103.178.121.234,1,pk,Punjab,Lahore,Asia/Karachi,139088,TUFA Telecommunication (PVT) LTD.,15,2026-10-08T03:11:03.456Z,2027-01-02T20:03:25.372Z

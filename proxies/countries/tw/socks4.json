@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "211.22.151.163",
+    "port": 60909,
+    "url": "socks4://211.22.151.163:60909",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 8071,
+    "latency_median_ms": 1971.5,
+    "uptime_24h": 59.7,
+    "uptime_7d": 54.9,
+    "checks_7d": 679,
+    "exit_ip": "106.104.177.158",
+    "exit_shared": 1,
+    "country": "tw",
+    "region": "Taiwan",
+    "city": "Taichung",
+    "timezone": "Asia/Taipei",
+    "asn": 4780,
+    "asn_org": "Digital United Inc.",
+    "sources_count": 17,
+    "first_seen": "2026-11-24T19:13:17.372Z",
+    "last_checked": "2027-01-02T20:02:12.559Z"
+  }
+]

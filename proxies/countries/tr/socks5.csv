@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,212.115.103.58,8080,socks5://212.115.103.58:8080,elite,true,2766,915.5,79.8,79.8,129,212.115.103.58,3,tr,Istanbul,Istanbul,Europe/Istanbul,212238,Datacamp Limited,12,2027-01-01T22:15:18.800Z,2027-01-02T20:02:28.195Z
+socks5,88.247.171.120,1080,socks5://88.247.171.120:1080,elite,false,1052,1474,36.1,32.6,722,88.247.171.120,1,tr,İzmir Province,İzmir,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,15,2026-12-01T01:32:32.622Z,2027-01-02T20:03:11.825Z
+socks5,95.3.66.230,1080,socks5://95.3.66.230:1080,elite,false,1014,1604.5,34.5,32.1,716,95.3.66.230,1,tr,Ankara,Ankara,Europe/Istanbul,9121,Turk Telekomunikasyon Anonim Sirketi,15,2026-12-24T08:26:44.529Z,2027-01-02T20:01:25.470Z
+socks5,87.76.138.36,1080,socks5://87.76.138.36:1080,elite,true,8116,4112.5,12.5,8.6,117,87.76.138.36,1,tr,Kilis,Kilis,Europe/Istanbul,216472,High Speed For Internet Services L.L.C,15,2026-11-16T05:24:55.300Z,2027-01-02T20:04:41.814Z

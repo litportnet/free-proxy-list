@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,79.110.198.179,8081,http://79.110.198.179:8081,elite,false,586,551,100,100,77,79.110.198.179,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,6,2027-01-02T07:19:58.947Z,2027-01-02T20:00:20.148Z
+http,83.168.74.163,8080,http://83.168.74.163:8080,elite,false,514,538.5,100,99.9,1004,83.168.74.163,1,pl,Lower Silesia,Wrocław,Europe/Warsaw,35179,Korbank S. A.,8,2025-09-10T19:34:21.897Z,2027-01-02T20:04:02.527Z
+http,217.168.142.74,8080,http://217.168.142.74:8080,anonymous,false,4814,1781.5,53.3,53.3,90,217.168.142.74,1,pl,Greater Poland,Poznań,Europe/Warsaw,20552,Horyzont Technologie Internetowe sp.z.o.o.,7,2027-01-02T04:18:23.637Z,2027-01-02T20:00:55.010Z

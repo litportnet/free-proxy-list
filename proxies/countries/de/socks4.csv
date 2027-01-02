@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,193.158.12.140,4153,socks4://193.158.12.140:4153,elite,true,586,584,66,57.5,856,193.158.12.140,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,13,2025-09-05T20:06:32.865Z,2027-01-02T20:04:43.889Z
+socks4,193.158.12.141,4153,socks4://193.158.12.141:4153,elite,true,575,589,62,55.6,844,193.158.12.141,1,de,State of Berlin,Berlin,Europe/Berlin,3320,Deutsche Telekom AG,21,2026-08-09T00:08:37.800Z,2027-01-02T20:07:10.885Z
+socks4,46.232.249.209,40001,socks4://46.232.249.209:40001,elite,false,595,823.5,43.3,53.5,830,104.28.225.121,2,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-20T00:41:14.743Z,2027-01-02T20:01:11.319Z
+socks4,5.78.181.0,9052,socks4://5.78.181.0:9052,elite,true,1455,1141.5,48.5,42.6,738,102.206.50.230,1,de,Hesse,Bensheim,Europe/Berlin,211619,MAXKO d.o.o.,13,2026-11-11T06:22:09.599Z,2027-01-02T20:00:36.340Z

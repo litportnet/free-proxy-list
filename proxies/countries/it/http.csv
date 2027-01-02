@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,77.242.177.57,3128,http://77.242.177.57:3128,anonymous,false,3355,3792.5,80.1,81.7,985,77.242.177.57,1,it,Piedmont,Biella,Europe/Rome,42669,CITTA' STUDI S.P.A.,19,2025-09-10T21:05:12.312Z,2027-01-02T20:07:15.062Z
+http,93.42.151.100,8080,http://93.42.151.100:8080,anonymous,false,1517,3563.5,52.3,23.6,195,93.42.151.100,1,it,Lombardy,Milan,Europe/Rome,12874,Fastweb SpA,13,2025-09-05T20:06:31.412Z,2027-01-02T20:04:53.787Z
+http,95.236.1.109,8080,http://95.236.1.109:8080,anonymous,true,1527,1419,75,,4,95.236.1.109,1,it,Emilia-Romagna,Cervia,Europe/Rome,3269,Telecom Italia S.p.A.,1,2027-01-02T19:26:19.095Z,2027-01-02T19:56:33.228Z

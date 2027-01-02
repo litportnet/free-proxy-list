@@ -1,0 +1,7 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,219.93.101.63,80,http://219.93.101.63:80,anonymous,false,956,1010.5,100,99.5,1004,115.133.16.27,3,my,Sabah,Tambunan,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,19,2025-09-10T21:05:05.517Z,2027-01-02T20:03:26.421Z
+http,219.93.101.60,80,http://219.93.101.60:80,anonymous,false,965,1023,100,99.4,1006,115.133.16.27,3,my,Sabah,Tambunan,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,18,2025-09-10T21:05:05.504Z,2027-01-02T20:01:32.243Z
+http,219.93.101.62,80,http://219.93.101.62:80,anonymous,false,1143,1020.5,100,98.4,1004,115.133.16.27,3,my,Sabah,Tambunan,Asia/Kuching,4788,TM TECHNOLOGY SERVICES SDN. BHD.,17,2025-09-04T23:49:22.285Z,2027-01-02T20:06:35.928Z
+http,175.139.233.79,80,http://175.139.233.79:80,anonymous,false,4522,4494.5,50.4,52.6,834,60.48.219.117,1,my,Johor,Johor Bahru,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,12,2025-09-10T21:05:12.360Z,2027-01-02T20:01:11.852Z
+http,1.32.48.93,8081,http://1.32.48.93:8081,anonymous,false,8773,6016,49.1,35,451,1.32.48.93,1,my,Selangor,Cyberjaya,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,14,2026-04-07T10:48:07.820Z,2027-01-02T19:57:27.337Z
+http,175.137.18.99,8081,http://175.137.18.99:8081,anonymous,true,1009,1148,100,,4,175.137.18.99,1,my,Kedah,Kuah,Asia/Kuala_Lumpur,4788,TM TECHNOLOGY SERVICES SDN. BHD.,1,2027-01-02T19:26:19.095Z,2027-01-02T19:58:02.607Z

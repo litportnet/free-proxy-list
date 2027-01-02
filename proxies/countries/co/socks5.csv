@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,177.253.186.46,1080,socks5://177.253.186.46:1080,elite,false,2869,1718,24.1,21.9,465,177.253.186.46,1,co,Antioquia,Medellín,America/Bogota,13489,UNE EPM TELECOMUNICACIONES S.A.,15,2026-12-17T01:54:51.868Z,2027-01-02T20:01:56.893Z

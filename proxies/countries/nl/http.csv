@@ -1,0 +1,8 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,109.236.88.82,80,http://109.236.88.82:80,elite,false,442,420.5,99.3,96,974,109.236.88.82,1,nl,South Holland,Naaldwijk,Europe/Amsterdam,49981,WorldStream B.V.,10,2025-12-13T22:34:56.028Z,2027-01-02T20:04:01.478Z
+http,100.6.81.109,8888,http://100.6.81.109:8888,elite,true,620,1108,84.4,85.7,293,136.176.224.82,1,nl,North Holland,Amsterdam,Europe/Amsterdam,218105,Express Technologies Ltd,16,2026-12-31T18:00:12.758Z,2027-01-02T20:03:25.902Z
+http,178.253.55.228,80,http://178.253.55.228:80,elite,false,949,905.5,47.3,63.5,939,104.23.166.68,1,nl,North Holland,Amsterdam,Europe/Amsterdam,13335,"Cloudflare, Inc.",2,2026-09-15T22:15:47.054Z,2027-01-02T19:59:03.386Z
+http,62.84.245.79,80,http://62.84.245.79:80,elite,false,7074,6988,46.8,59.3,905,62.84.245.79,1,nl,North Holland,Amsterdam,Europe/Amsterdam,48635,Your Hosting B.V.,9,2025-09-10T19:34:57.308Z,2027-01-02T20:04:18.205Z
+http,13.209.65.136,30000,http://13.209.65.136:30000,elite,false,4104,5232.5,36.7,45.2,923,192.42.116.49,1,nl,North Holland,Amsterdam,Europe/Amsterdam,215125,Church of Cyberology,5,2026-10-09T02:23:16.385Z,2027-01-02T19:59:32.486Z
+http,201.4.65.103,8080,http://201.4.65.103:8080,anonymous,true,4686,2453,30,31.1,576,185.77.121.4,1,nl,North Holland,Amsterdam,Europe/Amsterdam,8315,WorldStream B.V.,24,2026-09-20T03:49:33.481Z,2027-01-02T20:03:08.156Z
+http,141.98.235.27,3128,http://141.98.235.27:3128,anonymous,false,5897,7838.5,23.6,26.9,130,141.98.235.27,1,nl,North Holland,Amsterdam,Europe/Amsterdam,210976,"Timeweb, LLP",13,2026-07-01T19:58:58.513Z,2027-01-02T20:03:22.213Z

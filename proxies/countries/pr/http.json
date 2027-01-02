@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "23.138.88.97",
+    "port": 999,
+    "url": "http://23.138.88.97:999",
+    "anonymity": "anonymous",
+    "https": true,
+    "latency_ms": 3319,
+    "latency_median_ms": 2927.5,
+    "uptime_24h": 9.1,
+    "uptime_7d": null,
+    "checks_7d": 26,
+    "exit_ip": "23.138.88.97",
+    "exit_shared": 1,
+    "country": "pr",
+    "region": "Adjuntas",
+    "city": "Adjuntas",
+    "timezone": "America/Puerto_Rico",
+    "asn": 400354,
+    "asn_org": "ALPHANET CORP",
+    "sources_count": 14,
+    "first_seen": "2026-12-29T19:35:54.892Z",
+    "last_checked": "2027-01-02T20:06:59.437Z"
+  }
+]

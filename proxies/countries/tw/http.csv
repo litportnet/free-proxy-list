@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,34.81.160.132,80,http://34.81.160.132:80,elite,false,5549,2685.5,85.9,68.6,947,34.81.160.132,1,tw,Taiwan,Taipei,Asia/Taipei,396982,Google LLC,18,2025-09-10T19:35:10.419Z,2027-01-02T20:02:06.810Z
+http,182.155.254.159,80,http://182.155.254.159:80,elite,false,665,665,33.7,52.4,899,182.155.254.159,1,tw,Taiwan,Taichung,Asia/Taipei,17809,VEE TIME CORP.,9,2025-09-10T23:05:32.482Z,2027-01-02T20:05:47.247Z
+http,114.34.145.135,8080,http://114.34.145.135:8080,anonymous,false,4376,3847.5,29.4,24,522,114.34.145.135,1,tw,Taiwan,Taoyuan,Asia/Taipei,3462,Data Communication Business Group,19,2026-11-08T22:52:53.517Z,2027-01-02T19:59:10.138Z

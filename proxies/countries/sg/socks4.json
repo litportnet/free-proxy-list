@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks4",
+    "ip": "43.134.48.140",
+    "port": 443,
+    "url": "socks4://43.134.48.140:443",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 2239,
+    "latency_median_ms": 1765,
+    "uptime_24h": 40.7,
+    "uptime_7d": 35,
+    "checks_7d": 717,
+    "exit_ip": "104.28.254.47",
+    "exit_shared": 1,
+    "country": "sg",
+    "region": "Singapore",
+    "city": "Singapore",
+    "timezone": "Asia/Singapore",
+    "asn": 13335,
+    "asn_org": "Cloudflare, Inc.",
+    "sources_count": 15,
+    "first_seen": "2026-12-23T19:19:49.246Z",
+    "last_checked": "2027-01-02T20:04:04.105Z"
+  }
+]

@@ -1,0 +1,9 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,8.212.12.98,80,http://8.212.12.98:80,elite,false,811,816,100,100,1006,162.158.193.205,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,13335,"Cloudflare, Inc.",5,2026-11-21T02:26:26.080Z,2027-01-02T20:00:42.523Z
+http,203.19.38.114,1080,http://203.19.38.114:1080,elite,false,1087,1094.5,100,100,1005,203.19.38.114,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,23764,CTGNet,19,2025-09-10T20:04:01.621Z,2027-01-02T20:01:31.725Z
+http,47.75.7.107,443,http://47.75.7.107:443,elite,false,1265,1240,99.3,99.4,341,47.75.7.107,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,45102,"Alibaba (US) Technology Co., Ltd.",9,2026-12-31T10:56:39.228Z,2027-01-02T20:01:46.363Z
+http,47.243.92.199,3128,http://47.243.92.199:3128,elite,false,800,811,97.2,98.8,1001,47.243.92.199,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,45102,"Alibaba (US) Technology Co., Ltd.",21,2025-09-06T06:34:00.181Z,2027-01-02T20:00:58.747Z
+http,39.109.113.97,4090,http://39.109.113.97:4090,elite,false,2551,2056.5,65.2,75.4,972,39.109.113.97,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,142403,YISU CLOUD LTD,17,2026-01-03T04:27:38.184Z,2027-01-02T20:05:36.852Z
+http,34.96.238.40,8080,http://34.96.238.40:8080,elite,true,790,759,45.2,46.2,846,34.96.238.40,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,396982,Google LLC,21,2025-12-22T18:28:35.285Z,2027-01-02T20:06:44.226Z
+http,139.198.113.42,10023,http://139.198.113.42:10023,anonymous,false,6242,7024,28.3,28.5,645,139.198.113.42,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,134366,Cloud Computing HK Limited,23,2026-03-26T12:15:54.999Z,2027-01-02T20:01:56.370Z
+http,39.109.76.241,8080,http://39.109.76.241:8080,anonymous,false,1522,3688.5,31.3,20.6,301,39.109.76.241,1,hk,Hong Kong,Hong Kong,Asia/Hong_Kong,149175,UNION FU WAH DIGITAL TECHNOLOGY LIMITED,25,2026-08-29T09:46:06.051Z,2027-01-02T19:57:45.449Z

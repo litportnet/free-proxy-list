@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "170.80.16.67",
+    "port": 3128,
+    "url": "http://170.80.16.67:3128",
+    "anonymity": "anonymous",
+    "https": false,
+    "latency_ms": 2252,
+    "latency_median_ms": 3684,
+    "uptime_24h": 25.5,
+    "uptime_7d": 43.9,
+    "checks_7d": 661,
+    "exit_ip": "170.80.16.67",
+    "exit_shared": 2,
+    "country": "ni",
+    "region": "Managua Department",
+    "city": "Managua",
+    "timezone": "America/Managua",
+    "asn": 52468,
+    "asn_org": "UFINET PANAMA S.A.",
+    "sources_count": 16,
+    "first_seen": "2026-12-27T01:00:50.615Z",
+    "last_checked": "2027-01-02T20:00:55.012Z"
+  }
+]

@@ -1,0 +1,12 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,16.63.207.85,80,http://16.63.207.85:80,elite,false,498,498.5,100,100,1007,172.71.141.43,1,ch,Zurich,Zürich,Europe/Zurich,13335,"Cloudflare, Inc.",5,2025-12-30T01:00:13.793Z,2027-01-02T20:02:14.129Z
+http,165.225.66.42,11588,http://165.225.66.42:11588,elite,false,722,1035.5,100,100,993,165.225.67.35,2,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,18,2026-09-28T05:12:18.632Z,2027-01-02T20:02:55.556Z
+http,165.225.66.41,11589,http://165.225.66.41:11589,elite,false,739,1101,100,100,993,165.225.67.30,2,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,16,2026-10-22T17:15:15.200Z,2027-01-02T20:00:02.579Z
+http,147.161.246.16,11588,http://147.161.246.16:11588,elite,false,760,909,100,100,994,147.161.247.29,1,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,2,2026-11-11T01:19:27.883Z,2027-01-02T20:04:42.332Z
+http,165.225.66.41,11588,http://165.225.66.41:11588,elite,false,775,969.5,100,100,993,165.225.67.30,2,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,16,2026-10-24T05:34:22.519Z,2027-01-02T20:02:18.820Z
+http,165.225.66.42,11589,http://165.225.66.42:11589,elite,false,1024,944.5,100,100,994,165.225.67.35,2,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,18,2026-09-26T21:55:51.962Z,2027-01-02T20:06:26.009Z
+http,165.225.66.43,11588,http://165.225.66.43:11588,elite,false,1055,945.5,100,100,993,165.225.67.31,1,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,17,2026-10-28T06:25:20.587Z,2027-01-02T20:00:43.044Z
+http,165.225.66.40,11588,http://165.225.66.40:11588,elite,false,1582,1096.5,100,100,993,165.225.67.26,1,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,17,2026-10-28T05:24:48.424Z,2027-01-02T20:01:45.323Z
+http,165.225.66.38,11588,http://165.225.66.38:11588,elite,false,705,911,100,99.9,993,165.225.67.37,1,ch,Zurich,Zürich,Europe/Zurich,62044,Zscaler Switzerland GmbH,17,2026-10-28T04:24:17.864Z,2027-01-02T20:07:18.739Z
+http,217.162.8.134,80,http://217.162.8.134:80,elite,false,644,769.5,90.2,85.6,271,217.162.8.134,1,ch,Solothurn,Hägendorf,Europe/Zurich,6730,Sunrise GmbH,11,2025-12-07T12:46:43.973Z,2027-01-02T20:04:34.958Z
+http,185.191.239.248,3128,http://185.191.239.248:3128,anonymous,true,3802,6001,77.1,76.5,973,185.191.239.248,1,ch,Ticino,Lugano,Europe/Zurich,264617,GRUPO PANAGLOBAL 15 S.A,17,2026-05-21T20:26:35.754Z,2027-01-02T20:03:02.950Z

@@ -1,0 +1,11 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,212.50.19.150,4153,socks4://212.50.19.150:4153,elite,true,653,655.5,80.3,72.7,735,212.50.19.150,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8717,A1 Bulgaria EAD,1,2026-03-17T17:23:29.595Z,2027-01-02T20:06:33.835Z
+socks4,213.149.156.87,5678,socks4://213.149.156.87:5678,elite,true,818,1490,73.2,63.3,762,213.149.156.87,1,bg,Blagoevgrad,Razlog,Europe/Sofia,199702,VIM TV LTD,14,2025-09-04T23:49:00.811Z,2027-01-02T20:06:37.497Z
+socks4,109.120.222.90,1080,socks4://109.120.222.90:1080,elite,false,700,706,55.7,59.2,975,109.120.222.90,1,bg,Lovech,Troyan,Europe/Sofia,8866,Vivacom Bulgaria EAD,10,2025-10-01T13:11:19.851Z,2027-01-02T20:02:15.179Z
+socks4,91.92.78.207,4145,socks4://91.92.78.207:4145,elite,true,686,1701,65.7,57.5,939,91.92.78.207,1,bg,Plovdiv,Plovdiv,Europe/Sofia,39251,NETGUARD LLC,13,2025-09-04T23:49:05.473Z,2027-01-02T20:01:39.053Z
+socks4,79.110.118.15,1080,socks4://79.110.118.15:1080,elite,true,1862,1882,63.8,57.3,950,79.110.118.15,1,bg,Shumen,Veliki Preslav,Europe/Sofia,21249,Rutil Ltd.,13,2025-09-05T20:06:32.134Z,2027-01-02T19:59:21.553Z
+socks4,46.10.198.10,4153,socks4://46.10.198.10:4153,elite,true,729,944.5,57.9,56.8,976,46.10.198.10,1,bg,Sofia-Capital,Sofia,Europe/Sofia,8866,Vivacom Bulgaria EAD,21,2026-07-04T21:40:44.439Z,2027-01-02T20:03:57.259Z
+socks4,88.213.214.254,4145,socks4://88.213.214.254:4145,elite,false,1730,754,51.5,54.2,973,88.213.215.28,1,bg,Shumen,Venets,Europe/Sofia,61071,NETBOX LTD,13,2025-09-04T23:49:06.901Z,2027-01-02T20:03:50.950Z
+socks4,94.72.158.129,4153,socks4://94.72.158.129:4153,elite,false,677,755,58.6,53.8,899,94.72.158.1,1,bg,Plovdiv,Plovdiv,Europe/Sofia,57344,Telehouse AD,14,2025-09-04T23:49:06.669Z,2027-01-02T20:06:45.271Z
+socks4,109.199.133.170,1080,socks4://109.199.133.170:1080,elite,false,3773,1780,46.2,48.3,443,109.199.133.170,1,bg,Gabrovo,Sevlievo,Europe/Sofia,8866,Vivacom Bulgaria EAD,14,2026-12-30T10:43:53.599Z,2027-01-02T20:06:19.729Z
+socks4,91.92.80.199,4145,socks4://91.92.80.199:4145,elite,true,691,1811.5,42.3,41.9,755,91.92.80.199,1,bg,Plovdiv,Plovdiv,Europe/Sofia,39251,NETGUARD LLC,14,2025-09-04T23:49:05.509Z,2027-01-02T20:01:46.885Z

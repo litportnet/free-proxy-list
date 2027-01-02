@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,111.119.162.248,10940,socks5://111.119.162.248:10940,elite,false,1380,1825.5,50,18.3,120,80.174.118.151,1,it,Lombardy,Milan,Europe/Rome,30088,GTHost,17,2026-08-15T21:35:45.501Z,2027-01-02T20:01:31.202Z

@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "socks5",
+    "ip": "115.74.200.4",
+    "port": 1080,
+    "url": "socks5://115.74.200.4:1080",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1610,
+    "latency_median_ms": 1877,
+    "uptime_24h": 18,
+    "uptime_7d": 27.8,
+    "checks_7d": 525,
+    "exit_ip": "115.74.200.4",
+    "exit_shared": 1,
+    "country": "vn",
+    "region": "Ho Chi Minh City (HCMC)",
+    "city": "Thủ Dầu Một",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "asn": 7552,
+    "asn_org": "Viettel Group",
+    "sources_count": 20,
+    "first_seen": "2026-08-24T19:47:38.434Z",
+    "last_checked": "2027-01-02T19:59:55.259Z"
+  }
+]

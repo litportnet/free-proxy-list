@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,80.209.227.196,8443,http://80.209.227.196:8443,elite,true,1231,1546.5,80.6,80.6,103,80.209.227.196,2,lt,Vilnius,Vilnius,Europe/Vilnius,212531,Interneto vizija,13,2027-01-02T02:17:18.202Z,2027-01-02T20:05:10.630Z
+socks5,80.209.227.196,8443,socks5://80.209.227.196:8443,elite,true,987,959,74,74,96,80.209.227.196,2,lt,Vilnius,Vilnius,Europe/Vilnius,212531,Interneto vizija,13,2027-01-02T02:17:35.475Z,2027-01-02T20:02:00.533Z
+http,84.55.46.85,8080,http://84.55.46.85:8080,elite,false,549,641.5,76.6,73.2,802,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,6,2025-09-07T11:16:53.444Z,2027-01-02T20:05:05.907Z
+http,84.55.46.85,8000,http://84.55.46.85:8000,elite,false,533,550.5,77.5,71.8,756,84.55.46.85,2,lt,Kaunas,Kaunas,Europe/Vilnius,24877,UAB INIT,2,2025-09-09T16:24:27.179Z,2027-01-02T20:07:04.643Z
+socks4,81.7.112.174,4145,socks4://81.7.112.174:4145,elite,true,625,633,75.4,69.4,683,81.7.112.174,1,lt,Vilnius,Elektrėnai,Europe/Vilnius,49602,"Private Limited Liability Company ""KRENA""",17,2026-10-19T14:35:57.010Z,2027-01-02T20:04:51.663Z

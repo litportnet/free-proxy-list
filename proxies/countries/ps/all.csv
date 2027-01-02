@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,213.6.68.210,4145,socks4://213.6.68.210:4145,elite,true,796,799,74.7,76.4,700,213.6.68.210,1,ps,West Bank,Nablus,Asia/Hebron,12975,PALTEL Autonomous System,13,2025-09-04T23:49:05.420Z,2027-01-02T20:01:03.966Z
+socks4,213.6.253.113,1080,socks4://213.6.253.113:1080,elite,false,833,830,70.2,62,686,213.6.253.113,1,ps,Gaza Strip,Khān Yūnis,Asia/Gaza,12975,PALTEL Autonomous System,16,2026-12-16T23:53:48.050Z,2027-01-02T20:01:40.615Z
+socks4,213.6.181.70,1080,socks4://213.6.181.70:1080,elite,true,3802,1801.5,67.1,61.7,863,213.6.181.70,1,ps,West Bank,Bayt Līd,Asia/Hebron,12975,PALTEL Autonomous System,16,2026-12-17T04:56:26.915Z,2027-01-02T20:03:12.861Z

@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,113.219.237.113,23538,socks5://113.219.237.113:23538,elite,false,1556,2030.5,80,80,115,123.170.37.199,1,cn,Shandong,Dongying,Asia/Shanghai,4134,CHINANET BACKBONE,14,2027-01-02T00:16:14.335Z,2027-01-02T20:02:51.371Z
+socks5,113.219.237.113,25883,socks5://113.219.237.113:25883,elite,false,1825,2597.5,73.3,73.3,75,36.4.236.171,1,cn,Anhui,Hefei,Asia/Shanghai,4134,CHINANET BACKBONE,13,2027-01-02T06:19:28.743Z,2027-01-02T20:01:41.670Z
+socks5,113.219.237.113,24000,socks5://113.219.237.113:24000,elite,false,2042,2452,71,71,69,183.199.47.240,1,cn,Hebei,Shijiazhuang,Asia/Shanghai,24547,Hebei Mobile Communication Company Limited,13,2027-01-02T07:20:00.963Z,2027-01-02T20:00:41.474Z
+socks5,113.219.237.113,27192,socks5://113.219.237.113:27192,elite,false,1491,1603,59.7,59.7,62,112.36.135.91,1,cn,Shandong,Jinan,Asia/Shanghai,24444,Shandong Mobile Communication Company Limited,10,2027-01-02T08:20:30.999Z,2027-01-02T19:59:04.942Z
+socks5,49.87.198.140,8989,socks5://49.87.198.140:8989,elite,true,6836,3577.5,30,4.6,66,49.87.198.140,1,cn,Jiangsu,Nanjing,Asia/Shanghai,4134,CHINANET BACKBONE,9,2026-09-29T03:24:10.645Z,2027-01-02T20:00:42.007Z

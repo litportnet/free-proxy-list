@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,138.255.231.124,1080,socks5://138.255.231.124:1080,elite,false,2348,4147,45.6,36.7,836,138.255.231.124,1,br,Piauí,Curimatá,America/Fortaleza,263995,LINK BRASIL LTDA,15,2026-12-07T17:56:53.544Z,2027-01-02T20:00:36.351Z
+socks5,200.4.107.137,1080,socks5://200.4.107.137:1080,elite,false,8615,2725.5,31.6,27,503,45.167.55.114,1,br,Bahia,Feira de Santana,America/Bahia,267991,TURBO NETWORK SERV DE COMUN E MULTIMIDIA,15,2026-10-27T23:21:36.044Z,2027-01-02T20:06:15.557Z
+socks5,181.216.42.106,1080,socks5://181.216.42.106:1080,elite,false,2207,3720,22.5,21,319,181.216.42.106,1,br,Mato Grosso,Sorriso,America/Cuiaba,28573,Claro NXT Telecomunicacoes Ltda,15,2026-12-07T04:49:58.660Z,2027-01-02T19:57:58.958Z

@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,181.78.95.30,999,http://181.78.95.30:999,anonymous,true,9099,3388.5,46.9,39.4,672,181.78.95.30,1,py,Asuncion,Asunción,America/Asuncion,52468,UFINET PANAMA S.A.,13,2026-04-15T21:40:13.567Z,2027-01-02T20:06:20.773Z
+http,170.245.132.83,999,http://170.245.132.83:999,anonymous,true,4322,3443,50.4,35.8,587,170.245.132.83,1,py,Asuncion,Asunción,America/Asuncion,270096,"MACHADO BAEZ, NERY JAVIER (LOCAL NET PARAGUAY)",19,2026-11-24T10:08:31.558Z,2027-01-02T20:02:59.294Z
+socks4,190.104.143.94,4153,socks4://190.104.143.94:4153,elite,false,1015,2045,36.4,33.1,779,190.104.143.94,1,py,Asuncion,Asunción,America/Asuncion,27895,Núcleo S.A.,21,2025-09-04T23:49:02.139Z,2027-01-02T20:00:49.769Z
+http,170.83.242.76,999,http://170.83.242.76:999,anonymous,false,9237,4635,27.5,24.2,443,170.83.242.76,1,py,Asuncion,Asunción,America/Asuncion,52468,UFINET PANAMA S.A.,16,2026-05-14T03:48:55.152Z,2027-01-02T20:02:13.075Z
+http,37.230.57.131,999,http://37.230.57.131:999,anonymous,false,5144,3491,21.3,16.9,255,138.59.227.80,1,py,Guairá,Coronel Martínez,America/Asuncion,270052,STARTELECOM S.A.,9,2026-07-16T11:06:19.299Z,2027-01-02T19:59:55.275Z

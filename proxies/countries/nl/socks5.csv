@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,143.14.44.163,1080,socks5://143.14.44.163:1080,elite,true,703,1187.5,96.3,96.3,82,143.14.44.163,1,nl,Limburg,Eygelshoven,Europe/Amsterdam,213200,Ferdinand Zink trading as Tube-Hosting,14,2027-01-02T06:19:43.964Z,2027-01-02T19:58:06.753Z
+socks5,57.128.231.218,1005,socks5://57.128.231.218:1005,elite,false,5181,4623.5,78.2,85.9,986,136.176.239.96,2,nl,North Holland,Amsterdam,Europe/Amsterdam,197854,Eisenia AB,15,2026-09-23T03:08:21.755Z,2027-01-02T19:56:24.910Z
+socks5,5.255.97.22,1080,socks5://5.255.97.22:1080,elite,false,3525,2403,85.9,69.8,315,5.255.97.22,1,nl,North Holland,Amsterdam,Europe/Amsterdam,60404,Liteserver,16,2026-11-29T11:12:15.703Z,2027-01-02T20:03:33.167Z
+socks5,5.255.117.250,1080,socks5://5.255.117.250:1080,elite,true,1657,611.5,61.7,50.2,905,5.255.117.250,1,nl,North Holland,Amsterdam,Europe/Amsterdam,60404,Liteserver,1,2026-03-17T17:23:28.563Z,2027-01-02T20:07:07.243Z
+socks5,91.202.5.45,1080,socks5://91.202.5.45:1080,elite,false,2944,2289,12.5,15.1,238,91.202.5.45,1,nl,North Holland,Haarlem,Europe/Amsterdam,43641,SOLLUTIUM EU Sp z.o.o.,20,2025-09-05T20:06:32.387Z,2027-01-02T19:57:54.817Z

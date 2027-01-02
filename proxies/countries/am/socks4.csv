@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,81.16.9.222,3629,socks4://81.16.9.222:3629,elite,true,954,1412,55.5,56.8,958,81.16.9.222,1,am,Yerevan,Yerevan,Asia/Yerevan,44395,Ucom CJSC,14,2025-09-04T23:49:05.823Z,2027-01-02T20:06:23.914Z
+socks4,37.186.66.36,3629,socks4://37.186.66.36:3629,elite,false,866,2076,38,36.6,768,37.186.66.36,1,am,Yerevan,Yerevan,Asia/Yerevan,49800,GNC-Alfa CJSC,13,2025-09-04T23:49:02.751Z,2027-01-02T20:03:30.043Z
+socks4,185.215.53.201,3629,socks4://185.215.53.201:3629,elite,false,1276,3834.5,24.5,18.5,346,185.215.53.146,1,am,Yerevan,Yerevan,Asia/Yerevan,205368,Fnet LLC,14,2025-09-04T23:49:03.464Z,2027-01-02T19:59:07.548Z

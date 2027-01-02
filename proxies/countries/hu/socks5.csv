@@ -1,0 +1,2 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,78.131.12.138,1080,socks5://78.131.12.138:1080,elite,true,916,2054.5,26.4,26.2,534,78.131.12.138,1,hu,Pest County,Érd,Europe/Budapest,20845,2Connect Telecommunications Infrastructure & Network Services Ltd.,15,2026-12-17T04:56:22.033Z,2027-01-02T20:05:27.440Z

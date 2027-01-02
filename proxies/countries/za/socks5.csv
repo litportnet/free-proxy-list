@@ -1,0 +1,3 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,165.16.246.189,1080,socks5://165.16.246.189:1080,elite,false,2796,3728.5,36.2,38.7,860,165.16.246.189,1,za,Gauteng,Benoni,Africa/Johannesburg,327808,TESUCO TELECOMMUNICATIONS (PTY) LTD,15,2026-12-25T05:37:58.231Z,2027-01-02T20:04:45.990Z
+socks5,168.253.92.93,10808,socks5://168.253.92.93:10808,elite,true,8744,3061,22.3,29.3,730,168.253.92.93,1,za,Mpumalanga,Delmas,Africa/Johannesburg,37650,CM Value Added Services (Pty) Ltd,20,2025-11-06T12:07:21.653Z,2027-01-02T20:02:19.342Z

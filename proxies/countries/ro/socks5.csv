@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,57.128.231.218,1008,socks5://57.128.231.218:1008,elite,true,4085,3901.5,90.8,91.6,990,135.136.63.212,1,ro,Bucharest,Bucharest,Europe/Bucharest,9009,M247 Europe SRL,16,2026-09-22T17:22:01.575Z,2027-01-02T19:59:50.599Z
+socks5,82.152.132.17,40000,socks5://82.152.132.17:40000,elite,true,701,814,57,58.7,959,104.28.193.130,1,ro,Bucharest,Bucharest,Europe/Bucharest,13335,"Cloudflare, Inc.",17,2026-12-24T20:33:11.682Z,2027-01-02T20:02:52.960Z
+socks5,86.124.29.248,1080,socks5://86.124.29.248:1080,elite,false,813,2007,43.9,43.9,123,86.124.29.248,1,ro,Bucharest,Bucharest,Europe/Bucharest,8708,DIGI ROMANIA S.A.,11,2027-01-01T21:14:40.306Z,2027-01-02T19:58:29.070Z

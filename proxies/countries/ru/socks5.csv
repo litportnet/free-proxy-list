@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,94.141.178.82,1088,socks5://94.141.178.82:1088,elite,false,8057,1938.5,28.7,37.4,829,94.141.178.82,1,ru,Moscow,Moscow,Europe/Moscow,34602,MEGASVYAZ LLC,17,2026-10-14T17:34:17.774Z,2027-01-02T20:03:54.080Z
+socks5,80.82.54.243,1080,socks5://80.82.54.243:1080,elite,false,9896,3787.5,23.1,21.7,521,80.82.54.243,1,ru,Voronezh Oblast,Voronezh,Europe/Moscow,21017,PJSC Rostelecom,18,2026-09-21T20:10:53.745Z,2027-01-02T20:01:53.701Z
+socks5,37.194.229.37,1080,socks5://37.194.229.37:1080,elite,false,1651,2909,27.6,21.4,505,37.194.229.37,1,ru,Novosibirsk Oblast,Novosibirsk,Asia/Novosibirsk,31200,Novotelecom Ltd,12,2026-11-18T20:58:39.274Z,2027-01-02T20:02:06.822Z
+socks5,94.19.196.185,1080,socks5://94.19.196.185:1080,elite,false,2488,2554.5,44,20.2,168,94.19.196.185,1,ru,St. Petersburg,Saint Petersburg,Europe/Moscow,35807,SkyNet Ltd.,16,2026-05-17T06:16:50.016Z,2027-01-02T20:05:25.859Z
+socks5,90.188.250.169,1080,socks5://90.188.250.169:1080,elite,false,8817,4641.5,17.1,15.3,249,90.188.250.169,1,ru,Irkutsk Oblast,Irkutsk,Asia/Irkutsk,12389,PJSC Rostelecom,16,2026-10-08T02:10:32.280Z,2027-01-02T20:04:19.781Z

@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,91.107.179.68,10809,socks5://91.107.179.68:10809,elite,true,1285,1070,79.2,71,901,104.28.239.220,1,de,Saxony,Leipzig,Europe/Berlin,13335,"Cloudflare, Inc.",20,2026-09-13T03:21:50.152Z,2027-01-02T20:06:05.051Z
+socks5,46.232.249.209,40001,socks5://46.232.249.209:40001,elite,false,786,805,47.4,56,870,104.28.193.122,1,de,Bavaria,Nuremberg,Europe/Berlin,13335,"Cloudflare, Inc.",16,2026-10-19T22:40:13.134Z,2027-01-02T19:58:57.159Z
+socks5,136.243.10.33,1080,socks5://136.243.10.33:1080,elite,true,883,758,93.8,,16,136.243.10.33,1,de,Saxony,Falkenstein,Europe/Berlin,24940,Hetzner Online GmbH,6,2027-01-02T17:25:13.475Z,2027-01-02T19:56:40.545Z

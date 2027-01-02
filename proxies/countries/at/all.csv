@@ -1,0 +1,6 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,141.101.90.109,80,http://141.101.90.109:80,transparent,false,574,546.5,100,100,1007,172.68.50.85,1,at,Vienna,Vienna,Europe/Vienna,13335,"Cloudflare, Inc.",6,2025-09-27T16:47:38.828Z,2027-01-02T20:02:42.370Z
+socks4,83.218.186.22,5678,socks4://83.218.186.22:5678,elite,true,4770,682,68.4,66.2,684,83.218.186.22,1,at,Tyrol,Bairbach,Europe/Vienna,31543,myNet GmbH,14,2025-09-04T23:48:59.120Z,2027-01-02T20:04:41.282Z
+socks4,178.189.56.158,4153,socks4://178.189.56.158:4153,elite,false,3673,2850,54.1,55.9,949,178.189.56.158,1,at,Styria,Vorstadt,Europe/Vienna,8447,A1 Telekom Austria AG,14,2026-07-06T13:59:25.623Z,2027-01-02T19:59:55.268Z
+http,51.79.177.155,1082,http://51.79.177.155:1082,elite,false,1194,1747.5,22,34.9,805,95.177.87.9,1,at,Vienna,Vienna,Europe/Vienna,212238,Datacamp Limited,18,2026-12-26T05:50:43.050Z,2027-01-02T20:06:35.412Z
+http,90.146.196.18,8080,http://90.146.196.18:8080,elite,false,3727,4445.5,16.1,19.1,356,90.146.196.18,1,at,Upper Austria,Bergern,Europe/Vienna,12605,LIWEST Kabelmedien GmbH,25,2026-08-30T01:54:55.486Z,2027-01-02T20:05:58.275Z

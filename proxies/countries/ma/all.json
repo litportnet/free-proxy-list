@@ -1,0 +1,26 @@
+[
+  {
+    "protocol": "http",
+    "ip": "41.251.223.251",
+    "port": 5001,
+    "url": "http://41.251.223.251:5001",
+    "anonymity": "elite",
+    "https": false,
+    "latency_ms": 1218,
+    "latency_median_ms": 3596,
+    "uptime_24h": 35.4,
+    "uptime_7d": 35.4,
+    "checks_7d": 79,
+    "exit_ip": "41.251.223.251",
+    "exit_shared": 1,
+    "country": "ma",
+    "region": "Casablanca-Settat",
+    "city": "Settat",
+    "timezone": "Africa/Casablanca",
+    "asn": 36903,
+    "asn_org": "Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM",
+    "sources_count": 8,
+    "first_seen": "2027-01-02T05:19:14.387Z",
+    "last_checked": "2027-01-02T20:01:14.977Z"
+  }
+]

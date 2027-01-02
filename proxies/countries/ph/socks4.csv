@@ -1,0 +1,5 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks4,119.93.123.229,4145,socks4://119.93.123.229:4145,elite,false,8463,2169.5,74.1,76.5,983,119.93.123.229,1,ph,National Capital Region,Manila,Asia/Manila,9299,Philippine Long Distance Telephone Company,13,2025-09-04T23:49:04.477Z,2027-01-02T20:00:00.509Z
+socks4,161.49.100.131,1080,socks4://161.49.100.131:1080,elite,false,4151,3169,65,63.2,966,161.49.100.131,1,ph,National Capital Region,Quezon City,Asia/Manila,17639,Converge ICT Solutions Inc.,15,2025-09-04T23:49:11.913Z,2027-01-02T20:05:11.154Z
+socks4,27.110.168.74,1080,socks4://27.110.168.74:1080,elite,true,1072,2107.5,53.9,61.8,928,27.110.168.74,1,ph,Caraga,Bah-Bah,Asia/Manila,9299,Philippine Long Distance Telephone Company,16,2026-12-17T05:56:58.005Z,2027-01-02T20:03:07.628Z
+socks4,180.191.22.50,4153,socks4://180.191.22.50:4153,elite,false,4028,1014.5,51.5,50.2,948,203.177.67.62,1,ph,National Capital Region,Pasig City,Asia/Manila,4775,Globe Telecoms,14,2025-09-04T23:48:58.112Z,2027-01-02T20:02:00.011Z

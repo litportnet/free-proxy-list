@@ -1,0 +1,4 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+socks5,121.169.46.116,1090,socks5://121.169.46.116:1090,elite,true,1118,1214,95.1,91.9,996,121.169.46.116,1,kr,Gyeonggi-do,Haegok,Asia/Seoul,4766,Korea Telecom,23,2025-09-04T23:50:06.749Z,2027-01-02T20:06:46.839Z
+socks5,183.106.215.208,1080,socks5://183.106.215.208:1080,elite,true,1156,1591,92.3,91.1,999,59.24.42.101,2,kr,Gyeongsangbuk-do,Gyeongju,Asia/Seoul,4766,Korea Telecom,16,2026-10-05T02:32:54.806Z,2027-01-02T20:05:42.551Z
+socks5,152.67.217.8,1080,socks5://152.67.217.8:1080,elite,true,4614,4008.5,68.6,54.3,280,152.67.217.8,2,kr,Gangwon-do,Chuncheon,Asia/Seoul,31898,Oracle Corporation,13,2026-05-23T12:44:30.428Z,2027-01-02T20:06:05.590Z

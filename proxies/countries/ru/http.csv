@@ -1,0 +1,11 @@
+protocol,ip,port,url,anonymity,https,latency_ms,latency_median_ms,uptime_24h,uptime_7d,checks_7d,exit_ip,exit_shared,country,region,city,timezone,asn,asn_org,sources_count,first_seen,last_checked
+http,185.224.11.59,8080,http://185.224.11.59:8080,elite,false,618,609,99.3,92.6,1000,185.224.11.59,1,ru,Samara Oblast,Samara,Europe/Samara,35032,"LLC SIP ""NIS""",5,2026-10-23T21:29:58.043Z,2027-01-02T20:03:27.982Z
+http,217.198.9.120,80,http://217.198.9.120:80,elite,false,908,914,76.6,70.9,967,217.198.9.120,1,ru,Moscow,Moscow,Europe/Moscow,9123,"JSC ""TIMEWEB""",13,2026-12-21T08:49:19.791Z,2027-01-02T19:58:46.718Z
+http,77.232.41.205,80,http://77.232.41.205:80,elite,false,9811,5416,60.5,60.5,129,77.232.41.205,1,ru,Moscow,Moscow,Europe/Moscow,212441,Cloud assets LLC,16,2027-01-01T21:14:38.734Z,2027-01-02T20:06:18.690Z
+http,109.194.34.246,8082,http://109.194.34.246:8082,elite,false,814,779,58.7,54,795,109.194.34.246,1,ru,Tomsk Oblast,Tomsk,Asia/Tomsk,56981,"JSC ""ER-Telecom Holding""",8,2025-09-10T21:05:10.842Z,2027-01-02T19:58:54.038Z
+http,31.10.83.158,8080,http://31.10.83.158:8080,elite,false,586,585.5,59.3,51,944,31.10.83.158,1,ru,Moscow Oblast,Ramenskoye,Europe/Moscow,35271,"JSC ""AVIEL""",9,2025-09-10T21:05:10.769Z,2027-01-02T19:57:31.934Z
+http,37.110.147.13,80,http://37.110.147.13:80,elite,false,597,591.5,44.8,47.9,907,37.110.147.13,1,ru,Moscow,Moscow,Europe/Moscow,42610,OJSC National Cable Networks,7,2025-12-07T02:42:24.659Z,2027-01-02T20:05:19.003Z
+http,93.171.157.249,8080,http://93.171.157.249:8080,elite,false,692,771,49.6,45.4,732,93.171.157.249,1,ru,Moscow,Moscow,Europe/Moscow,51214,Vikscom Ltd.,8,2025-09-10T23:05:30.838Z,2027-01-02T20:05:28.484Z
+http,91.224.77.229,8090,http://91.224.77.229:8090,anonymous,false,3863,3818,11.5,18,384,91.224.77.229,1,ru,Moscow Oblast,Mytishchi,Europe/Moscow,44927,LLC Telecom MPK,25,2026-07-09T03:35:16.918Z,2027-01-02T20:06:43.174Z
+http,89.237.34.17,37647,http://89.237.34.17:37647,elite,false,3147,4490.5,12.5,10.1,267,89.237.34.174,1,ru,Orenburg Oblast,Novotroitsk,Asia/Yekaterinburg,20485,Joint Stock Company TransTeleCom,12,2025-11-08T06:58:04.957Z,2027-01-02T20:04:51.672Z
+http,194.33.23.186,3128,http://194.33.23.186:3128,anonymous,false,1934,2828.5,42.5,,40,194.33.23.97,1,ru,Samara Oblast,Tolyatti,Europe/Samara,212030,SMARTS-CITIES LLC,7,2027-01-02T12:22:41.714Z,2027-01-02T20:03:23.268Z
